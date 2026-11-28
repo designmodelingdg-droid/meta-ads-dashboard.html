@@ -3,7 +3,7 @@
 import sys, subprocess, os, re, json, numpy as np, cv2, pytesseract
 D = os.path.dirname(os.path.abspath(__file__))
 FC = cv2.CascadeClassifier(os.path.join(D, 'haar_face.xml'))
-KW = re.compile(r'DESCARGAS|DOWNLOADS|USUARIOS|GABO|DISCO|DISK|ORGANIZ|BACKUP|CONTABILIDAD|GMAIL|HOTMAIL|OUTLOOK|[A-Za-z0-9._]@[A-Za-z]|NOMBRE.?DE.?ARCHIVO|FILE.?NAME', re.I)
+KW = re.compile(r'DESCARGAS|DOWNLOADS|USUARIOS|GABO|BACKUP|CONTABILIDAD|GMAIL|HOTMAIL|OUTLOOK|[A-Za-z0-9._]@[A-Za-z]{3}|NOMBRE.?DE.?ARCHIVO|FILE.?NAME|ESTE.?EQUIPO|ACCESO.?R.PIDO', re.I)
 def malo(t): return bool(re.search(r'[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}\s+[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}', t)) and not re.search(r'od[ei]|DG|S\.?A|Mod', t)
 def malo2(t): return len(re.sub(r'[^A-Za-záéíóúñ]', '', t)) >= 4 and not re.search(r'od[ei]|DG|S\.?A\.?S|Mod|oG', t)
 def tramos(on, gap=3, pre=1.0, post=1.5):
