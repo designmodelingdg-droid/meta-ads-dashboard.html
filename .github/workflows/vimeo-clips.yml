@@ -189,7 +189,7 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg tesseract-ocr
           ffmpeg -version | head -1
-          pip install -q faster-whisper==1.1.1 requests opencv-python-headless pillow numpy pytesseract
+          pip install -q faster-whisper==1.1.1 requests opencv-python-headless==4.10.0.84 pillow "numpy<2.3" pytesseract
       - uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
