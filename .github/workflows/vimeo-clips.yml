@@ -187,9 +187,9 @@ jobs:
         with:
           node-version: "20"
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg tesseract-ocr
           ffmpeg -version | head -1
-          pip install -q faster-whisper==1.1.1 requests opencv-python-headless pillow numpy
+          pip install -q faster-whisper==1.1.1 requests opencv-python-headless pillow numpy pytesseract
       - uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface

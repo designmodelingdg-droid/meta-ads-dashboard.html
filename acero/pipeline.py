@@ -61,6 +61,9 @@ for n in sel:
     l = L[n]; les = f'{n:03d}'; name = f'{PRE}-{les}-{slug(l["t"])}.mp4'
     subprocess.run(['python3', 'version_b.py', les], cwd=W, check=True)
     subprocess.run(['python3', 'enc2.py', f'tmpB/{les}hq.mkv', f'tmpB/{name}'], cwd=W, check=True)
+    if P.get('post'):
+        os.replace(f'{W}/tmpB/{name}', f'{W}/tmpB/pre_{name}')
+        subprocess.run(['python3', os.path.join(AQ, 'post.py'), f'{W}/tmpB/pre_{name}', f'{W}/tmpB/{name}'], check=True)
     subprocess.run(['openssl', 'cms', '-encrypt', '-binary', '-aes256', '-in', f'tmpB/{name}', '-outform', 'DER', '-out', f'out/{name}.cms', os.path.join(AQ, 'cert.pem')], cwd=W, check=True)
     subprocess.run(f'rm -f tmpB/{les}mid.mkv tmpB/{les}hq.mkv tmpB/{name} tramos/{les}_*.mp4', shell=True, cwd=W)
     print('LISTA', name, flush=True)
