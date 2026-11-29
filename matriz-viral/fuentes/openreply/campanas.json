@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28",
+ "generado": "2026-11-29",
  "ventana_series_dias": 30,
  "fuente": "OpenReply — base propia (Postgres), solo lectura",
  "nota_privacidad": "Solo agregados. No se lee `commenterName`, ni `commentText`, ni `accessToken`. Ningún dato personal sale de la base.",
@@ -61,21 +61,21 @@
    "creada": "2026-11-25T15:22:28.149",
    "actualizada": "2026-11-25T15:22:37.131",
    "cuenta": "design_modeling_dg",
-   "enviados": 45,
+   "enviados": 48,
    "fallidos": 3,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "pendientes": 0,
    "primer_envio": "2026-11-25T15:23:13.307",
-   "ultimo_envio": "2026-11-28T04:55:33.092",
-   "clics": 29,
-   "clics_limpios": 29,
+   "ultimo_envio": "2026-11-29T11:18:21.409",
+   "clics": 33,
+   "clics_limpios": 33,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 0.64,
-   "ctr": 0.6444,
-   "lectura_clics": "29 clics limpios sobre 45 DM enviados (64%). Son aperturas, no personas: la misma persona puede contar varias veces."
+   "clics_por_dm": 0.69,
+   "ctr": 0.6875,
+   "lectura_clics": "33 clics limpios sobre 48 DM enviados (69%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmun2iawl000004l8habk0hh6",
@@ -1045,12 +1045,12 @@
    "palabra": "MEMORIA",
    "campana": "MEMORIA · carrusel Te devolvieron la memoria (25-nov)",
    "campana_activa": true,
-   "enviados": 45,
+   "enviados": 48,
    "fallidos": 3,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "primer_envio": "2026-11-25T15:23:13.307",
-   "ultimo_envio": "2026-11-28T04:55:33.092"
+   "ultimo_envio": "2026-11-29T11:18:21.409"
   },
   {
    "palabra": "MEMORIA",
@@ -1362,13 +1362,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AJnF3u_f4mIpX6SipEcZeaz]",
-   "veces": 1,
-   "ultima_vez": "2026-11-27T03:57:09.911"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=ApiD9kPVUMmW_mynWnPzRuG]",
    "veces": 1,
    "ultima_vez": "2026-11-24T00:42:10.767"
@@ -1386,13 +1379,6 @@
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=A63zbmg0dCpFs10uOHoapXH]",
    "veces": 1,
    "ultima_vez": "2026-09-30T03:12:35.837"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A6KcZdQozq5iMdj_hmV1OXY]",
-   "veces": 1,
-   "ultima_vez": "2026-11-25T15:27:12.895"
   },
   {
    "estado": "FAILED",
@@ -1516,9 +1502,23 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A7fzAzb8-8kOAi9PyZUTaxy]",
+   "veces": 1,
+   "ultima_vez": "2026-11-27T03:57:09.911"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=ANX4AZop2otFRN4e69itihB]",
    "veces": 1,
    "ultima_vez": "2026-09-30T06:56:34.6"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AXCZOLW8h6ZZGz5gZkyUXFL]",
+   "veces": 1,
+   "ultima_vez": "2026-11-25T15:27:12.895"
   },
   {
    "estado": "FAILED",
@@ -1526,13 +1526,6 @@
    "motivo": "MetaApiError 1: An unknown error has occurred. (/v25.0/17841404048578200/messages) [code=1 sub=- type=OAuthException trace=AZDnjfXD1G9U8-ueKVn7rwo]",
    "veces": 1,
    "ultima_vez": "2026-09-17T13:45:31.033"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AXIjyDRxyWdC5BuXZRCCxaF]",
-   "veces": 1,
-   "ultima_vez": "2026-11-25T15:27:12.904"
   },
   {
    "estado": "FAILED",
@@ -1547,6 +1540,13 @@
    "motivo": "MetaApiError 1: An unknown error has occurred. (/v25.0/17841404048578200/messages) [code=1 sub=- type=OAuthException trace=ADi07oqxKQLjI2nAPkL9y33]",
    "veces": 1,
    "ultima_vez": "2026-10-06T01:06:53.126"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AWK-jbXwIcXS0zPYsJgy6at]",
+   "veces": 1,
+   "ultima_vez": "2026-11-25T15:27:12.904"
   },
   {
    "estado": "FAILED",
@@ -1664,11 +1664,11 @@
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-memoria-calculo-form",
    "campana": "MEMORIA · carrusel Te devolvieron la memoria (25-nov)",
-   "clics": 29,
-   "clics_limpios": 29,
+   "clics": 33,
+   "clics_limpios": 33,
    "clics_con_bots": 0,
    "primer_clic": "2026-11-25T15:24:11.997",
-   "ultimo_clic": "2026-11-28T04:55:59.352"
+   "ultimo_clic": "2026-11-29T02:56:35.402"
   },
   {
    "slug": "vrLviIG6Qg",
@@ -2044,15 +2044,16 @@
   },
   {
    "fecha": "2026-11-28",
-   "clics": 1,
+   "clics": 3,
+   "limpio": true
+  },
+  {
+   "fecha": "2026-11-29",
+   "clics": 2,
    "limpio": true
   }
  ],
  "envios_por_dia": [
-  {
-   "fecha": "2026-10-29",
-   "enviados": 1
-  },
   {
    "fecha": "2026-11-05",
    "enviados": 1
@@ -2095,15 +2096,14 @@
   },
   {
    "fecha": "2026-11-28",
-   "enviados": 3
+   "enviados": 5
+  },
+  {
+   "fecha": "2026-11-29",
+   "enviados": 1
   }
  ],
  "seguidores": [
-  {
-   "cuenta": "design_modeling_dg",
-   "fecha": "2026-10-29",
-   "seguidores": 81725
-  },
   {
    "cuenta": "design_modeling_dg",
    "fecha": "2026-10-30",
@@ -2253,6 +2253,11 @@
    "cuenta": "design_modeling_dg",
    "fecha": "2026-11-28",
    "seguidores": 82086
+  },
+  {
+   "cuenta": "design_modeling_dg",
+   "fecha": "2026-11-29",
+   "seguidores": 82072
   }
  ],
  "workflows_ghl": {
@@ -2271,8 +2276,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 314,
-    "bot_nuevos_7d": 9
+    "bot_total": 315,
+    "bot_nuevos_7d": 8
    },
    "ACERO": {
     "publicados": [
@@ -2313,8 +2318,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 952,
-    "bot_nuevos_7d": 47
+    "bot_total": 958,
+    "bot_nuevos_7d": 40
    },
    "CHATGPT": {
     "publicados": [
@@ -2335,8 +2340,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 233,
-    "bot_nuevos_7d": 33
+    "bot_total": 237,
+    "bot_nuevos_7d": 36
    },
    "DYNAMO": {
     "publicados": [
@@ -2361,7 +2366,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-11-28T00:02Z"
+  "embudo_generado": "2026-11-29T01:14Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -2426,8 +2431,8 @@
     "MEMORIA VERIFICABLE",
     "MEMORIA DE CÁLCULO"
    ],
-   "dms_enviados": 76,
-   "lectura": "Viva: 76 DM enviados."
+   "dms_enviados": 79,
+   "lectura": "Viva: 79 DM enviados."
   },
   {
    "palabra": "DYNAMO",
