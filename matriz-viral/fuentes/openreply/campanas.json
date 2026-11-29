@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28",
+ "generado": "2026-11-29",
  "ventana_series_dias": 30,
  "fuente": "OpenReply — base propia (Postgres), solo lectura",
  "nota_privacidad": "Solo agregados. No se lee `commenterName`, ni `commentText`, ni `accessToken`. Ningún dato personal sale de la base.",
@@ -61,21 +61,21 @@
    "creada": "2026-11-25T15:22:28.149",
    "actualizada": "2026-11-25T15:22:37.131",
    "cuenta": "design_modeling_dg",
-   "enviados": 46,
+   "enviados": 47,
    "fallidos": 3,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "pendientes": 0,
    "primer_envio": "2026-11-25T15:23:13.307",
-   "ultimo_envio": "2026-11-28T11:25:43.283",
-   "clics": 30,
-   "clics_limpios": 30,
+   "ultimo_envio": "2026-11-28T23:59:25.987",
+   "clics": 32,
+   "clics_limpios": 32,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 0.65,
-   "ctr": 0.6522,
-   "lectura_clics": "30 clics limpios sobre 46 DM enviados (65%). Son aperturas, no personas: la misma persona puede contar varias veces."
+   "clics_por_dm": 0.68,
+   "ctr": 0.6809,
+   "lectura_clics": "32 clics limpios sobre 47 DM enviados (68%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmun2iawl000004l8habk0hh6",
@@ -1045,12 +1045,12 @@
    "palabra": "MEMORIA",
    "campana": "MEMORIA · carrusel Te devolvieron la memoria (25-nov)",
    "campana_activa": true,
-   "enviados": 46,
+   "enviados": 47,
    "fallidos": 3,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "primer_envio": "2026-11-25T15:23:13.307",
-   "ultimo_envio": "2026-11-28T11:25:43.283"
+   "ultimo_envio": "2026-11-28T23:59:25.987"
   },
   {
    "palabra": "MEMORIA",
@@ -1424,13 +1424,6 @@
   },
   {
    "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A8CD6d51TaFpc9UC5mFtPe8]",
-   "veces": 1,
-   "ultima_vez": "2026-11-27T03:57:09.911"
-  },
-  {
-   "estado": "FAILED",
    "pero_si_se_entrego": true,
    "motivo": "MetaApiError 1: An unknown error has occurred. (/v25.0/17841404048578200/messages) [code=1 sub=- type=OAuthException trace=AmlIrWHBoNrHDhK7I2rX2gV]",
    "veces": 1,
@@ -1572,6 +1565,13 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=ApOAqGc2ezZln04HvQhFNmK]",
+   "veces": 1,
+   "ultima_vez": "2026-11-27T03:57:09.911"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=A0jVsOc0FqZGTH5C6F8ZKIL]",
    "veces": 1,
    "ultima_vez": "2026-09-30T11:34:32.212"
@@ -1664,11 +1664,11 @@
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-memoria-calculo-form",
    "campana": "MEMORIA · carrusel Te devolvieron la memoria (25-nov)",
-   "clics": 30,
-   "clics_limpios": 30,
+   "clics": 32,
+   "clics_limpios": 32,
    "clics_con_bots": 0,
    "primer_clic": "2026-11-25T15:24:11.997",
-   "ultimo_clic": "2026-11-28T17:02:06.328"
+   "ultimo_clic": "2026-11-29T00:00:46.975"
   },
   {
    "slug": "vrLviIG6Qg",
@@ -2044,7 +2044,12 @@
   },
   {
    "fecha": "2026-11-28",
-   "clics": 2,
+   "clics": 3,
+   "limpio": true
+  },
+  {
+   "fecha": "2026-11-29",
+   "clics": 1,
    "limpio": true
   }
  ],
@@ -2091,15 +2096,10 @@
   },
   {
    "fecha": "2026-11-28",
-   "enviados": 4
+   "enviados": 5
   }
  ],
  "seguidores": [
-  {
-   "cuenta": "design_modeling_dg",
-   "fecha": "2026-10-29",
-   "seguidores": 81725
-  },
   {
    "cuenta": "design_modeling_dg",
    "fecha": "2026-10-30",
@@ -2268,7 +2268,7 @@
     ],
     "en_borrador": [],
     "bot_total": 315,
-    "bot_nuevos_7d": 9
+    "bot_nuevos_7d": 8
    },
    "ACERO": {
     "publicados": [
@@ -2309,8 +2309,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 956,
-    "bot_nuevos_7d": 47
+    "bot_total": 957,
+    "bot_nuevos_7d": 44
    },
    "CHATGPT": {
     "publicados": [
@@ -2331,8 +2331,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 235,
-    "bot_nuevos_7d": 34
+    "bot_total": 236,
+    "bot_nuevos_7d": 35
    },
    "DYNAMO": {
     "publicados": [
@@ -2357,7 +2357,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-11-28T07:45Z"
+  "embudo_generado": "2026-11-28T17:07Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -2422,8 +2422,8 @@
     "MEMORIA VERIFICABLE",
     "MEMORIA DE CÁLCULO"
    ],
-   "dms_enviados": 77,
-   "lectura": "Viva: 77 DM enviados."
+   "dms_enviados": 78,
+   "lectura": "Viva: 78 DM enviados."
   },
   {
    "palabra": "DYNAMO",
