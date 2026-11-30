@@ -1,825 +1,434 @@
 {
- "generado": "2026-11-19T15:53Z",
+ "generado": "2026-11-30T15:23Z",
  "nota": "Agregados y ejemplos anonimizados (nombre del contacto, correos, teléfonos y enlaces tapados). Muestra de las conversaciones más recientes, no el total.",
  "conversaciones_traidas": 400,
- "conversaciones_revisadas": 234,
+ "conversaciones_revisadas": 333,
  "tipos_de_conversacion": {
   "TYPE_PHONE": 400
  },
  "tipos_de_mensaje": {
-  "TYPE_CUSTOM_SMS": 6890,
-  "TYPE_EMAIL": 6461,
-  "TYPE_ACTIVITY_OPPORTUNITY": 2027,
-  "TYPE_WHATSAPP": 232,
-  "TYPE_CALL": 132,
-  "TYPE_INSTAGRAM": 97,
-  "TYPE_ACTIVITY_APPOINTMENT": 96,
-  "TYPE_INTERNAL_COMMENT": 46,
-  "TYPE_FACEBOOK": 41,
-  "TYPE_LIVE_CHAT": 38,
-  "TYPE_CUSTOM_PROVIDER_SMS": 29,
-  "TYPE_LIVE_CHAT_INFO_MESSAGE": 15,
-  "TYPE_ACTIVITY_EMPLOYEE_ACTION_LOG": 13,
-  "TYPE_FACEBOOK_COMMENT": 9,
-  "TYPE_SMS_REVIEW_REQUEST": 3,
-  "TYPE_INSTAGRAM_COMMENT": 2,
+  "TYPE_CUSTOM_SMS": 8060,
+  "TYPE_EMAIL": 2560,
+  "TYPE_ACTIVITY_OPPORTUNITY": 2065,
+  "TYPE_WHATSAPP": 199,
+  "TYPE_INSTAGRAM": 155,
+  "TYPE_INTERNAL_COMMENT": 55,
+  "TYPE_FACEBOOK": 55,
+  "TYPE_INSTAGRAM_COMMENT": 46,
+  "TYPE_ACTIVITY_APPOINTMENT": 42,
+  "TYPE_CALL": 41,
+  "TYPE_FACEBOOK_COMMENT": 28,
+  "TYPE_TIKTOK": 21,
+  "TYPE_ACTIVITY_EMPLOYEE_ACTION_LOG": 9,
+  "TYPE_LIVE_CHAT": 9,
+  "TYPE_LIVE_CHAT_INFO_MESSAGE": 9,
+  "TYPE_CUSTOM_EMAIL": 8,
+  "TYPE_TIKTOK_COMMENT": 5,
   "TYPE_WEBCHAT": 2,
-  "TYPE_CUSTOM_EMAIL": 1,
-  "TYPE_ACTIVITY_PAYMENT": 1,
-  "TYPE_ACTIVITY_INVOICE": 1
+  "TYPE_ACTIVITY_INVOICE": 2,
+  "TYPE_CUSTOM_PROVIDER_SMS": 2,
+  "TYPE_SMS_REVIEW_REQUEST": 2,
+  "TYPE_SMS": 1,
+  "TYPE_ACTIVITY_CONTACT": 1
  },
- "terminan_con_mensaje_nuestro": 219,
- "con_etiqueta_de_compra": 102,
- "conversaciones_con_propuesta_de_llamada": 154,
- "conversaciones_con_enlace_de_pago": 33,
+ "terminan_con_mensaje_nuestro": 318,
+ "con_etiqueta_de_compra": 57,
+ "conversaciones_con_propuesta_de_llamada": 77,
+ "conversaciones_con_enlace_de_pago": 51,
  "fuente_de_los_mensajes_salientes": {
-  "api": 3150,
-  "workflow": 1684,
-  "app": 198
+  "api": 3772,
+  "workflow": 1567,
+  "app": 174,
+  "bulk_actions": 1
  },
  "largo_mensajes_bot": {
-  "mediana": 156,
-  "p90": 455,
-  "n": 5032
+  "mediana": 148,
+  "p90": 329,
+  "n": 5514
  },
  "como_terminan_los_mensajes_del_bot": {
-  "pregunta": 1209,
-  "propone_llamada": 776,
-  "menciona_precio": 563,
-  "temario_o_pdf": 445,
-  "da_opciones": 352,
-  "revisalo_y_me_cuentas": 179,
-  "enlace_de_pago": 64
+  "pregunta": 1535,
+  "menciona_precio": 778,
+  "da_opciones": 525,
+  "temario_o_pdf": 414,
+  "propone_llamada": 378,
+  "revisalo_y_me_cuentas": 176,
+  "enlace_de_pago": 100
  },
  "ultimo_mensaje_nuestro_de_cada_conversacion": {
-  "pregunta": 99,
-  "propone_llamada": 82,
-  "sin_pregunta_ni_paso": 79,
-  "menciona_precio": 44,
-  "revisalo_y_me_cuentas": 14,
-  "da_opciones": 11,
-  "temario_o_pdf": 6,
-  "enlace_de_pago": 1
+  "pregunta": 121,
+  "menciona_precio": 114,
+  "sin_pregunta_ni_paso": 98,
+  "da_opciones": 59,
+  "revisalo_y_me_cuentas": 41,
+  "temario_o_pdf": 18,
+  "propone_llamada": 6,
+  "enlace_de_pago": 2
  },
  "objeciones": {
-  "pide_descuento": 37,
-  "es_un_bot": 27,
-  "clases_grabadas": 23,
-  "tiempo": 11,
-  "lo_pienso": 8,
-  "confianza": 7,
-  "sin_presupuesto": 5,
-  "cuotas": 5,
-  "precio_caro": 2
+  "pide_descuento": 40,
+  "es_un_bot": 31,
+  "cuotas": 24,
+  "clases_grabadas": 20,
+  "tiempo": 17,
+  "lo_pienso": 7,
+  "precio_caro": 6,
+  "confianza": 5,
+  "sin_presupuesto": 2
  },
  "ejemplos_de_objecion": {
-  "confianza": [
-   "Costo? Modalidad de pago? Requisitos? Garantía, gracias. Quedo a la espera... 👍🏽",
-   "Tratare ahora que tengo mas tiempo de ver si logro avanzar y de ser posible terminar el Diplomad, para seguir con los otros curso. Y cuando los termines ver que otro curso puedo realizar con ustedes. ",
-   "Así es como lo coordinamos",
-   "👤 [nombre] ([telefono]) >VIDEO< 📋 *Así se saca hoy una tabla de puertas con su resistencia al fuego:* crear la tabla en Revit, elegir los campos, exportarla, abrir Excel, acomodarla… *más de 3 minutos",
-   "Sí, me interesa: la oferta de Planos BIM Arquitectónicos y Estructurales ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Chatea con nosotros 🔗 Description: ¿Cuántas veces entregaste un plano y luego de",
-   "Sí, me interesa: la oferta de Planos BIM Arquitectónicos y Estructurales ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Chatea con nosotros 🔗 Description: ¿Cuántas veces entregaste un plano y luego de"
-  ],
-  "pide_descuento": [
-   "Hola, me interesa el Master Internacional en Preventa ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Aprende BIM desde cero y certifícate con 50% OFF 🔗 Description: ¿Quién liderará la revolución en co",
-   "Hola, me interesa el Master Internacional en Preventa ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Aprende BIM desde cero y certifícate con 50% OFF 🔗 Description: ¿Quién liderará la revolución en co",
-   "Hola, me interesa el Master Internacional en Preventa ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Aprende BIM desde cero y certifícate con 50% OFF 🔗 Description: ¿Quién liderará la revolución en co",
-   "👤 [nombre] ([telefono]) Dentro del CTA y la venta, será muy similar a Susto, solo que sin codigo, el descuento ya estan aplicado en cada enlace, asi que aca te dejo la landing page. donde vamos a redi",
-   "¡Hola! 👋 Quiero más info sobre las especializaciones en promo NAVIDAD ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Chatea con nosotros 🔗 Description: 🎄✨Esta Navidad no regales cosas: regala crecimie",
-   "Estoy muy interesado ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: 💥 Precio especial: $199 USD por tiempo limitado. 🔗 Description: 📲 Escríbenos y te enviamos el programa completo + pasos para inscrib"
-  ],
   "precio_caro": [
+   "👤 [nombre] ([telefono]) Y de esto, lo que esta un poco mal, son los títulos que le colocaron en leadgods en su momento, que los subía Kevin, entonces solo había que hacer esa corrección",
    "👤 [nombre] ([telefono]) Y esto Ester por fa para verlo mañana @[telefono]",
-   "👤 [nombre] ([telefono]) Hola [nombre] y Dayana, ya lo revisamos 🙌 El bot está funcionando bien: todo mensaje que llega al CRM tiene respuesta. A Darwin, por ejemplo, le contestó en 1 minuto. El proble"
-  ],
-  "es_un_bot": [
-   "👤 [nombre] ([telefono]) Y esto Ester por fa para verlo mañana @[telefono]",
-   "👤 [nombre] ([telefono]) Revisamos los 4 puntos en Meta 👇 1️⃣ Combo: Ester dio en el clavo. Dos anuncios del combo (ComboNOV1-1v5, el que más conversaciones trae, y ComboNOV1-1v2) llegan al WhatsApp co",
-   "👤 [nombre] ([telefono]) Listo, ya quedó todo lo de la tarea 💪 Combo: corregimos el mensaje de WhatsApp en todos los anuncios y apagamos el Hook 3. Acero: apagamos el formulario de Ecuador y esa plata ",
-   "eres una IA?",
-   "👤 [nombre] ([telefono]) Ah ok ok jajaj pensé que era el bot",
-   "👤 [nombre] ([telefono]) >IMAGE< todos los cursos estan disponible @[telefono] porf avor revisar el bot en este mensaje"
-  ],
-  "sin_presupuesto": [
-   "👤 [nombre] ([telefono]) Buen día! Sí, el formulario V7 del Máster ya está probado y funcionando con leads reales. Desde que partió han pasado 53 contactos por la calificación y en GHL quedan con su et",
-   "Full name: [nombre] Phone number: [telefono] Email: [correo] ¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000, etc.)?: Sí, manejo básico ¿A qué rubro perteneces?: Arqu",
-   "¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000, etc.)?: Sí, manejo básico ¿A qué rubro perteneces?: Ingeniero civil / estructural ¿Has cursado estudios universitario",
-   "Full name: [nombre] ¿Has cursado estudios universitarios en áreas relacionadas con construcción/ingeniería/arquitectura?: Sí, soy graduado ¿Tienes experiencia utilizando software técnico (ejemplo: Aut",
-   "Me interesa pero ahora no tengo el dinero Received on 📱[Design Modeling [nombre] ]"
-  ],
-  "lo_pienso": [
-   "primero veré el video y luego te cuento",
-   "Mas adelante",
-   "veré si mas adelante tengo los recursos para poder tomarlo personalmente",
-   "¡Hola! Completé el formulario y me gustaría obtener más información sobre tu negocio. ¿A qué te dedicas?: Ingeniero(a) civil o estructural Full name: [nombre] Phone number: [telefono] Con las estructu",
-   "Si pero en este momento no tengo la disponibilidad para tomarlo más adelante lo retomaria",
-   "¡Hola! Completé el formulario y me gustaría obtener más información sobre tu negocio. ¿A qué te dedicas?: Arquitecto(a) Full name: [nombre] Phone number: [telefono] Con las estructuras de acero, ¿qué "
-  ],
-  "clases_grabadas": [
-   "También las sesiones grabadas son descargables? Received on 📱[Design Modeling [nombre] ]",
-   "Estas sesiones son personales o grupales?",
-   "Listo muchas gracias",
-   "Bueno días sería en vivo o es pregrabadi",
-   "Es pregrabadi",
-   "dado que el curso es pregrabado"
-  ],
-  "tiempo": [
-   "Tengo 3 preguntas: - En cuánto tiempo se desarrolla todo el programa ? - Cuántos días a la semana y horario? - cuánto cuesta ?",
-   "Estas sesiones son personales o grupales?",
-   "Gracias, te confirmo mañana el horario para la cita",
-   "Tal vez el horario y la fecha de inicio.",
-   "Disculpe y costo y horarios",
-   "Este está disponible casi no tengo tiempo"
+   "👤 [nombre] ([telefono]) Hola [nombre] y Dayana, ya lo revisamos 🙌 El bot está funcionando bien: todo mensaje que llega al CRM tiene respuesta. A Darwin, por ejemplo, le contestó en 1 minuto. El proble",
+   "👤 [nombre] ([telefono]) No se comunicaron con él ni tampoco se solucionó el inconveniente",
+   "Pero este no es el mismo curso que sacaron la ves anterior?",
+   ">IMAGE< como puede ver la consulta anterior reporté que nadie se comunicó conmigo, me dijeron que lo reportarían e igual nunca se comunicaron"
   ],
   "cuotas": [
    "Hola [nombre] si estoy interesado Pero he tenido problemas financieros Pero al ratito sino es está vez será la próxima primero Dios.",
-   "Quiero saber si se puede pagar el curso en dos cuotas.",
-   "👤 [nombre] ([telefono]) quieren pagar 4 cuotas de los 225 puedo?",
+   "Y se puede pagar en cuotas?",
    "👤 [nombre] ([telefono]) Monton en Paypal: *386.47 USD* contamos con cupo disponible para las proximas 3 cuotas aprox 9-10 días ✅",
-   "👤 [nombre] ([telefono]) Monton en Paypal: *301.08 USD* contamos con cupo disponible para las proximas 2 cuotas aprox 6-7 días ✅ Último cobro automatico 104 USD el 30/10 viernes"
+   "👤 [nombre] ([telefono]) Monton en Paypal: *301.08 USD* contamos con cupo disponible para las proximas 2 cuotas aprox 6-7 días ✅ Último cobro automatico 104 USD el 30/10 viernes",
+   "👤 [nombre] ([telefono]) Monton en Paypal: *287.56 USD* con cupo disponible para la proximas 2 cuotas ✅ Último cobro automático 20.12 USD el dia 22/11 domingo **NOTA: priorizar pagos de hoy por paypal*",
+   "👤 [nombre] ([telefono]) Tengo en lista 3 Pagos de 2das cuotas que ingresan hasta el lunes 30 de noviembre total 368.74 USD entre los 3 y tengo en lista 7 interesados por pagar de BlackFriday, a la esp"
+  ],
+  "pide_descuento": [
+   "y con descuento me dejaban a 500",
+   "pero de verdad no entiendo , xq a ese precio igual le estan aplicando un descuento adicional",
+   "Hola, me interesa la especialización de estructuras de Acero ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: 💥 Precio especial: $199 USD por tiempo limitado. 🔗 Description: 📲 Escríbenos y te enviamos e",
+   "Hola, me interesa la especialización de estructuras de Acero ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: 💥 Precio especial: $199 USD por tiempo limitado. 🔗 Description: 📲 Escríbenos y te enviamos e",
+   "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de ac",
+   "👤 [nombre] ([telefono]) 🙌 *¡Gracias por acompañarnos en el workshop!* Si te perdiste una parte o quieres repasarla, aquí está la grabación completa 👇 ▶️ [enlace] Y para quienes quieren llevar esto a s"
+  ],
+  "clases_grabadas": [
+   "Hola, quiero una demo en vivo [nombre] DG BIM Intelligence para mi equipo BIM",
+   "👤 [nombre] ([telefono]) >VIDEO< ⏳ *¡Faltan 8 días!* El martes 17 a las 8:00 PM (Ecuador) Gabriel conecta la IA a un modelo de Revit y le hace preguntas en vivo. 👉 Y tú, ¿qué le preguntarías a tu model",
+   "👤 [nombre] ([telefono]) >IMAGE< 🔔 *¡Es hoy!* Workshop gratis: *IA conectada a Autodesk Revit* Hoy a las *8:00 PM (Ecuador)* Gabriel conecta la IA a un modelo real de Revit 2027 y le hace preguntas en ",
+   "👤 [nombre] ([telefono]) >IMAGE< ⏰ ¡Empezamos en *1 HORA* nuestro workshop gratis! *IA conectada a Autodesk Revit* 🤖 Trae la pregunta que le harías a TU modelo: la probamos en vivo 🙌 Es tu última oport",
+   "👤 [nombre] ([telefono]) >IMAGE< 🟠 *Faltan 15 minutos. La sala ya está abierta.* 👉 *Zoom* (para participar y hacer tus preguntas): [enlace] 📺 *También en vivo por:* • YouTube: [enlace] • Facebook: [enl",
+   "👤 [nombre] ([telefono]) >IMAGE< 🔴 *¡Estamos EN VIVO!* 🔴 Hoy hablamos de IA conectada a Autodesk Revit: cómo consultar tu modelo en lenguaje natural, por ejemplo, pedir “lista todas las puertas del Niv"
+  ],
+  "tiempo": [
+   "Yo ya no tengo tiempo de estudiar tengo 69 años y me dedico a fabricar estructuras Yo estoy en Manzanillo colima tengo trabajando el acero desde 1975",
+   "Sí sólo necesito saber los horarios y ajustarlos AMI al trabajo ya que trabajo de 6 a 7 de la noche y empresaria de cero porque no se nada",
+   "Hola creo que estamos en horarios distintos",
+   "👤 [nombre] ([telefono]) Hola equipo buenas tardes, gracias por mencionarnos, estamos a full asi que recien podemos responder. Ya nos llego el horario así que nos vemos ese día a la hora señalada.",
+   "👤 [nombre] ([telefono]) ¡Hola! Ya quedó aplicado el ajuste del bot 🙌 Qué hace ahora: 1. Antes de responder revisa si la persona ya nos conoce: si compró antes (alumno, egresado, venta ganada) o si ya ",
+   "👤 [nombre] ([telefono]) Si está bien Pato actívale igual cualquier cosa te aviso"
+  ],
+  "confianza": [
+   "👤 [nombre] ([telefono]) >VIDEO< 📋 *Así se saca hoy una tabla de puertas con su resistencia al fuego:* crear la tabla en Revit, elegir los campos, exportarla, abrir Excel, acomodarla… *más de 3 minutos",
+   "👤 [nombre] ([telefono]) Resumen semanal | Del 16 al 29 Durante este período se obtuvieron los siguientes resultados: - 7 agendas coordinadas. - 3 sesiones asistidas. - 4 sesiones con No Show, de las c",
+   "Correo Electronico: [correo] Nombre completo: [nombre] [nombre] [nombre] [nombre] Numero de Celular: [telefono]",
+   "👤 [nombre] ([telefono]) Entonces créalos tú nuevamente Ester directamente con ChatGPT. No saque prompt porque todo lo monto claude con API. Por la premura de que ya nos vamos no puedo dedicar tanto de",
+   "Sí, me interesa: la oferta de Planos BIM Arquitectónicos y Estructurales ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Chatea con nosotros 🔗 Description: ¿Cuántas veces entregaste un plano y luego de"
+  ],
+  "es_un_bot": [
+   "👤 [nombre] ([telefono]) Ah ok ok jajaj pensé que era el bot",
+   "👤 [nombre] ([telefono]) @[telefono] llego para cerrar el día, pero Carlos Rafael, si le escribi yo agradeciendo el pago. eso esta de corregir que no solo respondio el bot.",
+   "👤 [nombre] ([telefono]) Y esto Ester por fa para verlo mañana @[telefono]",
+   "👤 [nombre] ([telefono]) Revisamos los 4 puntos en Meta 👇 1️⃣ Combo: Ester dio en el clavo. Dos anuncios del combo (ComboNOV1-1v5, el que más conversaciones trae, y ComboNOV1-1v2) llegan al WhatsApp co",
+   "👤 [nombre] ([telefono]) Listo, ya quedó todo lo de la tarea 💪 Combo: corregimos el mensaje de WhatsApp en todos los anuncios y apagamos el Hook 3. Acero: apagamos el formulario de Ecuador y esa plata ",
+   "👤 [nombre] ([telefono]) >IMAGE< Hola @[telefono] si pareciera ser un bug de GHL y los clientes que están llegando al WhatsApp conectado a GHL están sin respuesta del bot 🫠"
+  ],
+  "sin_presupuesto": [
+   "👤 [nombre] ([telefono]) Buen día! Sí, el formulario V7 del Máster ya está probado y funcionando con leads reales. Desde que partió han pasado 53 contactos por la calificación y en GHL quedan con su et",
+   "Me interesa pero ahora no tengo el dinero Received on 📱[Design Modeling [nombre] ]"
+  ],
+  "lo_pienso": [
+   "Por el monto no , espero más adelante poderlo hacer !",
+   "Espero hacerlo más adelante",
+   "para la formacion academica no lo pienso aplicar a un proyecto real",
+   "¡Hola! Completé el formulario y me gustaría obtener más información sobre tu negocio. ¿A qué te dedicas?: Soldadura, herrería, construcción u obra Full name: [nombre] Phone number: [telefono] Con las ",
+   "¡Hola! Completé el formulario y me gustaría obtener más información sobre tu negocio. ¿A qué te dedicas?: Ingeniero(a) civil o estructural Full name: [nombre] Phone number: [telefono] Con las estructu",
+   "Hola buen día, espero que te encuentres bien, hablé hoy en la mañana con el dueño d ela empresa y me dijo por el momento no puede invertir en el proyecto, más adelante podría ser, lo lamento, pero qui"
   ]
  },
  "respuesta_justo_despues_de_una_objecion": {
-  "n": 110,
-  "largo_mediana": 170,
+  "n": 113,
+  "largo_mediana": 206,
   "terminan_en_pregunta": 25,
   "tipos": {
-   "sin_pregunta_ni_paso": 62,
+   "sin_pregunta_ni_paso": 56,
    "pregunta": 25,
+   "menciona_precio": 23,
+   "propone_llamada": 19,
    "da_opciones": 17,
-   "menciona_precio": 15,
-   "enlace_de_pago": 8,
-   "temario_o_pdf": 8,
-   "revisalo_y_me_cuentas": 4,
-   "propone_llamada": 4
+   "temario_o_pdf": 5,
+   "enlace_de_pago": 5,
+   "revisalo_y_me_cuentas": 1
   }
  },
  "fallas_12_oct": {
   "nota": "Conversaciones con cada falla (una vez por conversación). «Sin contestar» = el último mensaje es del cliente y lleva más de 30 min.",
-  "saludo_repetido_3_o_mas": 169,
-  "dos_mensajes_nuestros_casi_iguales_seguidos": 43,
-  "texto_tecnico_filtrado": 24,
-  "pide_soporte": 24,
-  "pide_soporte_sin_etiqueta_soporte_aylin": 24,
-  "respuesta_del_cliente_sin_contestar": 12
+  "saludo_repetido_3_o_mas": 206,
+  "dos_mensajes_nuestros_casi_iguales_seguidos": 39,
+  "pide_soporte": 29,
+  "pide_soporte_sin_etiqueta_soporte_aylin": 29,
+  "respuesta_del_cliente_sin_contestar": 12,
+  "texto_tecnico_filtrado": 11
  },
  "ejemplos_de_falla": {
-  "saludo_repetido_3_o_mas": [
-   "Hola [nombre], en una cita sin costo vemos tu caso y te damos el diagnóstico de nivel BIM incluido. Así sabes por dónde empezar el Máster. ¿Te agendo?",
-   "Hola [nombre], si ya tienes experiencia, no hace falta empezar desde cero. En una cita vemos qué bloque te toca, ¿te la agendo?",
-   "Hola, lo más fácil es que lo hablemos en una cita sin costo. Te quedan claras tus dudas y sabes qué bloque te conviene. ¿Te reservo uno?",
-   "Hola, ¿aún tienes dudas? En una llamada corta las resolvemos y ves tus resultados de nivel BIM. Los espacios son pocos cada semana, ¿te agendo?",
-   "Hola [nombre] 👋 Te escribo de parte de Dayana. Porfa, cuéntanos cuándo empezamos o cuándo vemos el tema del reporte de cómo vamos. Si puedes, mándanoslo por WhatsApp, porque necesitamos saber cómo est",
-   "Hola [nombre] 👋🏼 ¡Tu cita del Máster BIM+IA esta por comenzar! En 30 minutos iniciamos con nuestra cita agendada. Aquí tienes el enlace de la reunión 👇🏼 [enlace]"
-  ],
-  "dos_mensajes_nuestros_casi_iguales_seguidos": [
-   "Hola [nombre] , como estas? Espero te vaya bien. Me comentas si pudiste revisar la información recuerdas que la facilidad de pago es hasta mañana. Saludos 🤝🏼",
-   "Buenos día colega, te saluda Ester de Design Modeling [nombre] , he visualizado tu interes en la Especialización en Modelado BIM en Arquitectura y MEP ¿Tienes alguna duda?",
-   "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno.",
-   "Hola [nombre], Hace algún tiempo participaste en nuestro Workshop de Revit BIM + Inteligencia Artificial y queríamos saber si aún estás interesado en especializarte en esta área para fortalecer tu per",
-   "Hola👋 ¡Gracias por tu compra y bienvenido a la 𝗖𝗼𝗺𝘂𝗻𝗶𝗱𝗮𝗱 𝗱𝗲 𝗘𝘀𝘁𝘂𝗱𝗶𝗮𝗻𝘁𝗲𝘀 𝗱𝗲 𝗗𝗲𝘀𝗶𝗴𝗻 𝗠𝗼𝗱𝗲𝗹𝗶𝗻𝗴! 🎓 Tu acceso ya está activo y puedes ingresar en el siguiente enlace",
-   "[enlace]"
-  ],
   "texto_tecnico_filtrado": [
    "Buenas tardes [nombre], me comento daya que meli ya no estará trabajando, ella me ayudaba mensualmente a darme una factura por la licencia que pago a la empresa Sent from 📱[Ester Alvarez - Sales Team]",
-   "Buenas tardes, te saluda tu asesor comercial asignado de Design Modeling, para ayudarte en todo momento. Sent from 📱[Design Modeling [nombre] ]",
-   "Veo que estas buscando informacion del master en BIM, correcto? Sent from 📱[Design Modeling [nombre] ]",
-   "Buenos días [nombre] [nombre] Te saluda el Equipo de *Design Modeling [nombre] * ¡El día de hoy tenemos los últimos 2 cupos en promoción disponibles! 👉 *Automatización en Revit con IA & Add-ins* Inclu",
-   "Buenos días [nombre] NazarenoTe saluda el Equipo de *Design Modeling [nombre] * ¡El día de hoy tenemos los últimos 2 cupos en promoción disponibles! 👉 *Automatización en Revit con IA & Add-ins* Incluy",
-   "Buenos Días, te saluda tu asesor comercial asignado de Design Modeling, para ayudarte en todo momento. Sent from 📱[Ester Alvarez - Sales Team]"
+   "¡Gracias por tu sinceridad! Entiendo totalmente tu situación. Si necesitas que te reserve un cupo o te avise de futuras promociones, dime y con gusto te apoyo. ¿Te gustaría que te mantenga informado, ",
+   "*Ajustes de pauta Meta y CRM* Hola equipo, revisamos la cuenta al 22-nov: *Pauta (Marketing):* 1. *«[22OCT] Workshop | [nombre]»*: el workshop fue el 17-nov y la campaña sigue con anuncios activos. Si",
+   "{WA#1} Tienes un nuevo Lead calificado por el BOT a la espera de cierre de venta, por favor responder de inmediato. Sus datos son: Allan Peña [AP] [telefono]",
+   "Buenos días [nombre] Javier MauricioTe saluda el Equipo de *Design Modeling [nombre] * ¡El día de hoy tenemos los últimos 2 cupos en promoción disponibles! 👉 *Automatización en Revit con IA & Add-ins*",
+   "Listo [nombre], la llamada con eber, (asesor estratégico de la academia) sera para hoy a las 6:30pm en tu zona horaria Por Aqui abajo te dejare un video donde se explica un poco mejor lo que es el mas"
+  ],
+  "saludo_repetido_3_o_mas": [
+   "Hola [nombre] 👋 Te recuerdo que mañana viernes 27 toca hacer el primer cierre de caja de la semana (del 20 al 26 de noviembre) en la app de Control Financiero. De nuestro lado estamos reportando todo:",
+   "Hola [nombre] espero que te encuentres bien tenemos una cita programada para el día de hoy a las 10am El Salvador quería confirmar tu asistencia 👍",
+   "Hola [nombre] , claro fíjate hasta esta noche todos los cursos y especializaciones están al -50% de descuento",
+   "Hola [nombre], te escribo por última vez sobre Acero Estructural BIM. Hoy la tienes completa por $135, con Tutor IA y el campus nuevo. Si te animas, respóndeme y empezamos.",
+   "Hola [nombre], lo que más valoran los alumnos de Acero Estructural es no estudiar solos. El Tutor IA 24/7 viene incluido, todo por $225. ¿Te explico cómo es?",
+   "Hola, [nombre]. Te resumo cómo quedó diciembre para que lo tengas todo junto: *1. Ya está programado.* Todo lo aprobado del 1-dic al 6-ene quedó agendado en el planificador de GoHighLevel: Instagram, "
+  ],
+  "dos_mensajes_nuestros_casi_iguales_seguidos": [
+   "Buen dia Joao",
+   "Tienes un Lead a la espera de una respuesta, por favor responder de inmediato. Sus datos son: Wilson [telefono]",
+   "¿Qué te pareció?🤔 ¿Se adapta a lo que estás buscando?",
+   "Serían dos cuotas de $59,99",
+   "Recordatorio 💰 Pregúntale al Asistente DMA: «¿cómo van las finanzas?» y «¿qué falta por reportar?»",
+   "todo bien?"
   ],
   "respuesta_del_cliente_sin_contestar": [
-   "Feliz día Pily",
-   "Si ya estoy activo en la plataforma.",
-   ">DOCUMENT< Solicitud Desing [nombre] pdf",
-   "Buen dia Gracias",
-   "Gracias",
-   "Muchas gracias, buen fin de semana"
+   "Ahorita ando en sostenibilidad porque trabajo con madera y el tema ai ya ando usándolo",
+   ">AUDIO<",
+   "👤 [nombre] ([telefono]) Recuerden que aquí pueden ver las promos de Black Friday 🔥 ya hoy se acaba la promo 👇🏼 [enlace]",
+   "👤 [nombre] ([telefono]) Como primer punto, revisé, todas los registros de pago, stripe, paypal, y datalink. 1. Los dos clientes de segunda cuota arrojados error, los contacte y ambos dicen pagar hoy t",
+   "👤 [nombre] ([telefono]) >IMAGE< *Pago segunda cuota 112.50 esp acero por STRIPE* Ovidio José Monteagudo Pineda ([telefono] [correo] *#[nombre]*",
+   "👤 [nombre] ([telefono]) Hola equipo feliz lunes ✨ que tengan excelente inicio de semana ☺️"
   ]
  },
  "frases_del_bot_mas_repetidas": [
   [
-   "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]",
-   48
+   "¡Hola [nombre]! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp",
+   106
   ],
   [
-   "Hola [nombre], tu cupo en el workshop gratis \"IA conectada a Autodesk Revit\" está reservado ✅ Martes 17 de noviembre, 8:00 PM (Ecuador), por Zoom. Únete al grupo del workshop para los avisos: [enlace]",
-   35
+   "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso.",
+   84
+  ],
+  [
+   "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?",
+   72
+  ],
+  [
+   "¡Hola [nombre]! 🙌 Vimos tu interés en nuestra Especialización en Acero Estructural BIM ¿Tienes 5 minutos ahora para contarte cómo funciona? 🎯 Te enviamos toda la info por Whatsapp",
+   71
   ],
   [
    "Buenos días 👋 te saluda tu asesor comercial asignado de Design Modeling. [nombre] para acompañarte en todo el proceso.",
-   33
-  ],
-  [
-   "Nuevo programa 𝗔𝗨𝗧𝗢𝗗𝗘𝗦𝗞 𝗜𝗡𝗧𝗘𝗟𝗜𝗚𝗘𝗡𝗖𝗜𝗔 𝗔𝗥𝗧𝗜𝗙𝗜𝗖𝗜𝗔𝗟 – 12 Cursos Avanzados de 𝗕𝗜𝗠 + 𝗜𝗔 por solo $𝟮𝟵𝟵.𝟵𝟵 𝗨𝗦𝗗 (valor real $2399.99).🔥",
-   30
-  ],
-  [
-   "Si te interesa me avisas, ya que son únicamente 𝟭𝟬 𝗽𝗹𝗮𝘇𝗮𝘀 disponibles👍",
-   30
+   54
   ],
   [
    "Veo que te interesa nuestra Especialización en Acero Estructural BIM ¿es correcto?",
-   29
+   49
   ],
   [
-   "¡Hola ! 👋🏼⏰ ¡Ya casi estamos listos para comenzar el Máster BIM+IA! Empezamos en Marzo 2026🗓️. ¿𝗧𝘂𝘃𝗶𝘀𝘁𝗲 𝗰𝗵𝗮𝗻𝗰𝗲 𝗱𝗲 𝗿𝗲𝘃𝗶𝘀𝗮𝗿 el PDF “Personal Project IA Pro” 𝗾𝘂𝗲 𝘁𝗲 𝗲𝗻𝘃𝗶𝗲́? 😊 Me encantaría saber tu opinión.",
-   24
-  ],
-  [
-   "¡Hola ! 👋🏼 ¿Listo para dar el salto profesional que mereces? 🚀 Con el Máster BIM+IA ya puedes certificarte internacionalmente y abrir nuevas oportunidades. 🌎 ⏰ Empezamos en Marzo 2026 ¡𝗔𝗴𝗲𝗻𝗱𝗮 𝘁𝘂 𝗶𝗻𝘀𝗰𝗿𝗶𝗽𝗰𝗶𝗼́𝗻 hoy en PREVENTA!",
-   24
-  ],
-  [
-   "Adicional colgea, me gustaría mostrarte como son nuestras clases y plataforma, puedes verlo en el enlace 🔗👇🏼 [enlace]",
-   24
-  ],
-  [
-   "Hola [nombre]👋🏼, ¿cómo estas? Estamos con una 𝗽𝗿𝗲𝘃𝗲𝗻𝘁𝗮 𝗲𝘅𝗰𝗹𝘂𝘀𝗶𝘃𝗮 de todos los cursos que lanzaremos para el año 𝟮𝟬𝟮𝟲. Ideal para cualquier perfil profesional.🏆",
-   23
-  ],
-  [
-   "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno.",
-   21
-  ],
-  [
-   "🎓 Al completar cada curso obtendrás certificaciones oficiales de Autodesk y Design Modeling [nombre]",
-   19
-  ],
-  [
-   "Hola [nombre] 👋 ¿Sigues interesado en el Máster BIM+IA? Puedo enviarte el temario completo ahora mismo con todos los módulos detallados ¿Te lo comparto?",
-   18
-  ],
-  [
-   "¡Hola ! 😊 No olvides agendar tu cita para el Máster BIM+IA 🏗️, ¡una excelente oportunidad para transformar tus proyectos! 🎁 Descarga gratis el PDF “Personal Project IA Pro”. 👉🏼 [enlace] [nombre] tu cita aquí 👉🏼 [enlace] Si no pudiste asistir antes, ¿qué pasó? ¡Estoy aquí para ayudarte! 😊",
-   18
-  ],
-  [
-   "¡Hola ! 👋🏼 ¿𝗦𝗶𝗴𝘂𝗲𝘀 𝗶𝗻𝘁𝗲𝗿𝗲𝘀𝗮𝗱𝗼 𝗲𝗻 𝗲𝗹 Máster BIM+IA? 🏗️ Mira cómo otros profesionales transformaron su carrera con nosotros 👉 [enlace] ¿𝗧𝗲 𝗴𝘂𝘀𝘁𝗮𝗿í𝗮 𝘃𝗶𝘃𝗶𝗿 𝗹𝗼 𝗺𝗶𝘀𝗺𝗼? ⏳ ¡Comenzamos en Marzo 2026🗓️! ¡No pierdas tu lugar! 𝗔𝗴𝗲𝗻𝗱𝗮 𝘁𝘂 𝗰𝗶𝘁𝗮 👉🏼 [enlace] ¡Te espero! 😊",
-   18
-  ],
-  [
-   "¡Hola ! 👋🏼 Espero que estés bien. 😊 Quiero saber si ya decidiste sobre el Máster BIM+IA, 𝗼𝗯𝘁𝗲𝗻𝗱𝗿𝗮́𝘀: ✔️ Certificaciones Autodesk ✔️ Títulos en EE.UU. y Europa ✔️ Bolsa de trabajo a nivel de LATAM ¿Te gustaría que te ayude a resolver cualquier duda o saber qué te ha detenido? ¡Estoy aquí para ayudarte! 😊 𝗗𝗲𝘀𝗰𝘂𝗯𝗿𝗲 𝗺𝗮́𝘀 aquí 👉🏼 [enlace]",
-   18
-  ],
-  [
-   "La especialización se desarrolla en 4 módulos principales 🎓 y al completar cada curso obtienes certificaciones oficiales de Autodesk.",
-   16
+   "¿Te cuento cómo se estudia? Estrenamos campus y la verdad quedó muy bueno.",
+   41
   ],
   [
    "¿Cómo lo ves? 🤔 ¿Te explico la metodología de estudio y los beneficios?",
-   16
+   41
   ],
   [
-   "Buenos Días, te saluda tu asesor comercial asignado de Design Modeling, para ayudarte en todo momento.",
-   15
+   "Súper, acá te dejo el PDF con todo el contenido de la especialización 👇",
+   39
   ],
   [
-   "[nombre], el Máster tiene 4 bloques y no todos necesitan los mismos. ¿Vemos cuál es el tuyo en una cita sin costo?",
-   14
+   "La especialización se desarrolla en 4 módulos principales 🎓 y al completar cada curso obtienes certificaciones oficiales de Autodesk.",
+   38
   ],
   [
-   "¿Te envío el temario detallado?",
-   14
+   "Son 4 módulos y al completar cada curso obtienes una certificación oficial de Autodesk.",
+   37
   ],
   [
-   "[nombre], ¡ES HOY! 📌 Workshop IA conectada a Autodesk Revit, 8:00 PM (Ecuador). El enlace de Zoom te llega por correo y por el grupo antes de empezar. ¿Te esperamos esta noche?",
-   14
+   "Hola [nombre], te escribo una última vez sobre la Especialización en Acero Estructural BIM. Incluye un Tutor IA 24/7 para tus dudas y queda en $135. Si te interesa, respóndeme y te ayudo a empezar. Si no, no te escribo más sobre esto 🙌",
+   35
   ],
   [
-   "Hola [nombre], lo más fácil es que lo hablemos en una cita sin costo. Te quedan claras tus dudas y sabes qué bloque te conviene. ¿Te reservo uno?",
-   13
+   "Hola [nombre], ¿te ha pasado trabarte estudiando y no tener a quién preguntar? En Acero Estructural tienes Tutor IA 24/7 y un campus donde sumas puntos y los canjeas por recompensas. Y esta semana, por Black Friday, queda en $135 (40% off). ¿Te cuento?",
+   32
+  ],
+  [
+   "[nombre], esta semana es ideal para empezar Acero Estructural BIM: 40% off por Black Friday, inversión total de $135 USD, con Tutor IA y campus nuevo incluidos. La promo es solo esta semana, ¿la aprovechamos?",
+   32
+  ],
+  [
+   "Hola [nombre], entramos en semana Black Friday 🖤 La Especialización en Acero Estructural BIM tiene 40% off: completa, con Tutor IA 24/7 y el campus nuevo, queda en $135 USD. ¿Te paso los detalles?",
+   32
+  ],
+  [
+   "Hola [nombre], te escribo por última vez sobre Acero Estructural BIM. Hoy la tienes completa por $135, con Tutor IA y el campus nuevo. Si te animas, respóndeme y empezamos.",
+   31
+  ],
+  [
+   "[nombre], te aviso antes de que se acabe: por Black Friday la Especialización en Acero Estructural baja 40% y queda en $135. Incluye el Tutor IA que te resuelve dudas a cualquier hora y el campus donde avanzas a tu ritmo. ¿Te reservo el cupo?",
+   31
+  ],
+  [
+   "[nombre], cierro por aquí para no llenarte de mensajes. Si más adelante quieres especializarte en Acero Estructural BIM, escríbeme y lo vemos juntos 🙌",
+   30
   ],
   [
    "Super, acá te dejo el PDF para que revises a detalle todo el contenido de la especialización 👇",
-   13
+   29
   ],
   [
-   "¡Hola [nombre]! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp",
-   13
+   "[nombre], no quiero llenarte de mensajes, así que este es el último. Si todavía quieres especializarte en Acero Estructural BIM (con Tutor IA 24/7 incluido, $135), aquí estoy. Y si tienes alguna duda, escríbeme sin compromiso",
+   29
   ],
   [
-   "Buenas tardes colega, cuéntame ¿Lograste revisar la información que le envié?",
-   12
+   "Mientras la pruebas, cuéntame ¿a qué te dedicas para orientar mejor tu perfil? 🙂 (Estudiante de ingeniería/arquitectura, Ingeniero(a) o arquitecto(a), independiente, Trabajo en constructora/consultora, Docente)",
+   27
   ],
   [
-   "Veo que estás interesado en nuestra especialización en Acero Estructural ¿Es correcto?",
-   12
+   "Hola [nombre], ¿pudiste revisar lo de la Especialización en Acero Estructural? Si tienes preguntas sobre los módulos, los horarios o el precio, escríbeme y te las resuelvo.",
+   26
   ],
   [
-   "Hola [nombre], 👋🏼 Si te interesa aprender metodología BIM y ponerla en práctica en tus proyectos, puedes empezar por conocer ¿Qué es un modelador BIM? y que funciones realiza, cuanto debe cobrar por sus servicios y mucho más 👇🏼 [enlace] Además, un 🎁 BONO Adicional sobre cómo nuestro Diplomado Internacional BIM te sirve para continuar tus estudios en EE. UU. y Europa👇🏼 [enlace]",
-   12
+   "¿Sigue ahí?🤔 Aca estoy esperando tu respuesta para asesorarte en herramientas IA aplicada a proyectos estructurales/arquitectónicos. Ahora cuentame ¿Qué te interesa más: aprender Revit desde cero, o integrar IA en proyectos que ya manejas?",
+   24
   ],
   [
-   "¡Solo por hoy, [nombre]! Al inscribirte hoy en la Especialización de Acero Estructural te llevas el curso de Cimentaciones BIM sin costo adicional. 🎁 Es la oportunidad ideal para dominar ambas áreas con una sola inversión. ¿Te ayudo con tu inscripción?",
-   12
-  ],
-  [
-   "Hola [nombre], algo nuevo: la Especialización en Acero Estructural ahora trae un Tutor IA que te resuelve dudas 24/7. ¿Te cuento cómo funciona?",
-   12
-  ],
-  [
-   "¡Hola! 👋 Soy Cami de Design Modeling [nombre] que te interesó nuestro Máster Internacional BIM + IA 🤖🏗️ ¿Te gustaría que te cuente un poquito más? 😊",
-   11
-  ],
-  [
-   "Acá te comparto el siguiente PDF para que puedas revisar a detalle el temario de la especialización",
-   11
-  ],
-  [
-   "¡Hola ! 😊 No olvides agendar tu cita para el 𝗗𝗶𝗽𝗹𝗼𝗺𝗮𝗱𝗼 𝗕𝗜𝗠 🏗️, ¡una excelente oportunidad para transformar tus proyectos! 🎁 Descarga gratis la Guía \"𝟱 𝗠𝗲𝗷𝗼𝗿𝗲𝘀 𝗣𝗿𝗮́𝗰𝘁𝗶𝗰𝗮𝘀 𝗕𝗜𝗠\" 👉🏼 [enlace] [nombre] tu cita aquí 👉🏼 [enlace] Si no pudiste asistir antes, ¿qué pasó? ¡Estoy aquí para ayudarte! 😊",
-   11
-  ],
-  [
-   "[nombre] [nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]",
-   11
-  ],
-  [
-   "Hola [nombre], ¿qué te pareció el temario? Cuéntame qué bloque te llamó más la atención.",
-   11
+   "[nombre], ¿cómo te fue con la info de la Especialización en Acero Estructural? Cuéntame qué te pareció o si hay algo que no te quedó claro.",
+   23
   ],
   [
    "Hola [nombre], ¿qué tal? Vi que te interesó la Especialización en Acero Estructural. Tengo el temario completo con cada módulo, ¿quieres que te lo envíe?",
-   11
+   21
   ],
   [
-   "Todo es 100% práctico, orientado a proyectos reales y productividad profesional.",
-   10
+   "[nombre], paso a ver si te quedó alguna duda con la Especialización en Acero Estructural. Si quieres, te la resuelvo en un par de mensajes.",
+   18
   ],
   [
-   "[nombre], ¿aún tienes dudas? En una llamada corta las resolvemos y ves tus resultados de nivel BIM. Los espacios son pocos cada semana, ¿te agendo?",
-   10
+   "Todo lo estudias en nuestro campus nuevo, con un Tutor IA 24/7 incluido. Ahorita te lo muestro.",
+   17
   ],
   [
-   "Perfecto, primero te comento de qué va la especialización.",
-   10
+   "[nombre], ¿sigues pensando en especializarte en acero estructural? Te puedo pasar ahora el temario para que veas todo lo que incluye 👇",
+   17
   ],
   [
-   "¡Hola ! 👋🏼 ¿𝗦𝗶𝗴𝘂𝗲𝘀 𝗶𝗻𝘁𝗲𝗿𝗲𝘀𝗮𝗱𝗼 𝗲𝗻 𝗲𝗹 𝗗𝗶𝗽𝗹𝗼𝗺𝗮𝗱𝗼 𝗕𝗜𝗠? 🏗️ 📽️ Mira cómo Albino Piñero aumentó sus ingresos con BIM 👉🏼 [enlace] ⏳ ¡Comenzamos este 05 de febrero de 2026! ¡No pierdas tu lugar! 𝗔𝗴𝗲𝗻𝗱𝗮 𝘁𝘂 𝗰𝗶𝘁𝗮 👉🏼 [enlace] ¡Te espero! 😊",
-   10
+   "Cuéntame, ¿esto lo necesitas para un proyecto actual, para tu trabajo o para crecer profesionalmente? Así te oriento mejor 💡",
+   17
+  ],
+  [
+   "Cursos BIM −50 %, Autodesk + IA −50 %, Especializaciones −40 % (Acero incluido), Diplomados −40 %, Máster −25 % en cada bloque. Puedes comprar con el descuento ya aplicado, sin código, aquí 👉 [enlace]",
+   16
+  ],
+  [
+   "Perfecto 🙌 En la especialización aprendes a diseñar, analizar y modelar estructuras de acero con metodología BIM: cálculo, conexiones y documentación técnica, de 0 a 100 y con proyectos reales de edificaciones.",
+   16
+  ],
+  [
+   "Hola [nombre], ¿alcanzaste a ver el temario de Acero Estructural? Cuéntame qué módulo te llamó más la atención y te explico cómo se trabaja.",
+   16
+  ],
+  [
+   "🤖 Tutor IA 24/7 — exclusivo de la especialización completa. Un asistente entrenado con el contenido del programa que te acompaña mientras estudias y practicas. Disponible a cualquier hora, los 7 días, para que nunca te quedes atascado.",
+   15
+  ],
+  [
+   "✅ Acceso inmediato y por tiempo limitado a nuestra plataforma interactiva. ✅ Contenido 100% original, diseñado por expertos y basado en ejemplos reales. ✅ Material totalmente descargable, que te sirve como guía en tus futuros proyectos. ✅ Acceso a la comunidad de estudiantes y docentes, con foro interactivo para resolver dudas.",
+   15
+  ],
+  [
+   "Antes de pasarte el temario, [nombre]: ¿lo quieres desde cero o ya manejas algo de acero/BIM y buscas profundizar?",
+   14
+  ],
+  [
+   "Hola [nombre], ¿qué tal? Vi que te interesó la Especialización en Acero Estructural BIM. Tengo el temario completo con cada módulo, ¿te lo envío?",
+   14
+  ],
+  [
+   "[nombre], ¿cómo vas? Me quedó pendiente pasarte el temario de Acero Estructural BIM: cálculo, conexiones y documentación con proyectos reales. ¿Te lo envío por aquí?",
+   14
+  ],
+  [
+   "En esta especialización aprenderás a diseñar, analizar y modelar estructuras de acero con metodología BIM, integrando el cálculo estructural, el detallado de conexiones y la documentación técnica que se usa en proyectos reales de edificaciones.",
+   13
+  ],
+  [
+   "Está organizada en módulos que te llevan de 0 a 100 en el manejo de los programas de diseño y cálculo, aplicado a proyectos reales de ingeniería estructural.",
+   13
+  ],
+  [
+   "Antes de pasarte el temario, cuéntame 👇 ¿lo quieres desde cero o ya manejas algo de acero/BIM y buscas profundizar?",
+   13
   ]
  ],
  "ejemplos_final_de_conversacion": [
   {
-   "mensajes": 88,
+   "mensajes": 9,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Soy Contratista"
+    },
+    {
+     "de": "persona",
+     "texto": "En Obra estructuras metálicas y civil"
+    },
+    {
+     "de": "bot",
+     "texto": "Cursos BIM −50 %, Autodesk + IA −50 %, Especializaciones −40 % (Acero incluido), Diplomados −40 %, Máster −25 % en cada bloque. Puedes comprar con el descuento ya aplicado, sin código, aquí 👉 [enlace]"
+    },
+    {
+     "de": "bot",
+     "texto": "Hola [nombre]., ¿alcanzaste a ver el temario de Acero Estructural? Cuéntame qué módulo te llamó más la atención y te explico cómo se trabaja."
+    }
+   ]
+  },
+  {
+   "mensajes": 100,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "👤 [nombre] ([telefono]) Buenos días equipo! Espero tengan un buen inicio de semana"
+    },
+    {
+     "de": "bot",
+     "texto": "⏰ Recordatorio: si todavía no lo hiciste, marca «Conectarme» en la app DG Operaciones. Así queda registrada tu hora de entrada. [enlace]"
+    },
+    {
+     "de": "persona",
+     "texto": "👤 [nombre] ([telefono]) Equipo, buen dia @[telefono] para este curso Ingeniería de Costos y Elaboración de Cronogramas en Construcción, claude no consigue los videos, estan en vimeo o drive? puedes ayudarme con la carpeta por favor"
+    },
+    {
+     "de": "persona",
+     "texto": "👤 [nombre] ([telefono]) Hola [nombre] , sí claro por fa dame un chance y ya lo busco"
+    }
+   ]
+  },
+  {
+   "mensajes": 66,
    "compro_por_etiqueta": true,
    "final": [
-    {
-     "de": "bot",
-     "texto": "Hola [nombre] 👋 ¿Sigues interesado en el Máster BIM+IA? Puedo enviarte el temario completo ahora mismo con todos los módulos detallados ¿Te lo comparto?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], el diagnóstico de nivel BIM te dice por dónde empezar el Máster. Lo revisamos juntos en una cita sin costo, ¿te parece?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], en una cita sin costo vemos tu caso y te damos el diagnóstico de nivel BIM incluido. Así sabes por dónde empezar el Máster. ¿Te agendo?"
-    }
-   ]
-  },
-  {
-   "mensajes": 31,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "Hola [nombre] 👋 ¿Sigues interesado en el Máster BIM+IA? Puedo enviarte el temario completo ahora mismo con todos los módulos detallados ¿Te lo comparto?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], si ya tienes experiencia, no hace falta empezar desde cero. En una cita vemos qué bloque te toca, ¿te la agendo?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], la cita es sin costo y es personalizada. Te hacemos el diagnóstico de nivel BIM y te decimos qué bloque del Máster te conviene. ¿Te reservo un espacio?"
-    }
-   ]
-  },
-  {
-   "mensajes": 24,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "Hola [nombre] 👋 ¿Estas interesado en el Máster BIM+IA? Puedo enviarte el temario completo ahora mismo con todos los módulos detallados ¿Te lo comparto?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, ¿alcanzaste a ver la info del Máster? Si tienes dudas, te las resuelvo por aquí."
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, lo más fácil es que lo hablemos en una cita sin costo. Te quedan claras tus dudas y sabes qué bloque te conviene. ¿Te reservo uno?"
-    }
-   ]
-  },
-  {
-   "mensajes": 58,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "Hola, ¿sigues pensando en el Máster BIM+IA? Te puedo pasar el temario completo, ¿te lo envío?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "J.O.F., ¿sabes en qué nivel BIM estás? Con un diagnóstico de 5 minutos lo vemos, y en la cita te digo qué bloque necesitas. ¿Te reservo un espacio?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, ¿aún tienes dudas? En una llamada corta las resolvemos y ves tus resultados de nivel BIM. Los espacios son pocos cada semana, ¿te agendo?"
-    }
-   ]
-  },
-  {
-   "mensajes": 99,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "persona",
-     "texto": "👤 [nombre] ([telefono]) Hola [nombre] , si la campaña del worshop finalizó… como les fue?"
-    },
-    {
-     "de": "persona",
-     "texto": "👤 [nombre] ([telefono]) Por otro lado yo hago esa campaña de testeo, gracias 🤩"
-    },
-    {
-     "de": "persona",
-     "texto": "👤 [nombre] ([telefono]) Con gusto, te comento que tuvimos la rededor de 300 registros, y un 35% de asistencia, en volumen de registro nos fue bastante bien, mejoraremos cosas para aumentar el % de asistencia para el proximo evento! Excelent"
-    },
-    {
-     "de": "persona",
-     "texto": "👤 [nombre] ([telefono]) Dale me avisas"
-    }
-   ]
-  },
-  {
-   "mensajes": 65,
-   "compro_por_etiqueta": true,
-   "final": [
-    {
-     "de": "persona",
-     "texto": "Hola [nombre] ayer hable con Gabriel me dijo q para reunirnos presencial el lunes por que estabas un poco malita de gripe"
-    },
-    {
-     "de": "persona",
-     "texto": "ya esta cuadrado todo ahorita"
-    },
-    {
-     "de": "bot",
-     "texto": "Ah bueno listo [nombre] lo vemos el lunes entonces"
-    },
     {
      "de": "persona",
      "texto": "Listo"
-    }
-   ]
-  },
-  {
-   "mensajes": 72,
-   "compro_por_etiqueta": false,
-   "final": [
+    },
     {
      "de": "bot",
-     "texto": "Perfecto, le informo al equipo que este pendiente. Si nos confrimas ya habalmos de la reserva de tu cupo.[nombre] te queda alguna duda o alguna consulta antes de ingresar a formarte en la Academia?"
+     "texto": "Hola [nombre] 👋 Te recuerdo que mañana viernes 27 toca hacer el primer cierre de caja de la semana (del 20 al 26 de noviembre) en la app de Control Financiero. De nuestro lado estamos reportando todo: las cuentas de banco ya cuadran con el "
     },
     {
      "de": "persona",
-     "texto": "Mmm pues hasta el momento no pero cualquier cosa te comento mañana, muchas gracias"
+     "texto": "Ya gracias"
     },
     {
      "de": "bot",
-     "texto": "Dale, estamos en contacto.Que tengas un buen dia. Saludos"
-    },
-    {
-     "de": "persona",
-     "texto": "Muchas gracias, igualmente para ti"
-    }
-   ]
-  },
-  {
-   "mensajes": 18,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "¿Qué tal, [nombre]? ¿Alcanzaste a ver la info del Máster? Si tienes dudas, te las resuelvo por aquí."
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], el Máster tiene 4 bloques y no todos necesitan los mismos. ¿Vemos cuál es el tuyo en una cita sin costo?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], en una cita sin costo vemos tu caso y te damos el diagnóstico de nivel BIM incluido. Así sabes por dónde empezar el Máster. ¿Te agendo?"
-    }
-   ]
-  },
-  {
-   "mensajes": 15,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], el diagnóstico de nivel BIM te dice por dónde empezar el Máster. Lo revisamos juntos en una cita sin costo, ¿te parece?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, la cita es sin costo y es personalizada. Te hacemos el diagnóstico de nivel BIM y te decimos qué bloque del Máster te conviene. ¿Te reservo un espacio?"
-    }
-   ]
-  },
-  {
-   "mensajes": 39,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], ¿sigues pensando en el Máster BIM+IA? Te puedo pasar el temario completo, ¿te lo envío?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], el Máster tiene 4 bloques y no todos necesitan los mismos. ¿Vemos cuál es el tuyo en una cita sin costo?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], lo más fácil es que lo hablemos en una cita sin costo. Te quedan claras tus dudas y sabes qué bloque te conviene. ¿Te reservo uno?"
-    }
-   ]
-  },
-  {
-   "mensajes": 8,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "Hola [nombre] 👋 ¿Sigues interesado en el Máster BIM+IA? Puedo enviarte el temario completo ahora mismo con todos los módulos detallados ¿Te lo comparto?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], el Máster tiene 4 bloques y no todos necesitan los mismos. ¿Vemos cuál es el tuyo en una cita sin costo?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿aún tienes dudas? En una llamada corta las resolvemos y ves tus resultados de nivel BIM. Los espacios son pocos cada semana, ¿te agendo?"
-    }
-   ]
-  },
-  {
-   "mensajes": 18,
-   "compro_por_etiqueta": true,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "¿Qué tal, [nombre]? ¿Alcanzaste a ver la info del Máster? Si tienes dudas, te las resuelvo por aquí."
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], el diagnóstico de nivel BIM te dice por dónde empezar el Máster. Lo revisamos juntos en una cita sin costo, ¿te parece?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], en una cita sin costo vemos tu caso y te damos el diagnóstico de nivel BIM incluido. Así sabes por dónde empezar el Máster. ¿Te agendo?"
-    }
-   ]
-  },
-  {
-   "mensajes": 20,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], ¿sigues pensando en el Máster BIM+IA? Te puedo pasar el temario completo, ¿te lo envío?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿sabes en qué nivel BIM estás? Con un diagnóstico de 5 minutos lo vemos, y en la cita te digo qué bloque necesitas. ¿Te reservo un espacio?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], la cita es sin costo y es personalizada. Te hacemos el diagnóstico de nivel BIM y te decimos qué bloque del Máster te conviene. ¿Te reservo un espacio?"
-    }
-   ]
-  },
-  {
-   "mensajes": 40,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "[nombre], ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "¿Qué tal, [nombre]? ¿Alcanzaste a ver la info del Máster? Si tienes dudas, te las resuelvo por aquí."
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre]., el Máster tiene 4 bloques y no todos necesitan los mismos. ¿Vemos cuál es el tuyo en una cita sin costo?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], lo más fácil es que lo hablemos en una cita sin costo. Te quedan claras tus dudas y sabes qué bloque te conviene. ¿Te reservo uno?"
-    }
-   ]
-  },
-  {
-   "mensajes": 20,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "Hola, ¿sigues pensando en el Máster BIM+IA? Te puedo pasar el temario completo, ¿te lo envío?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, ¿te comparto el temario del Máster? Así ves los 4 bloques y lo que trae cada uno."
-    },
-    {
-     "de": "bot",
-     "texto": "[correo]💫, el Máster tiene 4 bloques y no todos necesitan los mismos. ¿Vemos cuál es el tuyo en una cita sin costo?"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, ¿aún tienes dudas? En una llamada corta las resolvemos y ves tus resultados de nivel BIM. Los espacios son pocos cada semana, ¿te agendo?"
-    }
-   ]
-  },
-  {
-   "mensajes": 4,
-   "compro_por_etiqueta": false,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre] tenemos una cita programada para el día de hoy a las 3pm Las citas que coordinamos son personalizadas y reservamos ese tiempo exclusivamente para brindarte la asesoría, por lo que necesitamos que, nos ayudes con la confirmació"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], hoy teníamos tu espacio reservado y tu diagnóstico listo para revisar. Las citas gratuitas con asesor son limitadas cada semana, así que quiero ayudarte a reagendar pronto. ¿Qué día y hora puedes asistir con seguridad?"
-    },
-    {
-     "de": "bot",
-     "texto": "¡Hola, [nombre]! Te saluda Eber Martínez, director de Ingresos de los programas de BIM Internacional. Nos dejaste tus datos solicitando información sobre nuestra formación y quería contactarte personalmente para conocerte. En caso de que ya"
-    }
-   ]
-  },
-  {
-   "mensajes": 16,
-   "compro_por_etiqueta": true,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "👋🏼𝗛𝗼𝗹𝗮 [nombre] [nombre] [nombre] [nombre], Hemos notado que aún no has completado tu inscripción. Por eso, queremos contarte más sobre nuestras 𝗖𝗲𝗿𝘁𝗶𝗳𝗶𝗰𝗮𝗰𝗶𝗼𝗻𝗲𝘀 𝗜𝗻𝘁𝗲𝗿𝗻𝗮𝗰𝗶𝗼𝗻𝗮𝗹𝗲𝘀 y 𝗗𝗶𝗽𝗹𝗼𝗺𝗮𝘀 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝗮𝗿𝗶𝗼𝘀 que obtendrás al finalizar la formaci"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, [nombre] 👋🏼 Quería ayudarte a impulsar tu carrera enviándote nuestro curso gratuito sobre INTRODUCCIÓN A LA [nombre] EN [nombre] 🎁 Serán 8 sesiones de clases vistas desde nuestra plataforma. Además, estarás en la capacidad de manejar "
-    },
-    {
-     "de": "bot",
-     "texto": "Adicional colgea, me gustaría mostrarte como son nuestras clases y plataforma, puedes verlo en el enlace 🔗👇🏼 [enlace]"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]"
-    }
-   ]
-  },
-  {
-   "mensajes": 22,
-   "compro_por_etiqueta": true,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "¡Hola ! ⚠️ ¿Estás listo para dar el siguiente paso en tu carrera con el Diplomado BIM? 🏗️ ¡𝗤𝘂𝗲𝗱𝗮𝗻 𝗦𝗢𝗟𝗢 𝟱 𝗰𝘂𝗽𝗼𝘀! ✅ 9 Certificaciones Internacionales ✅ Títulos universitarios ✅ Bolsa de Trabajo 💲 Inversión: 1999.99 USD (pago en cuotas). 👉🏼 De"
-    },
-    {
-     "de": "bot",
-     "texto": "¡Hola ! 👋🏼⏰ ¡Ya casi estamos listos para comenzar el 𝗗𝗶𝗽𝗹𝗼𝗺𝗮𝗱𝗼 𝗕𝗜𝗠! Empezamos este 05 de febrero de 2026 🗓️. ¿𝗧𝘂𝘃𝗶𝘀𝘁𝗲 𝗰𝗵𝗮𝗻𝗰𝗲 𝗱𝗲 𝗿𝗲𝘃𝗶𝘀𝗮𝗿 𝗹𝗮 𝗴𝘂í𝗮 𝘀𝗼𝗯𝗿𝗲 𝗺𝗲𝘁𝗼𝗱𝗼𝗹𝗼𝗴í𝗮 𝗕𝗜𝗠 𝗾𝘂𝗲 𝘁𝗲 𝗲𝗻𝘃𝗶𝗲́? 😊 Me encantaría saber tu opinión."
-    },
-    {
-     "de": "bot",
-     "texto": "¡Hola ! 👋🏼 ¿𝗟𝗶𝘀𝘁𝗼 𝗽𝗮𝗿𝗮 𝗱𝗮𝗿 𝗲𝗹 𝘀𝗮𝗹𝘁𝗼 𝗽𝗿𝗼𝗳𝗲𝘀𝗶𝗼𝗻𝗮𝗹 𝗾𝘂𝗲 𝗺𝗲𝗿𝗲𝗰𝗲𝘀? 🚀 Con el Diplomado BIM puedes certificarte internacionalmente y abrir nuevas oportunidades. 🌎 ⏰ Empezamos este 05 de febrero de 2026. ¡𝗔𝗴𝗲𝗻𝗱𝗮 𝘁𝘂 𝗶𝗻𝘀𝗰𝗿𝗶𝗽𝗰𝗶𝗼́𝗻 hoy! 👉🏼 [enlace]"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]"
-    }
-   ]
-  },
-  {
-   "mensajes": 27,
-   "compro_por_etiqueta": true,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "¿Qué tal [nombre]? ¿Alguna duda con el curso o algo que te frene?"
-    },
-    {
-     "de": "bot",
-     "texto": "Design Modeling [nombre] , [nombre] 👋 Te saluda el equipo de Design Modeling [nombre] algún tiempo participaste en nuestro Workshop de Revit BIM + Inteligencia Artificial y queríamos saber si aún estás interesado en especializarte en esta á"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], Hace algún tiempo participaste en nuestro Workshop de Revit BIM + Inteligencia Artificial y queríamos saber si aún estás interesado en especializarte en esta área para fortalecer tu perfil profesional. *Como agradecimiento po"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]"
-    }
-   ]
-  },
-  {
-   "mensajes": 55,
-   "compro_por_etiqueta": true,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "Hola [nombre] Jesus, te saludamos de Design Modeling [nombre] contarte una gran noticia: estrenamos [nombre] de estudio y tu curso ya fue migrado alli. Desde ahora tus clases, tu progreso y tu comunidad estaran en este nuevo espacio. Entra "
-    },
-    {
-     "de": "bot",
-     "texto": "Hola, [nombre]. 👋 Te saluda Pily de Design Modeling [nombre] escribo rapidito porque incorporamos un tutor con IA para la Especialización en Acero que te va a ahorrar muchísimo tiempo al repasar tus clases. ¿Te gustaría que tu tiempo rinda "
-    },
-    {
-     "de": "bot",
-     "texto": "[enlace]"
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], tu cupo en el workshop gratis \"IA conectada a Autodesk Revit\" está reservado ✅ Martes 17 de noviembre, 8:00 PM (Ecuador), por Zoom. Únete al grupo del workshop para los avisos: [enlace]"
-    }
-   ]
-  },
-  {
-   "mensajes": 24,
-   "compro_por_etiqueta": true,
-   "final": [
-    {
-     "de": "bot",
-     "texto": "[nombre], el requisito principal es tener formación o interés en construcción, ingeniería o arquitectura, y como estás por terminar civil encajas bien. No pides experiencia previa avanzada, y puedes entrar por el bloque que más necesites. E"
-    },
-    {
-     "de": "persona",
-     "texto": "Por las tardes"
-    },
-    {
-     "de": "bot",
-     "texto": "Atendemos de lunes a viernes, hasta las 7 de la noche, hora Ecuador. ¿Qué día y a qué hora de la tarde te acomoda?"
-    },
-    {
-     "de": "bot",
-     "texto": "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]"
+     "texto": "[nombre], una corrección del cierre: el viernes cerraste la semana del 27/11 al 5/12, que recién empezaba (sale en $0). La que tocaba era la del 20 al 26 de noviembre. Por favor, ciérrala en Caja semanal y, antes, pon el visto a los movimie"
     }
    ]
   },
@@ -828,86 +437,240 @@
    "compro_por_etiqueta": false,
    "final": [
     {
+     "de": "bot",
+     "texto": "¡Hola [nombre]! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    },
+    {
      "de": "persona",
-     "texto": "¿A qué rubro perteneces?: Arquitecto ¿Has cursado estudios universitarios en áreas relacionadas con construcción/ingeniería/arquitectura?: Sí, soy graduado ¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000, e"
-    },
-    {
-     "de": "bot",
-     "texto": "✅ [nombre] Construcciones 𝗧𝗨 𝗥𝗘𝗚𝗜𝗦𝗧𝗥𝗢 𝗛𝗔 𝗦𝗜𝗗𝗢 𝗖𝗢𝗡𝗙𝗜𝗥𝗠𝗔𝗗𝗢. Gracias por unirte a nuestro evento \"Workshop: El Primer Paso Inteligente para tu 2026 Profesional\". Estamos emocionados de contar contigo. Detalles del evento: 📅 Fecha: 27 de enero "
-    },
-    {
-     "de": "bot",
-     "texto": "Hola [nombre], ¿cómo estás? 👋 Te escribo porque hace un tiempo conversamos sobre nuestras formaciones y vi que no pudiste avanzar en ese momento."
-    },
-    {
-     "de": "bot",
-     "texto": "Cuéntame ¿sigues interesado en mejorar en BIM o ya tomaste otro camino?"
+     "texto": "Si me interesa gracias"
     }
    ]
   },
   {
-   "mensajes": 27,
-   "compro_por_etiqueta": true,
+   "mensajes": 77,
+   "compro_por_etiqueta": false,
    "final": [
     {
      "de": "bot",
-     "texto": "Hola, [nombre] [nombre]. Soy Pily. No me has comentado qué te pareció la idea de adquirir el tutor IA. ¡Está de locos! 🤯 Y este mes lo tenemos con 10% de descuento. Te dejo un video que grabó Gabriel para que lo mires. 🎥 [enlace]"
-    },
-    {
-     "de": "persona",
-     "texto": "[nombre]"
+     "texto": "Hola [nombre] espero que te encuentres bien tenemos una cita programada para el día de hoy a las 10am El Salvador quería confirmar tu asistencia 👍"
     },
     {
      "de": "bot",
-     "texto": "Te cuento superrápido cómo funciona: Es un buscador inteligente entrenado solo con las clases de tu curso. Le haces cualquier pregunta y te responde al instante diciéndote la sesión y el minuto exacto del video donde el instructor lo explic"
+     "texto": "La cita es vía Zoom y durará 30 minutos por lo que necesitamos que reserves ese tiempo ya que las citas son personalizadas y reservamos ese tiempo exclusivamente para bri darte una asesoría peronal para estudiar tu caso y recomendarte la me"
     },
     {
      "de": "bot",
-     "texto": "[enlace] y te dejo un vide que te explica con más detalle."
+     "texto": "30 minutos antes de la cita te enviaremos el enlace Zoom para que te puedas conectar"
+    },
+    {
+     "de": "bot",
+     "texto": "Saludos [nombre] me confirma tu asistencia para el día de hoy 10 am El Salvador"
     }
    ]
   },
   {
-   "mensajes": 81,
+   "mensajes": 87,
    "compro_por_etiqueta": true,
    "final": [
     {
-     "de": "persona",
-     "texto": "te agradezco por el descuento, pero mejor esperare cuando tengan otra promoción similar a la del fin de semana pasado"
-    },
-    {
      "de": "bot",
-     "texto": "Entiendo, [nombre] que tenga un buen dia"
+     "texto": "Si es correcto, el valor en todo el año colega, es el que le dijeron, por la promoción de inscripción le bajaron a 500 USD, en ningún momento se le conversó otra cosa. adicional, las ofertas blackfriday son reservadas hasta la fecha, ningun"
     },
     {
      "de": "persona",
-     "texto": "Muchas gracias"
+     "texto": "ya abone"
     },
     {
      "de": "persona",
-     "texto": "Feliz día Pily"
+     "texto": "200 dólares puedo cambiar"
+    },
+    {
+     "de": "persona",
+     "texto": "o pueden devolverme?"
     }
    ]
   },
   {
    "mensajes": 18,
-   "compro_por_etiqueta": true,
+   "compro_por_etiqueta": false,
    "final": [
     {
      "de": "bot",
-     "texto": "Recuerda lo que incluye el curso 👇 ✅ Certificado oficial Autodesk 🏅 Microcredencial NFT verificable en blockchain ♾️ Acceso ilimitado al contenido. El precio especial cierra muy pronto. ¿Te ayudo con la inscripción?"
+     "texto": "El acceso dura 30 días desde que lo activas."
     },
     {
      "de": "bot",
-     "texto": "Buenos días [nombre] NazarenoTe saluda el Equipo de *Design Modeling [nombre] * ¡El día de hoy tenemos los últimos 2 cupos en promoción disponibles! 👉 *Automatización en Revit con IA & Add-ins* Incluye tu primera Micro Credencial NFT ✨ ¿Te "
+     "texto": "Y lo importante: hoy es el último día del Black Friday. El curso cuesta USD 199,99 y hoy lo tienes a mitad [nombre] precio, hasta las 23:59 hora Ecuador."
     },
     {
      "de": "bot",
-     "texto": "Hola [nombre] @gmail.com, Hace algún tiempo participaste en nuestro Workshop de Revit BIM + Inteligencia Artificial y queríamos saber si aún estás interesado en especializarte en esta área para fortalecer tu perfil profesional. *Como agrade"
+     "texto": "Lo compras aquí, ya con el descuento aplicado: [enlace]"
     },
     {
      "de": "bot",
-     "texto": "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]"
+     "texto": "¿Te lo dejo separado o tienes alguna otra duda?"
+    }
+   ]
+  },
+  {
+   "mensajes": 8,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Si por favor"
+    },
+    {
+     "de": "bot",
+     "texto": "Perfecto 🙌 En la especialización aprendes a diseñar, analizar y modelar estructuras de acero con metodología BIM: cálculo, conexiones y documentación técnica, de 0 a 100 y con proyectos reales de edificaciones."
+    },
+    {
+     "de": "bot",
+     "texto": "Todo lo estudias en nuestro campus nuevo, con un Tutor IA 24/7 incluido. Ahorita te lo muestro."
+    },
+    {
+     "de": "bot",
+     "texto": "Antes de pasarte el temario, [nombre]: ¿lo quieres desde cero o ya manejas algo de acero/BIM y buscas profundizar?"
+    }
+   ]
+  },
+  {
+   "mensajes": 12,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "De cero"
+    },
+    {
+     "de": "bot",
+     "texto": "Súper, acá te dejo el PDF con todo el contenido de la especialización 👇"
+    },
+    {
+     "de": "bot",
+     "texto": "Son 4 módulos y al completar cada curso obtienes una certificación oficial de Autodesk."
+    },
+    {
+     "de": "bot",
+     "texto": "¿Te cuento cómo se estudia? Estrenamos campus y la verdad quedó muy bueno."
+    }
+   ]
+  },
+  {
+   "mensajes": 12,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Desde cero"
+    },
+    {
+     "de": "bot",
+     "texto": "Súper, acá te dejo el PDF con todo el contenido de la especialización 👇"
+    },
+    {
+     "de": "bot",
+     "texto": "Son 4 módulos y al completar cada curso obtienes una certificación oficial de Autodesk."
+    },
+    {
+     "de": "bot",
+     "texto": "¿Te cuento cómo se estudia? Estrenamos campus y la verdad quedó muy bueno."
+    }
+   ]
+  },
+  {
+   "mensajes": 38,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "bot",
+     "texto": "Hola [nombre], ¿te ha pasado trabarte estudiando y no tener a quién preguntar? En Acero Estructural tienes Tutor IA 24/7 y un campus donde sumas puntos y los canjeas por recompensas. Y esta semana, por Black Friday, queda en $135 (40% off)."
+    },
+    {
+     "de": "bot",
+     "texto": "Hola [nombre], te escribo por última vez sobre Acero Estructural BIM. Hoy la tienes completa por $135, con Tutor IA y el campus nuevo. Si te animas, respóndeme y empezamos."
+    },
+    {
+     "de": "persona",
+     "texto": "Hola [nombre] he podido concentrarme en esto Gracias por la insistencia pero por el momento No lo voy a hacer Saludo Éxito"
+    },
+    {
+     "de": "bot",
+     "texto": "Entiendo [nombre] gracias por responder, que tengas un buen dia"
+    }
+   ]
+  },
+  {
+   "mensajes": 11,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas la parte del proyecto que más se pag"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Qué bueno saber de ti de nuevo, [nombre]! 🙌 La Especialización en Acero cubre cálculo en Robot, naves, uniones y modelado en Revit. Incluye un Tutor IA que te resuelve dudas 24/7. Hoy es el último día de Black Friday: tiene 40 % de descuen"
+    },
+    {
+     "de": "persona",
+     "texto": "Ok"
+    },
+    {
+     "de": "bot",
+     "texto": "Aquí está la página de Black Friday, [nombre] 👇 [enlace] Ahí buscas la Especialización en Acero y el botón de compra ya trae el 40 % aplicado, sin código. ¿Lo quieres más para cálculo de naves o para modelado en Revit?"
+    }
+   ]
+  },
+  {
+   "mensajes": 8,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Así es"
+    },
+    {
+     "de": "bot",
+     "texto": "Perfecto 🙌 En la especialización aprendes a diseñar, analizar y modelar estructuras de acero con metodología BIM: cálculo, conexiones y documentación técnica, de 0 a 100 y con proyectos reales de edificaciones."
+    },
+    {
+     "de": "bot",
+     "texto": "Todo lo estudias en nuestro campus nuevo, con un Tutor IA 24/7 incluido. Ahorita te lo muestro."
+    },
+    {
+     "de": "bot",
+     "texto": "Antes de pasarte el temario, [nombre]: ¿lo quieres desde cero o ya manejas algo de acero/BIM y buscas profundizar?"
+    }
+   ]
+  },
+  {
+   "mensajes": 9,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Buen dia"
+    },
+    {
+     "de": "bot",
+     "texto": "Perfecto 🙌 En la especialización aprendes a diseñar, analizar y modelar estructuras de acero con metodología BIM: cálculo, conexiones y documentación técnica, de 0 a 100 y con proyectos reales de edificaciones."
+    },
+    {
+     "de": "bot",
+     "texto": "Todo lo estudias en nuestro campus nuevo, con un Tutor IA 24/7 incluido. Ahorita te lo muestro."
+    },
+    {
+     "de": "bot",
+     "texto": "Antes de pasarte el temario, [nombre]: ¿lo quieres desde cero o ya manejas algo de acero/BIM y buscas profundizar?"
     }
    ]
   },
@@ -916,108 +679,350 @@
    "compro_por_etiqueta": false,
    "final": [
     {
-     "de": "bot",
-     "texto": "Hola [nombre], tu cupo en el workshop gratis \"IA conectada a Autodesk Revit\" está reservado ✅ Martes 17 de noviembre, 8:00 PM (Ecuador), por Zoom. Únete al grupo del workshop para los avisos: [enlace]"
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas la parte del proyecto que más se pag"
     },
     {
      "de": "bot",
-     "texto": "Hola [nombre] veo que estas interesado en nuestro Máster BIM +IA te gustaría recibir más información? En que horario te queda bien recibir una llamada para asesorarte mejor?"
+     "texto": "¡Hola [nombre]! 🙌 Vimos tu interés en nuestra Especialización en Acero Estructural BIM ¿Tienes 5 minutos ahora para contarte cómo funciona? 🎯 Te enviamos toda la info por Whatsapp"
     },
     {
      "de": "bot",
-     "texto": "🔥 [nombre], hoy todavía no entras a tu Campus Design Modeling [nombre] (tu academia de BIM, Revit e IA). Haz una lección cortita y no pierdas tu racha: [enlace]"
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
     },
     {
      "de": "bot",
-     "texto": "[nombre], tu racha en el Campus Design Modeling [nombre] se apagó 😢 Vuelve hoy con una lección y empieza una nueva: [enlace]"
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
     }
    ]
   },
   {
-   "mensajes": 21,
+   "mensajes": 97,
    "compro_por_etiqueta": true,
    "final": [
     {
      "de": "bot",
-     "texto": "¡Hola ! ⚠️ ¡𝗬𝗮 𝗰𝗮𝘀𝗶 𝗲𝗺𝗽𝗲𝘇𝗮𝗺𝗼𝘀! 🏗️ ¿Estás listo para dar el siguiente paso en tu carrera con el Máster BIM+IA? ¡𝗤𝘂𝗲𝗱𝗮𝗻 𝗦𝗢𝗟𝗢 𝟱 𝗰𝘂𝗽𝗼𝘀! para el Máster BIM+IA ! 🎓 ✅ Acceso Inmediato e Ilimitado ✅ Contenido 100% Original ✅ Licencias Estudiantiles"
+     "texto": "Tienes un Lead a la espera de una respuesta, por favor responder de inmediato. Sus datos son: Ángel Noé Campos Rodríguez [telefono] [correo]"
     },
     {
      "de": "bot",
-     "texto": "¡Hola ! 👋🏼⏰ ¡Ya casi estamos listos para comenzar el Máster BIM+IA! Empezamos en Marzo 2026🗓️. ¿𝗧𝘂𝘃𝗶𝘀𝘁𝗲 𝗰𝗵𝗮𝗻𝗰𝗲 𝗱𝗲 𝗿𝗲𝘃𝗶𝘀𝗮𝗿 el PDF “Personal Project IA Pro” 𝗾𝘂𝗲 𝘁𝗲 𝗲𝗻𝘃𝗶𝗲́? 😊 Me encantaría saber tu opinión."
+     "texto": "Tienes un Lead a la espera de una respuesta, por favor responder de inmediato. Sus datos son: Christian [telefono]"
     },
     {
      "de": "bot",
-     "texto": "¡Hola ! 👋🏼 ¿Listo para dar el salto profesional que mereces? 🚀 Con el Máster BIM+IA ya puedes certificarte internacionalmente y abrir nuevas oportunidades. 🌎 ⏰ Empezamos en Marzo 2026 ¡𝗔𝗴𝗲𝗻𝗱𝗮 𝘁𝘂 𝗶𝗻𝘀𝗰𝗿𝗶𝗽𝗰𝗶𝗼́𝗻 hoy en PREVENTA!"
+     "texto": "Tienes un Lead a la espera de una respuesta, por favor responder de inmediato. Sus datos son: Tornado Records [telefono]"
     },
     {
      "de": "bot",
-     "texto": "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]"
+     "texto": "Tienes un Lead a la espera de una respuesta, por favor responder de inmediato. Sus datos son: Juan Manuel Ruz Campos [telefono]"
     }
    ]
   },
   {
-   "mensajes": 64,
-   "compro_por_etiqueta": true,
+   "mensajes": 44,
+   "compro_por_etiqueta": false,
    "final": [
     {
      "de": "persona",
-     "texto": ">IMAGE< Sticker"
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
     },
     {
      "de": "bot",
-     "texto": "¡Jaja, qué energía! 🎉 Me alegra que estés feliz con el proceso. Mañana te escribimos con todas las directrices del Máster y el Diplomado para que empieces con todo. ¿Ya pudiste entrar al campus con el acceso que te activamos?"
+     "texto": "¡Hola [nombre]! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp"
     },
     {
-     "de": "persona",
-     "texto": "Buen día."
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
     },
     {
-     "de": "persona",
-     "texto": "Si ya estoy activo en la plataforma."
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
     }
    ]
   },
   {
-   "mensajes": 20,
-   "compro_por_etiqueta": true,
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
    "final": [
     {
-     "de": "bot",
-     "texto": "Listo, está bien explorar. Mira, te dejo el temario completo del Diplomado para que veas exactamente qué incluye y decides si te animas 👉 [enlace]"
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
     },
     {
      "de": "bot",
-     "texto": "Revísalo con calma y me dices si te surgen dudas o si quieres saber más de algo específico."
+     "texto": "¡Hola [nombre]! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp"
     },
     {
      "de": "bot",
-     "texto": "Esperamos ser parte de su crecimiento profesional en un futuro🫱🏻‍🫲🏼 ¡Pero no te vas con las manos vacias! 🎁 Te obsequiamos un curso introductorio BIM dentro de nuestra Comunidad Design Premium DG 🎓 Tu acceso ya está activo y puedes ingresar"
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
     },
     {
      "de": "bot",
-     "texto": "[nombre], quedó confirmada tu inscripción al workshop de IA en Revit. ✅ Nos vemos el martes 17 de noviembre a las 8:00 PM (hora de Ecuador). Los avisos van por este grupo: [enlace]"
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
     }
    ]
   },
   {
-   "mensajes": 76,
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Hola [nombre]! 🙌 Vimos tu interés en nuestra Especialización en Acero Estructural BIM ¿Tienes 5 minutos ahora para contarte cómo funciona? 🎯 Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 27,
    "compro_por_etiqueta": true,
    "final": [
     {
      "de": "persona",
-     "texto": ">AUDIO<"
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas la parte del proyecto que más se pag"
     },
     {
      "de": "bot",
-     "texto": "Hola [nombre], buen día 😊 ya le pasamos tu audio con tu duda al Ing. [nombre] para que lo revise. En cuanto nos responda te escribimos por aquí."
+     "texto": "¡Hola [nombre]! 🙌 Vimos tu interés en nuestra Especialización en Acero Estructural BIM ¿Tienes 5 minutos ahora para contarte cómo funciona? 🎯 Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 55,
+   "compro_por_etiqueta": true,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Franklin buenos días perdona por recién contestar"
     },
     {
      "de": "persona",
-     "texto": "Gracias"
+     "texto": "Yo estoy terminando el máster BiM con AI"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Qué bien! Me alegra saber que estás próximo a terminar el máster. Eso significa que ya tienes un recorrido importante en BIM e Inteligencia Artificial. Por curiosidad, ahora que estás finalizando esta formación, ¿qué te gustaría conseguir "
     },
     {
      "de": "persona",
-     "texto": ">DOCUMENT< Solicitud Desing [nombre] pdf"
+     "texto": "Ahorita ando en sostenibilidad porque trabajo con madera y el tema ai ya ando usándolo"
+    }
+   ]
+  },
+  {
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Hola [nombre]! 🙌 Vimos tu interés en nuestra Especialización en Acero Estructural BIM ¿Tienes 5 minutos ahora para contarte cómo funciona? 🎯 Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Hola [nombre]! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Hola [nombre] 🥇⚽🏆🙏🙏! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "Anthony🥇⚽🏆🙏🙏, veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Hola [nombre]! 🙌 Vimos tu interés en nuestra Especialización en Acero Estructural BIM ¿Tienes 5 minutos ahora para contarte cómo funciona? 🎯 Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Hola [nombre]! 🙌 Vimos tu interés en nuestra Especialización en Acero Estructural BIM ¿Tienes 5 minutos ahora para contarte cómo funciona? 🎯 Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de [nombre] de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas la p"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Hola [nombre]! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 4,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "persona",
+     "texto": "Hola, me interesa la especialización de estructuras de Acero • adContextPreviewDismissed: false • automatedGreetingMessageShown: true • body: ¿Sigues pasándole a otro el cálculo de la estructura de acero? Cada vez que lo derivas, entregas l"
+    },
+    {
+     "de": "bot",
+     "texto": "¡Hola [nombre]! 🙌 Me llegó que te interesa la Especialización en Acero Estructural BIM. ¿Tienes unos minutitos ahora? Te cuento rápido cómo funciona y resolvemos tus dudas. Te enviamos toda la info por Whatsapp"
+    },
+    {
+     "de": "bot",
+     "texto": "Buenos días 👋 te saluda tu asesor comercial de Design Modeling. [nombre] para acompañarte en todo el proceso."
+    },
+    {
+     "de": "bot",
+     "texto": "[nombre], veo que te interesa la Especialización en Acero Estructural BIM, ¿es correcto?"
+    }
+   ]
+  },
+  {
+   "mensajes": 26,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "bot",
+     "texto": "Con una lección al día ya vas avanzando, y los recordatorios te ayudan a no perder la racha."
+    },
+    {
+     "de": "bot",
+     "texto": "Y si estudias a las 11 de la noche y te trabas, el Tutor IA te resuelve al momento 🤖"
+    },
+    {
+     "de": "bot",
+     "texto": "La mayoría de nuestros alumnos tienen poco tiempo, igual que usted🙌"
+    },
+    {
+     "de": "bot",
+     "texto": "Si se anima a tomar el Curso [nombre] estamos para ayudarle"
+    }
+   ]
+  },
+  {
+   "mensajes": 22,
+   "compro_por_etiqueta": false,
+   "final": [
+    {
+     "de": "bot",
+     "texto": "Todo es 100% online y a tu ritmo en nuestro campus: entras desde la compu o el celular y sigues justo donde lo dejaste. Cada lección es un video con sus recursos para descargar."
+    },
+    {
+     "de": "bot",
+     "texto": "Si te trabas, le escribes al Tutor IA ahí mismo y te dice en qué clase y en qué minuto está la explicación 🤖"
+    },
+    {
+     "de": "bot",
+     "texto": "Y avanzar se siente como un juego: cada lección suma puntos, subes de nivel y llevas tu racha. Esos puntos los canjeas por recompensas reales, como un curso corto gratis o descuentos en diplomados y el Máster."
+    },
+    {
+     "de": "bot",
+     "texto": "¿Te cuento los beneficios que tienes al estudiar con nosotros, [nombre]?"
     }
    ]
   }

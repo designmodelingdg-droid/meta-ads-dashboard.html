@@ -19,6 +19,7 @@ on:
       - claude/zapatas-calculator-leadmagnet-iaj89j # rama del lead magnet (para probar antes del merge)
       - claude/test-nivel-bim-leadmagnet            # rama del test de nivel BIM (para probar antes del merge)
       - claude/apify-reel-stats-matrix-iihc3x        # rama del seguimiento de leads + imagenes del blog
+      - claude/matriz-mensual-resultados-gi4x4g      # rama de la landing Black Friday / Cyber Monday
     paths:
       - matriz-viral/matriz/matriz.json
       - matriz-viral/matriz/guiones-completos.json
@@ -48,6 +49,7 @@ on:
       - cierre-octubre/**
       - cierre-noviembre/**
       - conexiones/**
+      - black-friday/**
       - .github/workflows/publish-matriz.yml
   workflow_dispatch: {}                      # permite correrla a mano desde la pestaña Actions
 
@@ -116,6 +118,8 @@ jobs:
           # borrarlo a mano de la rama gh-pages. Aqui paso con esta guia.
           # Hub: todos los recursos gratuitos en un solo sitio
           cp -r recursos public/recursos
+          # Landing flash de Black Friday / Cyber Monday
+          cp -r black-friday public/black-friday
           # Lead magnet: guia de las 5 verificaciones + verificador de eficiencia
           cp -r eficiencia-acero public/eficiencia-acero
           # Lead magnet: guia Revit + ChatGPT (palabra clave GUIA)
@@ -173,6 +177,7 @@ jobs:
           <p><a href="./matriz.json"><code>matriz.json</code></a> · <a href="./guiones-completos.json"><code>guiones-completos.json</code></a> (contenido completo de cada pieza) · <a href="./calendario-actual.json"><code>calendario-actual.json</code></a> (orden de publicación del mes en curso) · <a href="./g1-carruseles-y-posts-septiembre.json"><code>g1-carruseles-y-posts-septiembre.json</code></a> (carruseles y posts planos del mes) · <a href="./lanzamiento-tutor-ia-octubre.json"><code>lanzamiento-tutor-ia-octubre.json</code></a></p>
           <p>Matriz de octubre: <a href="./entregables/matriz-octubre-artefacto.html">artefacto por pestañas</a> · <a href="./entregables/matriz-octubre-2026-COMPLETA.json"><code>matriz-octubre-2026-COMPLETA.json</code></a> (archivo único para la app) · <a href="./entregables/Matriz-Contenido-Octubre-2026-DMA.docx">Word</a></p>
           <p>Lead magnets: <a href="./calculadora-zapatas/">Calculadora de Zapatas</a> · <a href="./test-nivel-bim/">Test de Nivel BIM</a> · <a href="./recursos/">Hub de recursos</a> · <a href="./eficiencia-acero/">5 verificaciones en acero</a> · <a href="./cotizador-honorarios/">Cotizador de honorarios</a></p>
+          <p>Promoción: <a href="./black-friday/">Black Friday / Cyber Monday</a></p>
           <p style="color:#5a6b7b">Se actualiza solo cuando cambia la matriz en el repo.</p>
           </body>
           HTML
