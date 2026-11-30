@@ -55,6 +55,11 @@ Este repositorio es público: aquí no van teléfonos, correos, llaves, montos d
 - Tipografías Bebas Neue y Montserrat; azul marino #0D1E3A, naranja #E8893A, cobre #D78631.
 - Subtítulos de 1 a 3 palabras; algo cambia en pantalla cada 1 a 3 segundos; sin silencios; música de fondo por debajo de la voz; volumen final a −14 LUFS.
 - Los shorts del workshop sirven también como reel de Instagram.
+- Videos que graba Gabriel (desde el 30-nov-2026, aprobado por Dayana: «Si dale pues está bien»):
+  - Tres entradas de 3 segundos: A para Instagram, Facebook y Threads; B para TikTok y YouTube Shorts; C de reserva. Gabriel graba las tres, una toma cada una, y el cuerpo una sola vez. Cada entrada cumple al menos 3 de BRENS (grande, identificable, fácil, nuevo, creíble).
+  - La portada y el título se deciden antes de grabar, y la primera frase cumple la portada. Sin saludo ni logo al inicio: arranca ya hablando.
+  - Antes del «Comenta PALABRA» va un cierre para mandar por mensaje directo («Mándaselo al colega que…»). Se mantienen la palabra y la pregunta final.
+  - Fuente: carrusel de @sanmunoz.ia «La IA ya edita tus videos, ¿por qué no pegan?» (BRENS de Riley Brown, portada antes de grabar de Paddy Galloway, envíos por DM según Mosseri).
 
 **Historias**
 - Las imágenes no llevan notas internas (nada de «graba Gabriel» dentro de la imagen). Lo que graba Gabriel se indica aparte, en texto.
@@ -85,6 +90,7 @@ El detalle paso a paso está en `.claude/agents/programador-dma.md` y los script
 
 - Todo se programa en el planificador de redes de GoHighLevel, una petición por red, con los archivos finales por enlace público.
 - TikTok exige que el video esté en la biblioteca de GoHighLevel: se copia con la pieza auxiliar que la app descarta después.
+- Videos con tres entradas (A, B, C): la versión con la entrada A va a Instagram, Facebook y Threads; la de la entrada B, a TikTok y YouTube Shorts; C queda guardada. Una semana después de publicar se compara la retención de los primeros segundos de A y B (Insights de Instagram y estadísticas de TikTok y YouTube) y se anota en la bitácora cuál ganó.
 - Historias: se programan los cuadros estáticos; los anteriores al primer cuadro manual a las 9:00 y los posteriores a las 9:30, para que el manual se suba en medio.
 - Blog: se agenda desde la app en el blog de GoHighLevel, con portada propia y una imagen interna puesta a mano (si no hay ninguna, la app genera dos con IA). La dirección pública es `/post/<slug>`.
 - Correos: la app crea plantillas en GoHighLevel con la plantilla «genérica»; el envío a la lista se programa aparte, con la audiencia que apruebe Dayana.
@@ -223,6 +229,24 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 **Respuestas de Dayana a las preguntas de la revisión (30-nov)**
 - Black Friday en Facebook: «nada» (no sacó nada).
 - Black Friday adelantado al lun 23: «no sé si lo adelanté a propósito, e igual no funcionó». Para la próxima promo, fijar la fecha de inicio en un solo lugar (plan, post y reel) antes de publicar.
+
+**Tres entradas, portada y cierre para compartir en los videos de Gabriel (30-nov; Dayana: «Si dale pues está bien»)**
+- Fuente: carrusel de @sanmunoz.ia «La IA ya edita tus videos, ¿por qué no pegan?»: BRENS de Riley Brown, portada y título antes de grabar (Paddy Galloway) y envíos por DM (Mosseri).
+- Se aplicó a los 4 videos que faltan por grabar, cada uno con su portada:
+  - Jue 10-dic, selfie de ChatGPT (MEMORIA): «¿ChatGPT o tu firma?».
+  - Mar 15-dic, ratios en Robot (ACERO): «Ratio 1,4: ¿perfil o modelo?». Cierra con la lista en pantalla: 1 APOYOS · 2 PANDEO · 3 VIENTO.
+  - Mar 22-dic, Revit no es BIM (NIVEL): «Sabes Revit ≠ sabes BIM».
+  - Mar 5-ene, acero en enero (TEMARIO): «Y ya es enero».
+- Cada uno tiene entradas A, B y C y un cierre «Mándaselo a…» antes del «Comenta».
+- Actualizado:
+  - La matriz: guion con el tramo 0:00-0:03 con A/B/C, y los campos `ganchos_3s`, `portada` y `cierre_compartir`. Verificador en 0 fallas.
+  - Las 4 fichas de la página, con la nota «Cambio del 30-nov aprobado por Dayana: 3 ganchos…».
+  - Los 4 documentos de copy y el de TikTok en Drive.
+- Guía para Gabriel: documento «Guía de grabación de Gabriel · diciembre 2026» en «12. DICIEMBRE 2026» (https://docs.google.com/document/d/1BjUU8K2CpVfNMrMrL2jT1nC4Gh8bV_LeY3cFMPRKYG0/edit). Dayana se lo pasa ella misma.
+- Nada que cambiar en GoHighLevel: los 4 siguen por grabar y no están programados. Al programarlos:
+  - A va a Instagram, Facebook y Threads; B a TikTok y YouTube Shorts.
+  - El texto de TikTok y Shorts es el mismo; solo cambia la entrada del video.
+- Pendiente: comparar la retención de los primeros segundos de A y B una semana después de cada video, y anotar cuál ganó.
 
 **Lecciones para el mes siguiente**
 - Montar las palabras al programar el mes, no cuando ya salió la pieza: las de venta, apagadas y con fecha de encendido; las de recurso, dentro de la configuración del flujo.
