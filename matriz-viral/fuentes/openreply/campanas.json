@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29",
+ "generado": "2026-11-30",
  "ventana_series_dias": 30,
  "fuente": "OpenReply — base propia (Postgres), solo lectura",
  "nota_privacidad": "Solo agregados. No se lee `commenterName`, ni `commentText`, ni `accessToken`. Ningún dato personal sale de la base.",
@@ -61,21 +61,21 @@
    "creada": "2026-11-25T15:22:28.149",
    "actualizada": "2026-11-25T15:22:37.131",
    "cuenta": "design_modeling_dg",
-   "enviados": 48,
+   "enviados": 50,
    "fallidos": 3,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "pendientes": 0,
    "primer_envio": "2026-11-25T15:23:13.307",
-   "ultimo_envio": "2026-11-29T11:18:21.409",
-   "clics": 33,
-   "clics_limpios": 33,
+   "ultimo_envio": "2026-11-30T01:11:29.286",
+   "clics": 35,
+   "clics_limpios": 35,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 0.69,
-   "ctr": 0.6875,
-   "lectura_clics": "33 clics limpios sobre 48 DM enviados (69%). Son aperturas, no personas: la misma persona puede contar varias veces."
+   "clics_por_dm": 0.7,
+   "ctr": 0.7,
+   "lectura_clics": "35 clics limpios sobre 50 DM enviados (70%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmun2iawl000004l8habk0hh6",
@@ -404,8 +404,8 @@
    "lectura_clics": "1 clics limpios sobre 2 DM enviados (50%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
-   "id": "cmwmjyhw5000004l6caew5m9o",
-   "nombre": "IA EN VIVO NIVEL",
+   "id": "cmwnswc5c000004lbgvr7rdbz",
+   "nombre": "IA NIVELES DUPLICADOS NIVEL",
    "palabras": [
     "NIVEL",
     "NIBEL"
@@ -415,26 +415,26 @@
    "dispara_con_dm": false,
    "exige_seguir": true,
    "activa": true,
-   "post_id": "18195733312407307",
-   "post_url": "https://www.instagram.com/p/Df5UKVJF-oe/",
-   "creada": "2026-11-18T20:07:02.933",
-   "actualizada": "2026-11-19T20:53:45.627",
+   "post_id": "17934224262424393",
+   "post_url": "https://www.instagram.com/reel/Df7kWT0khFb/",
+   "creada": "2026-11-19T17:05:04.897",
+   "actualizada": "2026-11-19T20:53:46.202",
    "cuenta": "design_modeling_dg",
    "enviados": 1,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "pendientes": 0,
-   "primer_envio": "2026-11-18T20:20:29.501",
-   "ultimo_envio": "2026-11-18T20:20:29.501",
-   "clics": 1,
-   "clics_limpios": 1,
+   "primer_envio": "2026-11-19T19:47:32.637",
+   "ultimo_envio": "2026-11-19T19:47:32.637",
+   "clics": 3,
+   "clics_limpios": 3,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 1.0,
-   "ctr": 1.0,
-   "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
+   "clics_por_dm": 3.0,
+   "ctr": null,
+   "lectura_clics": "3 clics limpios sobre 1 DM enviados — 3.0 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM."
   },
   {
    "id": "cmueb8c2u000004jyheyllvli",
@@ -567,8 +567,8 @@
    "lectura_clics": "SIN ENLACE RASTREADO: esta campaña no mide clics. El cero es del medidor, no del público. Para medirla hay que montarle un enlace rastreado en OpenReply."
   },
   {
-   "id": "cmwnswc5c000004lbgvr7rdbz",
-   "nombre": "IA NIVELES DUPLICADOS NIVEL",
+   "id": "cmwmjyhw5000004l6caew5m9o",
+   "nombre": "IA EN VIVO NIVEL",
    "palabras": [
     "NIVEL",
     "NIBEL"
@@ -578,26 +578,26 @@
    "dispara_con_dm": false,
    "exige_seguir": true,
    "activa": true,
-   "post_id": "17934224262424393",
-   "post_url": "https://www.instagram.com/reel/Df7kWT0khFb/",
-   "creada": "2026-11-19T17:05:04.897",
-   "actualizada": "2026-11-19T20:53:46.202",
+   "post_id": "18195733312407307",
+   "post_url": "https://www.instagram.com/p/Df5UKVJF-oe/",
+   "creada": "2026-11-18T20:07:02.933",
+   "actualizada": "2026-11-19T20:53:45.627",
    "cuenta": "design_modeling_dg",
    "enviados": 1,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "pendientes": 0,
-   "primer_envio": "2026-11-19T19:47:32.637",
-   "ultimo_envio": "2026-11-19T19:47:32.637",
-   "clics": 3,
-   "clics_limpios": 3,
+   "primer_envio": "2026-11-18T20:20:29.501",
+   "ultimo_envio": "2026-11-18T20:20:29.501",
+   "clics": 1,
+   "clics_limpios": 1,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 3.0,
-   "ctr": null,
-   "lectura_clics": "3 clics limpios sobre 1 DM enviados — 3.0 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM."
+   "clics_por_dm": 1.0,
+   "ctr": 1.0,
+   "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmwpgo1jl000004i5fy6pox4d",
@@ -1027,6 +1027,39 @@
    "ctr": null,
    "clics_por_dm": null,
    "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmx2c4vaj000004l588bnzj29",
+   "nombre": "QUE CONECTES UNA IA A NIVEL",
+   "palabras": [
+    "NIVEL",
+    "NIBEL"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "17899197456615768",
+   "post_url": "https://www.instagram.com/reel/DgVUS9qSSq8/",
+   "creada": "2026-11-29T21:12:22.123",
+   "actualizada": "2026-11-29T21:12:22.123",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
   }
  ],
  "por_palabra": [
@@ -1045,12 +1078,12 @@
    "palabra": "MEMORIA",
    "campana": "MEMORIA · carrusel Te devolvieron la memoria (25-nov)",
    "campana_activa": true,
-   "enviados": 48,
+   "enviados": 50,
    "fallidos": 3,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "primer_envio": "2026-11-25T15:23:13.307",
-   "ultimo_envio": "2026-11-29T11:18:21.409"
+   "ultimo_envio": "2026-11-30T01:11:29.286"
   },
   {
    "palabra": "MEMORIA",
@@ -1439,6 +1472,13 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A1QAdCd4jRl8dVaNORO1JqW]",
+   "veces": 1,
+   "ultima_vez": "2026-11-27T03:57:09.911"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=ALkIibRiGiUh5--6E48gILl]",
    "veces": 1,
    "ultima_vez": "2026-09-30T13:36:52.562"
@@ -1498,13 +1538,6 @@
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AaoDUjiQzH76xGOR8p5Woef]",
    "veces": 1,
    "ultima_vez": "2026-11-24T22:57:14.012"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A7fzAzb8-8kOAi9PyZUTaxy]",
-   "veces": 1,
-   "ultima_vez": "2026-11-27T03:57:09.911"
   },
   {
    "estado": "FAILED",
@@ -1664,11 +1697,11 @@
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-memoria-calculo-form",
    "campana": "MEMORIA · carrusel Te devolvieron la memoria (25-nov)",
-   "clics": 33,
-   "clics_limpios": 33,
+   "clics": 35,
+   "clics_limpios": 35,
    "clics_con_bots": 0,
    "primer_clic": "2026-11-25T15:24:11.997",
-   "ultimo_clic": "2026-11-29T02:56:35.402"
+   "ultimo_clic": "2026-11-30T02:46:15.262"
   },
   {
    "slug": "vrLviIG6Qg",
@@ -1781,15 +1814,15 @@
    "ultimo_clic": "2026-11-27T02:00:08.567"
   },
   {
-   "slug": "T-7xnWGVLA",
+   "slug": "iJX0Y_omBA",
    "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-script-dynamo-form",
-   "campana": "PACK DYNAMO",
+   "destino": "https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/navisworks-checklist/guia.html?acceso=dm2026",
+   "campana": "CHECKLIST NAVISWORKS",
    "clics": 1,
    "clics_limpios": 1,
    "clics_con_bots": 0,
-   "primer_clic": "2026-10-02T11:43:06.222",
-   "ultimo_clic": "2026-10-02T11:43:06.222"
+   "primer_clic": "2026-09-17T15:29:11.889",
+   "ultimo_clic": "2026-09-17T15:29:11.889"
   },
   {
    "slug": "GdPaz2O9_Q",
@@ -1847,15 +1880,26 @@
    "ultimo_clic": "2026-11-24T01:52:14.092"
   },
   {
-   "slug": "iJX0Y_omBA",
+   "slug": "T-7xnWGVLA",
    "etiqueta": "Primary campaign link",
-   "destino": "https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/navisworks-checklist/guia.html?acceso=dm2026",
-   "campana": "CHECKLIST NAVISWORKS",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-script-dynamo-form",
+   "campana": "PACK DYNAMO",
    "clics": 1,
    "clics_limpios": 1,
    "clics_con_bots": 0,
-   "primer_clic": "2026-09-17T15:29:11.889",
-   "ultimo_clic": "2026-09-17T15:29:11.889"
+   "primer_clic": "2026-10-02T11:43:06.222",
+   "ultimo_clic": "2026-10-02T11:43:06.222"
+  },
+  {
+   "slug": "5nuZkmsCkw",
+   "etiqueta": "Primary campaign link",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
+   "campana": "ELIGE LA FRASE QUE MÁS NIVEL",
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "primer_clic": null,
+   "ultimo_clic": null
   },
   {
    "slug": "sX5AIjgDYg",
@@ -1990,10 +2034,10 @@
    "ultimo_clic": null
   },
   {
-   "slug": "5nuZkmsCkw",
+   "slug": "NmaOOyeUuw",
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
-   "campana": "ELIGE LA FRASE QUE MÁS NIVEL",
+   "campana": "QUE CONECTES UNA IA A NIVEL",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
@@ -2049,7 +2093,12 @@
   },
   {
    "fecha": "2026-11-29",
-   "clics": 2,
+   "clics": 3,
+   "limpio": true
+  },
+  {
+   "fecha": "2026-11-30",
+   "clics": 1,
    "limpio": true
   }
  ],
@@ -2100,15 +2149,14 @@
   },
   {
    "fecha": "2026-11-29",
+   "enviados": 2
+  },
+  {
+   "fecha": "2026-11-30",
    "enviados": 1
   }
  ],
  "seguidores": [
-  {
-   "cuenta": "design_modeling_dg",
-   "fecha": "2026-10-30",
-   "seguidores": 81774
-  },
   {
    "cuenta": "design_modeling_dg",
    "fecha": "2026-10-31",
@@ -2258,6 +2306,11 @@
    "cuenta": "design_modeling_dg",
    "fecha": "2026-11-29",
    "seguidores": 82072
+  },
+  {
+   "cuenta": "design_modeling_dg",
+   "fecha": "2026-11-30",
+   "seguidores": 82079
   }
  ],
  "workflows_ghl": {
@@ -2318,8 +2371,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 958,
-    "bot_nuevos_7d": 40
+    "bot_total": 967,
+    "bot_nuevos_7d": 44
    },
    "CHATGPT": {
     "publicados": [
@@ -2340,7 +2393,7 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 237,
+    "bot_total": 239,
     "bot_nuevos_7d": 36
    },
    "DYNAMO": {
@@ -2366,7 +2419,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-11-29T01:14Z"
+  "embudo_generado": "2026-11-29T22:40Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -2399,14 +2452,15 @@
    "montada_en_openreply": true,
    "campana_activa": true,
    "campanas": [
-    "IA EN VIVO NIVEL",
     "IA NIVELES DUPLICADOS NIVEL",
+    "IA EN VIVO NIVEL",
     "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
     "CASI TODOS LOS MODELOS QUE NIVEL",
     "ELIGE LA FRASE QUE MÁS NIVEL",
     "UN DATO QUE CASI NADIE NIVEL",
     "BIM PERU NIVEL",
-    "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL"
+    "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL",
+    "QUE CONECTES UNA IA A NIVEL"
    ],
    "dms_enviados": 4,
    "lectura": "Viva: 4 DM enviados."
@@ -2431,8 +2485,8 @@
     "MEMORIA VERIFICABLE",
     "MEMORIA DE CÁLCULO"
    ],
-   "dms_enviados": 79,
-   "lectura": "Viva: 79 DM enviados."
+   "dms_enviados": 81,
+   "lectura": "Viva: 81 DM enviados."
   },
   {
    "palabra": "DYNAMO",
@@ -2591,14 +2645,15 @@
    "montada_en_openreply": true,
    "campana_activa": true,
    "campanas": [
-    "IA EN VIVO NIVEL",
     "IA NIVELES DUPLICADOS NIVEL",
+    "IA EN VIVO NIVEL",
     "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
     "CASI TODOS LOS MODELOS QUE NIVEL",
     "ELIGE LA FRASE QUE MÁS NIVEL",
     "UN DATO QUE CASI NADIE NIVEL",
     "BIM PERU NIVEL",
-    "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL"
+    "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL",
+    "QUE CONECTES UNA IA A NIVEL"
    ],
    "dms_enviados": 0,
    "lectura": "Montada y activa, pero todavía no ha disparado ni una vez."
