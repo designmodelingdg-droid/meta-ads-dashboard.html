@@ -370,12 +370,13 @@
 ## Fase 5 - Videos editados (0 videos, 0:00)
 
 
-## Grabaciones DMA — equipo (4 videos, 13:49)
+## Grabaciones DMA — equipo (5 videos, 21:27)
 
 - 1245220881 · 2:49 · Grabación del 9 nov, 14:26
 - 1245273014 · 6:26 · Grabación del 9 nov, 17:42
 - 1245288337 · 0:00 · Grabación del 9 nov, 18:56
 - 1246312483 · 4:34 · Grabación del 12 nov, 10:31
+- 1250727876 · 7:38 · Grabación del 27 nov, 17:36
 
 ## Intro. DisMod. BIM Arq. (11 videos, 26:36:45)
 
@@ -621,7 +622,7 @@
 ## Vimeo Create (0 videos, 0:00)
 
 
-## TODOS LOS VIDEOS (1401)
+## TODOS LOS VIDEOS (1402)
 
 - 475707035 · 1:42:25 · 2020-11-05 · Clase I SAP2000m1
 - 475708111 · 1:51:53 · 2020-11-05 · Clase 2 SAP2000m1
@@ -2024,3 +2025,4 @@
 - 1245273014 · 6:26 · 2026-11-09 · Grabación del 9 nov, 17:42
 - 1245288337 · 0:00 · 2026-11-09 · Grabación del 9 nov, 18:56
 - 1246312483 · 4:34 · 2026-11-12 · Grabación del 12 nov, 10:31
+- 1250727876 · 7:38 · 2026-11-27 · Grabación del 27 nov, 17:36
