@@ -210,3 +210,17 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+def fuente_drive(vid):
+    """vid = 'gd-<id de Drive>' (archivo compartido con enlace). Lo baja una vez y devuelve (ruta, nombre, duración)."""
+    fid = vid[3:]
+    ruta = f'/tmp/{vid}.mp4'
+    if not os.path.exists(ruta):
+        import subprocess
+        subprocess.run(['curl', '-sSL', '--retry', '3', '-o', ruta,
+                        f'https://drive.usercontent.google.com/download?id={fid}&export=download&confirm=t'], check=True)
+    import subprocess
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', ruta],
+                               capture_output=True, text=True).stdout.strip() or 0)
+    return ruta, vid, int(dur)

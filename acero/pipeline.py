@@ -4,7 +4,7 @@ Solo LEE de Vimeo. Cada lección sale cifrada con acero/cert.pem (solo se abre c
 import json, os, re, subprocess, sys, unicodedata
 AQ = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQ, '..', 'scripts'))
-from vimeo_clips import api, elegir_archivo  # noqa: E402
+from vimeo_clips import api, elegir_archivo, fuente_drive  # noqa: E402
 sys.path.insert(0, AQ)
 import tapar  # noqa: E402
 
@@ -33,7 +33,7 @@ for n in sel:
     l = L[n]; segs = []
     for k, (vid, a, b) in enumerate(l['segs']):
         if vid not in links:
-            links[vid] = elegir_archivo(api(f'/videos/{vid}?fields=name,duration,download,files'))[0]
+            links[vid] = fuente_drive(vid)[0] if vid.startswith('gd-') else elegir_archivo(api(f'/videos/{vid}?fields=name,duration,download,files'))[0]
         tr = f'{n:03d}_{k}'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(a), '-to', str(b), '-i', links[vid], '-vf', 'scale=1280:720',
                         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '16', '-c:a', 'aac', '-b:a', '128k', f'{W}/tramos/{tr}.mp4'], check=True)
