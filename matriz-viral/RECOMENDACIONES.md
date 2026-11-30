@@ -49,6 +49,9 @@ estado: 🔴 pendiente · 🟡 en curso · 🟢 hecho · ⚫ descartada (con el 
 | 31 | **Las chuletas que quedan (17, 24 y 30-nov) abren acusando un error o pidiendo criterio**, no con «Tipos de…». La de cerchas (10-nov) sacó 0 comentarios con 1.139 vistas | Revisión 16-nov | Daniela / Patricio | 🔴 |
 | 32 | **Probar la entrega de ZAPATA con una cuenta ajena:** 37 contactos nuevos al bot en 7 días y 6 accesos nuevos a la calculadora. Es una alerta, no una tasa: el conteo solo mira contactos creados en la semana | Revisión 16-nov | Ester | 🔴 |
 | 33 | **Grabar el reel de Gabriel «el error que más veo» (planificado el sáb 14)** junto con el del 25-nov; si no se graba esta semana, pasa al banco de reserva | Revisión 16-nov | Gabriel / Daniela | 🔴 |
+| 34 | **Revisar la campaña de OpenReply de «Tu zapata no falla…» (23-nov):** 1 DM enviado y 3 fallidos con 12 comentarios. Mandar el recurso a mano a quien comentó sin respuesta | Revisión 30-nov | Dayana | 🔴 |
+| 35 | **Pasar a Facebook el dato de MEMORIA y del Black Friday:** vistas y comentarios en FB del post del 25-nov y de las dos piezas de BF (la API solo ve 2 comentarios en FB). Y confirmar si el BF se adelantó al lun 23, como dijo el post de ese día | Revisión 30-nov | Dayana | 🔴 |
+| 36 | **El caption de la chuleta se revisa antes de subir.** Tercera seguida con el gancho de lista (cerchas, LOD, uniones: 0, 0 y 3 comentarios). Sigue abierta la #31 | Revisión 30-nov | Daniela / Patricio | 🔴 |
 | 16 | **Tres piezas del calendario siguen sin salir:** `pauta-guia` (Mar 8, reel), `lm-revit-chatgpt-feed` (Jue 10, carrusel) y `reel-advertencias` (Vie 18, reel). El del Jue 10 no necesita cámara | Revisión 21-sep | Contenido | 🔴 |
 
 ---
@@ -71,6 +74,8 @@ Estas ya no se discuten cada semana. Salieron de medir.
 | **Las piezas de evento no llevan CTA de producto** y se miden por alcance, no por comentarios | Civil 3D: 5.469 views, 0 comentarios, 0 guardados. Es presencia |
 | **Facebook es canal propio, no espejo.** Cada pieza fuerte se publica cuidada en FB | 9.103 de las 11.193 views del ganador vinieron de Facebook |
 | **Anunciar el producto, solo, no conversa.** Toda pieza de producto lleva una palabra viva y una pregunta al lector | 3 semanas seguidas. 21-sep y 28-sep: tutor 2 comentarios, Máster 1. 5-oct: tutor del Diplomado 3.230 vistas y 0 comentarios. 12-oct: post de las clases grabadas del Diplomado, 946 vistas y 0 en todo. En las mismas semanas, los datos de cálculo con palabra hicieron 10 (deriva) y los recursos MEMORIA 82 |
+| 🆕 **Cimentaciones + ZAPATA conversa siempre.** Si hay que asegurar comentarios en una semana, va una pieza de suelo o zapata con la palabra | Noviembre, 4 de 4: 7-nov 34, 11-nov 87, 23-nov 12, 26-nov 20 comentarios, todas en el top 3 de su semana |
+| 🆕 **La venta en el feed no conversa, ni con la mejor oferta del año.** El descuento va a historias, DM y pauta | 16-nov: combo y Máster por bloques, 0. 23-nov: «Antes de preguntar el precio» fue la excepción (8). 30-nov: las 4 piezas del Black Friday suman 5 comentarios con 3.274 vistas |
 | 🆕 **El clip de clase de los sábados no conversa.** Los sábados van para la chuleta o se dejan libres | 3 semanas seguidas. 10-oct: clips de 936 a 1.177 vistas con 0 a 2 comentarios. 17-oct: OneFilter 787 y 0. 24-oct: add-in 967 y 0 |
 
 ### Pauta
@@ -99,6 +104,10 @@ Estas ya no se discuten cada semana. Salieron de medir.
 ---
 
 ## Historial
+
+### 30-nov-2026 · Revisión semanal (23–29 nov, Black Friday)
+
+**MEMORIA se lleva la semana:** «Te devolvieron la memoria de cálculo. Otra vez.» (Mié 25, fuera del plan) sacó 5.006 vistas, 161 comentarios (80 % de la semana), 57 guardados y 50 DM de OpenReply; MEMORIA sumó 37 contactos y 17 accesos en 7 días. Le siguen las dos zapatas (20 y 12): cimentaciones + ZAPATA pasa a regla permanente. Lo demás quedó en 0–5: las 4 piezas de Black Friday y del Máster suman 5 comentarios, y los 5 clips del workshop, 0. Medianas: 726 vistas, 0 comentarios y 4 guardados (octubre 2.560 / 3 / 8,5). Salieron las 6 piezas del plan y 6 más; el BF del 27 salió como reel en vez de post y el post del 23 anunció el BF «del 23 al 30». → recomendaciones #34, #35 y #36. La #31 (chuletas) lleva 3 semanas en 🔴.
 
 ### 16-nov-2026 · Revisión semanal (9–15 nov)
 
