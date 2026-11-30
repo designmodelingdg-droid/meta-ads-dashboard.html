@@ -796,7 +796,7 @@
   {
    "n": 1,
    "nombre": "GRUPO 1 · Feed principal — Instagram, Facebook, LinkedIn, Threads (imágenes) · Instagram, Facebook, TikTok, YouTube Shorts, LinkedIn (reels)",
-   "descripcion": "22 piezas en cuota + 15 fuera de cuota (Navidad y saludos de marca): un post diario del 1-dic al 6-ene. 10:00 Ecuador (15:00 UTC). Cada pieza trae su bloque `embudo`. Los 6 reels del replan del 26-nov son animados y nuevos, no re-ediciones. · 30-nov: nav-regalo-reel (16-dic) y nav-equipo-escondido-reel (21-dic) pasan a historias; esos dos días el feed queda sin pieza.",
+   "descripcion": "22 piezas en cuota + 15 fuera de cuota (Navidad y saludos de marca): un post diario del 1-dic al 6-ene. 10:00 Ecuador (15:00 UTC). Cada pieza trae su bloque `embudo`. Los 6 reels del replan del 26-nov son animados y nuevos, no re-ediciones. · 30-nov: nav-regalo-reel (16-dic) y nav-equipo-escondido-reel (21-dic) pasan a historias; esos dos días los ocupan dos piezas del banco de reserva (clips del workshop pasados a imagen, palabra GUIA).",
    "reglas": [
     "Problema primero, dato comparativo y pregunta que obliga a comentar; la palabra solo cierra.",
     "Las piezas de venta usan TEMARIO, MÁSTER o DIPLOMADO, nunca ACERO, NIVEL, ZAPATA, MEMORIA ni COTIZA.",
@@ -1185,6 +1185,30 @@
      "nota": "Gabriel + pantalla de Robot (grabación G-02). Caso real de un alumno, sin nombre si no hay permiso. + VENTA SUAVE: «comenta TEMARIO»."
     },
     {
+     "fecha": "Mié 16 dic",
+     "fecha_iso": "2026-12-16",
+     "hora": "2026-12-16T15:00:00Z",
+     "semana": "Semana 3 (14-20 dic)",
+     "id": "dic-ws-clip-muros-reel",
+     "titulo": "La IA dijo 1.880 muros. Revit contó 1.859",
+     "tipo": "problema",
+     "formato_publicacion": "POST (1 imagen 4:5) · del banco de reserva (clip del workshop 17-nov, pasado a imagen)",
+     "redes": [
+      "instagram",
+      "facebook",
+      "threads"
+     ],
+     "intencion": "problema",
+     "intencion_dic": "problema",
+     "producto": "Máster BIM Management + IA por bloques (solo se invita a agendar; nunca precio)",
+     "cta": "Comenta GUIA",
+     "palabra": "GUIA",
+     "canal_dm": "OpenReply",
+     "cta_info": null,
+     "estado": "DISEÑADO (30-nov) · imagen 4:5 · Agregada el 30-nov desde el banco de reserva por pedido de Dayana",
+     "nota": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana. El día quedó libre al pasar a historias la pieza de Navidad. Dolor primero + palabra de recurso viva (GUIA); no repite palabra de la semana."
+    },
+    {
      "fecha": "Jue 17 dic",
      "fecha_iso": "2026-12-17",
      "hora": "2026-12-17T15:00:00Z",
@@ -1281,6 +1305,30 @@
      "cta_info": null,
      "estado": "BORRADOR editado (18-nov): falta subtitular, escuchar el audio completo y cambiar el cierre a la pregunta",
      "nota": "Clip del workshop (brief 4b). El único de los 4 con síntoma; falta subtitular y escuchar el audio. · MOVIDA de «Mié 16 dic» a «Dom 20 dic» (25-nov) para dejar el día a la campaña de Navidad y tener un post diario. · Cambio del 30-nov aprobado por Dayana: el texto cierra con la pregunta a quien mira («Y tú, ¿revisas niveles duplicados antes de entregar un modelo? Responde sí o no»), después de NIVEL. El video no cambia: ya termina con el cartel «¿Revisas niveles duplicados antes de entregar?» (comprobado el 30-nov en el archivo final; es texto sobre fondo azul, no toca la cara de Gabriel)."
+    },
+    {
+     "fecha": "Lun 21 dic",
+     "fecha_iso": "2026-12-21",
+     "hora": "2026-12-21T15:00:00Z",
+     "semana": "Semana 4 (21-27 dic) · fiestas",
+     "id": "dic-ws-clip-conexion-reel",
+     "titulo": "Le pediste que modelara y no hizo nada",
+     "tipo": "problema",
+     "formato_publicacion": "CARRUSEL (4 láminas, 4:5) · del banco de reserva (clip del workshop 17-nov, pasado a carrusel)",
+     "redes": [
+      "instagram",
+      "facebook",
+      "threads"
+     ],
+     "intencion": "problema",
+     "intencion_dic": "problema",
+     "producto": "Máster BIM Management + IA por bloques (solo se invita a agendar; nunca precio)",
+     "cta": "Comenta GUIA",
+     "palabra": "GUIA",
+     "canal_dm": "OpenReply",
+     "cta_info": null,
+     "estado": "DISEÑADO (30-nov) · carrusel 4:5 de 4 láminas · Agregada el 30-nov desde el banco de reserva por pedido de Dayana",
+     "nota": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana. Va como carrusel (no imagen suelta) para mantener el reparto 40/40/20 del feed. El día quedó libre al pasar a historias la pieza de Navidad. Dolor primero + palabra de recurso viva (GUIA); no repite palabra de la semana."
     },
     {
      "fecha": "Mar 22 dic",
@@ -2906,9 +2954,7 @@
  "piezas": [],
  "pauta": [],
  "banco_reserva": [
-  "dic-ws-clip-muros-reel",
   "dic-ws-clip-niveles-reel",
-  "dic-ws-clip-conexion-reel",
   "dic-ws-short-s3-reel"
  ],
  "correos": [
@@ -3143,6 +3189,11 @@
   "clips_workshop": [
    "dic-lo-que-uso-ia-revit-reel",
    "dic-ws-clip-niveles-duplicados-reel"
-  ]
+  ],
+  "reserva_al_feed": {
+   "dic-ws-clip-muros-reel": "2026-12-16",
+   "dic-ws-clip-conexion-reel": "2026-12-21",
+   "pedido": "Dayana, 30-nov: «si coloca un banco de reserva»"
+  }
  }
 }
