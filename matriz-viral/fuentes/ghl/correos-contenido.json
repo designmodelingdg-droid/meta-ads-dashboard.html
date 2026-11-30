@@ -4603,7 +4603,7 @@
   "fallos": 0,
   "sin_enlace": 0
  },
- "workflows_en_la_cuenta": 158,
+ "workflows_en_la_cuenta": 161,
  "flujos": [
   {
    "id": "9d19091c-0736-47b5-801a-76ac64ff0736",
@@ -4724,6 +4724,18 @@
    "nombre": "Oportunidad Futura + Seguimiento",
    "estado": "draft",
    "actualizado": "2026-07-17T00:27:39.218Z"
+  },
+  {
+   "id": "475cbc2b-779b-4edb-9052-7d0ae463222d",
+   "nombre": "Seguimiento Master 1 TEMARIO",
+   "estado": "draft",
+   "actualizado": "2026-11-30T21:50:54.852Z"
+  },
+  {
+   "id": "d0a6180f-b9aa-46b8-8a10-0ff3cda947e3",
+   "nombre": "Seguimiento Master 2 REVISIÓN",
+   "estado": "draft",
+   "actualizado": "2026-11-30T22:07:57.081Z"
   },
   {
    "id": "aebf8b62-c23c-4d50-bf88-4d6f1b492714",
@@ -5260,12 +5272,6 @@
    "actualizado": "2026-11-19T19:04:06.744Z"
   },
   {
-   "id": "cc4652c0-c4f4-4735-999c-82398cbd8dac",
-   "nombre": "✅ Comentario COMBO - Especializacion + Diplomado",
-   "estado": "published",
-   "actualizado": "2026-11-19T19:04:06.744Z"
-  },
-  {
    "id": "48828ff8-232e-4074-a175-56b537838206",
    "nombre": "✅ Comentario COTIZA - Cotizador de Honorarios",
    "estado": "published",
@@ -5284,16 +5290,16 @@
    "actualizado": "2026-11-19T19:04:06.744Z"
   },
   {
+   "id": "a30268a0-ca69-4527-9c0c-7b563fa03624",
+   "nombre": "✅ Comentario NAVIDAD - Promo Navidad",
+   "estado": "published",
+   "actualizado": "2026-11-30T17:46:20.054Z"
+  },
+  {
    "id": "82c920d9-86e8-46c9-9707-e4dd21597ac1",
    "nombre": "✅ Comentario NIVEL - Test de Nivel BIM",
    "estado": "published",
    "actualizado": "2026-11-19T19:04:06.744Z"
-  },
-  {
-   "id": "a30268a0-ca69-4527-9c0c-7b563fa03624",
-   "nombre": "✅ Comentario SUSTO - Promo Halloween",
-   "estado": "draft",
-   "actualizado": "2026-11-10T14:17:53.059Z"
   },
   {
    "id": "37fdf298-138f-48e3-a53b-26925327080d",
@@ -5376,8 +5382,8 @@
   {
    "id": "1239b4c0-cdfc-4fab-a84b-f4e05874a9ea",
    "nombre": "✅ Lead Recontacto Máster BIM+IA",
-   "estado": "published",
-   "actualizado": "2026-11-25T14:29:37.995Z"
+   "estado": "draft",
+   "actualizado": "2026-11-30T14:34:38.003Z"
   },
   {
    "id": "84c1ae55-c68f-4ff5-ad9f-4a4e144ef743",
@@ -5413,13 +5419,13 @@
    "id": "573cd148-8abd-4968-b466-8fbec1d4bd15",
    "nombre": "✅ Palabras Claves en  Estados WS",
    "estado": "published",
-   "actualizado": "2026-11-23T15:41:57.380Z"
+   "actualizado": "2026-11-30T17:55:10.183Z"
   },
   {
    "id": "d0430404-2323-4e27-a4d7-28316b6ba8b9",
    "nombre": "✅ Palabras Claves en Historias IG",
    "estado": "published",
-   "actualizado": "2026-11-23T15:41:39.775Z"
+   "actualizado": "2026-11-30T17:53:21.361Z"
   },
   {
    "id": "894006f4-2edc-4158-8c68-101a6af3288f",
@@ -5456,6 +5462,18 @@
    "nombre": "✅ Seguimiento Correo + Oportunidad Futura (Cursos)",
    "estado": "published",
    "actualizado": "2026-11-19T19:04:06.744Z"
+  },
+  {
+   "id": "6569fdf2-d786-464a-bd26-fb9cb3b4ac83",
+   "nombre": "✅ Seguimiento Master 3 DIAGNOSTICO",
+   "estado": "published",
+   "actualizado": "2026-11-30T17:06:47.089Z"
+  },
+  {
+   "id": "07e2f9f4-8591-491c-ae98-72fc53846160",
+   "nombre": "✅ Seguimiento Master 4 CITA",
+   "estado": "published",
+   "actualizado": "2026-11-30T17:06:56.500Z"
   },
   {
    "id": "64825a8f-f256-403d-bdf1-f4d1ff1880a7",
@@ -5509,7 +5527,7 @@
    "id": "ca9f4186-991a-45f7-9dba-184287170adb",
    "nombre": "✅ TikTok DM – Entrega lead magnets",
    "estado": "published",
-   "actualizado": "2026-11-23T15:50:32.981Z"
+   "actualizado": "2026-11-30T17:48:53.826Z"
   },
   {
    "id": "2ed89600-e657-4604-b52a-9eff31ac7444",
@@ -5555,8 +5573,8 @@
   }
  ],
  "flujos_por_estado": {
-  "draft": 90,
-  "published": 68
+  "draft": 92,
+  "published": 69
  },
  "limite_conocido": "La API no dice que workflow usa que plantilla: GET /workflows/ solo devuelve metadatos."
 }

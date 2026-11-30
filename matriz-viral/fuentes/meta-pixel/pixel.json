@@ -5157,74 +5157,6 @@
      "para_que": "cuantos eventos de cada tipo llegaron",
      "filas": [
       {
-       "start_time": "2026-11-02T14:00:00+0000",
-       "aggregation": "event",
-       "data": [
-        {
-         "value": "PageView",
-         "count": 13
-        },
-        {
-         "value": "ViewContent",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T15:00:00+0000",
-       "aggregation": "event",
-       "data": [
-        {
-         "value": "PageView",
-         "count": 12
-        },
-        {
-         "value": "ViewContent",
-         "count": 4
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T16:00:00+0000",
-       "aggregation": "event",
-       "data": [
-        {
-         "value": "PageView",
-         "count": 13
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T18:00:00+0000",
-       "aggregation": "event",
-       "data": [
-        {
-         "value": "PageView",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "event",
-       "data": [
-        {
-         "value": "PageView",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T20:00:00+0000",
-       "aggregation": "event",
-       "data": [
-        {
-         "value": "PageView",
-         "count": 1
-        }
-       ]
-      },
-      {
        "start_time": "2026-11-03T00:00:00+0000",
        "aggregation": "event",
        "data": [
@@ -6512,66 +6444,6 @@
      "para_que": "WEB_ONLY vs SERVER_ONLY — asi se detecta si la CAPI vive",
      "filas": [
       {
-       "start_time": "2026-11-02T14:00:00+0000",
-       "aggregation": "event_source",
-       "data": [
-        {
-         "value": "BROWSER",
-         "count": 14
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T15:00:00+0000",
-       "aggregation": "event_source",
-       "data": [
-        {
-         "value": "BROWSER",
-         "count": 16
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T16:00:00+0000",
-       "aggregation": "event_source",
-       "data": [
-        {
-         "value": "BROWSER",
-         "count": 13
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T18:00:00+0000",
-       "aggregation": "event_source",
-       "data": [
-        {
-         "value": "BROWSER",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "event_source",
-       "data": [
-        {
-         "value": "BROWSER",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T20:00:00+0000",
-       "aggregation": "event_source",
-       "data": [
-        {
-         "value": "BROWSER",
-         "count": 1
-        }
-       ]
-      },
-      {
        "start_time": "2026-11-03T00:00:00+0000",
        "aggregation": "event_source",
        "data": [
@@ -7636,177 +7508,6 @@
     "match_keys": {
      "para_que": "que parametros de emparejamiento se envian (insumo del EMQ)",
      "filas": [
-      {
-       "start_time": "2026-11-02T14:00:00+0000",
-       "aggregation": "match_keys",
-       "data": [
-        {
-         "event": "PageView",
-         "value": "fr_cookie",
-         "count": 13
-        },
-        {
-         "event": "PageView",
-         "value": "pdid",
-         "count": 13
-        },
-        {
-         "event": "PageView",
-         "value": "raw_fr_cookie",
-         "count": 13
-        },
-        {
-         "event": "PageView",
-         "value": "true_fr_cookie",
-         "count": 13
-        },
-        {
-         "event": "ViewContent",
-         "value": "fr_cookie",
-         "count": 1
-        },
-        {
-         "event": "ViewContent",
-         "value": "pdid",
-         "count": 1
-        },
-        {
-         "event": "ViewContent",
-         "value": "raw_fr_cookie",
-         "count": 1
-        },
-        {
-         "event": "ViewContent",
-         "value": "true_fr_cookie",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T15:00:00+0000",
-       "aggregation": "match_keys",
-       "data": [
-        {
-         "event": "PageView",
-         "value": "pdid",
-         "count": 12
-        },
-        {
-         "event": "PageView",
-         "value": "raw_fr_cookie",
-         "count": 4
-        },
-        {
-         "event": "ViewContent",
-         "value": "pdid",
-         "count": 4
-        },
-        {
-         "event": "PageView",
-         "value": "c_user_cookie",
-         "count": 3
-        },
-        {
-         "event": "PageView",
-         "value": "fr_cookie",
-         "count": 3
-        },
-        {
-         "event": "PageView",
-         "value": "true_fr_cookie",
-         "count": 2
-        },
-        {
-         "event": "ViewContent",
-         "value": "c_user_cookie",
-         "count": 1
-        },
-        {
-         "event": "ViewContent",
-         "value": "fr_cookie",
-         "count": 1
-        },
-        {
-         "event": "ViewContent",
-         "value": "raw_fr_cookie",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T16:00:00+0000",
-       "aggregation": "match_keys",
-       "data": [
-        {
-         "event": "PageView",
-         "value": "pdid",
-         "count": 13
-        },
-        {
-         "event": "PageView",
-         "value": "raw_fr_cookie",
-         "count": 12
-        },
-        {
-         "event": "PageView",
-         "value": "fr_cookie",
-         "count": 9
-        },
-        {
-         "event": "PageView",
-         "value": "true_fr_cookie",
-         "count": 9
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T18:00:00+0000",
-       "aggregation": "match_keys",
-       "data": [
-        {
-         "event": "PageView",
-         "value": "pdid",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "match_keys",
-       "data": [
-        {
-         "event": "PageView",
-         "value": "fr_cookie",
-         "count": 1
-        },
-        {
-         "event": "PageView",
-         "value": "pdid",
-         "count": 1
-        },
-        {
-         "event": "PageView",
-         "value": "raw_fr_cookie",
-         "count": 1
-        },
-        {
-         "event": "PageView",
-         "value": "true_fr_cookie",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T20:00:00+0000",
-       "aggregation": "match_keys",
-       "data": [
-        {
-         "event": "PageView",
-         "value": "pdid",
-         "count": 1
-        }
-       ]
-      },
       {
        "start_time": "2026-11-03T00:00:00+0000",
        "aggregation": "match_keys",
@@ -10942,74 +10643,6 @@
      "para_que": "reparto por dispositivo",
      "filas": [
       {
-       "start_time": "2026-11-02T14:00:00+0000",
-       "aggregation": "device_type",
-       "data": [
-        {
-         "value": "desktop",
-         "count": 14
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T15:00:00+0000",
-       "aggregation": "device_type",
-       "data": [
-        {
-         "value": "mobile_iphone",
-         "count": 11
-        },
-        {
-         "value": "mobile_android_phone",
-         "count": 3
-        },
-        {
-         "value": "desktop",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T16:00:00+0000",
-       "aggregation": "device_type",
-       "data": [
-        {
-         "value": "mobile_android_phone",
-         "count": 13
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T18:00:00+0000",
-       "aggregation": "device_type",
-       "data": [
-        {
-         "value": "mobile_iphone",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "device_type",
-       "data": [
-        {
-         "value": "mobile_android_phone",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T20:00:00+0000",
-       "aggregation": "device_type",
-       "data": [
-        {
-         "value": "desktop",
-         "count": 1
-        }
-       ]
-      },
-      {
        "start_time": "2026-11-03T00:00:00+0000",
        "aggregation": "device_type",
        "data": [
@@ -12222,82 +11855,6 @@
     "browser_type": {
      "para_que": "reparto por navegador",
      "filas": [
-      {
-       "start_time": "2026-11-02T14:00:00+0000",
-       "aggregation": "browser_type",
-       "data": [
-        {
-         "value": "Edge (Chromium Based)",
-         "count": 14
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T15:00:00+0000",
-       "aggregation": "browser_type",
-       "data": [
-        {
-         "value": "Mobile Safari",
-         "count": 9
-        },
-        {
-         "value": "Chrome Mobile",
-         "count": 2
-        },
-        {
-         "value": "Chrome Desktop",
-         "count": 2
-        },
-        {
-         "value": "Chrome for iOS",
-         "count": 2
-        },
-        {
-         "value": "Instagram IAB for Android",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T16:00:00+0000",
-       "aggregation": "browser_type",
-       "data": [
-        {
-         "value": "Chrome Mobile",
-         "count": 13
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T18:00:00+0000",
-       "aggregation": "browser_type",
-       "data": [
-        {
-         "value": "Instagram IAB for iOS",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "browser_type",
-       "data": [
-        {
-         "value": "Chrome Mobile",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T20:00:00+0000",
-       "aggregation": "browser_type",
-       "data": [
-        {
-         "value": "Edge (Chromium Based)",
-         "count": 1
-        }
-       ]
-      },
       {
        "start_time": "2026-11-03T00:00:00+0000",
        "aggregation": "browser_type",
@@ -13644,7 +13201,7 @@
     }
    },
    "eventos_servidor": 0,
-   "eventos_navegador": 869,
+   "eventos_navegador": 822,
    "capi_detectada": false,
    "nota_capi": "Cero eventos de servidor en la ventana. Si el pixel si dispara, la CAPI no esta desplegada — es el check M02, critico, y Meta cifra la perdida de datos sin el en 30-40%."
   },
@@ -13667,26 +13224,6 @@
     "event": {
      "para_que": "cuantos eventos de cada tipo llegaron",
      "filas": [
-      {
-       "start_time": "2026-11-02T17:00:00+0000",
-       "aggregation": "event",
-       "data": [
-        {
-         "value": "CompleteRegistration",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "event",
-       "data": [
-        {
-         "value": "CompleteRegistration",
-         "count": 1
-        }
-       ]
-      },
       {
        "start_time": "2026-11-02T22:00:00+0000",
        "aggregation": "event",
@@ -18513,26 +18050,6 @@
      "para_que": "WEB_ONLY vs SERVER_ONLY — asi se detecta si la CAPI vive",
      "filas": [
       {
-       "start_time": "2026-11-02T17:00:00+0000",
-       "aggregation": "event_source",
-       "data": [
-        {
-         "value": "SERVER",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "event_source",
-       "data": [
-        {
-         "value": "SERVER",
-         "count": 1
-        }
-       ]
-      },
-      {
        "start_time": "2026-11-02T22:00:00+0000",
        "aggregation": "event_source",
        "data": [
@@ -22721,68 +22238,6 @@
     "match_keys": {
      "para_que": "que parametros de emparejamiento se envian (insumo del EMQ)",
      "filas": [
-      {
-       "start_time": "2026-11-02T17:00:00+0000",
-       "aggregation": "match_keys",
-       "data": [
-        {
-         "event": "CompleteRegistration",
-         "value": "country",
-         "count": 2
-        },
-        {
-         "event": "CompleteRegistration",
-         "value": "email",
-         "count": 2
-        },
-        {
-         "event": "CompleteRegistration",
-         "value": "phone",
-         "count": 2
-        },
-        {
-         "event": "CompleteRegistration",
-         "value": "fn",
-         "count": 1
-        },
-        {
-         "event": "CompleteRegistration",
-         "value": "ln",
-         "count": 1
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T20:00:00+0000",
-       "aggregation": "match_keys",
-       "data": [
-        {
-         "event": "CompleteRegistration",
-         "value": "country",
-         "count": 1
-        },
-        {
-         "event": "CompleteRegistration",
-         "value": "email",
-         "count": 1
-        },
-        {
-         "event": "CompleteRegistration",
-         "value": "fn",
-         "count": 1
-        },
-        {
-         "event": "CompleteRegistration",
-         "value": "ln",
-         "count": 1
-        },
-        {
-         "event": "CompleteRegistration",
-         "value": "phone",
-         "count": 1
-        }
-       ]
-      },
       {
        "start_time": "2026-11-02T22:00:00+0000",
        "aggregation": "match_keys",
@@ -37662,26 +37117,6 @@
      "para_que": "reparto por dispositivo",
      "filas": [
       {
-       "start_time": "2026-11-02T17:00:00+0000",
-       "aggregation": "device_type",
-       "data": [
-        {
-         "value": "desktop",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "device_type",
-       "data": [
-        {
-         "value": "mobile_android_phone",
-         "count": 1
-        }
-       ]
-      },
-      {
        "start_time": "2026-11-02T22:00:00+0000",
        "aggregation": "device_type",
        "data": [
@@ -42018,26 +41453,6 @@
     "browser_type": {
      "para_que": "reparto por navegador",
      "filas": [
-      {
-       "start_time": "2026-11-02T17:00:00+0000",
-       "aggregation": "browser_type",
-       "data": [
-        {
-         "value": "Unknown",
-         "count": 2
-        }
-       ]
-      },
-      {
-       "start_time": "2026-11-02T19:00:00+0000",
-       "aggregation": "browser_type",
-       "data": [
-        {
-         "value": "Edge Android",
-         "count": 1
-        }
-       ]
-      },
       {
        "start_time": "2026-11-02T22:00:00+0000",
        "aggregation": "browser_type",
@@ -46901,10 +46316,10 @@
      ]
     }
    },
-   "eventos_servidor": 627,
+   "eventos_servidor": 624,
    "eventos_navegador": 475,
    "capi_detectada": true,
-   "nota_capi": "Hay 627 eventos de SERVIDOR contra 475 de navegador: la Conversions API esta enviando."
+   "nota_capi": "Hay 624 eventos de SERVIDOR contra 475 de navegador: la Conversions API esta enviando."
   }
  ],
  "fallos": []
