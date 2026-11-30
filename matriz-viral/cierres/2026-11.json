@@ -1,25 +1,31 @@
 {
  "mes": "2026-11",
- "estado": "BORRADOR — pendiente de que Dayana valide la lista nominal de ventas y los cobros sin descripción. No presentar.",
+ "estado": "BORRADOR — refrescado el 30-nov para la reunión del martes 1-dic. Pendiente de que Dayana valide la lista nominal, los cobros sin identificar y las ganadas sin cobro. Faltan del 1 al 5-dic.",
  "ventana": {
   "desde": "2026-11-05",
   "hasta": "2026-12-05"
  },
- "corte": "PROVISIONAL con datos hasta el 2026-11-25 (21 días; pasarelas y Meta bajadas el 26-nov, día anterior cerrado). El lunes 30-nov se refresca hasta el 29/30-nov para la reunión del martes 1-dic: cambian todas las cifras de dinero, CRM, pauta y orgánico. El Black Friday (23 → 30-nov) queda casi entero fuera de este corte. Octubre cerró con corte al 2-nov; el 3 y 4-nov no tienen cobros en pasarelas ni ganadas en el CRM, pero sí $60,91 de pauta que no entra en ningún cierre.",
- "validado_por": "Nadie todavía. Pendiente Dayana: lista nominal, 7 cobros sin identificar ($3.554,05), $320 dudoso (recurrente o venta), $1.650 por banco y Datalink que solo declara el CRM, meta de diciembre y precio de Acero.",
+ "corte": "Datos hasta el 2026-11-30 (refresco del lunes 30-nov, ~17:00 Ecuador). Pasarelas y pauta: días cerrados hasta el domingo 29-nov (Action 46522952278 del 30-nov, ventana 31-oct → 29-nov; filtrado 5 → 29-nov). Stripe revisado además con el conector de Stripe (solo lectura) del 27-nov al 30-nov 17:00: un cobro nuevo ($77,49 del 29-nov a las 21:34 Ecuador) y ningún cobro exitoso el 30-nov. PayPal: hasta el 29-nov (el conector de PayPal respondió «401 Unauthorized»). CRM: ganadas con cambio de estado del 5 al 30-nov, leídas el 30-nov por la tarde. Orgánico: piezas publicadas del 5 al 29-nov. Faltan del 1 al 5-dic. Octubre cerró con corte al 2-nov (29 días); este corte tiene 25 días de pauta y pasarelas.",
+ "validado_por": "Nadie todavía. Pendiente Dayana antes de las 11:00 del 1-dic: lista nominal (19 clientes), 10 cobros sin identificar ($11.301,57, uno de $7.659,43 nuevo), $320 de Jorge L. S., ganadas sin cobro (Néstor J. $1.800, Flor A. $750, Eduardo G. $500), $1.937,98 por banco y Datalink, meta de diciembre y precio de Acero.",
  "dinero": {
-  "cobrado_pasarelas": 4534.96,
+  "cobrado_pasarelas": 4844.95,
   "cobrado_pasarelas_nota": "Academy identificado (descripción de la pasarela o correo cruzado con una ganada del CRM). Mismo criterio que octubre: sin consultoría ni cobros sin identificar.",
-  "total_bruto_pasarelas_ventana": 8089.01,
-  "cobros_ventana": 26,
+  "total_bruto_pasarelas_ventana": 16146.52,
+  "cobros_ventana": 33,
   "recurrente": 1849.99,
-  "captacion": 2684.97,
-  "recurrente_detalle": "11 cobros: 7 de $160 (Subscription update / Matrícula mensual; uno sin descripción que el CRM tiene en PAGO RECURRENTE), 1 de $140, 1 de $250 (cuota de plan de Diplomado), 1 de $19,99, todos en Stripe = $1.529,99; más $320 por PayPal el 13-nov que parecen 2 cuotas de $160 de un alumno que en octubre pagó su cuota por Stripe (POR CONFIRMAR: el CRM lo marcó ganado como «INSCRITO OTRO»).",
-  "captacion_detalle": "8 cobros de 7 clientes: Máster Bloque 1 $999,99 · Máster matrícula $200 + $300 · Diplomado Estructuras $540 · Acero $225 (Stripe) · Acero $199,99 (PayPal) · Esp. Arquitectura y MEP 40% OFF $119,99 · 2.º pago $100 (PayPal). De esos, $2.039,99 no tienen descripción en Stripe y se cuentan solo porque el CRM los tiene como venta de la Academy.",
+  "captacion": 2994.96,
+  "recurrente_detalle": "11 cobros: 10 en Stripe = $1.529,99 (7 de $160, 1 de $140, 1 de $250 del plan de Diplomado, 1 de $19,99) y $320 por PayPal el 13-nov que parecen 2 cuotas de $160 (POR CONFIRMAR: el CRM lo tiene como «INSCRITO OTRO» y dice Stripe). Del 26 al 30-nov no entró ninguna cuota recurrente por pasarela. Fuera de pasarelas, el CRM declara 1 cuota de $160 por Banco Pichincha (Carlos R. P., 26-nov).",
+  "captacion_detalle": "11 cobros de 10 clientes: Máster Bloque 1 $999,99 · Máster matrícula $200 + $300 · Diplomado Estructuras $540 · Acero $225 (Stripe) · Acero $199,99 (PayPal) · 2.º pago de Acero $100 y $112,50 (PayPal) · Esp. Arquitectura y MEP 40% OFF $119,99 · $120 por PayPal con etiquetas de Acero y oportunidad sin nombre · Guía de cerchas 50% OFF de Black Friday $77,49 (Stripe, 29-nov). De esos, $2.159,99 no tienen descripción en la pasarela y se cuentan solo porque el CRM los tiene como venta de la Academy.",
   "por_confirmar": {
-   "total": 3554.05,
-   "nota": "Ni sumados ni descartados. Regla del 23-oct: cobro sin descripción se pregunta.",
+   "total": 11301.57,
+   "nota": "Ni sumados ni descartados. Regla del 23-oct: cobro sin descripción se pregunta. Los altos tienen patrón de consultoría DG.",
    "cobros": [
+    [
+     "2026-11-26",
+     "stripe",
+     7659.43,
+     "NUEVO. Sin descripción, sin oportunidad en el CRM; correo de una constructora. Patrón de consultoría DG."
+    ],
     [
      "2026-11-10",
      "stripe",
@@ -54,44 +60,95 @@
      "2026-11-17",
      "paypal",
      80.0,
-     "sin descripción; mismo pagador que los tres cobros de consultoría de octubre ($6.928,75)"
+     "sin descripción; mismo pagador que los tres cobros de consultoría de octubre"
+    ],
+    [
+     "2026-11-26",
+     "paypal",
+     77.49,
+     "NUEVO. Sin descripción; monto exacto del curso a −50 % del Black Friday ($154,99 → $77,49); el pagador compró un curso lowcost en junio"
     ],
     [
      "2026-11-18",
      "paypal",
      13.05,
      "sin descripción, sin oportunidad en el CRM"
+    ],
+    [
+     "2026-11-27",
+     "paypal",
+     10.6,
+     "NUEVO. Mismo pagador que el de $13,05"
     ]
    ]
   },
-  "excluido": "Nada excluido por decisión propia: lo dudoso está en por_confirmar.",
-  "cobertura": "Archivos regenerados el 26-nov con ventana 27-oct → 25-nov (Action 45830135637). Stripe: primer cobro de la ventana 5-nov, último 25-nov. PayPal: primer cobro 9-nov, último 24-nov (del 5 al 8-nov no hay cobros por PayPal). El 3 y 4-nov no hay cobros en ninguna pasarela: no hay hueco contra el cierre de octubre. Fechas de Stripe en UTC (un cobro del 20-nov por la noche en Ecuador sale con fecha 21-nov).",
+  "excluido": "€18,99 por PayPal (26-nov, sin correo ni descripción) fuera del total en USD, como en octubre. Lo dudoso está en por_confirmar.",
+  "cobertura": "Action 46522952278 (30-nov 22:02 UTC), ventana 31-oct → 29-nov. Stripe: primer cobro de la ventana 5-nov, último 26-nov en el archivo; del 27 al 29-nov el archivo no tiene cobros exitosos y el conector de Stripe lo confirma: el único cobro exitoso del 27-nov al 30-nov 17:00 es de $77,49 (30-nov 02:34 UTC = 29-nov 21:34 Ecuador), más 6 intentos fallidos. PayPal: primer cobro 9-nov, último 29-nov (del 5 al 8-nov no hay cobros por PayPal). El 30-nov por PayPal: s/d (conector «401 Unauthorized»). Fechas de Stripe en UTC.",
   "crm_ganadas_depuradas": {
-   "valor": 4654.98,
-   "clientes": 14,
+   "valor": 8022.96,
+   "clientes": 19,
    "crudo": {
-    "n": 21,
-    "valor": 5494.97
+    "n": 26,
+    "valor": 9042.94
    },
-   "depuracion": "21 ganadas con cambio de estado entre el 5 y el 25-nov. Fuera: 4 de PAGO RECURRENTE ($640), 2 en $0, 1 de Acero ($199,99) que se marcó ganada el 5-nov pero se cobró por PayPal el 18-oct y ya está en el cierre de octubre. Sin duplicados por cliente y sin pruebas."
+   "depuracion": "26 ganadas con cambio de estado entre el 5 y el 30-nov (hora de Ecuador). Fuera: 5 de PAGO RECURRENTE ($800), 1 suscripción mensual ($19,99, «pago #10») y Abel M. ($199,99, cobrado el 18-oct, va en octubre). Sin duplicados por cliente, sin pruebas y sin ganadas en $0 (Eduardo G. y Flor A. ya tienen monto). Cesar S. ($119,99, cobrado por Stripe) ya no existe en el CRM."
   },
-  "conciliacion": "CRM depurado ($4.654,98) = captación en pasarelas ($2.684,97) + $320 que aquí se trata como recurrente + $1.650 que el CRM declara cobrados fuera de pasarelas (Banco Pichincha $1.425 en 5 ventas, Datalink $225 en 1) + $0,01 de redondeo ($1.000 en el CRM, $999,99 cobrado).",
+  "conciliacion": "CRM depurado ($8.022,96) = captación en pasarelas ($2.994,96) + $320 de Jorge L. S. (aquí tratado como recurrente) + $1.777,98 por banco y Datalink que declara el CRM + $3.050 ganadas sin cobro encontrado (Néstor J. $1.800, Flor A. $750, Eduardo G. $500) + $0,01 de redondeo − $119,99 de Cesar S. (cobrado, sin oportunidad en el CRM).",
   "otras_fuentes": {
    "verificado_area": "s/d (informe de Ester de noviembre no recibido)",
-   "panel_olympus": "s/d (no consultado en este borrador)",
-   "suma_pipelines_crm": "s/d por API: los agregados del repo se cortan en 1.200 oportunidades y solo noviembre tiene más"
+   "panel_olympus": "s/d (no consultado)",
+   "suma_pipelines_crm": "s/d por API (agregados del repo cortados en 1.200 oportunidades)",
+   "pixel_meta": "$10.612,46 declarados (MASTER - FORM $7.599,99 · BLACK FRIDAY $2.932,47 · ACERO - FORM $80). No coinciden con ningún cobro. No se usa."
   },
-  "fuera_de_pasarelas": "Según el campo de medio de pago del CRM, sin verificar en banco: Banco Pichincha $225 (Acero), $400 (Diplomado Arquitectura), $500 (Máster), $200 (Diplomado Estructuras), $100 (otro); Datalink $225 (Acero). Total $1.650."
+  "fuera_de_pasarelas": "Según el campo de medio de pago del CRM, sin verificar en banco. Captación: Banco Pichincha $225 (Acero, Edisson Ch.), $400 (Diplomado Arquitectura, Iván P.), $500 (Máster, Janneth Q.), $200 (Diplomado Estructuras, Cesar T.), $227,98 (CZ Construcciones, antes $100); Datalink $225 (Acero, Rodrigo A.). Total $1.777,98. Recurrente: $160 por Banco Pichincha (Carlos R. P.). Total fuera de pasarelas $1.937,98.",
+  "total_bruto_nota": "33 cobros en USD del 5 al 29-nov (Ecuador) sin reembolsos, más €18,99 por PayPal el 26-nov fuera del total en USD.",
+  "pagos_fallidos_27_30_nov": [
+   [
+    "Efraín L.",
+    "3 intentos de $56,25 (plan de pagos, factura 000213)",
+    "fondos insuficientes"
+   ],
+   [
+    "Miller A.",
+    "2 intentos de $199,99 (Subscription update)",
+    "fondos insuficientes"
+   ],
+   [
+    "Laura O.",
+    "1 intento de $200 (Subscription update)",
+    "número de tarjeta incorrecto"
+   ]
+  ],
+  "ganadas_sin_cobro": {
+   "total": 3050.0,
+   "lista": [
+    [
+     "Néstor J.",
+     1800,
+     "INSCRITO MASTER (máster completo), 26-nov, sin medio de pago ni fuente"
+    ],
+    [
+     "Flor A.",
+     750,
+     "INSCRITO BLOQUE 1, 10-nov (antes en $0), medio «Stripe», sin cobro con su correo"
+    ],
+    [
+     "Eduardo G.",
+     500,
+     "INSCRITO DIPLO EST, 10-nov (antes en $0), medio «Stripe», sin cobro con su correo"
+    ]
+   ]
+  }
  },
  "comparacion_octubre": {
-  "nota": "Octubre = 5-oct → 2-nov (29 días). Noviembre = 5 → 25-nov (21 días, provisional).",
+  "nota": "Octubre = 5-oct → 2-nov (29 días). Noviembre = 5 → 29-nov (25 días) en pasarelas y pauta.",
   "pasarelas": [
    4345.41,
-   4534.96
+   4844.95
   ],
   "captacion": [
    2922.53,
-   2684.97
+   2994.96
   ],
   "recurrente": [
    1422.88,
@@ -99,45 +156,45 @@
   ],
   "cobros_captacion": [
    28,
-   8
+   11
   ],
   "ticket_captacion": [
    104.38,
-   335.62
+   272.27
   ],
   "crm_depurado": [
    3061.56,
-   4654.98
+   8022.96
   ],
   "pauta_gasto": [
    1090.77,
-   839.99
+   990.51
   ],
   "pauta_leads": [
    1104,
-   697
+   796
   ],
   "pauta_cpl": [
    0.99,
-   1.21
+   1.24
   ],
   "roas_caja": [
    3.98,
-   5.4
+   4.89
   ],
   "captacion_sobre_pauta": [
    2.68,
-   3.2
+   3.02
   ]
  },
  "ventas_por_producto": [
   [
-   "Máster (1 Bloque 1 a $999,99 por Stripe, 1 matrícula $500 por Stripe, 1 matrícula $500 por banco)",
+   "Máster (Bloque 1 $999,99 Stripe; matrícula $500 Stripe; matrícula $500 banco)",
    3,
    1999.99
   ],
   [
-   "Diplomados (Estructuras $540 por Stripe; Arquitectura $400 y Estructuras $200 por banco)",
+   "Diplomados (Estructuras $540 Stripe; Arquitectura $400 y Estructuras $200 por banco)",
    3,
    1140.0
   ],
@@ -147,29 +204,39 @@
    874.99
   ],
   [
-   "Otros (Esp. Arquitectura y MEP 40% OFF $119,99; 2.º pago $100 PayPal; $100 por banco sin producto)",
-   3,
-   319.99
+   "Segundos pagos de Acero (Fernando A. $100, Ovidio M. $112,50, PayPal)",
+   2,
+   212.5
   ],
   [
-   "Combo especialización + diplomado a $50: ninguna venta identificada en pasarelas ni en el CRM",
+   "Otros (Esp. Arquitectura y MEP 40% OFF $119,99; Guía de cerchas BF $77,49; CZ Construcciones $227,98 banco y «.» $120 PayPal, ambos con etiquetas de Acero y etapa OTRO)",
+   4,
+   545.46
+  ],
+  [
+   "Combo especialización + diplomado a $50: ninguna venta identificada",
    0,
    0.0
   ],
   [
-   "Total captación del mes al 25-nov: pasarelas $2.684,97 + fuera de pasarelas según CRM $1.650",
-   13,
-   4334.97
+   "Total captación al corte: pasarelas $2.994,96 + banco/Datalink según CRM $1.777,98",
+   16,
+   4772.94
+  ],
+  [
+   "Pendiente de validar, fuera del total: Néstor J. $1.800 (Máster), Flor A. $750 (Bloque 1), Eduardo G. $500 (Diplomado)",
+   3,
+   3050.0
   ]
  ],
  "pauta": {
-  "ventana": "2026-11-05 → 2026-11-25",
-  "gasto": 839.99,
-  "leads": 697,
-  "formulario": 185,
-  "whatsapp": 512,
-  "cpl": 1.21,
-  "ctr": 1.91,
+  "ventana": "2026-11-05 → 2026-11-29",
+  "gasto": 990.51,
+  "leads": 796,
+  "formulario": 199,
+  "whatsapp": 597,
+  "cpl": 1.24,
+  "ctr": 1.89,
   "criterio_leads": "`lead` (formulario instantáneo + píxel, una sola vez) + `messaging_conversation_started_7d`. No se suma `lead_grouped`, que ya está dentro de `lead`.",
   "por_campana_columnas": [
    "campaña",
@@ -183,39 +250,39 @@
   "por_campana": [
    [
     "MÁSTER · FORM CALIFICACIÓN NUEVO",
-    228.01,
-    88,
-    83,
-    5,
-    2.59,
-    1.51
+    289.29,
+    101,
+    95,
+    6,
+    2.86,
+    1.55
    ],
    [
     "[29SEPT] ACERO - WSP SMS (geo-split)",
-    224.8,
-    371,
+    266.89,
+    453,
     1,
-    370,
-    0.61,
+    452,
+    0.59,
     1.75
    ],
    [
     "[09NOV] COMBO NOV - WSP (10 cupos)",
-    160.3,
-    87,
+    163.89,
+    88,
     0,
-    87,
-    1.84,
-    1.27
+    88,
+    1.86,
+    1.28
    ],
    [
     "[29SEPT]ACERO - FORM (geo-split)",
-    92.54,
-    54,
-    35,
-    19,
-    1.71,
-    1.82
+    104.26,
+    56,
+    36,
+    20,
+    1.86,
+    1.83
    ],
    [
     "[29SEP] MASTER - FORM (geo-split)",
@@ -225,6 +292,15 @@
     14,
     0.81,
     1.91
+   ],
+   [
+    "[27NOV] BLACK FRIDAY - VENTAS (landing)",
+    29.87,
+    0,
+    0,
+    0,
+    null,
+    1.86
    ],
    [
     "[22OCT] | Workshop | CLIENTE POTENCIAL",
@@ -237,12 +313,12 @@
    ],
    [
     "[19NOV] MÁSTER - TESTEO CLIPS (form v7)",
-    12.93,
-    5,
-    5,
+    14.9,
+    6,
+    6,
     0,
-    2.59,
-    2.36
+    2.48,
+    2.31
    ],
    [
     "[25AGOSTO] LEAD MAGNETS · ACERO",
@@ -286,17 +362,68 @@
    "leads": 60,
    "nota": "El cierre de octubre cortó la pauta el 2-nov y este empieza el 5: esos dos días no están en ningún cierre."
   },
-  "black_friday": "Ninguna campaña con ese nombre tuvo gasto entre el 5 y el 25-nov. El post orgánico del 23-nov dice Black Friday del lun 23 al lun 30.",
-  "pixel": "El píxel atribuye $7.599,99 en 3 compras a MASTER - FORM y $80 a ACERO - FORM. No coinciden con ningún cobro: son valores declarados, no caja. No se usan.",
-  "roas_caja": 5.4,
-  "roas_adquisicion": 2.82,
-  "roas_adquisicion_nota": "Cobrado en pasarelas y con fuente de pauta en el CRM (etiqueta o fuente; solo una venta trae UTM): $2.364,98 ÷ $839,99. Con las 6 ventas por banco y Datalink que declara el CRM sube a 4,78x, sin verificar. Octubre guardó el 1,93x del panel de Olympus, que es otro criterio.",
-  "captacion_sobre_pauta": 3.2
+  "black_friday": "Campaña [27NOV] BLACK FRIDAY - VENTAS (landing), 27 → 29-nov: $29,87, 8.241 impresiones, 81 clics al enlace, 0 leads (objetivo ventas). Anuncios: Hook 2 video $15,50 (43 clics), Hook 1 video $8,58 (20), V2 con voz $5,17 (15), imagen 50% OFF $0,56 (3); y el anuncio del Máster con 25 % en la campaña de formulario ($3,24, 2 leads). El píxel declara 3 compras por $2.932,47 que no coincide con ningún cobro. Cobrado con descuento de BF: $77,49 (Guía de cerchas, Stripe, 29-nov) + 2.º pago de Acero $112,50 con etiqueta de BF (PayPal, 29-nov). Por confirmar: $77,49 por PayPal el 26-nov. El 30-nov (Cyber Monday) no está en el corte de pauta.",
+  "pixel": "El píxel atribuye $7.599,99 a MASTER - FORM, $2.932,47 a BLACK FRIDAY y $80 a ACERO - FORM. Valores declarados, no caja. No se usan.",
+  "roas_caja": 4.89,
+  "roas_adquisicion": 2.7,
+  "roas_adquisicion_nota": "Cobrado en pasarelas con fuente o etiqueta de pauta en el CRM: $2.674,98 ÷ $990,51. Workshop $1.499,99 (Omar F., Julia R.) · Máster FORM $540 · Acero WSP $345 · Acero FORM $212,50 (segundos pagos) · BF $77,49 · Combo $0. Con las 6 ventas por banco y Datalink ($1.777,98, todas con alguna etiqueta de pauta) sube a 4,50x, sin verificar.",
+  "captacion_sobre_pauta": 3.02,
+  "cruce_por_campana_columnas": [
+   "campaña",
+   "gasto",
+   "cobrado_pasarelas",
+   "roas",
+   "banco_datalink_sin_verificar"
+  ],
+  "cruce_por_campana": [
+   [
+    "Workshop 17-nov",
+    28.96,
+    1499.99,
+    51.8,
+    0
+   ],
+   [
+    "MÁSTER FORM (calificación + geo-split)",
+    348.26,
+    540.0,
+    1.55,
+    600.0
+   ],
+   [
+    "ACERO WSP + SMS",
+    266.89,
+    345.0,
+    1.29,
+    452.98
+   ],
+   [
+    "ACERO FORM (segundos pagos de ventas anteriores)",
+    104.26,
+    212.5,
+    2.04,
+    0
+   ],
+   [
+    "BLACK FRIDAY",
+    29.87,
+    77.49,
+    2.59,
+    0
+   ],
+   [
+    "COMBO NOV",
+    163.89,
+    0.0,
+    0.0,
+    0
+   ]
+  ]
  },
  "ganadores_pauta": {
-  "ventana_archivo": "2026-11-05 → 2026-11-25",
+  "ventana_archivo": "2026-11-05 → 2026-11-29 (manifest.json del 30-nov, corrida 46522981580)",
   "creativos_distintos": 4,
-  "nota": "Los 6 primeros del manifiesto son 4 creativos (md5). Los dos de Acero juntan 349 de los 404 leads del top. El manifiesto cuenta doble los leads de formulario (suma `lead` + `lead_grouped`): aquí van corregidos.",
+  "nota": "Los 6 primeros del manifiesto son 4 creativos (md5), los mismos que el 25-nov. Los dos de Acero juntan 431 de los 491 leads del top (88 %). El manifiesto y ads-copys cuentan doble los leads de formulario: aquí van corregidos (WhatsApp exacto; en los de formulario, leads de formulario = resultados de ads-copys ÷ 2). En «Si todavía…» no se puede separar el WhatsApp del conjunto: van solo sus leads de formulario.",
   "lista_columnas": [
    "creativo",
    "gasto",
@@ -305,69 +432,75 @@
   ],
   "lista": [
    [
-    "Acero «con voz» (video, WhatsApp, EC + MX)",
-    110.71,
-    235,
-    0.47
+    "Acero «con voz» (video, WhatsApp, EC + MX; 2 conjuntos)",
+    150.51,
+    313,
+    0.48
    ],
    [
-    "Acero «Sobredimensionar no es ir por el lado seguro» $225 con tutor de IA (imagen, WhatsApp, EC + MX)",
-    86.0,
-    114,
+    "Acero «Sobredimensionar no es ir por el lado seguro» $225 con tutor de IA (imagen, WhatsApp, EC + MX; 2 conjuntos)",
+    88.09,
+    118,
     0.75
    ],
    [
-    "Máster «Si todavía…» (video de Gabriel, formulario; ya ganó en octubre)",
+    "Máster «La ruta del Máster» (video, formulario de calificación, EC/MX)",
+    67.85,
+    32,
+    2.12
+   ],
+   [
+    "Máster «Si todavía…» (video de Gabriel, formulario geo-split; ya ganó en octubre) — solo leads de formulario",
     24.02,
     28,
     0.86
-   ],
-   [
-    "Máster «La ruta del Máster» (video, formulario calificación)",
-    55.14,
-    27,
-    2.04
    ]
   ],
-  "imagenes": "matriz-viral/fuentes/ads-creativos/ (01 a 06, manifest.json del 26-nov). Falta copiarlas a cierre-noviembre/img/ para publicarlas por Pages."
+  "imagenes": "cierre-noviembre/img/ganador-1..4 (publicadas por GitHub Pages; mismos md5 que los archivos del manifiesto del 30-nov)",
+  "black_friday": "La campaña de Black Friday no entra en el top: su objetivo es compra y tuvo 0 leads. Sin imagen en el repo."
  },
  "organico": {
-  "lectura": "matriz.json refrescada el 26-nov (Meta Graph API). Solo Instagram: las vistas de Facebook no existen en la API.",
-  "ventana": "publicadas del 5 al 25-nov",
-  "piezas": 28,
-  "vistas": 72136,
-  "comentarios": 279,
-  "guardados": 305,
-  "compartidos": 71,
+  "lectura": "matriz.json refrescada el 30-nov (Meta Graph API, Action 46522952278). Solo Instagram: las vistas de Facebook no llegan por la API.",
+  "ventana": "publicadas del 5 al 29-nov",
+  "piezas": 32,
+  "vistas": 80741,
+  "comentarios": 362,
+  "guardados": 367,
+  "compartidos": 77,
   "por_pieza": {
-   "vistas": 2576,
-   "comentarios": 10.0,
-   "guardados": 10.9
+   "vistas": 2523,
+   "comentarios": 11.3,
+   "guardados": 11.5
   },
   "vs_octubre": {
-   "nota": "Octubre recalculado hoy con el mismo método (5-oct → 2-nov, 29 piezas); las piezas de octubre tienen más días acumulados que las de noviembre.",
+   "nota": "Octubre: 5-oct → 2-nov, 29 piezas, mismo método; sus piezas tienen más días acumulados.",
    "vistas": [
     189948,
-    72136
+    80741
    ],
    "comentarios": [
     876,
-    279
+    362
    ],
    "guardados": [
     5211,
-    305
+    367
    ],
    "compartidos": [
     1577,
-    71
+    77
    ]
   },
-  "ganador": "Post «Te devolvieron la memoria de cálculo. Otra vez.» (25-nov, CTA MEMORIA): 101 comentarios en un día, 3.212 vistas, 36 guardados. Antes: reel «La misma zapata no se comporta igual…» (11-nov): 87 comentarios, 63 guardados, 4.090 vistas.",
-  "mas_visto": "Post «40 mm.» (6-nov): 13.289 vistas, 51 guardados, 2 comentarios.",
-  "seguidores_instagram": "81.982 (5-nov) → 82.082 (25-nov): +100 netos. Pico de 82.208 el 16 y 17-nov; desde el 18-nov bajan 126.",
+  "ganador": "Post «Te devolvieron la memoria de cálculo. Otra vez.» (25-nov, MEMORIA, fuera del plan): 164 comentarios, 5.051 vistas, 58 guardados, 50 DM de OpenReply; MEMORIA sumó 37 contactos al bot y 17 accesos en 7 días. Le siguen las zapatas: «La misma zapata no se comporta igual…» (11-nov) 87 comentarios, 64 guardados, 23 compartidos; «Zapatas en arena suelta…» (7-nov) 34 comentarios y 6.335 vistas.",
+  "mas_visto": "Post «40 mm.» (6-nov): 13.289 vistas, 51 guardados, 2 comentarios. Segundo: carrusel «¿Los videojuegos evolucionan?» (21-nov) 12.044 vistas, 0 comentarios.",
+  "seguidores_instagram": "81.982 (5-nov) → 82.072 (29-nov): +90 netos. Pico de 82.208 el 16 y 17-nov; desde el 18-nov bajan 136. 82.079 el 30-nov.",
   "workshop_17_nov": "114 registros en el CRM (etapa REGISTRO EVENTOS, creados del 1 al 25-nov); 69 registros por píxel con $28,96 de pauta en la ventana ($53,31 del 27-oct al 25-nov). Asistentes: s/d. Dos inscripciones al Máster con etiqueta del workshop en las 48 h siguientes ($999,99 + $500 cobrados). Las piezas del workshop en el feed: entre 0 y 5 comentarios cada una.",
-  "palabras_clave": "OpenReply al 26-nov: MEMORIA 62 DM (31 del post del 25-nov, 2 fallidos, 18 clics), TUTORIAL 52, NIVEL 4, ACERO 2, ZAPATA 1 (3 fallidos). Del 5 al 24-nov OpenReply mandó 10 DM en total. NAVIDAD está montada y PAUSADA. Embudo en GHL (etiquetas, acumulado): NIVEL 943 pidieron / 110 con acceso; ZAPATA 311 / 187; ACERO 270 / 80; MEMORIA 222 / 120."
+  "palabras_clave": "OpenReply al 26-nov: MEMORIA 62 DM (31 del post del 25-nov, 2 fallidos, 18 clics), TUTORIAL 52, NIVEL 4, ACERO 2, ZAPATA 1 (3 fallidos). Del 5 al 24-nov OpenReply mandó 10 DM en total. NAVIDAD está montada y PAUSADA. Embudo en GHL (etiquetas, acumulado): NIVEL 943 pidieron / 110 con acceso; ZAPATA 311 / 187; ACERO 270 / 80; MEMORIA 222 / 120.",
+  "mediana": {
+   "vistas": 1520.5,
+   "comentarios": 1
+  },
+  "semana_black_friday": "23 → 29-nov (revisión del 30-nov): 12 piezas, 1.298 vistas y 17,0 comentarios por pieza (sin la de MEMORIA: 956 y 3,6). Las 4 piezas de venta suman 5 comentarios con 3.274 vistas; los 5 clips del workshop, 0 comentarios."
  },
  "kpis_area": {
   "comercial": "s/d (informe de Ester)",
@@ -376,9 +509,9 @@
  },
  "meta_noviembre": {
   "objetivo": 10000,
-  "logrado": 4534.96,
-  "pct": 45,
-  "nota": "Al 25-nov, solo pasarelas identificadas. Con lo que el CRM declara por banco y Datalink ($1.650) serían $6.184,96 (62 %), sin verificar. Faltan 5 días y el Black Friday."
+  "logrado": 4844.95,
+  "pct": 48,
+  "nota": "Al 29/30-nov, solo pasarelas identificadas. Con banco y Datalink según el CRM ($1.937,98) serían $6.782,93 (68 %), sin verificar. Si además se confirman las 3 ganadas sin cobro ($3.050), $9.832,93 (98 %). Faltan del 1 al 5-dic."
  },
  "meta_diciembre": {
   "objetivo": 10000,
@@ -432,28 +565,230 @@
   "acero": "Precio de diciembre por confirmar ($225 era «todo noviembre»)."
  },
  "higiene": [
-  "2 ganadas en $0: Eduardo G. (INSCRITO DIPLO EST) y Flor A. (INSCRITO MASTER), ambas del 10-nov",
+  "Néstor J.: $1.800 INSCRITO MASTER (26-nov) sin medio de pago, sin fuente y sin cobro en pasarelas",
+  "Flor A. ($750, Bloque 1) y Eduardo G. ($500, Diplomado): ya tienen monto, pero el CRM dice Stripe y no hay cobro con su correo",
+  "Cesar S.: cobró $119,99 por Stripe el 25-nov y su oportunidad ya no existe en el CRM (búsqueda por id: 0 resultados)",
   "Abel M.: ganada el 5-nov, cobrada por PayPal el 18-oct (es de octubre)",
-  "4 cuotas recurrentes marcadas como oportunidad ganada ($160 c/u) y 6 cuotas cobradas sin registro en el CRM",
-  "Jorge L. S.: $320 por PayPal en INSCRITO OTRO; parece 2 cuotas del Máster",
+  "Jorge L. S.: $320 por PayPal en INSCRITO OTRO, el CRM dice Stripe; parece 2 cuotas del Máster",
   "Albin C.: $199,99 en INSCRITO ACERO con nombre de oportunidad «Naves Industriales PRO» (Acero costaba $225)",
-  "3 ventas en INSCRITO OTRO sin producto: CZ Construcciones $100, Fernando A. $100 (2.º pago), Cesar S. $119,99 (Stripe dice Esp. Arquitectura y MEP)",
-  "6 de 21 ganadas sin fuente",
-  "2 segundos pagos abiertos en POR PAGAR desde fin de octubre: Ovidio M. $99,99 y Efraín L. $112,50",
-  "7 cobros en pasarelas sin oportunidad en el CRM ($3.554,05)",
-  "6 ventas por banco y Datalink ($1.650) sin comprobante en el repo",
-  "Los diplomados ya no tienen pipeline propio: se registran en etapas del pipeline del Máster (el skill cierre-mes sigue citando pipelines que no existen)",
+  "INSCRITO OTRO sin producto: CZ Construcciones $227,98 (antes $100), oportunidad sin nombre «.» $120, Fernando A. $100 y Ovidio M. $112,50 (2.º pago), Ivan D. $77,49, Carlos S. Z. $19,99",
+  "5 cuotas de PAGO RECURRENTE ($800) y 1 suscripción ($19,99) marcadas como oportunidad ganada; Carlos S. Z. «pago #10» registrado el 26-nov y cobrado por Stripe el 9-nov",
+  "Pagos fallidos en Stripe del 27 al 30-nov: Efraín L. (3 × $56,25), Miller A. (2 × $199,99), Laura O. ($200)",
+  "11 de 26 ganadas sin fuente",
+  "10 cobros en pasarelas sin oportunidad en el CRM ($11.301,57)",
+  "6 ventas y 1 cuota por banco y Datalink ($1.937,98) sin comprobante en el repo",
+  "Los diplomados no tienen pipeline propio: se registran en etapas del pipeline del Máster",
   "Arrastradas de octubre sin re-verificar: Santiago O. (pago fallido), Nicole V., Miguel Á. V., Jorge Ch., 11 citas sin estado"
  ],
  "fuentes_con_fallo": [
   "Windsor · gohighlevel: «No gohighlevel accounts are configured». Las oportunidades se leyeron con el conector AI GHL (misma location nkKbOarn5IwHeMv48uY9).",
   "Action del lunes 23-nov (45297128211): falló al empujar — «CONFLICT (content): Merge conflict in matriz-viral/matriz/matriz.json … No se pudo empujar tras 3 intentos». Por eso los datos del repo estaban al 20-nov.",
-  "scripts/ads_creativos.py y scripts/ads_copys.py cuentan doble los leads de formulario (`lead` + `lead_grouped`), y ads_copys además suma dos tipos de conversación.",
   "fuentes/ghl/oportunidades.json se corta en 1.200 oportunidades (12 páginas): solo del 5 al 25-nov se crearon 1.206.",
   "formularios_destino.py: «MAL APUNTADOS: 9 de 9» (exit 1). Los 9 formularios mandan ahora al campus nuevo, que responde 200; falta comprobar con un contacto real que el recurso se entrega.",
-  "Sonda de GHL: membership · 401 «You are not authorized to make this request»."
+  "Sonda de GHL: membership · 401 «You are not authorized to make this request».",
+  "scripts/ads_creativos.py y scripts/ads_copys.py siguen contando doble los leads de formulario (`lead` + `onsite_conversion.lead_grouped`): en el cierre se corrigen a mano sumando solo `lead` + `onsite_conversion.messaging_conversation_started_7d`.",
+  "scripts/ingresos.py y scripts/ads_insights.py ignoran los inputs desde/hasta del disparo completo: siempre bajan 30 días hasta AYER. Con disparo del 30-nov el último día cerrado es el 29-nov.",
+  "Conector PayPal (mcp__PayPal__list_transactions, 29 → 30-nov): «Failed to fetch transactions: 401 Unauthorized». PayPal del 30-nov: s/d.",
+  "Conector AI GHL · search-opportunity con page + startAfter: «Please use page or startAfter and startAfterId only. Both will not work.» Se paginó solo con page."
  ],
  "presentaciones": {
-  "gamma": "No generada. Borrador en el scratchpad de la sesión (cierre-nov/borrador.md). Tema previsto: DM-FondoAzul 5tee2tx4zjbm9go."
+  "gamma": "https://gamma.app/docs/duyokxnb0aujwfg",
+  "gamma_titulo": "Cierre noviembre · Apertura diciembre 2026 — DMA (corte 30-nov)",
+  "pptx": "https://assets.api.gamma.app/export/pptx/duyokxnb0aujwfg/6f9af3ea822f24ada6b5fbfe232143c7/Cierre-noviembre-Apertura-diciembre-2026-DMA-corte-30-nov.pptx",
+  "pdf": "https://assets.api.gamma.app/export/pdf/duyokxnb0aujwfg/57df7a61805f9148513a1745d605f383/Cierre-noviembre-Apertura-diciembre-2026-DMA-corte-30-nov.pdf",
+  "exportes_caducan": "~7-dic-2026 (exportados el 30-nov; los enlaces de Gamma duran ~1 semana)",
+  "generado": "2026-11-30 · tema DM-FondoAzul (5tee2tx4zjbm9go) · textMode preserve · cardSplit inputTextBreaks · imageOptions noImages · 15 tarjetas",
+  "imagenes": "Por GitHub Pages: cierre-noviembre/img/ganador-1..4 y dic-navidad-a..c",
+  "borrador_25_nov": "No se generó Gamma con el corte del 25-nov (solo borrador de texto en el scratchpad de esa sesión)."
+ },
+ "cambios_vs_borrador_25_nov": {
+  "borrador_25_nov": {
+   "corte": "PROVISIONAL con datos hasta el 2026-11-25 (21 días; pasarelas y Meta bajadas el 26-nov, día anterior cerrado). El lunes 30-nov se refresca hasta el 29/30-nov para la reunión del martes 1-dic: cambian todas las cifras de dinero, CRM, pauta y orgánico. El Black Friday (23 → 30-nov) queda casi entero fuera de este corte. Octubre cerró con corte al 2-nov; el 3 y 4-nov no tienen cobros en pasarelas ni ganadas en el CRM, pero sí $60,91 de pauta que no entra en ningún cierre.",
+   "cobrado_pasarelas": 4534.96,
+   "captacion": 2684.97,
+   "recurrente": 1849.99,
+   "por_confirmar": 3554.05,
+   "crm_depurado": 4654.98,
+   "crm_clientes": 14,
+   "pauta_gasto": 839.99,
+   "pauta_leads": 697,
+   "pauta_cpl": 1.21,
+   "roas_caja": 5.4,
+   "roas_adquisicion": 2.82
+  },
+  "resumen": [
+   "Cobrado identificado en pasarelas: $4.534,96 → $4.844,95 (+$309,99: $120 PayPal 26-nov, $112,50 PayPal 29-nov, $77,49 Stripe 29-nov)",
+   "Recurrente sin cambio ($1.849,99): ninguna cuota por pasarela del 26 al 30-nov; 6 intentos de cobro fallidos en Stripe del 27 al 30-nov (3 de suscripción y 3 de un plan de pagos)",
+   "Cobros sin identificar: $3.554,05 → $11.301,57 (+$7.659,43 de un solo pagador el 26-nov, +$77,49 y +$10,60 por PayPal)",
+   "CRM depurado: $4.654,98 (14 clientes) → $8.022,96 (19): Néstor J. $1.800 nuevo; Flor A. y Eduardo G. pasaron de $0 a $750 y $500; CZ de $100 a $227,98; nuevas «.» $120, Ovidio M. $112,50, Ivan D. $77,49; Cesar S. desapareció del CRM",
+   "Pauta: $839,99 / 697 leads / CPL $1,21 → $990,51 / 796 / $1,24; entra la campaña de Black Friday ($29,87, 27-29 nov)",
+   "ROAS de caja 5,40x → 4,89x; de adquisición 2,82x → 2,70x",
+   "Orgánico: 28 piezas al 25-nov → 32 al 29-nov; 72.136 → 80.741 vistas; 279 → 362 comentarios"
+  ]
+ },
+ "lista_nominal": {
+  "columnas": [
+   "fecha_ganada",
+   "cliente",
+   "producto_etapa",
+   "valor_crm",
+   "medio_crm",
+   "cobro_encontrado"
+  ],
+  "nota": "19 clientes depurados del CRM (5 → 30-nov). PENDIENTE de validar por Dayana.",
+  "filas": [
+   [
+    "2026-11-05",
+    "Edisson Ch.",
+    "Acero",
+    225,
+    "Banco Pichincha",
+    "fuera de pasarelas"
+   ],
+   [
+    "2026-11-10",
+    "Iván P.",
+    "Diplomado Arquitectura",
+    400,
+    "Banco Pichincha",
+    "fuera de pasarelas"
+   ],
+   [
+    "2026-11-10",
+    "Eduardo G.",
+    "Diplomado Estructuras",
+    500,
+    "Stripe",
+    "NO: sin cobro con su correo"
+   ],
+   [
+    "2026-11-10",
+    "Flor A.",
+    "Máster Bloque 1",
+    750,
+    "Stripe",
+    "NO: sin cobro con su correo"
+   ],
+   [
+    "2026-11-11",
+    "Janneth Q.",
+    "Máster (matrícula)",
+    500,
+    "Banco Pichincha",
+    "fuera de pasarelas"
+   ],
+   [
+    "2026-11-13",
+    "Jorge L. S.",
+    "INSCRITO OTRO (¿2 cuotas?)",
+    320,
+    "Stripe",
+    "PayPal $320 el 13-nov"
+   ],
+   [
+    "2026-11-16",
+    "Rodrigo A.",
+    "Acero",
+    225,
+    "Datalink",
+    "fuera de pasarelas"
+   ],
+   [
+    "2026-11-17",
+    "Bryan S.",
+    "Acero",
+    225,
+    "Stripe",
+    "Stripe $225 el 17-nov"
+   ],
+   [
+    "2026-11-17",
+    "Cesar T.",
+    "Diplomado Estructuras",
+    200,
+    "Banco Pichincha",
+    "fuera de pasarelas"
+   ],
+   [
+    "2026-11-17",
+    "Omar F.",
+    "Máster Bloque 1",
+    1000,
+    "Stripe",
+    "Stripe $999,99 el 18-nov"
+   ],
+   [
+    "2026-11-18",
+    "Julia R.",
+    "Máster (matrícula)",
+    500,
+    "Stripe",
+    "Stripe $200 + $300 el 18 y 19-nov"
+   ],
+   [
+    "2026-11-20",
+    "Jaime H.",
+    "Diplomado Estructuras",
+    540,
+    "Stripe",
+    "Stripe $540 el 21-nov (UTC)"
+   ],
+   [
+    "2026-11-22",
+    "Albin C.",
+    "Acero (nombre Naves PRO)",
+    199.99,
+    "PayPal",
+    "PayPal $199,99 el 22-nov"
+   ],
+   [
+    "2026-11-23",
+    "CZ Construcciones",
+    "INSCRITO OTRO (etiquetas de Acero)",
+    227.98,
+    "Banco Pichincha",
+    "fuera de pasarelas"
+   ],
+   [
+    "2026-11-24",
+    "Fernando A.",
+    "2.º pago (Acero)",
+    100,
+    "PayPal",
+    "PayPal $100 el 24-nov"
+   ],
+   [
+    "2026-11-26",
+    "«.» (sin nombre)",
+    "INSCRITO OTRO (etiquetas de Acero)",
+    120,
+    "PayPal",
+    "PayPal $120 el 26-nov"
+   ],
+   [
+    "2026-11-26",
+    "Néstor J.",
+    "Máster completo",
+    1800,
+    "sin medio",
+    "NO: sin cobro en pasarelas"
+   ],
+   [
+    "2026-11-30",
+    "Ovidio M.",
+    "2.º pago Acero (etiqueta BF)",
+    112.5,
+    "PayPal",
+    "PayPal $112,50 el 29-nov"
+   ],
+   [
+    "2026-11-30",
+    "Ivan D.",
+    "Guía de cerchas 50 % OFF (BF)",
+    77.49,
+    "Stripe",
+    "Stripe $77,49 el 29-nov 21:34 EC"
+   ]
+  ]
  }
 }
