@@ -158,6 +158,16 @@ Al clasificar, deja el concepto como «<qué es> — <texto original sin "(por c
 | Flor Galarza | No es la alumna: paga por Edisson Chávez (Especialización en Acero + Tutor IA, cliente de Ester) | R046 empresarial, a nombre de Edisson Chávez |
 | «TRIBUTO» (restaurante) | Almuerzo de negocios | R040 empresarial |
 | Nicole Recalde Salazar | Psicóloga de Dayana: $30 cada 15 días. A veces lo pasa en dos transferencias el mismo día ($20 + $10): son la misma quincena, no dos pagos distintos. Si Dayana lo dicta al asistente y además llega el aviso del banco, queda una sola vez (se anula el repetido) | R011 personal |
+| Luna, Cabascango | Gente que trabaja para Dayana (Dayana, 27/11/2026) | R039 empresarial |
+| Pallo, Ambas | Taxi (Dayana, 26/11/2026) | R010 personal |
+| Valverde | Compras pequeñas (Dayana, 26/11/2026) | R010 personal |
+| Roblero / Mora | Estacionamiento y aguas (Dayana, 26/11/2026) | R015 / R001 personal |
+| Pantoja (familiar de Gabriel), cuando manda por PayPal y Dayana le devuelve por el Pichincha | Canje (favor), no es venta ni gasto: entrada PayPal R049, salida Pichincha R045, comisión de PayPal R037 personal | personal |
+| «HY CITE ENTERPRISES ECUADOR» (pago de servicio en el Pichincha) | Es el pago mensual de **Royal Prestige** (préstamo personal): se anota como traspaso a la cuenta «Royal Prestige», no como gasto (Dayana, 30/11/2026) | traspaso |
+| «VANGUARD BUSINESS» (tarjeta de Global 66) | Constitución de la LLC en Estados Unidos (Dayana, 30/11/2026) | R039 empresarial |
+| Bebemundo, Bebelandia, Juguetón | Compras para Gael (Dayana, 30/11/2026) | R009 personal |
+| Sport Planet, Makasima, Aeropostale, Vaco y Vaca, Super Paco, American Deli, McDonald's | Compras personales (Dayana, 30/11/2026) | R010 / R001 personal |
+| Restaurante M&M Gastrogroup | Comida de negocio con cliente (16/11). Si paga uno con tarjeta y los demás le dan su parte en efectivo: gasto completo en la tarjeta (R001 empresarial) y el efectivo recibido como R049 en «Efectivo / Western Union» hasta que se abone a la tarjeta | R001 empresarial |
 | Joselyn Castillo Vasco, Dubreixy Luna Palomino, Marilyn Cedeño Level | Gente que trabajó para Dayana y se le paga | R039 empresarial (si devuelven algo: R049) |
 | Adriana Carrillo, María Magdalena Cabascango, Zulmi Mujica, Pamela Proaño Chiriboga, Sara Salgado Loyola, Brandon Zambrano Guerrero, Eduardo Pérez Hernández | Dayana dijo «los demás también» son gente que le trabajó (no los nombró uno por uno) | R039 empresarial |
 | Joel Germán Ortiz Herrera, Rosa Mercedes Moreira Anchundia | Pagos personales de Dayana y Gabriel, sin más detalle | R010 personal |
@@ -259,6 +269,21 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 - **Topes por rubro**: cargados el 24/11 desde la lista de Gabriel (agosto 2026), con una nota en cada uno que dice qué pagos lo componen. Si un monto cambia, pregúntale a Dayana; no los ajustes por tu cuenta.
 - **Asistente de WhatsApp** (desde el 24/11): tiene `finanzas_semana` (semana, meta, topes pasados y lo que vence en 7 días) y `finanzas_metas`. Usa las mismas semanas y reglas que la app. Solo responde cuando le preguntan; no manda alertas solo.
 - **Cobros reales confirmados por recibo**: Render $7.00 (+IVA) el día 2; Railway $5.00 (+IVA) el día 11, una sola vez al mes; Netflix $11.99 el día 11 con la PacifiCard; Claude $200 al mes desde el 17/11 con la TDC Guayaquil de Dayana; Spotify $8.99; DirecTV Go $19.99 con la TDC Internacional; Higgsfield es software de diseño de la empresa (R027).
+
+## Cambios del 26 al 30/11/2026 (respuestas de Dayana: no volver a preguntar)
+
+- **Contracargos y cobros de más.** Si Stripe o PayPal cobran a un alumno una cuota que ya no debía y se le devuelve (reembolso o contracargo), se anulan en pareja el cobro y la devolución, con su motivo, y se deshace la cuota en su matrícula. La comisión por disputa ($20 en Stripe) sí queda como gasto (R037). Vigila que no se repitan cuotas: el 08/11 una suscripción vieja de Stripe le cobró de más a un alumno del Máster y terminó en contracargo.
+- **Cuotas «2/2» de PayPal.** Hay alumnos que pagan una especialización en dos partes por suscripción de PayPal (Monteagudo, Acero): la del 29/11 sí le tocaba. No es un cobro de más.
+- **Lector de correo (bloque 40):** desde el 27/11 entran solos los consumos de las tarjetas de crédito Pichincha (avisos «Notificación de Consumos» de `servicios@tarjetasbancopichincha.com`): …965 es la de Dayana y …327 la de Gabriel.
+- **DataLink (cobros con tarjeta en el datáfono de Modeling DG).** El pago se anota como ingreso en «Banco Guayaquil Modeling DG» el día del voucher. Cuando DataLink deposita, ese depósito NO es otro ingreso: se anotan aparte la comisión (R037) y las retenciones (R038), como en el cobro del 16-18/11 (Amaya). El de Monroy ($1.800, 27/11, Máster completo diferido a 12 meses) aún no se había depositado el 30/11.
+- **Gastos fijos de inicio de mes.** Setter, niñera de Gael (la mamá de Dayana; se le paga el día 5), servicio de marketing, Fiducia, remesas, agua, OpenAI y Drive de Google se pagan en los primeros 5 días de cada mes: antes del día 5 no están atrasados y no se pregunta por ellos. La limpieza se paga por partes desde el Pichincha y Dayana avisa cada pago. NBA ($11.99 con saldo de PayPal) y WhatsApp Plus ($1.49 en Apple, Visa …9087 = TDC Internacional) se cobran solos.
+- **Presupuestos que no son facturas.** Gastos Gabo y Daya, gastos de Gael y médicos, alimentación, gasolina, gas y las comisiones (Máster, ventas, PayPal) quedaron como gastos fijos «variables» (presupuesto del mes, sin fecha de pago): nunca salen como vencidos ni se enlazan a un pago.
+- **Claro.** La factura de Claro (un renglón) y su estado de cuenta (total ≈$150.61) son el mismo cobro mensual que se paga hacia el día 11 desde Banco Guayaquil Personal: ambos documentos se enlazan a ese pago.
+- **Documentos que se archivan sin preguntar** (con nota): facturas de PedidosYa que solo cobran envío y tarifa de servicio, y las de PedidosYa Market que no cuadran exacto por propina (el pedido ya está en la tarjeta); facturas de intereses y manejo de las tarjetas de tienda (Credi Corp/Roland, Pycca), que ya van dentro del pago de la tarjeta; avisos de Google de «pago rechazado»; recordatorios de pago de tarjetas ya pagadas; comprobantes de retención del banco (son para Erika); respuestas de casos del banco con listados de movimientos de cuentas ya cuadradas. La comisión de Payphone (≈$8.05) se archiva como respaldo: se descuenta del cobro y no sale de los bancos.
+- **Compras de diciembre.** Los consumos del fin de semana 28-29/11 llevan en el concepto «compras de diciembre (fin de semana 28-29/11)», para distinguirlos.
+- **Produbanco no se usa** (Dayana, 30/11/2026): no esperar ni reclamar sus estados de cuenta.
+- **Ventas ganadas sin cobro.** El CRM marcó como ganado un «pago #10» de $19.99 (Sanhueza) el 26/11 que no se cobró: una venta ganada en el CRM sin cobro real no se anota.
+- **Erika y el cierre semanal.** Las semanas del mes de la app son 6–12, 13–19, 20–26 y 27–5. El 27/11 Erika cerró por error la semana 27/11–5/12 (vacía) en vez de la del 20–26/11; se le pidió corregirlo el 30/11. Si en tu corrida ves un cierre de una semana que aún no terminó, dilo en «Ojo».
 
 ## Preguntas abiertas al 19/11/2026
 
