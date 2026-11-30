@@ -122,6 +122,10 @@ def main():
     ventas = Counter()
     for e in grupos.get(5, []):
         p = G.get(e["id"], {})
+        # 30-nov-2026: las piezas de campaña que pasan del feed a historias (Navidad) siguen
+        # fuera de cuota, igual que en el feed; no cuentan como la venta semanal de historias.
+        if e.get("fuera_de_cuota"):
+            continue
         if p.get("venta") or "VENTA" in str(p.get("tipo", "")).upper():
             ventas[e.get("semana")] += 1
     # Hasta octubre: una venta por semana (jueves). 23-oct (Dayana): más venta en

@@ -134,7 +134,7 @@ El detalle paso a paso está en `.claude/agents/programador-dma.md` y los script
 - Drive al día: 33 piezas con sus textos corregidos y los cuadros limpios de historias.
 
 **Lo que quedó fuera y por qué**
-- Navidad (11 publicaciones, 1 artículo, 3 correos y sus mensajes de comunidades): retenida hasta que la landing de la promo responda.
+- Navidad (en el feed, 8 piezas de venta y 2 saludos; la publicación de LinkedIn, 1 artículo, 3 correos y sus mensajes de comunidades): retenida hasta que la landing de la promo responda. Desde el 30-nov, 2 de sus reels van en historias (ver «Cambios del 30-nov»).
 - 4 reels y 4 cuadros de historia que graba Gabriel: se editan y programan cuando lleguen.
 - Cuadros de historia con sticker, LinkedIn en perfiles personales y la encuesta de LinkedIn: a mano.
 
@@ -197,6 +197,22 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - Si OpenReply podría contestar mensajes directos en esta cuenta: el script lo da por imposible porque la bandeja es de GoHighLevel; no se probó.
 - Que el código leído sea el que está desplegado: se leyó la rama principal del repositorio de OpenReply.
 
+**Cambios del 30-nov (revisión semanal del 23 al 29 de noviembre, aprobados por Dayana en el chat: «Ok aplica las propuestas para diciembre y luego las montas en el drive»)**
+- MEMORIA abre con el dolor del rechazo, como el post del 25-nov (161 comentarios con 5.006 vistas):
+  - Sáb 5-dic, carrusel de cuantía: portada nueva («Te la devolvieron con el cálculo bien») y primera línea «Te devolvieron la memoria y el cálculo estaba bien…». Las láminas 2 a 7 no cambian.
+  - Jue 10-dic, selfie: primera frase nueva para Gabriel («Te devolvieron la memoria. El número lo sacó ChatGPT… pero la firma es tuya»). Sigue por grabar.
+  - Sáb 12-dic: pasa de reel animado a imagen fija 4:5 en Instagram, Facebook y Threads (plantilla `plantilla-diciembre/piezas/comb12.json`). TikTok y YouTube Shorts siguen con el reel animado aprobado, porque no admiten una imagen suelta.
+- Clips del workshop (6 y 20-dic): el texto cierra con la pregunta a quien mira, después de la palabra. Los dos videos ya terminaban con un cartel de texto con la pregunta («¿Cuál usas tú? 1 · 2 · 3» y «¿Revisas niveles duplicados antes de entregar?»). Se comprobó en los archivos finales y no hizo falta reeditarlos.
+- Navidad: las 8 piezas de venta del feed llevan ahora un dolor o un dato antes de la oferta, solo en el texto (por ejemplo, el reparto de los 40 cursos: 11, 8, 7, 6, 5 y 3). El arte y los videos no cambian. `nav-regalo-reel` (16-dic) y `nav-equipo-escondido-reel` (21-dic) pasan a historias: son oferta pura y ya están en 9:16. Van como un cuadro manual con sticker de enlace a la landing, y esos dos días el feed queda sin pieza. Todo sigue retenido mientras la landing dé 404.
+- GoHighLevel: se editaron 14 publicaciones con `edit-post` (5-dic en 3 redes, 6-dic en 5, 20-dic en 5 y Threads del 12-dic). `edit-post` cambia el texto y los archivos, pero no el tipo (reel → post). Por eso, en Instagram y Facebook del 12-dic se creó la publicación nueva y se borró la vieja, que era nuestra. Verificado con `get-posts` del 5 al 20-dic: 83 de 83 coinciden con el plan, todo a las 10:00 de Ecuador. Registro en la carpeta de trabajo: `prog/cambios-30nov-ghl.json`.
+- Página de aprobación: 15 fichas actualizadas, cada una con «Cambio del 30-nov aprobado por Dayana: …» al final de su estado. Las respuestas de Dayana no se tocaron.
+- Drive: se reemplazó el contenido de 15 documentos de copy y del documento de TikTok. La portada vieja del 5-dic se mandó a la papelera y su reemplazo quedó en la misma carpeta. La imagen del 12-dic se subió a su carpeta de Reels, como pedía la instrucción.
+- Verificador: las piezas de campaña que pasan a historias siguen fuera de cuota y no cuentan como la venta semanal de historias (`verificar_matriz_mes.py`, 0 fallas).
+
+**Respuestas de Dayana a las preguntas de la revisión (30-nov)**
+- Black Friday en Facebook: «nada» (no sacó nada).
+- Black Friday adelantado al lun 23: «no sé si lo adelanté a propósito, e igual no funcionó». Para la próxima promo, fijar la fecha de inicio en un solo lugar (plan, post y reel) antes de publicar.
+
 **Lecciones para el mes siguiente**
 - Montar las palabras al programar el mes, no cuando ya salió la pieza: las de venta, apagadas y con fecha de encendido; las de recurso, dentro de la configuración del flujo.
 - Antes de añadir una palabra a la configuración del flujo, probar los textos del mes con `palabra_del_caption`: BIM rompe dos clips de NIVEL («…en qué nivel BIM estás») y MÁSTER o TEMARIO dejan sin campaña a las piezas que piden dos palabras. COTIZA y DIPLOMADO se probaron y no rompen nada.
@@ -208,3 +224,5 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - Escribir los artículos del blog sin tablas.
 - Revisar el primer día que salga cada formato nuevo (primera historia programada, primera portada de YouTube).
 - Si la matriz del mes se sincroniza con la app, no aprobarla ahí: lo programado en GoHighLevel se publicaría dos veces.
+- `edit-post` de GoHighLevel no cambia el tipo de una publicación (reel → post). Para cambiar el formato hay que crear la nueva y borrar la vieja, solo si es nuestra.
+- Antes de proponer «cartel final con pregunta» para un video, abrir el archivo final: los dos clips de diciembre ya lo tenían.

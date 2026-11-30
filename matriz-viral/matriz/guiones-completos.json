@@ -13556,7 +13556,7 @@
    "tipo": "problema",
    "titulo": "La IA encontró 3 niveles a la misma altura",
    "hook": "Tu modelo tiene errores que no ves: la IA encontró 3 niveles a la misma altura",
-   "caption": "Tu modelo tiene errores que no ves 👇\n\nLe pedimos a la IA un resumen de un modelo real de Revit y avisó algo que a simple vista no se ve: 3 niveles a la misma altura (8,70 m). Puede ser intencional, pero es una duplicación típica que conviene revisar antes de entregar.\n\n¿Revisas niveles duplicados antes de entregar un modelo? Sí o no 👇\n\nComenta NIVEL y te mando el test para ver en qué nivel BIM estás.\n\n#Revit #BIM #BIMManager #ControlDeCalidad #DesignModelingAcademy",
+   "caption": "Tu modelo tiene errores que no ves 👇\n\nLe pedimos a la IA un resumen de un modelo real de Revit y avisó algo que a simple vista no se ve: 3 niveles a la misma altura (8,70 m). Puede ser intencional, pero es una duplicación típica que conviene revisar antes de entregar.\n\nComenta NIVEL y te mando el test para ver en qué nivel BIM estás.\n\nY tú, ¿revisas niveles duplicados antes de entregar un modelo? Responde sí o no 👇\n\n#Revit #BIM #BIMManager #ControlDeCalidad #DesignModelingAcademy",
    "video_archivo": "c4-niveles-duplicados.mp4",
    "cta": {
     "instagram": "Comenta NIVEL",
@@ -13583,7 +13583,14 @@
     "producto_destino": "Máster BIM Management + IA por bloques (solo se invita a agendar; nunca precio)",
     "canal_dm": "OpenReply",
     "nuevo_lead_magnet": false
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: el texto cierra con la pregunta a quien mira («Y tú, ¿revisas niveles duplicados antes de entregar un modelo? Responde sí o no»), después de NIVEL. El video no cambia: ya termina con el cartel «¿Revisas niveles duplicados antes de entregar?» (comprobado el 30-nov en el archivo final; es texto sobre fondo azul, no toca la cara de Gabriel)."
+    }
+   ]
   },
   {
    "id": "dic-sigues-modelando-carrusel",
@@ -13931,13 +13938,13 @@
    "titulo": "8 % o 3 %: la cuantía de columnas según ACI y NEC",
    "eje": "NÚCLEO-BIM",
    "pilar": "Referencia técnica comparativa (guardable)",
-   "hook": "El ACI te deja llegar al 8 % de acero en una columna. La NEC, al 3 %. ¿Con cuál diseñaste?",
+   "hook": "Te devolvieron la memoria y el cálculo estaba bien. Mira la cuantía de tus columnas.",
    "cta": {
     "instagram": "Comenta MEMORIA",
     "facebook": "Comenta MEMORIA",
     "threads": "Pregunta abierta, sin palabra clave"
    },
-   "caption": "El ACI te deja llegar al 8 % de acero en una columna. La NEC, al 3 %. ¿Con cuál diseñaste? 👇\n\nColumnas, mínimo: 1 % del área bruta en las dos.\nColumnas, máximo: 8 % en el ACI 318-19 (10.6.1.1), 6 % en pórticos especiales (18.7.4.1) y 3 % en la NEC-SE-HM.\nVigas, mínimo (ACI 318-19, 9.6.1.2): el mayor de 0,25√f'c/fy y 1,4/fy.\nLosas, retracción y temperatura (ACI 318-19, 24.4.3.2): 0,0018 del área bruta.\n\nCuando te devuelven la memoria «con el cálculo bien», casi siempre es esto: no dice con qué norma ni con qué artículo.\n\n¿Con qué norma te revisan a ti: ACI o NEC? 👇\n\nComenta MEMORIA y te mando la plantilla de memoria de cálculo verificable.\n\n#IngenieriaCivil #CalculoEstructural #Cimentaciones #DesignModelingAcademy",
+   "caption": "Te devolvieron la memoria y el cálculo estaba bien. Mira la cuantía de tus columnas 👇\n\nEl ACI te deja llegar al 8 % de acero en una columna. La NEC, al 3 %.\n\nColumnas, mínimo: 1 % del área bruta en las dos.\nColumnas, máximo: 8 % en el ACI 318-19 (10.6.1.1), 6 % en pórticos especiales (18.7.4.1) y 3 % en la NEC-SE-HM.\nVigas, mínimo (ACI 318-19, 9.6.1.2): el mayor de 0,25√f'c/fy y 1,4/fy.\nLosas, retracción y temperatura (ACI 318-19, 24.4.3.2): 0,0018 del área bruta.\n\nCasi siempre es esto: la memoria no dice con qué norma ni con qué artículo, y te la revisan con otra.\n\n¿Con qué norma te revisan a ti: ACI o NEC? 👇\n\nComenta MEMORIA y te mando la plantilla de memoria de cálculo verificable.\n\n#IngenieriaCivil #CalculoEstructural #Cimentaciones #DesignModelingAcademy",
    "notas_produccion": "REFERENCIA COMPARATIVA (formato del ganador «El 1 % de cuantía», 152 comentarios y 765 guardados). REGLA 0: Gabriel revisa cada dato técnico contra la norma citada antes de publicar. Artículos a confirmar: ACI 318-19 10.6.1.1 (columnas 1-8 %), 18.7.4.1 (columnas de pórtico especial 1-6 %), 9.6.1.2 (vigas, mínimo), 18.6.3.1 (vigas de pórtico especial, máximo 2,5 %), 24.4.3.2 (losas 0,0018); NEC-SE-HM 4.3.3 (columnas 1-3 %). Si un valor no se confirma, se quita la fila, no se redondea.",
    "embudo": {
     "palabra": "MEMORIA",
@@ -13953,8 +13960,8 @@
    "slides": [
     {
      "n": 1,
-     "texto": "8 % O 3 % · La cuantía de acero en columnas según el ACI 318-19 y la NEC-SE-HM →",
-     "visual": "Portada: corte de columna con varillas; «8 %» y «3 %» enormes en dos colores."
+     "texto": "MEMORIA DEVUELTA · TE LA DEVOLVIERON CON EL CÁLCULO BIEN · El ACI 318-19 te deja 8 % de cuantía. La NEC-SE-HM, 3 %. ¿Con cuál te revisaron? →",
+     "visual": "Portada (30-nov): kicker «Memoria devuelta», titular en dos líneas (la segunda en naranja), el par de columnas con varillas abajo. Plantilla de diciembre (plantilla-diciembre/piezas/p05.json)."
     },
     {
      "n": 2,
@@ -13992,7 +13999,14 @@
     "instagram": "Comenta MEMORIA",
     "facebook": "Comenta MEMORIA",
     "threads": "Pregunta abierta, sin palabra clave"
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: abre con el dolor del rechazo («Te devolvieron la memoria y el cálculo estaba bien»), como la pieza de MEMORIA del 25-nov (161 comentarios en 5.006 vistas). Cambian la portada (lámina 1) y las primeras líneas del texto; las láminas 2-7 y los datos de norma son los mismos."
+    }
+   ]
   },
   {
    "id": "dic-reedit-simbologia-niveles-reel",
@@ -17384,19 +17398,19 @@
    "titulo": "Le preguntaste a ChatGPT y el número lleva tu firma",
    "eje": "NÚCLEO-IA",
    "pilar": "Formato selfie · síntoma",
-   "hook": "Le preguntaste a ChatGPT cuánto acero lleva tu viga… y ese número va a salir con tu firma.",
+   "hook": "Te devolvieron la memoria. El número lo sacó ChatGPT, pero la firma es tuya.",
    "cta": {
     "instagram": "Comenta MEMORIA",
     "facebook": "Comenta MEMORIA",
     "tiktok": "Pregunta abierta, sin palabra clave",
     "youtube_shorts": "Pregunta abierta, sin palabra clave"
    },
-   "caption": "Le preguntaste a ChatGPT cuánto acero lleva tu viga… y ese número va a salir con tu firma 👇\n\nLa IA te puede ordenar el cálculo, pero no sabe con qué norma te van a revisar ni qué combinación gobierna. Si el número no dice de dónde sale, el revisor te lo devuelve, y con razón.\n\n¿Ya usas IA para calcular? Sí o no 👇\n\nComenta MEMORIA y te mando la plantilla de memoria de cálculo verificable.\n\n#IngenieriaCivil #CalculoEstructural #InteligenciaArtificial #DesignModelingAcademy",
+   "caption": "Te devolvieron la memoria. El número lo sacó ChatGPT, pero la firma es tuya 👇\n\nLa IA te puede ordenar el cálculo, pero no sabe con qué norma te van a revisar ni qué combinación gobierna. Si el número no dice de dónde sale, el revisor te lo devuelve, y con razón.\n\n¿Ya usas IA para calcular? Sí o no 👇\n\nComenta MEMORIA y te mando la plantilla de memoria de cálculo verificable.\n\n#IngenieriaCivil #CalculoEstructural #InteligenciaArtificial #DesignModelingAcademy",
    "guion_reel": [
     {
      "tiempo": "0:00-0:04",
-     "accion": "Selfie, Gabriel ya hablando al abrir el video · En pantalla: ¿CHATGPT? · TU FIRMA",
-     "voz": "Le preguntaste a ChatGPT cuánto acero lleva tu viga… y ese número va a salir con tu firma."
+     "accion": "Selfie, Gabriel ya hablando al abrir el video · En pantalla: TE LA DEVOLVIERON · ¿CHATGPT? · TU FIRMA",
+     "voz": "Te devolvieron la memoria. El número lo sacó ChatGPT… pero la firma es tuya."
     },
     {
      "tiempo": "0:04-0:16",
@@ -17433,7 +17447,14 @@
     "facebook": "Comenta MEMORIA",
     "tiktok": "Pregunta abierta, sin palabra clave",
     "youtube_shorts": "Pregunta abierta, sin palabra clave"
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: abre con el dolor del rechazo. Gabriel graba la primera frase nueva: «Te devolvieron la memoria. El número lo sacó ChatGPT… pero la firma es tuya». El resto del guion no cambia."
+    }
+   ]
   },
   {
    "id": "dic-selfie-revit-no-bim-reel",
@@ -17734,7 +17755,7 @@
     "instagram": "Comenta NAVIDAD",
     "facebook": "Comenta NAVIDAD"
    },
-   "caption": "POV: los jefes se van de vacaciones… y el equipo queda a cargo 😅🎄\n\nResultado: bajamos cada curso a $46.50 (antes $154.99). Son 70% menos.\n\n— 40 cursos pregrabados de BIM con IA aplicada e ingeniería estructural\n— Estrenas el nuevo Campus Design Modeling Academy (web y app)\n— 1 mes de acceso desde el día de tu compra\n— Certificado de Design Modeling DG S.A.S. al terminar\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n¿Cuál te llevas? 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
+   "caption": "En enero te van a pedir algo que todavía no sabes hacer. Diciembre es el único mes con tiempo para aprenderlo 👇\n\nPOV: los jefes se van de vacaciones… y el equipo queda a cargo 😅🎄\n\nResultado: bajamos cada curso a $46.50 (antes $154.99). Son 70% menos.\n\n— 40 cursos pregrabados de BIM con IA aplicada e ingeniería estructural\n— Estrenas el nuevo Campus Design Modeling Academy (web y app)\n— 1 mes de acceso desde el día de tu compra\n— Certificado de Design Modeling DG S.A.S. al terminar\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n¿Cuál te llevas? 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
    "slides": [],
    "prompt_imagenes": "El papel se diseña una vez y se pasa como imagen de referencia en cada toma para que el texto salga igual.",
    "notas_produccion": "Video 1 del plan de Navidad: hecho con IA, sin caras, solo manos. Música alegre de travesura. Sin Gabriel.",
@@ -17777,6 +17798,13 @@
      "visual": "Placa de marca con el logo de Design Modeling (en la edición, no en la IA).",
      "texto": "Comenta NAVIDAD"
     }
+   ],
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: lleva un dolor o un dato antes de la oferta (con el Black Friday, 4 piezas de venta en el feed sumaron 5 comentarios). Cambian las primeras líneas del texto; el arte y el video no cambian. Sigue RETENIDA hasta que la landing de la promo responda."
+    }
    ]
   },
   {
@@ -17810,7 +17838,7 @@
     "instagram": "Comenta NAVIDAD",
     "facebook": "Comenta NAVIDAD"
    },
-   "caption": "Estos son los 40 cursos que entran en la promo de Navidad 👇\n\nCada uno a $46.50 (antes $154.99). Eliges el tuyo, lo pagas con tarjeta o PayPal y el acceso te llega por correo y WhatsApp.\n\nGuárdalo para elegir con calma.\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n¿De qué categoría eres? 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
+   "caption": "El curso que te van a pedir en enero probablemente está aquí: 11 de hormigón armado, 8 de cimentaciones, muros y tanques, 7 de acero estructural, 6 de BIM, CAD y modelado, 5 de BIM con IA aplicada y 3 de costos y puentes 👇\n\nSon los 40 cursos de la promo de Navidad, cada uno a $46.50 (antes $154.99). Eliges el tuyo, lo pagas con tarjeta o PayPal y el acceso te llega por correo y WhatsApp.\n\nGuárdalo para elegir con calma.\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n¿De qué categoría eres? 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
    "slides": [
     {
      "n": 1,
@@ -17849,13 +17877,20 @@
    "notas_produccion": "Nombres de los cursos tal como los pasó Dayana en el plan. Falta confirmar el nombre exacto del curso de ACC en Sharp CRM.",
    "origen": "Plan de campaña de Navidad de Dayana (PDF «Campaña Navidad DM 2026», aprobado el 25-nov)",
    "red_principal": "instagram",
-   "campana": "navidad-2026"
+   "campana": "navidad-2026",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: lleva un dolor o un dato antes de la oferta (con el Black Friday, 4 piezas de venta en el feed sumaron 5 comentarios). Cambian las primeras líneas del texto; el arte y el video no cambian. Sigue RETENIDA hasta que la landing de la promo responda."
+    }
+   ]
   },
   {
    "id": "nav-regalo-reel",
-   "grupo": "GRUPO 1 · Feed",
-   "formato": "reel",
-   "formato_detalle": "REEL 10-15 s hecho con IA, sin caras: «tu regalo de Navidad»",
+   "grupo": "GRUPO 5 · Historias (IG/FB)",
+   "formato": "historias",
+   "formato_detalle": "HISTORIA (video 9:16, cuadro manual con sticker de enlace) · antes reel del feed",
    "redes": [
     "instagram",
     "facebook"
@@ -17910,6 +17945,13 @@
      "visual": "Placa de marca Design Modeling (en la edición).",
      "texto": "Solo hasta el 5 de enero · Comenta NAVIDAD"
     }
+   ],
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: pasa del feed a historias (con el Black Friday, la venta en el feed no conversó: 4 piezas, 5 comentarios). Es oferta pura, sin dato, y el video ya es 9:16: va como un cuadro más en la historia de ese día, subido a mano con el sticker de enlace a la landing (cuando la landing responda). El feed de ese día queda sin pieza. Sigue RETENIDA hasta que la landing responda. Va con la historia del mié 16-dic (dic-hist-1216)."
+    }
    ]
   },
   {
@@ -17943,7 +17985,7 @@
     "instagram": "Comenta NAVIDAD",
     "facebook": "Comenta NAVIDAD"
    },
-   "caption": "¿Qué te llevas por $46.50? 👇\n\nNo es un video suelto: es un curso completo, en el nuevo Campus Design Modeling Academy, con 1 mes de acceso desde el día de tu compra y tu certificado al terminar.\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n¿Qué te gustaría aprender primero? 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
+   "caption": "Un curso barato sale caro cuando son videos sueltos, sin un proyecto de verdad y sin nada que mostrar al terminar 👇\n\n¿Qué te llevas por $46.50? Un curso completo, en el nuevo Campus Design Modeling Academy, con 1 mes de acceso desde el día de tu compra y tu certificado al terminar.\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n¿Qué te gustaría aprender primero? 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
    "slides": [
     {
      "n": 1,
@@ -17974,7 +18016,14 @@
    "notas_produccion": "El certificado es de Design Modeling DG S.A.S.: no decir «certificación Autodesk» ni microcredenciales (plan de Dayana).",
    "origen": "Plan de campaña de Navidad de Dayana (PDF «Campaña Navidad DM 2026», aprobado el 25-nov)",
    "red_principal": "instagram",
-   "campana": "navidad-2026"
+   "campana": "navidad-2026",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: lleva un dolor o un dato antes de la oferta (con el Black Friday, 4 piezas de venta en el feed sumaron 5 comentarios). Cambian las primeras líneas del texto; el arte y el video no cambian. Sigue RETENIDA hasta que la landing de la promo responda."
+    }
+   ]
   },
   {
    "id": "nav-fragmento-clase-1-reel",
@@ -18007,7 +18056,7 @@
     "instagram": "Comenta NAVIDAD",
     "facebook": "Comenta NAVIDAD"
    },
-   "caption": "Así se ve por dentro un curso de la promo 👇\n\nUn fragmento real de la clase. Es lo que ves cuando entras al campus: paso a paso, con un proyecto de verdad.\n\nEste curso y 39 más están a $46.50 (antes $154.99).\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
+   "caption": "¿Alguna vez dijiste que no a una nave industrial porque no sabías calcularla? 👇\n\nAsí se ve por dentro un curso de la promo: un fragmento real de la clase de naves industriales en SAP2000. Es lo que ves cuando entras al campus: paso a paso, con un proyecto de verdad.\n\nEste curso y 39 más están a $46.50 (antes $154.99).\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
    "slides": [],
    "prompt_imagenes": "",
    "notas_produccion": "Sale de los clips de clases de Vimeo (skill clips-clases-vimeo). Sin grabación nueva.",
@@ -18029,6 +18078,13 @@
      "t": "Cierre",
      "visual": "Placa de marca",
      "texto": "40 cursos a $46.50 · hasta el 5 de enero"
+    }
+   ],
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: lleva un dolor o un dato antes de la oferta (con el Black Friday, 4 piezas de venta en el feed sumaron 5 comentarios). Cambian las primeras líneas del texto; el arte y el video no cambian. Sigue RETENIDA hasta que la landing de la promo responda."
     }
    ]
   },
@@ -18063,7 +18119,7 @@
     "instagram": "Comenta NAVIDAD",
     "facebook": "Comenta NAVIDAD"
    },
-   "caption": "¿Arquitecto, ingeniero civil o dibujante? Te ayudamos a elegir 👇\n\n🏛️ Arquitecto: Introducción al Diseño y Modelado BIM aplicado a Arquitectura.\n🏗️ Ingeniero civil: Diseño Estructural en Hormigón Armado en Edificaciones.\n📐 Dibujante: AutoCAD 2D o Desarrollo de Planos Estructurales con Metodología BIM.\n\nCada uno a $46.50 (antes $154.99).\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\nCuéntanos qué haces y te recomendamos el tuyo 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
+   "caption": "Un error caro al comprar un curso: elegirlo por el tema de moda y no por lo que haces todos los días 👇\n\n¿Arquitecto, ingeniero civil o dibujante? Te ayudamos a elegir:\n\n🏛️ Arquitecto: Introducción al Diseño y Modelado BIM aplicado a Arquitectura.\n🏗️ Ingeniero civil: Diseño Estructural en Hormigón Armado en Edificaciones.\n📐 Dibujante: AutoCAD 2D o Desarrollo de Planos Estructurales con Metodología BIM.\n\nCada uno a $46.50 (antes $154.99).\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\nCuéntanos qué haces y te recomendamos el tuyo 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
    "slides": [
     {
      "n": 1,
@@ -18074,7 +18130,14 @@
    "notas_produccion": "",
    "origen": "Plan de campaña de Navidad de Dayana (PDF «Campaña Navidad DM 2026», aprobado el 25-nov)",
    "red_principal": "instagram",
-   "campana": "navidad-2026"
+   "campana": "navidad-2026",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: lleva un dolor o un dato antes de la oferta (con el Black Friday, 4 piezas de venta en el feed sumaron 5 comentarios). Cambian las primeras líneas del texto; el arte y el video no cambian. Sigue RETENIDA hasta que la landing de la promo responda."
+    }
+   ]
   },
   {
    "id": "nav-regala-carrusel",
@@ -18107,7 +18170,7 @@
     "instagram": "Comenta NAVIDAD",
     "facebook": "Comenta NAVIDAD"
    },
-   "caption": "¿No sabes qué regalar esta Navidad? 🎁\n\nRegala un curso BIM con IA aplicada a $46.50. Al comprarlo pones el correo de quien lo recibe y el acceso le llega directo, con su certificado al terminar.\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\nEtiqueta a quien se lo regalarías 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
+   "caption": "¿Tienes un colega que todavía hace el plano en AutoCAD y las cantidades en Excel, y trabaja todo dos veces? 🎁\n\nRegálale un curso BIM con IA aplicada a $46.50. Al comprarlo pones el correo de quien lo recibe y el acceso le llega directo, con su certificado al terminar.\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\nEtiqueta a quien se lo regalarías 👇\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
    "slides": [
     {
      "n": 1,
@@ -18138,13 +18201,20 @@
    "notas_produccion": "Gancho C (regálalo). Desde el 15-dic este gancho gana peso en pauta si funciona.",
    "origen": "Plan de campaña de Navidad de Dayana (PDF «Campaña Navidad DM 2026», aprobado el 25-nov)",
    "red_principal": "instagram",
-   "campana": "navidad-2026"
+   "campana": "navidad-2026",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: lleva un dolor o un dato antes de la oferta (con el Black Friday, 4 piezas de venta en el feed sumaron 5 comentarios). Cambian las primeras líneas del texto; el arte y el video no cambian. Sigue RETENIDA hasta que la landing de la promo responda."
+    }
+   ]
   },
   {
    "id": "nav-equipo-escondido-reel",
-   "grupo": "GRUPO 1 · Feed",
-   "formato": "reel",
-   "formato_detalle": "REEL 10-15 s hecho con IA, sin caras: el equipo «escondiéndose» de los jefes",
+   "grupo": "GRUPO 5 · Historias (IG/FB)",
+   "formato": "historias",
+   "formato_detalle": "HISTORIA (video 9:16, cuadro manual con sticker de enlace) · antes reel del feed",
    "redes": [
     "instagram",
     "facebook"
@@ -18198,6 +18268,13 @@
      "t": "Cierre",
      "visual": "Placa de marca",
      "texto": "Comenta NAVIDAD"
+    }
+   ],
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: pasa del feed a historias (con el Black Friday, la venta en el feed no conversó: 4 piezas, 5 comentarios). Es oferta pura, sin dato, y el video ya es 9:16: va como un cuadro más en la historia de ese día, subido a mano con el sticker de enlace a la landing (cuando la landing responda). El feed de ese día queda sin pieza. Sigue RETENIDA hasta que la landing responda. Va con la historia del lun 21-dic (dic-hist-1221)."
     }
    ]
   },
@@ -18276,7 +18353,7 @@
     "instagram": "Comenta NAVIDAD",
     "facebook": "Comenta NAVIDAD"
    },
-   "caption": "Un fragmento real de otra clase de la promo 👇\n\nCimentaciones superficiales, paso a paso con un proyecto real.\n\nQuedan pocos días: cada curso a $46.50 hasta el 5 de enero.\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
+   "caption": "Si dimensionas la zapata solo con la carga axial, el momento puede levantarla de un lado: cuando la excentricidad (M/P) pasa de un sexto del lado, la zapata deja de apoyar completa 👇\n\nUn fragmento real de otra clase de la promo: cimentaciones superficiales, paso a paso con un proyecto real.\n\nQuedan pocos días: cada curso a $46.50 hasta el 5 de enero.\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
    "slides": [],
    "prompt_imagenes": "",
    "notas_produccion": "Clip de Vimeo (cimentaciones o naves industriales). Sin grabación nueva.",
@@ -18298,6 +18375,13 @@
      "t": "Cierre",
      "visual": "Placa de marca",
      "texto": "Hasta el 5 de enero · $46.50"
+    }
+   ],
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: lleva un dolor o un dato antes de la oferta (con el Black Friday, 4 piezas de venta en el feed sumaron 5 comentarios). Cambian las primeras líneas del texto; el arte y el video no cambian. Sigue RETENIDA hasta que la landing de la promo responda. El dato de la excentricidad es el mismo del reel aprobado del 2-dic («Tu zapata se levanta de un lado»)."
     }
    ]
   },
@@ -18376,7 +18460,7 @@
     "instagram": "Comenta NAVIDAD",
     "facebook": "Comenta NAVIDAD"
    },
-   "caption": "Los jefes vuelven mañana 😬\n\nY con ellos vuelven los precios normales. Hoy y mañana cada curso sigue a $46.50 (antes $154.99).\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
+   "caption": "Mañana vuelven los jefes y con ellos los proyectos de enero. ¿Vas a llegar sabiendo lo mismo que en diciembre? 😬\n\nCon ellos vuelven también los precios normales. Hoy y mañana cada curso sigue a $46.50 (antes $154.99).\n\n👉 Comenta NAVIDAD y te mandamos el enlace con los 40 cursos.\nO entra directo: funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos\nSolo hasta el martes 5 de enero a las 23:59 (hora de Ecuador).\n\n#BIM #IngenieriaEstructural #Revit #CursosOnline #DesignModelingAcademy",
    "slides": [
     {
      "n": 1,
@@ -18387,7 +18471,14 @@
    "notas_produccion": "",
    "origen": "Plan de campaña de Navidad de Dayana (PDF «Campaña Navidad DM 2026», aprobado el 25-nov)",
    "red_principal": "instagram",
-   "campana": "navidad-2026"
+   "campana": "navidad-2026",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: lleva un dolor o un dato antes de la oferta (con el Black Friday, 4 piezas de venta en el feed sumaron 5 comentarios). Cambian las primeras líneas del texto; el arte y el video no cambian. Sigue RETENIDA hasta que la landing de la promo responda."
+    }
+   ]
   },
   {
    "id": "dic-ws-short-s3-reel",
@@ -18730,14 +18821,14 @@
    "pilar": "Formato de referente («lo que uso según lo que necesito») con criterio DMA: qué hace la IA y qué no",
    "hook": "En Revit no le pido todo a la IA. Esto es lo que uso según lo que necesito.",
    "gancho_0_3s": "En pantalla (titular fijo arriba, 2 líneas): IA EN REVIT: · (cobre) LO QUE USO SEGÚN LO QUE NECESITO",
-   "pregunta_cierre": "¿Cuál usas tú: 1, 2, 3 o ninguna todavía?",
+   "pregunta_cierre": "Y tú, ¿cuál usas: 1, 2, 3 o ninguna todavía? Responde con el número.",
    "cta": {
     "instagram": "Comenta NIVEL · Si quieres más información de nuestro Máster por bloques, comenta MÁSTER.",
     "facebook": "Comenta NIVEL · Si quieres más información de nuestro Máster por bloques, comenta MÁSTER.",
     "tiktok": "Pregunta abierta, sin palabra clave",
     "youtube_shorts": "Pregunta abierta, sin palabra clave"
    },
-   "caption": "En Revit no le pido todo a la IA. Esto es lo que uso según lo que necesito 👇\n\n1 · Si quiero preguntarle algo al modelo (cuántos muros, qué niveles): ChatGPT conectado con pyRevit y un servidor MCP de código abierto. Es una conexión de lectura: consulta, no modela.\n2 · Si quiero leer los datos sin exportar nada a Excel: Claude de escritorio con el AI Connector de NonicaTab. Viene en NonicaTab FREE, la versión gratuita, y también es de lectura y análisis.\n3 · Si quiero revisar antes de entregar: le pido un resumen del modelo. En vivo avisó de 3 niveles a la misma altura (8,70 m).\n\nY lo que no le dejo hacer: decidir. Si esos 3 niveles son un error o son intencionales, lo compruebo yo en Revit.\n\nLo mostramos en vivo el 17 de noviembre, con Revit 2026 para ChatGPT y Revit 2025 para Claude.\n\n¿Cuál usas tú: 1, 2, 3 o ninguna todavía? 👇\n\nComenta NIVEL y te mando el test para saber en qué nivel BIM estás antes de conectar nada.\n\nSi quieres más información de nuestro Máster por bloques, comenta MÁSTER.\n\n#Revit #BIM #InteligenciaArtificial #pyRevit #DesignModelingAcademy",
+   "caption": "En Revit no le pido todo a la IA. Esto es lo que uso según lo que necesito 👇\n\n1 · Si quiero preguntarle algo al modelo (cuántos muros, qué niveles): ChatGPT conectado con pyRevit y un servidor MCP de código abierto. Es una conexión de lectura: consulta, no modela.\n2 · Si quiero leer los datos sin exportar nada a Excel: Claude de escritorio con el AI Connector de NonicaTab. Viene en NonicaTab FREE, la versión gratuita, y también es de lectura y análisis.\n3 · Si quiero revisar antes de entregar: le pido un resumen del modelo. En vivo avisó de 3 niveles a la misma altura (8,70 m).\n\nY lo que no le dejo hacer: decidir. Si esos 3 niveles son un error o son intencionales, lo compruebo yo en Revit.\n\nLo mostramos en vivo el 17 de noviembre, con Revit 2026 para ChatGPT y Revit 2025 para Claude.\n\nComenta NIVEL y te mando el test para saber en qué nivel BIM estás antes de conectar nada.\n\nSi quieres más información de nuestro Máster por bloques, comenta MÁSTER.\n\nY tú, ¿cuál usas: 1, 2, 3 o ninguna todavía? Responde con el número 👇\n\n#Revit #BIM #InteligenciaArtificial #pyRevit #DesignModelingAcademy",
    "guion_reel": [
     {
      "tiempo": "0:00-0:05",
@@ -18806,7 +18897,14 @@
     "tiktok": "Pregunta abierta, sin palabra clave",
     "youtube_shorts": "Pregunta abierta, sin palabra clave"
    },
-   "red_principal": "instagram"
+   "red_principal": "instagram",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: el texto cierra con la pregunta a quien mira («Y tú, ¿cuál usas: 1, 2, 3 o ninguna todavía? Responde con el número»), después de NIVEL y MÁSTER. El video no cambia: ya termina con el cartel «¿Cuál usas tú? 1 · 2 · 3 · Ninguna todavía» (comprobado el 30-nov en el archivo final)."
+    }
+   ]
   },
   {
    "grupo": "GRUPO 1 · Feed",
@@ -18918,25 +19016,30 @@
   },
   {
    "grupo": "GRUPO 1 · Feed",
-   "formato": "reel",
+   "formato": "post",
    "redes": [
     "instagram",
     "facebook",
-    "tiktok",
-    "youtube"
+    "threads"
    ],
    "hora_ecuador": "10:00",
    "eje": "NÚCLEO-BIM",
    "prompt_imagenes": "",
    "origen": "replan del 26-nov-2026 (Dayana rechazó las re-ediciones): pieza NUEVA, investigada contra los referentes",
-   "slides": [],
+   "slides": [
+    {
+     "n": 1,
+     "texto": "Imagen 4:5 (30-nov): MEMORIA DEVUELTA · TE LA DEVOLVIERON Y EL CÁLCULO ESTABA BIEN · La portada dice una norma. Los factores, otra. · Tarjeta E.060 · PERÚ: 1,4 / 1,7 · cortante φ = 0,85 · Tarjeta ACI 318-19 · NEC: 1,2 / 1,6 · cortante φ = 0,75 · ¿Mayoras con 1,2 y 1,6 y reduces con 0,85? +13 % de resistencia que no existe. · COMENTA MEMORIA",
+     "visual": "Imagen 4:5 en azul marino con la plantilla de diciembre (plantilla-diciembre/piezas/comb12.json)."
+    }
+   ],
    "historias": [],
-   "estado": "POR PRODUCIR (animación en Remotion, sin grabar) · falta el OK de Dayana y la revisión técnica de Gabriel",
+   "estado": "DISEÑADO (30-nov) · imagen 4:5; TikTok y YouTube Shorts siguen con el reel animado aprobado",
    "id": "dic-combinaciones-no-se-mezclan-reel",
    "fecha_iso": "2026-12-12",
    "fecha_etiqueta": "Sáb 12 dic",
    "semana": "Semana 2 (7-13 dic)",
-   "formato_detalle": "REEL ANIMADO (a) · pizarra dibujada sin presentador, voz de Gabriel con IA · 48-52 s",
+   "formato_detalle": "POST (1 imagen 4:5) · antes reel animado de pizarra",
    "produccion_tipo": "a",
    "tipo": "problema",
    "intencion_dic": "problema",
@@ -18945,8 +19048,8 @@
    "perfil_comprador": "Consultor independiente que quiere formalizarse",
    "titulo": "1,4 y 1,7 o 1,2 y 1,6: lo que no puedes hacer es mezclarlas",
    "pilar": "Dato de cálculo verificable y comparativo entre normas + acusar un hábito",
-   "hook": "1,4D + 1,7L. ¿De qué norma es esa combinación? Porque en la portada de tu memoria pusiste otra.",
-   "gancho_0_3s": "En pantalla: 1,4D + 1,7L (gigante, con círculo rojo) · (cobre) ¿DE QUÉ NORMA ES?",
+   "hook": "Te devolvieron la memoria y el cálculo estaba bien: la portada dice una norma y los factores son de otra.",
+   "gancho_0_3s": "Imagen fija: «Te la devolvieron y el cálculo estaba bien» + las dos parejas de factores en tarjetas.",
    "pregunta_cierre": "¿Con cuál diseñas tú y en qué país? 1 = 1,4 y 1,7 · 2 = 1,2 y 1,6. Dinos el número.",
    "cta": {
     "instagram": "Comenta MEMORIA",
@@ -18954,7 +19057,7 @@
     "tiktok": "Pregunta abierta, sin palabra clave",
     "youtube_shorts": "Pregunta abierta, sin palabra clave"
    },
-   "caption": "¿1,4 y 1,7 o 1,2 y 1,6? Las dos existen. Lo que no existe es mezclarlas 👇\n\n• E.060 (Perú): 1,4 CM + 1,7 CV, con φ = 0,85 en cortante.\n• NEC-SE-CG (Ecuador) y ACI 318-19: 1,2 D + 1,6 L, con φ = 0,75 en cortante.\n• El ACI usó 1,4 y 1,7 hasta 1999. En 2002 bajó las cargas y bajó también los φ.\n\nCada combinación viene con su factor de reducción. Si mayoras con 1,2 y 1,6 y reduces el cortante con 0,85, te regalas un 13 % de resistencia que no existe. Y si la portada de tu memoria dice una norma y adentro usas los factores de otra, el revisor te la devuelve aunque el cálculo esté bien hecho.\n\n¿Con cuál diseñas tú y en qué país? 1 = 1,4 y 1,7 · 2 = 1,2 y 1,6. Dinos el número 👇\n\nComenta MEMORIA y te mando la plantilla de memoria de cálculo verificable.\n\n#IngenieriaCivil #CalculoEstructural #ConcretoArmado #DesignModelingAcademy",
+   "caption": "Te devolvieron la memoria y el cálculo estaba bien. Mira qué factores usaste 👇\n\nLa portada dice una norma y adentro los factores son de otra. Es de lo primero que cruza el revisor:\n\n• E.060 (Perú): 1,4 CM + 1,7 CV, con φ = 0,85 en cortante.\n• NEC-SE-CG (Ecuador) y ACI 318-19: 1,2 D + 1,6 L, con φ = 0,75 en cortante.\n• El ACI usó 1,4 y 1,7 hasta 1999. En 2002 bajó las cargas y bajó también los φ.\n\nCada combinación viene con su factor de reducción. Si mayoras con 1,2 y 1,6 y reduces el cortante con 0,85, te regalas un 13 % de resistencia que no existe.\n\n¿Con cuál diseñas tú y en qué país? 1 = 1,4 y 1,7 · 2 = 1,2 y 1,6. Dinos el número 👇\n\nComenta MEMORIA y te mando la plantilla de memoria de cálculo verificable.\n\n#IngenieriaCivil #CalculoEstructural #ConcretoArmado #DesignModelingAcademy",
    "guion_reel": [
     {
      "tiempo": "0:00-0:05",
@@ -19013,7 +19116,14 @@
     "tiktok": "Pregunta abierta, sin palabra clave",
     "youtube_shorts": "Pregunta abierta, sin palabra clave"
    },
-   "red_principal": "instagram"
+   "red_principal": "instagram",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat)",
+     "que": "Cambio del 30-nov aprobado por Dayana: pasa de reel animado a imagen fija 4:5 (el formato que ganó el 25-nov) y abre con el dolor del rechazo. Instagram, Facebook y Threads publican la imagen. TikTok y YouTube Shorts no admiten una imagen suelta: siguen con el reel animado ya aprobado (programado ese día a las 10:00). Mismos datos de norma."
+    }
+   ]
   },
   {
    "grupo": "GRUPO 1 · Feed",
