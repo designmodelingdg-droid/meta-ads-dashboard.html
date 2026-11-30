@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday & Cyber Monday · Design Modeling Academy</title>
+<meta name="description" content="Último día: hasta 50% OFF en cursos BIM, especializaciones, diplomados y el Máster Internacional BIM + IA. Cierra hoy a las 23:59 (hora Ecuador).">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="canonical" href="https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/black-friday/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Black Friday & Cyber Monday · Design Modeling Academy">
+<meta property="og:description" content="Último día: hasta 50% OFF. Cierra hoy a las 23:59 (hora Ecuador).">
+<meta property="og:image" content="https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/black-friday/img/black-friday-cyber-monday-1x1.png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:url" content="https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/black-friday/">
+<meta property="og:site_name" content="Design Modeling Academy">
+<meta property="og:locale" content="es">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/black-friday/img/black-friday-cyber-monday-1x1.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;600;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --azul:#003e5c; --navy:#001e30; --naranja:#ca7520; --naranja-claro:#e8a04a;
+    --bf-bg:#0b0b0b; --bf-bg2:#1a0506; --bf-red:#e2112b; --bf-red-dk:#b00d22;
+    --crema:#fafaf7; --gris:#c9c9c9;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bf-bg); color:var(--crema);
+    font-family:'Nunito',sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.heading{font-family:'Overpass',sans-serif; font-weight:800; margin:0}
+  a{color:inherit}
+  .wrap{max-width:720px; margin:0 auto; padding:0 20px}
+
+  /* NAV */
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 20px; border-bottom:1px solid rgba(255,255,255,.08);
+    background:var(--navy);
+  }
+  .nav .logo{font-family:'Overpass',sans-serif; font-weight:700; font-size:15px; letter-spacing:.3px}
+  .nav .logo span{color:var(--naranja-claro)}
+  .nav .atc{font-size:10px; color:var(--gris); text-align:right; line-height:1.3}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(ellipse at 50% -10%, rgba(226,17,43,.35), transparent 60%),
+      linear-gradient(180deg, var(--bf-bg2) 0%, var(--bf-bg) 55%);
+    padding:28px 0 8px;
+    text-align:center;
+    border-bottom:3px solid var(--bf-red);
+  }
+  .eyebrow{
+    display:inline-block; font-size:12px; font-weight:700; letter-spacing:1.5px;
+    color:var(--naranja-claro); text-transform:uppercase; margin-bottom:10px;
+  }
+  .hero img.art{
+    width:100%; max-width:380px; display:block; margin:0 auto 18px;
+    border-radius:14px; box-shadow:0 18px 50px rgba(226,17,43,.25);
+  }
+  .hero h1{font-size:clamp(26px,6vw,36px); line-height:1.15; color:#fff}
+  .hero h1 em{font-style:normal; color:var(--bf-red)}
+  .hero p.sub{color:var(--gris); font-size:15px; margin:10px auto 0; max-width:480px}
+
+  /* COUNTDOWN */
+  .countdown-wrap{padding:18px 0 6px; text-align:center}
+  .countdown-label{font-size:12px; letter-spacing:1px; color:var(--gris); text-transform:uppercase; margin-bottom:10px}
+  .countdown{
+    display:flex; justify-content:center; gap:8px; flex-wrap:nowrap;
+  }
+  .countdown .unit{
+    background:linear-gradient(180deg,#1b1b1b,#0e0e0e);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:10px; padding:10px 6px; min-width:64px; flex:1 1 0;
+  }
+  .countdown .num{font-family:'Overpass',sans-serif; font-weight:800; font-size:clamp(22px,6vw,30px); color:#fff; line-height:1}
+  .countdown .unit-label{font-size:10px; color:var(--gris); text-transform:uppercase; letter-spacing:.5px; margin-top:4px}
+  .countdown.closed .num{color:var(--bf-red)}
+
+  /* DESCUENTOS */
+  .descuentos{padding:30px 0 10px}
+  .descuentos h2{
+    text-align:center; font-size:20px; color:#fff; margin-bottom:18px;
+  }
+  .card{
+    display:flex; align-items:flex-start; gap:14px;
+    background:#141414; border:1px solid rgba(255,255,255,.07);
+    border-left:4px solid var(--bf-red);
+    border-radius:10px; padding:16px 16px; margin-bottom:12px;
+  }
+  .card .pct{
+    font-family:'Overpass',sans-serif; font-weight:800; font-size:22px;
+    color:var(--bf-red); min-width:62px; line-height:1;
+  }
+  .card .pct small{display:block; font-size:10px; color:var(--gris); font-weight:600; margin-top:2px}
+  .card .txt h3{font-size:15px; color:#fff; margin-bottom:3px}
+  .card .txt p{font-size:13px; color:var(--gris); margin:0; line-height:1.4}
+
+  /* CTA */
+  .cta-wrap{padding:22px 0 8px; text-align:center}
+  .btn{
+    display:inline-block; width:100%; max-width:420px;
+    background:var(--bf-red); color:#fff; font-family:'Overpass',sans-serif;
+    font-weight:700; font-size:17px; text-decoration:none;
+    padding:16px 20px; border-radius:999px; letter-spacing:.3px;
+    box-shadow:0 10px 30px rgba(226,17,43,.35);
+  }
+  .btn:active{transform:translateY(1px)}
+  .cta-note{font-size:12px; color:var(--gris); margin-top:10px}
+
+  /* SOFTWARE STRIP */
+  .brands{
+    padding:22px 0; text-align:center; color:var(--gris); font-size:11px;
+    border-top:1px solid rgba(255,255,255,.07); margin-top:20px;
+  }
+  .brands .tag{text-transform:uppercase; letter-spacing:1px; font-size:10px; margin-bottom:8px; display:block}
+
+  /* FOOTER */
+  footer{
+    text-align:center; padding:18px 20px 30px; font-size:12px; color:#8a8a8a;
+    background:var(--navy);
+  }
+  footer strong{color:var(--crema)}
+</style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="logo">Design Modeling <span>DG</span></div>
+    <div class="atc">AUTODESK<br>Authorized Training Center</div>
+  </nav>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Último día · Cyber Monday</span>
+      <img class="art" src="img/black-friday-cyber-monday-1x1.png" alt="Black Friday Design Modeling Academy — hasta 50% OFF" loading="eager">
+      <h1>Hoy cierra el <em>Black Friday</em></h1>
+      <p class="sub">Hasta 50% OFF en formación BIM + IA. Después de las 23:59 (hora Ecuador) vuelven los precios normales.</p>
+    </div>
+  </section>
+
+  <section class="countdown-wrap">
+    <div class="wrap">
+      <div class="countdown-label" id="countdownLabel">Cierra en</div>
+      <div class="countdown" id="countdown">
+        <div class="unit"><div class="num" id="cd-h">00</div><div class="unit-label">Horas</div></div>
+        <div class="unit"><div class="num" id="cd-m">00</div><div class="unit-label">Min</div></div>
+        <div class="unit"><div class="num" id="cd-s">00</div><div class="unit-label">Seg</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="descuentos">
+    <div class="wrap">
+      <h2>Los 4 descuentos de la promoción</h2>
+
+      <div class="card">
+        <div class="pct">50%<small>OFF</small></div>
+        <div class="txt">
+          <h3>🎯 Cursos BIM</h3>
+          <p>Cursos individuales de herramientas Autodesk y afines, a mitad de precio.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="pct">40%<small>OFF</small></div>
+        <div class="txt">
+          <h3>🔩 Especializaciones</h3>
+          <p>Incluye la Especialización en Acero con Tutor IA incluida.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="pct">40%<small>OFF</small></div>
+        <div class="txt">
+          <h3>🎓 Diplomados</h3>
+          <p>Diplomados universitarios internacionales BIM, en Arquitectura o Estructuras.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="pct">25%<small>OFF</small></div>
+        <div class="txt">
+          <h3>🏗️ Máster por bloques</h3>
+          <p>Máster Internacional BIM + IA — el descuento aplica al bloque con el que empieces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-wrap">
+    <div class="wrap">
+      <!--
+        PENDIENTE (Ester): reemplazar WHATSAPP_URL_PENDIENTE por el enlace real
+        de WhatsApp de la academia con "BLACK" ya escrito — el mismo que se usa
+        en el mensaje de hoy. No se inventó un número: no había uno verificado
+        para poner aquí.
+      -->
+      <a class="btn" id="btnWhatsapp" href="WHATSAPP_URL_PENDIENTE" target="_blank" rel="noopener">
+        Escríbenos BLACK y te damos el precio
+      </a>
+      <div class="cta-note">Te respondemos por WhatsApp con el precio final de lo que te interesa.</div>
+    </div>
+  </section>
+
+  <div class="brands">
+    <span class="tag">Software con el que formamos</span>
+    Revit · AutoCAD · Robot · Advance Steel · Navisworks · ETABS · SAP2000 · SAFE · CypeCAD · Idea StatiCa · Microsoft Excel · Project
+  </div>
+
+  <footer>
+    <div class="wrap">Mañana vuelven los precios normales. <strong>Design Modeling Academy</strong> — BIM + IA para ingeniería y arquitectura.</div>
+  </footer>
+
+<script>
+  // Cierre: hoy 23:59, hora Ecuador (GMT-5, sin horario de verano) —
+  // se fija en zona horaria explícita para que el countdown sea correcto
+  // sin importar en qué huso horario esté el visitante.
+  var DEADLINE = new Date("2026-11-30T23:59:00-05:00").getTime();
+
+  function tick(){
+    var now = Date.now();
+    var diff = DEADLINE - now;
+    var elH = document.getElementById('cd-h');
+    var elM = document.getElementById('cd-m');
+    var elS = document.getElementById('cd-s');
+    var elLabel = document.getElementById('countdownLabel');
+    var elWrap = document.getElementById('countdown');
+
+    if (diff <= 0) {
+      elH.textContent = '00'; elM.textContent = '00'; elS.textContent = '00';
+      elLabel.textContent = 'La promoción cerró';
+      elWrap.classList.add('closed');
+      return;
+    }
+    var h = Math.floor(diff / 3600000);
+    var m = Math.floor((diff % 3600000) / 60000);
+    var s = Math.floor((diff % 60000) / 1000);
+    elH.textContent = String(h).padStart(2,'0');
+    elM.textContent = String(m).padStart(2,'0');
+    elS.textContent = String(s).padStart(2,'0');
+  }
+  tick();
+  setInterval(tick, 1000);
+</script>
+</body>
+</html>
