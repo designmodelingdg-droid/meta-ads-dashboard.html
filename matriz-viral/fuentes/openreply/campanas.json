@@ -931,39 +931,6 @@
    "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
   },
   {
-   "id": "cmwza9bbk000004jzm0oum1d8",
-   "nombre": "MÁSTER · Máster por bloques, agendar (dic-2026)",
-   "palabras": [
-    "MÁSTER",
-    "MASTER"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": true,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": false,
-   "post_id": null,
-   "post_url": null,
-   "creada": "2026-11-27T17:56:31.76",
-   "actualizada": "2026-11-27T17:56:31.76",
-   "cuenta": "design_modeling_dg",
-   "enviados": 0,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": null,
-   "ultimo_envio": null,
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 2,
-   "mide_clics": true,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
-  },
-  {
    "id": "cmwza9c31000304jzewq5r9yl",
    "nombre": "TEMARIO · Especialización en Acero (dic-2026)",
    "palabras": [
@@ -1056,6 +1023,39 @@
    "clics_limpios": 0,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmwza9bbk000004jzm0oum1d8",
+   "nombre": "MÁSTER · Máster por bloques, agendar (dic-2026)",
+   "palabras": [
+    "MÁSTER",
+    "MASTER"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": true,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": null,
+   "post_url": null,
+   "creada": "2026-11-27T17:56:31.76",
+   "actualizada": "2026-11-30T13:22:09.72",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 2,
    "mide_clics": true,
    "ctr": null,
    "clics_por_dm": null,
@@ -2314,7 +2314,7 @@
   }
  ],
  "workflows_ghl": {
-  "generado": "2026-11-27",
+  "generado": "2026-11-30",
   "total": 158,
   "por_palabra": {
    "ZAPATA": {
@@ -2371,8 +2371,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 967,
-    "bot_nuevos_7d": 44
+    "bot_total": 968,
+    "bot_nuevos_7d": 38
    },
    "CHATGPT": {
     "publicados": [
@@ -2393,8 +2393,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 239,
-    "bot_nuevos_7d": 36
+    "bot_total": 240,
+    "bot_nuevos_7d": 37
    },
    "DYNAMO": {
     "publicados": [
@@ -2419,7 +2419,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-11-29T22:40Z"
+  "embudo_generado": "2026-11-30T14:14Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -2588,23 +2588,23 @@
    "palabra": "MASTER",
    "la_declara_la_matriz": false,
    "montada_en_openreply": true,
-   "campana_activa": false,
+   "campana_activa": true,
    "campanas": [
     "MÁSTER · Máster por bloques, agendar (dic-2026)"
    ],
    "dms_enviados": 0,
-   "lectura": "La campaña de OpenReply está PAUSADA y no se pudo mirar GoHighLevel (falta la sonda): no se afirma si el comentario recibe algo o no."
+   "lectura": "Montada y activa, pero todavía no ha disparado ni una vez."
   },
   {
    "palabra": "MÁSTER",
    "la_declara_la_matriz": false,
    "montada_en_openreply": true,
-   "campana_activa": false,
+   "campana_activa": true,
    "campanas": [
     "MÁSTER · Máster por bloques, agendar (dic-2026)"
    ],
    "dms_enviados": 0,
-   "lectura": "La campaña de OpenReply está PAUSADA y no se pudo mirar GoHighLevel (falta la sonda): no se afirma si el comentario recibe algo o no."
+   "lectura": "Montada y activa, pero todavía no ha disparado ni una vez."
   },
   {
    "palabra": "NABIDAD",
