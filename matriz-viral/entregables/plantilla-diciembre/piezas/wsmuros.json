@@ -1,0 +1,35 @@
+{
+ "id": "dic-ws-clip-muros",
+ "tagline": "PREGUNTA | COMPRUEBA | ENTREGA",
+ "fin_ultima": "COMENTA GUIA",
+ "nota": "30-nov: pieza del banco de reserva (clip del workshop) como imagen 4:5 para el mié 16-dic.",
+ "slides": [
+  {
+   "tipo": "cta",
+   "fondo": "navy",
+   "kicker": "Antes de entregar el metrado",
+   "titulo": "La IA dijo *1.880 muros*.\nRevit contó 1.859.",
+   "tam": 88,
+   "sub": "¿Pasaste ese número a la tabla de cantidades?",
+   "cards": [
+    {
+     "label": "CHATGPT + MCP",
+     "valor": "1.880",
+     "size": 120,
+     "nota": "muros, en segundos"
+    },
+    {
+     "label": "FILTRO DE REVIT",
+     "valor": "1.859",
+     "size": 120,
+     "nota": "muros, comprobados",
+     "color": "var(--acc)"
+    }
+   ],
+   "pie": "Las puertas coincidieron (75). *Los muros, no.*",
+   "palabra": "GUIA",
+   "zona_style": "top:215px;bottom:150px",
+   "css": "p.sub{font-size:42px}.pie{font-size:42px;margin-top:28px}.pill{margin-top:28px}.cards{margin-top:28px}.card .n{font-size:26px}"
+  }
+ ]
+}

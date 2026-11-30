@@ -13405,46 +13405,73 @@
   },
   {
    "grupo": "GRUPO 1 · Feed",
-   "formato": "reel",
-   "formato_detalle": "REEL (clip del workshop 17-nov, 9:16)",
+   "formato": "post",
+   "formato_detalle": "POST (1 imagen 4:5) · del banco de reserva (clip del workshop 17-nov, pasado a imagen)",
    "redes": [
     "instagram",
     "facebook",
-    "tiktok",
-    "youtube",
-    "linkedin"
+    "threads"
    ],
-   "fecha": "Por asignar",
-   "semana": "Por asignar",
+   "fecha": "2026-12-16T15:00:00Z",
+   "semana": "Semana 3 (14-20 dic)",
    "producto": "Máster (Bloque 4 · Especialista BIM + IA)",
    "audiencia": "Ingeniero o arquitecto que trabaja en Revit y quiere usar IA sobre su modelo",
-   "estado": "BORRADOR editado (18-nov): falta subtitular y revisar el audio",
+   "estado": "DISEÑADO (30-nov) · imagen 4:5 · Agregada el 30-nov desde el banco de reserva por pedido de Dayana",
    "eje": "NÚCLEO-IA",
    "pilar": "Clips del workshop IA conectada a Revit (17-nov)",
    "origen": "Grabación completa del workshop 17-nov (Drive de Dayana, 18-nov)",
    "video": "https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view",
    "red_principal": "instagram",
    "id": "dic-ws-clip-muros-reel",
-   "tipo": "solucion",
-   "titulo": "Le pregunté a mi modelo cuántos muros tiene",
-   "hook": "Le pregunté a mi modelo de Revit cuántos muros tiene",
-   "caption": "Le preguntamos a un modelo real de Revit cuántos muros y puertas tiene. La IA respondió en 4 segundos: 1.880 muros y 75 puertas. Y lo revisamos en el modelo 👀\n\nEsto lo hicimos en vivo en el workshop IA conectada a Revit.\n\nComenta NIVEL y te mandamos el test para ver en qué nivel BIM estás 👇\n\n#Revit #BIM #InteligenciaArtificial #BIMManager #DesignModelingAcademy",
+   "tipo": "problema",
+   "titulo": "La IA dijo 1.880 muros. Revit contó 1.859",
+   "hook": "Le preguntaste a la IA cuántos muros tiene tu modelo y pasaste el número a la tabla de cantidades sin revisarlo.",
+   "caption": "Le preguntaste a la IA cuántos muros tiene tu modelo y pasaste el número a la tabla de cantidades sin revisarlo 👇\n\nLo hicimos en vivo en el workshop del 17 de noviembre, con un modelo real de Revit:\n• ChatGPT, conectado con pyRevit y un servidor MCP de código abierto, respondió en segundos: 1.880 muros y 75 puertas.\n• Lo comprobamos con un filtro de Revit. Las puertas coincidieron: 75. Los muros, no: 1.859.\n\n21 muros de diferencia no se notan en una conversación. Se notan en el metrado, cuando ya lo entregaste.\n\nLa IA lee el modelo. El número que se entrega lo decide quien firma.\n\n¿Tú compruebas lo que te responde la IA o lo pasas directo? 1 = siempre lo compruebo · 2 = lo paso directo. Dinos el número 👇\n\nComenta GUIA y te mando la Guía Revit + IA: los 10 errores de Revit que más tiempo hacen perder, con el prompt para resolver cada uno.\n\n#Revit #BIM #InteligenciaArtificial #BIMManager #DesignModelingAcademy",
    "video_archivo": "c1-muros.mp4",
    "cta": {
-    "instagram": "Comenta NIVEL (confirmar)",
-    "facebook": "Comenta NIVEL (confirmar)",
-    "tiktok": "Pregunta abierta, sin palabra clave",
-    "youtube_shorts": "Pregunta abierta, sin palabra clave",
-    "linkedin": "Sin palabra clave"
+    "instagram": "Comenta GUIA",
+    "facebook": "Comenta GUIA",
+    "threads": "Pregunta abierta, sin palabra clave"
    },
    "cta_por_red": {
-    "instagram": "Comenta NIVEL (confirmar)",
-    "facebook": "Comenta NIVEL (confirmar)",
-    "tiktok": "Pregunta abierta, sin palabra clave",
-    "youtube_shorts": "Pregunta abierta, sin palabra clave",
-    "linkedin": "Sin palabra clave"
+    "instagram": "Comenta GUIA",
+    "facebook": "Comenta GUIA",
+    "threads": "Pregunta abierta, sin palabra clave"
    },
-   "notas_produccion": "Clip de 42 s sacado de la grabación del workshop (https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view), tramos 65:12–65:36 (chat) + 65:46–66:30 (Revit). Ya está cortado en vertical 1080×1920 con el gancho arriba, sin la barra lateral de chats y sin silencios largos. Antes de publicar: 1) subtitular (falta la transcripción); 2) escuchar el audio completo, porque los cortes se hicieron por silencios y no se oyó lo que dice Gabriel; 3) confirmar la palabra clave del CTA. Se arma de nuevo con matriz-viral/clips-workshop-1117/build.py."
+   "notas_produccion": "Clip de 42 s sacado de la grabación del workshop (https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view), tramos 65:12–65:36 (chat) + 65:46–66:30 (Revit). Ya está cortado en vertical 1080×1920 con el gancho arriba, sin la barra lateral de chats y sin silencios largos. Antes de publicar: 1) subtitular (falta la transcripción); 2) escuchar el audio completo, porque los cortes se hicieron por silencios y no se oyó lo que dice Gabriel; 3) confirmar la palabra clave del CTA. Se arma de nuevo con matriz-viral/clips-workshop-1117/build.py.",
+   "fecha_iso": "2026-12-16",
+   "fecha_etiqueta": "Mié 16 dic",
+   "hora_ecuador": "10:00",
+   "intencion_dic": "problema",
+   "pregunta_cierre": "¿Tú compruebas lo que te responde la IA o lo pasas directo? 1 = siempre lo compruebo · 2 = lo paso directo.",
+   "embudo": {
+    "palabra": "GUIA",
+    "lead_magnet": "Guía Revit + IA: los 10 errores de Revit que más tiempo hacen perder, con el prompt para cada uno (gratis)",
+    "enlace": "https://funnel.dgdesignmodeling.com/acceso-gratis-guia-revit-chatgpt-form",
+    "canal_dm": "OpenReply",
+    "producto_destino": "Máster BIM Management + IA por bloques (solo se invita a agendar; nunca precio)",
+    "dm_texto": "Lo manda OpenReply con la plantilla de GUIA de scripts/openreply_campanas_config.json (la campaña la crea sola la Action cuando sale la publicación).",
+    "nuevo_lead_magnet": false
+   },
+   "slides": [
+    {
+     "n": 1,
+     "texto": "Imagen 4:5: ANTES DE ENTREGAR EL METRADO · LA IA DIJO 1.880 MUROS. REVIT CONTÓ 1.859. · ¿Pasaste ese número a la tabla de cantidades? · Tarjeta CHATGPT + MCP: 1.880 muros, en segundos · Tarjeta FILTRO DE REVIT: 1.859 muros, comprobados · Las puertas coincidieron (75). Los muros, no. · COMENTA GUIA",
+     "visual": "Imagen 4:5 con la plantilla de diciembre (plantilla-diciembre/piezas/wsmuros.json)."
+    }
+   ],
+   "fuentes_tecnicas": [
+    "Fuente técnica: workshop en vivo «IA conectada a Revit» del 17-nov-2026; mismos datos de las piezas aprobadas dic-li-1201 (LinkedIn), yt5 y yt6: ChatGPT + pyRevit + servidor MCP de código abierto en Revit 2026; 1.880 muros y 75 puertas según la IA, 1.859 muros con el filtro de Revit; «el asistente lee el modelo; no modela ni lo modifica».",
+    "Palabra GUIA comprobada el 30-nov: está en la configuración de la Action de OpenReply (crea la campaña por publicación al salir), enlace en 200, sin workflow en GoHighLevel. En Facebook no hay quien conteste GUIA (como NIVEL y MEMORIA)."
+   ],
+   "por_que_funciona": "Es el hallazgo del workshop que ya se cuenta en LinkedIn (1-dic) y en YouTube, pero en el feed se abre con el dolor del que entrega el número sin revisarlo, como pide la lección del 30-nov (dolor que ya vivió + palabra de recurso). En imagen fija para no repetir el short s1 del 2-dic.",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat: «si coloca un banco de reserva»)",
+     "que": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana: pasa de clip de video en borrador a imagen 4:5 con dolor primero y palabra GUIA."
+    }
+   ]
   },
   {
    "grupo": "GRUPO 1 · Feed",
@@ -13491,46 +13518,88 @@
   },
   {
    "grupo": "GRUPO 1 · Feed",
-   "formato": "reel",
-   "formato_detalle": "REEL (clip del workshop 17-nov, 9:16)",
+   "formato": "carrusel",
+   "formato_detalle": "CARRUSEL (4 láminas, 4:5) · del banco de reserva (clip del workshop 17-nov, pasado a carrusel)",
    "redes": [
     "instagram",
     "facebook",
-    "tiktok",
-    "youtube",
-    "linkedin"
+    "threads"
    ],
-   "fecha": "Por asignar",
-   "semana": "Por asignar",
+   "fecha": "2026-12-21T15:00:00Z",
+   "semana": "Semana 4 (21-27 dic) · fiestas",
    "producto": "Máster (Bloque 4 · Especialista BIM + IA)",
    "audiencia": "Ingeniero o arquitecto que trabaja en Revit y quiere usar IA sobre su modelo",
-   "estado": "BORRADOR editado (18-nov): falta subtitular y revisar el audio",
+   "estado": "DISEÑADO (30-nov) · carrusel 4:5 de 4 láminas · Agregada el 30-nov desde el banco de reserva por pedido de Dayana",
    "eje": "NÚCLEO-IA",
    "pilar": "Clips del workshop IA conectada a Revit (17-nov)",
    "origen": "Grabación completa del workshop 17-nov (Drive de Dayana, 18-nov)",
    "video": "https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view",
    "red_principal": "instagram",
    "id": "dic-ws-clip-conexion-reel",
-   "tipo": "solucion",
-   "titulo": "Así conectamos la IA a un modelo de Revit",
-   "hook": "Así conectamos la IA a un modelo de Revit",
-   "caption": "Así conectamos la IA a un modelo real de Revit, en vivo: el servidor MCP para Revit, el emparejamiento con pyRevit y la primera consulta al modelo.\n\nNo es magia: es configuración y criterio BIM.\n\nComenta NIVEL y te mandamos el test de nivel BIM 👇\n\n#Revit #BIM #IA #pyRevit #DesignModelingAcademy",
+   "tipo": "problema",
+   "titulo": "Le pediste que modelara y no hizo nada",
+   "hook": "Conectaste ChatGPT a Revit, le pediste que modelara unos muros… y no hizo nada.",
+   "caption": "Conectaste ChatGPT a Revit, le pediste que modelara unos muros… y no hizo nada 👇\n\nNo está mal instalado. La conexión que mostramos en vivo el 17 de noviembre (ChatGPT con pyRevit y un servidor MCP de código abierto) es de lectura: consulta el modelo, no lo modela ni lo modifica.\n\nSí: cuántos muros, qué niveles, a qué cota está cada uno, sin exportar nada a Excel.\nNo: crear, mover ni borrar elementos. Y lo que encuentra lo compruebas tú en Revit.\n\n¿Qué le pedirías primero a tu modelo: contar, listar o revisar? 👇\n\nComenta GUIA y te mando la Guía Revit + IA: los 10 errores de Revit que más tiempo hacen perder, con el prompt para resolver cada uno.\n\n#Revit #BIM #InteligenciaArtificial #pyRevit #DesignModelingAcademy",
    "video_archivo": "c3-conexion.mp4",
    "cta": {
-    "instagram": "Comenta NIVEL (confirmar)",
-    "facebook": "Comenta NIVEL (confirmar)",
-    "tiktok": "Pregunta abierta, sin palabra clave",
-    "youtube_shorts": "Pregunta abierta, sin palabra clave",
-    "linkedin": "Sin palabra clave"
+    "instagram": "Comenta GUIA",
+    "facebook": "Comenta GUIA",
+    "threads": "Pregunta abierta, sin palabra clave"
    },
    "cta_por_red": {
-    "instagram": "Comenta NIVEL (confirmar)",
-    "facebook": "Comenta NIVEL (confirmar)",
-    "tiktok": "Pregunta abierta, sin palabra clave",
-    "youtube_shorts": "Pregunta abierta, sin palabra clave",
-    "linkedin": "Sin palabra clave"
+    "instagram": "Comenta GUIA",
+    "facebook": "Comenta GUIA",
+    "threads": "Pregunta abierta, sin palabra clave"
    },
-   "notas_produccion": "Clip de 58 s sacado de la grabación del workshop (https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view), tramos 46:15–46:38 + 48:35–48:46 (chat) + 57:05–57:28 (Revit) + 57:44–57:56 (chat). Ya está cortado en vertical 1080×1920 con el gancho arriba, sin la barra lateral de chats y sin silencios largos. Antes de publicar: 1) subtitular (falta la transcripción); 2) escuchar el audio completo, porque los cortes se hicieron por silencios y no se oyó lo que dice Gabriel; 3) confirmar la palabra clave del CTA. Se arma de nuevo con matriz-viral/clips-workshop-1117/build.py."
+   "notas_produccion": "Clip de 58 s sacado de la grabación del workshop (https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view), tramos 46:15–46:38 + 48:35–48:46 (chat) + 57:05–57:28 (Revit) + 57:44–57:56 (chat). Ya está cortado en vertical 1080×1920 con el gancho arriba, sin la barra lateral de chats y sin silencios largos. Antes de publicar: 1) subtitular (falta la transcripción); 2) escuchar el audio completo, porque los cortes se hicieron por silencios y no se oyó lo que dice Gabriel; 3) confirmar la palabra clave del CTA. Se arma de nuevo con matriz-viral/clips-workshop-1117/build.py.",
+   "fecha_iso": "2026-12-21",
+   "fecha_etiqueta": "Lun 21 dic",
+   "hora_ecuador": "10:00",
+   "intencion_dic": "problema",
+   "pregunta_cierre": "¿Qué le pedirías primero a tu modelo: contar, listar o revisar?",
+   "embudo": {
+    "palabra": "GUIA",
+    "lead_magnet": "Guía Revit + IA: los 10 errores de Revit que más tiempo hacen perder, con el prompt para cada uno (gratis)",
+    "enlace": "https://funnel.dgdesignmodeling.com/acceso-gratis-guia-revit-chatgpt-form",
+    "canal_dm": "OpenReply",
+    "producto_destino": "Máster BIM Management + IA por bloques (solo se invita a agendar; nunca precio)",
+    "dm_texto": "Lo manda OpenReply con la plantilla de GUIA de scripts/openreply_campanas_config.json (la campaña la crea sola la Action cuando sale la publicación).",
+    "nuevo_lead_magnet": false
+   },
+   "slides": [
+    {
+     "n": 1,
+     "texto": "Lámina 1: IA CONECTADA A REVIT · LE PEDISTE QUE MODELARA Y NO HIZO NADA · No está mal instalada. Mira qué hace y qué no →",
+     "visual": "Plantilla de diciembre (plantilla-diciembre/piezas/wsconexion.json)."
+    },
+    {
+     "n": 2,
+     "texto": "Lámina 2: Lo que mostramos en vivo (17-nov) · ChatGPT + pyRevit + servidor MCP de código abierto es de lectura · SÍ: CONSULTA (lee el modelo) · NO: MODELA (no crea, no mueve, no borra)",
+     "visual": "Plantilla de diciembre (plantilla-diciembre/piezas/wsconexion.json)."
+    },
+    {
+     "n": 3,
+     "texto": "Lámina 3: Para qué sí sirve · Preguntarle al modelo sin exportar a Excel · Cuántos muros y puertas tiene · Qué niveles hay y a qué cota · Qué ve raro antes de entregar · Y lo que encuentra lo compruebas tú en Revit.",
+     "visual": "Plantilla de diciembre (plantilla-diciembre/piezas/wsconexion.json)."
+    },
+    {
+     "n": 4,
+     "texto": "Lámina 4: ¿Qué le pedirías primero a tu modelo? · Responde abajo: contar, listar o revisar 👇 · COMENTA GUIA y te mando la Guía Revit + IA: 10 errores de Revit con el prompt para cada uno.",
+     "visual": "Plantilla de diciembre (plantilla-diciembre/piezas/wsconexion.json)."
+    }
+   ],
+   "fuentes_tecnicas": [
+    "Fuente técnica: workshop en vivo «IA conectada a Revit» del 17-nov-2026; mismos datos de las piezas aprobadas dic-li-1201 (LinkedIn), yt5 y yt6: ChatGPT + pyRevit + servidor MCP de código abierto en Revit 2026; 1.880 muros y 75 puertas según la IA, 1.859 muros con el filtro de Revit; «el asistente lee el modelo; no modela ni lo modifica».",
+    "Palabra GUIA comprobada el 30-nov: está en la configuración de la Action de OpenReply (crea la campaña por publicación al salir), enlace en 200, sin workflow en GoHighLevel. En Facebook no hay quien conteste GUIA (como NIVEL y MEMORIA)."
+   ],
+   "por_que_funciona": "Abre con un dolor real del que prueba la IA en Revit (le pide que modele y no pasa nada) y lo explica con el dato verificado del workshop: la conexión es de lectura. En imagen fija para no repetir el short s3 ni el reel del 6-dic, que usan el mismo clip.",
+   "cambios": [
+    {
+     "fecha": "2026-11-30",
+     "aprobado_por": "Dayana (chat: «si coloca un banco de reserva»)",
+     "que": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana: pasa de clip de video en borrador a imagen 4:5 con dolor primero y palabra GUIA."
+    }
+   ]
   },
   {
    "grupo": "GRUPO 1 · Feed",
