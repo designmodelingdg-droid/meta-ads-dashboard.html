@@ -35,6 +35,7 @@ GAB = FX + 'gabriel-cara.jpg'
 YT6 = S + '/yt/build/gfx/thumb_yt6-1880-muros.jpg'
 
 # (n, tipo, opciones). Solo los cuadros que se producen ahora.
+# 1-dic: el cuadro 1 del 16-dic muestra el carrusel del conector MCP (post del día, sale a las 10:15).
 F = {
  'dic-hist-1201': [(1, 'repost', dict(cover=FEED + 'p01-1.jpg')), (2, 'texto', dict(bg=25, stk='auto')), (3, 'cierre', dict(bg=13))],
  'dic-hist-1202': [(1, 'reel', dict(img=11, stk='auto')), (2, 'texto', dict(bg=4, stk='auto')), (3, 'cierre', dict(bg=11))],
@@ -47,7 +48,7 @@ F = {
  'dic-hist-1211': [(1, 'repost', dict(cover=FEED + 'honor-1.jpg', perfil='Sale el domingo 13 a las 10:00 en nuestro perfil 👉 <b>@design_modeling_dg</b>'))],
  'dic-hist-1214': [(1, 'repost', dict(cover=FEED + 'deflex-1.jpg', perfil='Sale el sábado 19 a las 10:00 en nuestro perfil 👉 <b>@design_modeling_dg</b>')), (3, 'cajaresp', dict(bg=10))],
  'dic-hist-1215': [(1, 'reelgab', dict(stk='auto')), (2, 'texto', dict(bg=14)), (3, 'cierre', dict(bg=7))],
- 'dic-hist-1216': [(1, 'reel', dict(img=FX + 'ws-frame.jpg', tag='CLIP DEL WORKSHOP', tagb=1, perfil='Sale el domingo 20 a las 10:00 en nuestro perfil 👉 <b>@design_modeling_dg</b>')), (2, 'texto', dict(bg=13, stk='auto')), (3, 'cierre', dict(bg=43))],
+ 'dic-hist-1216': [(1, 'repost', dict(cover=FEED + 'mcp-1.jpg')), (2, 'texto', dict(bg=13, stk='auto')), (3, 'cierre', dict(bg=43))],
  'dic-hist-1217': [(1, 'gabriel', dict(tit='¿Cuántas veces te devolvieron un cálculo que estaba bien?'))],
  'dic-hist-1218': [(1, 'texto', dict(bg=32, stk='auto')), (2, 'yt', dict(thumb=YT6, tit='Le preguntamos a un modelo cuántos muros tiene (y lo comprobamos)')), (3, 'texto', dict(bg=42, kicker='Horario de fiestas'))],
  'dic-hist-1221': [(1, 'repost', dict(cover=FIN + 'doble/doble-1.jpg', stk='auto')), (2, 'cierre', dict(bg=44))],
