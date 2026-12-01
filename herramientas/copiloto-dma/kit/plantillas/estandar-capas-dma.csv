@@ -1,0 +1,16 @@
+patron;descripcion;color;sistema
+0;Capa propia de AutoCAD;7;si
+Defpoints;Capa propia de AutoCAD (no se imprime);7;si
+E-EJES;Ejes estructurales;1;no
+E-EJES-TXT;Burbujas y nombres de ejes;7;no
+E-COL-TXT;Etiquetas de columnas;7;no
+E-COL-*;Columnas, una capa por tipo (E-COL-C1, E-COL-C2...);4;no
+E-ZAP-TXT;Etiquetas de zapatas;7;no
+E-ZAP-*;Zapatas, una capa por tipo (E-ZAP-Z1...);3;no
+E-VIGA-*;Vigas, una capa por sección (E-VIGA-V1...);5;no
+E-LOSA;Losas y nervios;6;no
+E-COTAS;Cotas;2;no
+E-TEXTO;Textos y notas;7;no
+E-CUADROS;Cuadros de zapatas, columnas y cantidades;7;no
+A-ROTULO;Rótulo o cajetín de la lámina;7;no
+A-VENTANAS;Ventanas de presentación (no se imprime);8;no

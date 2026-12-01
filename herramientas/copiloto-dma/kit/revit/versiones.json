@@ -1,0 +1,39 @@
+{
+  "_que_es": "Versión FIJADA del conector de Revit de terceros. El instalador no descarga nada que no coincida con esta huella. Los campos PENDIENTE se completan el día de prueba de Gabriel (paso R0 del protocolo) y se vuelven a subir al repo.",
+  "rvt-mcp": {
+    "repositorio": "https://github.com/bimwright/rvt-mcp",
+    "version": "v2.5.2",
+    "licencia": "Apache-2.0",
+    "revisado": "1-dic-2026, fase de diseño (README §3). El 1-dic-2026, al construir el kit, no se pudo releer el repositorio: acceso denegado en la sesión.",
+    "asset_windows": "PENDIENTE",
+    "url_descarga": "https://github.com/bimwright/rvt-mcp/releases/download/v2.5.2/{asset}",
+    "sha256": "PENDIENTE",
+    "instalar_addin": {
+      "ejecutable": "PENDIENTE (ruta relativa dentro del release; {anio} se reemplaza por cada año de Revit)",
+      "argumentos": [
+        "PENDIENTE"
+      ]
+    },
+    "comando_servidor": {
+      "ejecutable": "PENDIENTE (ruta relativa dentro del release)",
+      "argumentos_base": []
+    },
+    "argumentos_lectura": [
+      "--read-only",
+      "--disable-send-code"
+    ],
+    "argumentos_escritura": [
+      "--disable-send-code"
+    ],
+    "revit_soportados": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027
+    ],
+    "verificado_por": null,
+    "verificado_el": null
+  }
+}

@@ -1,17 +1,28 @@
 # Copiloto Design Modeling Academy: diseño del producto
 
-Estado: **fase de diseño**, 1-dic-2026. No hay nada publicado, comprado ni
-instalado. La página de venta (`index.html`) es un borrador que no se publica
-hasta que Gabriel apruebe el protocolo de prueba de la sección 6.
+Estado al 1-dic-2026 (tarde): **kit v1 construido y probado en Linux; falta
+la prueba de Gabriel en Windows.** No hay nada publicado, comprado ni
+instalado en clientes. La página (`index.html`) es un borrador que no se
+publica hasta que Gabriel apruebe el protocolo y Dayana valide la garantía.
 
-Pedido de Dayana (1-dic-2026): un producto como el «Kit Copiloto AutoCAD» de
-Bruno Builders, a nuestro estilo, para AutoCAD **y** Revit, a USD 147,50, con
-Gabriel montándolo en una sesión de una hora «si se requiere», «o solo damos
-las skills».
+**Decisión de Dayana (1-dic-2026), reemplaza a la sección 1:** dos productos
+con precio propio, **Copiloto AutoCAD USD 147,50** y **Copiloto Revit USD
+226**. Los dos incluyen la sesión de 1 hora con Gabriel para montarlo, 7 días
+de soporte y garantía. Lo gratis es solo el conector de guías (skills).
+
+- Kit: `kit/` (empezar por `kit/LEEME.md`).
+- Protocolo de prueba para Gabriel (un día): Google Doc «Prueba de Gabriel ·
+  Copiloto AutoCAD y Revit», en Drive «12. DICIEMBRE 2026».
+- Garantía propuesta, por validar: `DISEÑO.md`, última sección.
+
+Pedido original de Dayana (1-dic-2026, mañana): un producto como el «Kit
+Copiloto AutoCAD» de Bruno Builders, a nuestro estilo, para AutoCAD **y**
+Revit, a USD 147,50, con Gabriel montándolo en una sesión de una hora «si se
+requiere», «o solo damos las skills».
 
 ---
 
-## 1. Las dos ofertas (para confirmar con Dayana)
+## 1. Las dos ofertas (propuesta de la mañana; ya decidido, ver arriba)
 
 | | Qué es | Precio | Estado |
 |---|---|---|---|
@@ -375,12 +386,13 @@ cliente, qué falló, cuánto tardó cada paso.
 |---|---|
 | `README.md` | Este documento: investigación, arquitectura, tareas, requisitos, riesgos, protocolo de prueba y guion de la sesión. |
 | `DISEÑO.md` | El documento de diseño de la página (landing-craft, paso 1). |
-| `index.html` | Borrador de la página de venta. **No publicado.** Página completa para revisarla en el navegador; para pegarla en GHL → Sites → Custom Code hay que quitar `<html>`, `<head>` y `<body>` y dejar estilos y contenido. |
+| `index.html` | Borrador de la página de venta (v2: dos productos, soporte y garantía). **No publicado.** Página completa para revisarla en el navegador; para pegarla en GHL → Sites → Custom Code hay que quitar `<html>`, `<head>` y `<body>` y dejar estilos y contenido. |
+| `kit/` | El kit v1: conector de AutoCAD, integración de Revit, skills, scripts de Windows, plantillas, archivos de prueba y respuestas. Ver `kit/LEEME.md`. |
 
-**Verificado en el borrador (1-dic-2026, `landing-craft/scripts/mirar.mjs`):**
+**Verificado en el borrador v2 (1-dic-2026, `landing-craft/scripts/mirar.mjs`):**
 capturas a 1200 y 390 px miradas; sin desbordamiento horizontal; contraste de
-44 bloques medido sobre píxeles, todos por encima del mínimo; todos los enlaces
-con destino (WhatsApp de ventas). **No verificado:** el logo y las fuentes de
+58 bloques medido sobre píxeles, todos por encima del mínimo; todos los enlaces
+con destino (WhatsApp de ventas, 5 mensajes distintos). **No verificado:** el logo y las fuentes de
 Google no cargaron en el entorno de prueba (sin red); no se probó pegado en GHL
 ni publicado; no hay imágenes reales todavía (ver `DISEÑO.md`).
 

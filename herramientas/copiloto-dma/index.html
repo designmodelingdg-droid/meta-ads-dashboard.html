@@ -4,13 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Copiloto Design Modeling Academy · AutoCAD y Revit con IA</title>
-<meta name="description" content="Claude trabaja dentro de tu AutoCAD y tu Revit: ejes, columnas, zapatas, láminas y tablas. La IA dibuja y revisa. El plano lo firmas tú.">
+<meta name="description" content="Claude trabaja dentro de tu AutoCAD o tu Revit: ejes, columnas, zapatas, láminas y tablas. La IA dibuja y revisa. El plano lo firmas tú.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;700;800;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  /* Borrador 1-dic-2026. Para GHL → Sites → Custom Code: quitar html/head/body y dejar <style> + contenido. */
+  /* Borrador 1-dic-2026 (v2: dos productos). NO PUBLICAR hasta que pase la prueba de Gabriel
+     y Dayana valide la garantía. Para GHL → Sites → Custom Code: quitar html/head/body y
+     dejar <style> + contenido. */
   :root{
     --azul:#003e5c; --navy:#001e30; --navy-2:#062b42;
     --naranja:#ca7520;          /* solo decorativo o texto grande sobre claro */
@@ -112,30 +114,48 @@
   .limites .no svg{color:#8a5a5a}
   .limites li b{font-weight:700;color:var(--navy)}
 
-  /* Precio */
-  .precio{padding:clamp(24px,4vw,48px) 0 clamp(80px,11vw,136px)}
-  .panel{background:var(--superficie);border:1px solid var(--linea);border-radius:var(--radio);
-    box-shadow:0 1px 0 #fff inset,0 24px 48px -28px rgba(0,30,48,.35),0 2px 6px -2px rgba(0,30,48,.08);
-    display:grid;grid-template-columns:1fr 1.2fr;overflow:hidden}
-  .panel .monto{background:var(--azul);color:var(--tinta-navy);padding:clamp(32px,5vw,56px)}
-  .panel .monto .nombre{font:800 1.05rem/1.3 Overpass,sans-serif;color:#fff}
-  .panel .monto .cifra-precio{margin-top:18px;font:900 clamp(2.8rem,6vw,4.2rem)/1 Overpass,sans-serif;letter-spacing:-.035em;color:#fff;font-variant-numeric:tabular-nums}
-  .panel .monto .cifra-precio small{font-size:.38em;letter-spacing:.02em;vertical-align:.95em;margin-right:.25em;color:var(--naranja-navy)}
-  .panel .monto p{margin-top:12px;color:#c3d4e0;font-size:.98rem}
-  .panel .monto .boton{margin-top:30px;background:var(--naranja-navy);color:var(--navy)}
-  @media (hover:hover) and (pointer:fine){.panel .monto .boton:hover{background:#f0b264}}
-  .panel .monto:focus-within :focus-visible{outline-color:var(--naranja-navy)}
-  .panel .incluye{padding:clamp(32px,5vw,56px)}
-  .panel .incluye h3{font-size:1.15rem;font-weight:800;color:var(--navy)}
-  .panel .incluye ul{list-style:none;margin:16px 0 0;padding:0}
-  .panel .incluye li{position:relative;padding:10px 0 10px 30px;border-top:1px solid var(--linea)}
-  .panel .incluye li svg{position:absolute;left:0;top:13px;width:18px;height:18px;color:var(--naranja-claro)}
-  .panel .incluye li b{color:var(--navy)}
-  .panel .incluye .nota{margin-top:18px;font-size:.92rem;color:var(--tinta-suave)}
+  /* Precio: dos productos en un mismo panel, lo común una sola vez */
+  .precio{padding:clamp(24px,4vw,48px) 0 clamp(64px,9vw,104px)}
+  .precio .cabeza{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(24px,3vw,36px)}
+  .precio .cabeza h2{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.06;letter-spacing:-.02em;font-weight:900;color:var(--navy);max-width:18ch}
+  .precio .cabeza p{color:var(--tinta-suave);max-width:40ch}
+  .panel{background:var(--superficie);border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;
+    box-shadow:0 1px 0 #fff inset,0 24px 48px -28px rgba(0,30,48,.35),0 2px 6px -2px rgba(0,30,48,.08)}
+  .productos{display:grid;grid-template-columns:1fr 1fr}
+  .monto{padding:clamp(28px,4.5vw,52px);color:var(--tinta-navy)}
+  .monto.autocad{background:var(--azul)}
+  .monto.revit{background:var(--navy)}
+  .monto .nombre{font:800 1.1rem/1.3 Overpass,sans-serif;color:#fff}
+  .monto .cifra-precio{margin-top:16px;font:900 clamp(2.8rem,6vw,4.2rem)/1 Overpass,sans-serif;letter-spacing:-.035em;color:#fff;font-variant-numeric:tabular-nums}
+  .monto .cifra-precio small{font-size:.38em;letter-spacing:.02em;vertical-align:.95em;margin-right:.25em;color:var(--naranja-navy)}
+  .monto .para{margin-top:12px;color:#c3d4e0;font-size:.98rem;max-width:36ch}
+  .monto ul{list-style:none;margin:20px 0 0;padding:0;font-size:.95rem;color:#d7e3ec}
+  .monto li{padding:7px 0;border-top:1px solid rgba(255,255,255,.12)}
+  .monto .boton{margin-top:28px}
+  .incluye{padding:clamp(28px,4.5vw,48px);display:grid;grid-template-columns:.8fr 2fr;gap:clamp(20px,4vw,48px);align-items:start}
+  .incluye h3{font-size:1.15rem;font-weight:800;color:var(--navy)}
+  .incluye ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+  .incluye li{position:relative;padding:10px 0 10px 30px;border-top:1px solid var(--linea)}
+  .incluye li svg{position:absolute;left:0;top:13px;width:18px;height:18px;color:var(--naranja-claro)}
+  .incluye li b{color:var(--navy)}
   .gratis{margin-top:36px;display:grid;grid-template-columns:auto 1fr;gap:20px 32px;align-items:baseline;max-width:860px;margin-left:auto}
   .gratis .etiqueta{font:800 1rem/1.3 Overpass,sans-serif;color:var(--navy)}
   .gratis p{color:var(--tinta-suave);font-size:.98rem}
   .gratis a{font-weight:700;color:#8a4e14;white-space:nowrap}
+
+  /* Garantía */
+  .garantia{padding:clamp(40px,6vw,72px) 0 clamp(80px,11vw,128px)}
+  .garantia .rejilla{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(32px,6vw,88px);align-items:start}
+  .garantia h2{font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.1;letter-spacing:-.018em;font-weight:900;color:var(--navy)}
+  .garantia .rejilla > div:first-child{position:sticky;top:24px}
+  .garantia .promesa{margin-top:18px;font:800 clamp(1.25rem,2.2vw,1.6rem)/1.35 Overpass,sans-serif;letter-spacing:-.01em;color:var(--navy);max-width:24ch}
+  .garantia .promesa em{font-style:normal;color:var(--naranja-claro)}
+  .por-validar{margin-bottom:22px;padding:12px 14px;border:1.5px dashed #a7611b;border-radius:var(--radio);background:#fff7ee;color:#6b3d10;font-size:.9rem;font-weight:700}
+  .garantia dl{margin:0}
+  .garantia dt{font:800 1rem/1.3 Overpass,sans-serif;color:var(--navy);padding-top:18px;border-top:1px solid var(--linea)}
+  .garantia dt:first-of-type{border-top:0;padding-top:0}
+  .garantia dd{margin:8px 0 18px;color:var(--tinta-suave);max-width:60ch}
+  .garantia dd a{font-weight:700;color:#8a4e14}
 
   /* Preguntas */
   .preguntas{padding:0 0 clamp(80px,11vw,128px)}
@@ -159,18 +179,20 @@
   .pie{margin-top:clamp(64px,9vw,104px);padding-top:24px;border-top:1px solid var(--linea-navy);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.88rem;color:var(--tinta-navy-suave)}
 
   @media (max-width:860px){
-    .rejilla-tareas,.limites .rejilla,.preguntas .rejilla,.panel{grid-template-columns:1fr}
+    .rejilla-tareas,.limites .rejilla,.preguntas .rejilla,.productos,.incluye,.garantia .rejilla{grid-template-columns:1fr}
     .como p{margin-left:0}
     .gratis{grid-template-columns:1fr;gap:8px;margin-left:0}
+    .garantia .rejilla > div:first-child{position:static}
   }
   @media (max-width:560px){
     body{font-size:1rem}
     .cabecera img{height:28px}
     .cabecera a.texto{font-size:.88rem}
     .cifras{grid-template-columns:1fr;gap:36px}
-    .boton{width:100%;justify-content:center}
+    .boton{width:100%;justify-content:center;white-space:normal;text-align:center}
     .hero h1{font-size:2.15rem}
     .cifra b{font-size:5.4rem}
+    .incluye ul{grid-template-columns:1fr}
   }
   @media (prefers-reduced-motion:reduce){
     *{transition-duration:.01ms !important}
@@ -182,7 +204,7 @@
 <header class="cabecera">
   <div class="envoltura">
     <img src="https://assets.cdn.filesafe.space/nkKbOarn5IwHeMv48uY9/media/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling Academy" width="160" height="34">
-    <a class="texto" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20Design%20Modeling%20Academy%20para%20AutoCAD%20y%20Revit" target="_blank" rel="noopener">Quiero el Copiloto</a>
+    <a class="texto" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20Design%20Modeling%20Academy.%20Uso%20%28AutoCAD%20o%20Revit%29%20versi%C3%B3n%3A%20" target="_blank" rel="noopener">Quiero el Copiloto</a>
   </div>
 </header>
 
@@ -191,8 +213,8 @@
     <div class="envoltura">
       <p class="producto">Copiloto Design Modeling Academy</p>
       <h1 id="titulo">La IA dibuja y revisa. <span>El plano lo firmas tú.</span></h1>
-      <p>Claude trabaja dentro de tu AutoCAD y tu Revit: ejes, columnas, zapatas, láminas y tablas. Tú apruebas cada cambio.</p>
-      <a class="boton" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20Design%20Modeling%20Academy%20para%20AutoCAD%20y%20Revit" target="_blank" rel="noopener">
+      <p>Claude trabaja dentro de tu AutoCAD o tu Revit: ejes, columnas, zapatas, láminas y tablas. Tú apruebas cada cambio.</p>
+      <a class="boton" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20Design%20Modeling%20Academy.%20Uso%20%28AutoCAD%20o%20Revit%29%20versi%C3%B3n%3A%20" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
         Quiero el Copiloto
       </a>
@@ -202,11 +224,11 @@
   <section class="tareas" aria-labelledby="t-tareas">
     <div class="envoltura">
       <h2 id="t-tareas">Lo que hace desde el primer día</h2>
-      <p class="intro">Ocho tareas de planos estructurales y de modelo BIM. Cada una termina con la forma de comprobarla en tu propio programa.</p>
+      <p class="intro">Dos productos, uno para cada programa. Ocho tareas de planos estructurales y de modelo BIM, y cada una termina con la forma de comprobarla en tu propio programa.</p>
 
       <div class="rejilla-tareas">
         <div>
-          <p class="programa">En AutoCAD</p>
+          <p class="programa">Copiloto AutoCAD</p>
           <ul class="lista-tareas">
             <li>
               <h3>Revisa las capas contra tu estándar</h3>
@@ -221,26 +243,26 @@
             <li>
               <h3>Dibuja ejes y columnas desde tu tabla</h3>
               <p>La grilla con sus burbujas y cada tipo de columna en su capa, con su etiqueta.</p>
-              <span class="comprueba"><b>Lo compruebas con</b> LIST en tres columnas al azar.</span>
+              <span class="comprueba"><b>Lo compruebas con</b> LIST en tres columnas que te indica.</span>
             </li>
             <li>
               <h3>Arma la planta de cimentación y el cuadro de zapatas</h3>
-              <p>Con las dimensiones que tú calculaste. No dimensiona: dibuja lo que decidiste.</p>
+              <p>Con las medidas que tú calculaste. No dimensiona: si falta una medida en tu tabla, se detiene y te la pide.</p>
               <span class="comprueba"><b>Lo compruebas</b> contando por tipo: plano, cuadro y tabla dan lo mismo.</span>
             </li>
             <li>
               <h3>Saca el cuadro de cantidades del plano</h3>
-              <p>Columnas por tipo y longitud de vigas por sección, a una tabla del dibujo y a Excel.</p>
+              <p>Columnas por tipo y metros de viga por sección, a una tabla del dibujo y a Excel.</p>
               <span class="comprueba"><b>Lo compruebas</b> sumando dos tipos a mano.</span>
             </li>
           </ul>
         </div>
         <div>
-          <p class="programa">En Revit</p>
+          <p class="programa">Copiloto Revit</p>
           <ul class="lista-tareas">
             <li>
               <h3>Audita el modelo sin tocarlo</h3>
-              <p>Niveles duplicados o a la misma cota, advertencias por tipo, elementos estructurales sin nivel y vistas que no están en ninguna lámina.</p>
+              <p>Niveles duplicados o a la misma cota, advertencias por tipo, elementos estructurales con nivel raro y vistas que no están en ninguna lámina.</p>
               <span class="comprueba"><b>Lo compruebas en</b> el navegador de proyecto y Revisar advertencias.</span>
             </li>
             <li>
@@ -282,10 +304,10 @@
       <div>
         <h2>Lo que necesitas</h2>
         <ul class="si">
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Una computadora con <b>Windows 10 u 11</b>.</li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>AutoCAD completo</b> y/o <b>Revit completo</b> (2022 a 2027), con tu licencia. Antes de pagar te confirmamos si tu versión está probada.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Una computadora con <b>Windows 10 u 11</b> de 64 bits.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>AutoCAD completo</b> para el Copiloto AutoCAD, o <b>Revit completo</b> (2022 a 2027) para el Copiloto Revit, con tu licencia. No sirven las versiones LT. Antes de pagar te confirmamos si tu versión está probada.</li>
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Una cuenta de <b>Claude Pro o Max</b>. El plan gratis no incluye Claude Code.</li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Una <b>copia</b> de un plano o modelo tuyo para estrenarlo.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg>Una <b>copia</b> de un plano o modelo tuyo para estrenarlo en la sesión.</li>
         </ul>
       </div>
       <div>
@@ -293,8 +315,9 @@
         <ul class="no">
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg><b>No calcula ni diseña.</b> No dimensiona zapatas, columnas ni vigas, ni verifica la norma. Eso sigue en tu hoja de cálculo y en tu criterio.</li>
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg><b>No firma.</b> Que un comando corra bien no hace correcto un plano.</li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg><b>No funciona con AutoCAD LT, Revit LT ni Mac.</b> Esas versiones no admiten los conectores que usa el Copiloto.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg><b>No funciona con AutoCAD LT, Revit LT, Mac ni las versiones web.</b> No admiten los conectores que usa el Copiloto.</li>
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg><b>No toca tu archivo original</b> ni modelos centrales compartidos: trabaja en una copia.</li>
+          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg><b>No ejecuta código</b> dentro de AutoCAD ni de Revit.</li>
           <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg><b>No incluye</b> licencias de Autodesk ni la suscripción de Claude.</li>
         </ul>
       </div>
@@ -303,32 +326,82 @@
 
   <section class="precio" aria-labelledby="t-precio">
     <div class="envoltura">
+      <div class="cabeza">
+        <h2 id="t-precio">Elige tu programa</h2>
+        <p>Un solo pago por producto. Si usas los dos programas, cada producto trae su propia sesión.</p>
+      </div>
       <div class="panel">
-        <div class="monto oscuro">
-          <h2 id="t-precio" class="nombre">Copiloto Design Modeling Academy</h2>
-          <p class="cifra-precio"><small>USD</small>147,50</p>
-          <p>Un solo pago. Incluye la sesión de instalación con el Ing. Gabriel Pantoja.</p>
-          <a class="boton" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20Design%20Modeling%20Academy%20para%20AutoCAD%20y%20Revit" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
-            Quiero el Copiloto
-          </a>
+        <div class="productos">
+          <div class="monto autocad oscuro">
+            <h3 class="nombre">Copiloto AutoCAD</h3>
+            <p class="cifra-precio"><small>USD</small>147,50</p>
+            <p class="para">Para planos estructurales en AutoCAD completo.</p>
+            <ul>
+              <li>Auditoría de capas y revisión de rótulos</li>
+              <li>Ejes y columnas desde tu tabla</li>
+              <li>Cimentación y cuadro de zapatas</li>
+              <li>Cuadro de cantidades del plano</li>
+            </ul>
+            <a class="boton" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20AutoCAD%20de%20Design%20Modeling%20Academy%20%28USD%20147%2C50%29.%20Mi%20versi%C3%B3n%20de%20AutoCAD%20es%3A%20" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+              Quiero el Copiloto AutoCAD
+            </a>
+          </div>
+          <div class="monto revit oscuro">
+            <h3 class="nombre">Copiloto Revit</h3>
+            <p class="cifra-precio"><small>USD</small>226</p>
+            <p class="para">Para modelos estructurales en Revit completo, 2022 a 2027.</p>
+            <ul>
+              <li>Auditoría del modelo en solo lectura</li>
+              <li>Láminas y vistas desde tu lista</li>
+              <li>Tablas de cantidades de columnas, vigas y cimentaciones</li>
+            </ul>
+            <a class="boton" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20Revit%20de%20Design%20Modeling%20Academy%20%28USD%20226%29.%20Mi%20versi%C3%B3n%20de%20Revit%20es%3A%20" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
+              Quiero el Copiloto Revit
+            </a>
+          </div>
         </div>
         <div class="incluye">
-          <h3>Qué incluye</h3>
+          <h3>Los dos incluyen</h3>
           <ul>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Las skills de Design Modeling Academy</b> para revisar y dibujar en AutoCAD y documentar y auditar en Revit.</li>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Los conectores</b> que dejan a Claude trabajar en tu AutoCAD y tu Revit, configurados para trabajar en copia y pedir permiso.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Una sesión en vivo de 1 hora con el Ing. Gabriel Pantoja</b> para dejarlo funcionando en tu computadora y hacer dos tareas sobre tu propio archivo.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>7 días de soporte por WhatsApp</b> desde tu sesión, para dudas de uso y fallos del Copiloto.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Garantía «queda funcionando»</b>, con las condiciones de abajo.</li>
             <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Un diagnóstico de tu computadora</b> antes de instalar, para saber si tu versión sirve.</li>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Plantillas</b> de estándar de capas, ejes y columnas, zapatas y láminas.</li>
-            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Una sesión en vivo de 1 hora con el Ing. Gabriel Pantoja</b> para dejarlo funcionando en tu computadora y hacer dos tareas sobre tu propio plano.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Las skills y el conector</b> de Design Modeling Academy, configurados para trabajar en copia y pedir permiso.</li>
+            <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><b>Plantillas</b> de estándar de capas, ejes, columnas, zapatas y láminas.</li>
           </ul>
-          <p class="nota">Si prefieres instalarlo por tu cuenta, la hora queda para tus dudas.</p>
         </div>
       </div>
 
       <div class="gratis">
         <p class="etiqueta">¿Quieres empezar gratis?</p>
-        <p>El conector de guías de Design Modeling Academy le da a Claude nuestras guías técnicas (zapata aislada, acero, memoria de cálculo, Revit con IA) para consultarlas mientras trabajas. No toca AutoCAD ni Revit. <a href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20conector%20gratis%20de%20gu%C3%ADas%20de%20Design%20Modeling%20Academy" target="_blank" rel="noopener">Pedir el conector gratis</a></p>
+        <p>El conector de guías de Design Modeling Academy le da a Claude nuestras guías técnicas (zapata aislada, acero, memoria de cálculo, Revit con IA) para consultarlas mientras trabajas. Es gratis porque no toca AutoCAD ni Revit, y no incluye sesión. <a href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20conector%20gratis%20de%20gu%C3%ADas%20de%20Design%20Modeling%20Academy" target="_blank" rel="noopener">Pedir el conector gratis</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="garantia" id="garantia" aria-labelledby="t-garantia">
+    <!-- POR VALIDAR (Dayana): condiciones de la garantía redactadas el 1-dic-2026. Quitar el aviso .por-validar al publicar. -->
+    <div class="envoltura rejilla">
+      <div>
+        <h2 id="t-garantia">La garantía</h2>
+        <p class="promesa">Si al terminar la sesión no quedó funcionando, <em>te damos otra sesión gratis</em>. Si tampoco, te devolvemos tu dinero.</p>
+      </div>
+      <div>
+        <p class="por-validar">Borrador por validar con Dayana antes de publicar: condiciones, plazos y medio de devolución.</p>
+        <dl>
+          <dt>Qué cubre</dt>
+          <dd>Que el Copiloto quede funcionando en tu computadora: el conector se conecta a tu AutoCAD o tu Revit y hace la primera lectura de tu archivo. Si al final de la sesión de 1 hora no lo logramos por una causa del kit o de la instalación, agendamos una segunda sesión sin costo dentro de tus 7 días de soporte. Si después de esa segunda sesión sigue sin funcionar, te devolvemos el 100 % de lo que pagaste por ese producto.</dd>
+          <dd>Y antes de la sesión: si el diagnóstico de tu computadora muestra que no cumple los requisitos (por ejemplo, tienes AutoCAD LT o una versión que no probamos), te devolvemos el 100 % y no se hace la sesión.</dd>
+          <dt>Cómo se pide</dt>
+          <dd>Por el mismo WhatsApp de ventas, con tu comprobante de pago y una línea sobre qué no funcionó. <a href="https://wa.me/593984372010?text=Hola%2C%20compr%C3%A9%20el%20Copiloto%20de%20Design%20Modeling%20Academy%20y%20quiero%20pedir%20la%20garant%C3%ADa.%20Mi%20comprobante%20es%3A%20" target="_blank" rel="noopener">Pedir la garantía</a></dd>
+          <dt>En qué plazo</dt>
+          <dd>Se pide dentro de los 7 días siguientes a tu sesión. La segunda sesión se agenda dentro de esos mismos 7 días. La devolución se hace por el mismo medio de pago en un máximo de 10 días hábiles desde que la confirmamos.</dd>
+          <dt>Qué no cubre</dt>
+          <dd>Que Claude se equivoque en un resultado: por eso cada número sale con la forma de comprobarlo. Tampoco cubre las licencias de Autodesk, tu suscripción de Claude ni sus límites de uso, cambios que hagas en tu computadora después de la sesión (una actualización de Windows, AutoCAD o Revit: eso lo atiende el soporte dentro de los 7 días), ni cambiar de opinión cuando el Copiloto ya quedó funcionando.</dd>
+        </dl>
       </div>
     </div>
   </section>
@@ -338,12 +411,16 @@
       <h2 id="t-preguntas">Preguntas antes de comprar</h2>
       <div>
         <details>
-          <summary>¿Funciona con AutoCAD LT?</summary>
-          <p>No. Autodesk documenta que AutoCAD LT no puede ser controlado por programas externos, y el Copiloto es uno. Necesitas AutoCAD completo en Windows. Revit LT tampoco admite complementos.</p>
+          <summary>¿Funciona con AutoCAD LT o Revit LT?</summary>
+          <p>No. Autodesk documenta que AutoCAD LT no puede ser controlado por programas externos, y el Copiloto es uno. Revit LT no admite complementos. Necesitas la versión completa en Windows.</p>
         </details>
         <details>
           <summary>¿Qué versiones de AutoCAD y Revit sirven?</summary>
           <p>Las versiones completas para Windows. En Revit, de 2022 a 2027. Antes de que pagues te pedimos tu versión exacta y te confirmamos si está probada.</p>
+        </details>
+        <details>
+          <summary>¿Puedo comprar los dos?</summary>
+          <p>Sí. Cada producto tiene su precio y su propia sesión de 1 hora con el Ing. Gabriel Pantoja, con sus 7 días de soporte y su garantía.</p>
         </details>
         <details>
           <summary>¿Qué plan de Claude necesito?</summary>
@@ -351,11 +428,19 @@
         </details>
         <details>
           <summary>¿Calcula mi estructura?</summary>
-          <p>No. Dibuja y revisa lo que tú ya calculaste: si le pasas la tabla de zapatas, dibuja esas zapatas y su cuadro. El diseño y la firma siguen siendo tuyos.</p>
+          <p>No. Dibuja y revisa lo que tú ya calculaste: si le pasas la tabla de zapatas, dibuja esas zapatas y su cuadro. Si le pides que dimensione, te dice que no. El diseño y la firma siguen siendo tuyos.</p>
         </details>
         <details>
           <summary>¿Puede dañar mi plano o mi modelo?</summary>
           <p>Trabaja sobre una copia y te pide permiso antes de cada cambio. Tu archivo original no se abre para escribir. Aun así, revisa cada resultado antes de usarlo.</p>
+        </details>
+        <details>
+          <summary>¿Qué incluye el soporte de 7 días?</summary>
+          <p>Dudas de uso, fallos del Copiloto y reinstalarlo si algo se rompe, por WhatsApp, durante los 7 días siguientes a tu sesión. No incluye revisar o corregir tus planos ni tus cálculos.</p>
+        </details>
+        <details>
+          <summary>¿Y después de los 7 días?</summary>
+          <p>El Copiloto sigue instalado y funcionando en tu computadora. Si una versión nueva de AutoCAD o Revit lo deja de hacer funcionar, escríbenos y te decimos si ya está probada.</p>
         </details>
         <details>
           <summary>¿Mis planos salen de mi computadora?</summary>
@@ -377,7 +462,7 @@
     <div class="envoltura">
       <h2 id="t-cierre">La IA dibuja y revisa. <span>El plano lo firmas tú.</span></h2>
       <p>Escríbenos tu versión de AutoCAD o Revit y te decimos si el Copiloto funciona en tu computadora antes de que pagues.</p>
-      <a class="boton" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20Design%20Modeling%20Academy%20para%20AutoCAD%20y%20Revit" target="_blank" rel="noopener">
+      <a class="boton" href="https://wa.me/593984372010?text=Hola%2C%20quiero%20el%20Copiloto%20Design%20Modeling%20Academy.%20Uso%20%28AutoCAD%20o%20Revit%29%20versi%C3%B3n%3A%20" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
         Quiero el Copiloto
       </a>
