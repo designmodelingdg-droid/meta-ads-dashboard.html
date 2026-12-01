@@ -143,7 +143,7 @@ El detalle paso a paso está en `.claude/agents/programador-dma.md` y los script
 - Drive al día: 33 piezas con sus textos corregidos y los cuadros limpios de historias.
 
 **Lo que quedó fuera y por qué**
-- Navidad (en el feed, 8 piezas de venta y 2 saludos; la publicación de LinkedIn, 1 artículo, 3 correos y sus mensajes de comunidades): retenida hasta que la landing de la promo responda. Desde el 30-nov, 2 de sus reels van en historias (ver «Cambios del 30-nov»).
+- Navidad (en el feed, 8 piezas de venta y 2 saludos; la publicación de LinkedIn, 1 artículo, 3 correos y sus mensajes de comunidades): retenida hasta que la landing de la promo responda. Desde el 30-nov, 2 de sus reels van en historias (ver «Cambios del 30-nov»). **Liberada el 1-dic**: la landing ya responde y lo del planificador quedó programado (ver «Landing de Navidad lista, piezas programadas (1-dic)»). Siguen esperando el «sí» de Dayana los 3 correos, y el artículo del blog del 12-dic sigue sin agendar.
 - 4 reels y 4 cuadros de historia que graba Gabriel: se editan y programan cuando lleguen.
 - Cuadros de historia con sticker, LinkedIn en perfiles personales y la encuesta de LinkedIn: a mano.
 
@@ -156,7 +156,7 @@ El detalle paso a paso está en `.claude/agents/programador-dma.md` y los script
 | ACERO | 3-dic | 14-dic | OpenReply | Por publicación, la crea el flujo | En la configuración del flujo |
 | TEMARIO | 4-dic (como segunda llamada, desde el 3-dic) | 3-dic (la contesta una persona) | OpenReply | Una campaña para todo el mes; encender el 2-dic | Creada y apagada el 27-nov, con el visto bueno de Dayana al texto |
 | MEMORIA | 5-dic | 7-dic | OpenReply | Por publicación, la crea el flujo | En la configuración del flujo |
-| NAVIDAD | 7-dic | — | OpenReply en Instagram, GoHighLevel en las demás | Una campaña para todo el mes | Creada y apagada. Solo se enciende con la landing lista: el 27-nov daba 404. Hay una tarea para el 4-dic |
+| NAVIDAD | 7-dic | — | OpenReply en Instagram, GoHighLevel en las demás | Una campaña para todo el mes | Creada y apagada. Solo se enciende con la landing lista: el 27-nov daba 404; desde el 1-dic responde 200. La enciende la tarea del 4-dic |
 | MÁSTER | 17-dic (como segunda llamada, desde el 1-dic) | 10-dic (la contesta una persona) | OpenReply | Una campaña para todo el mes; encender el 30-nov | Creada y apagada el 27-nov, con el visto bueno de Dayana al texto |
 | COTIZA | 13-dic | 11-dic | OpenReply | Una campaña para todo el mes («cualquier publicación»); encender el 12-dic | Creada y apagada el 27-nov, con el visto bueno de Dayana al texto |
 | ESTRUCTURAS | — | 17-dic | Sin automatización asignada | Pendiente de decidir (la matriz dice «la contesta una persona») | — |
@@ -271,6 +271,21 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - Lo que se quitó: la landing de Pages `navisworks-checklist/` ahora manda al hub de recursos; `navisworks-checklist/GUIA-MONTAJE.md` quedó marcado RETIRADO (su Paso 4, cambiar el enlace de la campaña al formulario, queda anulado); la nota de diciembre dice que NAVISWORKS se retiró.
 - Lo que NO se tocó: la campaña vieja de OpenReply «CHECKLIST NAVISWORKS» (atada al post de septiembre DdRyKTvm9mI, escucha BIM e IA) sigue mandando a `navisworks-checklist/guia.html?acceso=dm2026`, que da 200. Por eso `guia.html` y `gracias-agenda.html` siguen en Pages. Si Dayana apaga esa campaña, se retiran también.
 - La guía `coordinacion-navisworks` del conector MCP se queda como método (v1.0.1): no ofrece el checklist.
+
+**Landing de Navidad lista, piezas programadas (1-dic; Dayana: «ya está hecha la landing de navidad, es esta, para actualizar»)**
+- La landing es https://funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos y responde 200 desde el 1-dic. Es la misma dirección que ya llevaban la matriz, la página de aprobación, los correos, el blog, las comunidades (con el P. D. del 9, 15, 22 y 29-dic) y LinkedIn: no hubo que cambiar ningún enlace, solo las notas de «da 404» y «sigue RETENIDA».
+- Repaso del planificador antes de crear (`get-posts`, programadas y borradores del 1-dic al 7-ene): ninguna publicación llevaba un enlace de Navidad viejo ni un P. D. con la promo. No hubo `edit-post`.
+- Programadas y verificadas (29 publicaciones nuevas, todas 201, ninguna duplicada; `get-posts` después: 29 de 29 con su texto, archivos, hora, tipo y cuenta):
+  - Feed, Instagram, Facebook y Threads a las 10:00 de Ecuador: `nav-lanzamiento-papeles-reel` (lun 7-dic, reel), `nav-40-cursos-carrusel` (mié 9), `nav-que-incluye-carrusel` (vie 11), `nav-fragmento-clase-1-reel` (lun 14, reel), `nav-regala-carrusel` (vie 18), `nav-que-curso-te-toca-post` (mié 23), `nav-fragmento-clase-2-reel` (lun 28, reel), `nav-jefes-vuelven-post` (lun 4-ene). Threads sin la palabra ni el enlace, como el resto del mes.
+  - LinkedIn de la página: `nav-li-1207-promo-navidad` el lun 7-dic a las 8:00 (la hora de la página en todo el mes; la matriz decía 10:00), con el enlace de la promo en el primer comentario.
+  - Historias de video, Instagram y Facebook, a las 10:00 (la hora de la matriz): `nav-regalo-reel` (mié 16-dic) y `nav-equipo-escondido-reel` (lun 21-dic). No muestran ningún post del feed, así que la regla de «después del post» no les toca. Por API no se puede poner el sticker de enlace que pedía el plan del 30-nov: si Dayana lo quiere, se sube a mano un cuadro aparte con el sticker. Las respuestas «NAVIDAD» a historias llegan por mensaje directo a GoHighLevel.
+  - `nav-nochebuena-post`, `dic-navidad-post` y `nav-ano-nuevo-post` ya estaban programados desde el 27-nov; no se tocaron.
+- Registro: `prognav/creados.json` (llave → id de GoHighLevel) y `prog/hechos.json` actualizado en la carpeta de trabajo.
+- Página de aprobación: las 11 fichas cambian «Sigue RETENIDA…» por «programada en GoHighLevel» y la de LinkedIn su etiqueta «hoy da 404». Textos y respuestas de Dayana sin tocar.
+- Matriz: notas de 404 y de retención actualizadas en `guiones-completos.json` y `calendario-diciembre.json`; los 4 mensajes de comunidades del 9, 15, 22 y 29-dic llevan ahora en la matriz el mismo P. D. de Navidad que el texto aprobado de la página (antes solo estaba en la página). Artefacto, JSON completo y vista de artes regenerados; verificador en 0 fallas.
+- Comunidades de WhatsApp: la tarea diaria toma el texto de la página de aprobación y comprueba cada enlace con curl; desde hoy da 200, así que los nav-comu y los P. D. salen. En `dma-sales-assistant` solo están las imágenes (`envios/comunidades-dic/`): no había textos ni enlaces que cambiar.
+- Queda pendiente: los 3 correos de Navidad (7, 16-dic y 4-ene) esperan el «sí» de Dayana al envío; el artículo `nav-blog-1212-promo-navidad` (sáb 12-dic) no está agendado en el blog; confirmar que los cursos de los dos fragmentos de clase (naves industriales en SAP2000 y cimentaciones) están entre los 40 de la promo; los dos videos de historia terminan con «Comenta NAVIDAD» y el logo de Autodesk ATC (ya aprobados así); `nav-fragmento-clase-2-reel` sigue en «cambiar» en la página aunque el video corregido ya tiene la música y los cortes que pidió (se programó por la aprobación general del 26-nov a lo corregido).
+- Al volver a correr `plan.py` sin retenciones, quiere mover a las 10:45 el cuadro 2 de las historias del 21 y 28-dic y del 4-ene, porque ahora esos días hay post de Navidad. No se movieron: el cuadro 1 de esos días no muestra el post de Navidad (21-dic y 28-dic muestran carruseles de otro día y el 4-ene el post del 2-ene), y ya estaban en «Pendiente de Dayana» del 1-dic.
 
 **Lecciones para el mes siguiente**
 - Montar las palabras al programar el mes, no cuando ya salió la pieza: las de venta, apagadas y con fecha de encendido; las de recurso, dentro de la configuración del flujo.
