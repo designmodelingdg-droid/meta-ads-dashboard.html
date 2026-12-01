@@ -111,6 +111,9 @@ Cada palabra la contesta **una sola** herramienta:
 - **NIVEL y MEMORIA ya salen solo por OpenReply** (Dayana apagó su disparador en GHL el 23-nov-2026). Las demás pasan a OpenReply al montar su campaña, y en ese momento se apaga su disparador en GHL.
 - **Las campañas de OpenReply las hace Dayana.**
 
+- **MCP** (conector de guías, desde el 1-dic-2026): OpenReply, campaña apagada hasta el 15-dic, enlace https://mcp.dgdesignmodeling.com/conector. Las respuestas a historias no llegan a OpenReply: una historia manda a comentar en el post.
+- **TikTok y YouTube:** no hay mensajes automáticos; la tarea diaria de comentarios contesta con el enlace del recurso (Dayana, 1-dic-2026).
+
 > *Cambio del 23-nov-2026 (Dayana):* hasta esa fecha las palabras con embudo (ZAPATA, ACERO, NIVEL, MEMORIA, DYNAMO) y BIM/IA vivían en GHL. Desde la matriz de diciembre, GHL queda solo con ZAPATA. Si `fuentes/openreply/campanas.json` todavía muestra una palabra en las dos (es una foto de la última corrida), el calendario del mes la anota en `automatizacion_confirmada` y `verificar_matriz_mes.py` lo informa en vez de avisar.
 
 > *De dónde sale esta regla:* en septiembre MEMORIA la escuchaban dos campañas de OpenReply y un workflow de GHL. La primera que contestaba se quedaba con la conversación y las demás fallaban: 30 DM fallidos. DYNAMO falló 4 de 4, y el checklist de Navisworks (BIM/IA) 3 de 5. `verificar_matriz_mes.py` avisa si una palabra del mes está montada en las dos.
