@@ -15362,10 +15362,10 @@
     "facebook"
    ],
    "red_principal": "instagram",
-   "fecha": "2026-12-02T14:00:00Z",
+   "fecha": "2026-12-02T15:15:00Z",
    "fecha_iso": "2026-12-02",
    "fecha_etiqueta": "Mié 2 dic",
-   "hora_ecuador": "09:00",
+   "hora_ecuador": "10:15",
    "semana": "Semana 1 (1-6 dic)",
    "tipo": "valor",
    "producto": "Diplomado de Cálculo Estructural",
@@ -15380,19 +15380,22 @@
      "n": 1,
      "visual": "Repost del reel del día (la zapata que se levanta de un lado).",
      "texto": "¿Dimensionas tu zapata solo con la carga… o también con el momento? 🙋",
-     "sticker": "ENCUESTA: «Solo P/A» / «Con momento»"
+     "sticker": "ENCUESTA: «Solo P/A» / «Con momento»",
+     "hora_ecuador": "se sube a mano entre las 10:15 y las 10:45, después del reel de las 10:00"
     },
     {
      "n": 2,
      "visual": "Texto sobre foto real de una excavación con una zapata armada (banco de imágenes).",
      "texto": "Si la excentricidad (M/P) pasa de un sexto del lado, la zapata deja de apoyar entera y la presión en el borde se dispara.",
-     "sticker": "QUIZ: «¿Desde qué excentricidad se despega?» L/6 ✅ / L/2 / L/10"
+     "sticker": "QUIZ: «¿Desde qué excentricidad se despega?» L/6 ✅ / L/2 / L/10",
+     "hora_ecuador": "a mano, después del cuadro 1 (antes de las 10:45)"
     },
     {
      "n": 3,
      "visual": "Cierre invertido ámbar.",
      "texto": "Respóndeme ZAPATA y te mando la calculadora de zapatas gratis.",
-     "sticker": "RESPONDER CON «ZAPATA» (la contesta GHL)."
+     "sticker": "RESPONDER CON «ZAPATA» (la contesta GHL).",
+     "hora_ecuador": "10:45 (antes 9:30)"
     }
    ],
    "cta": {
@@ -15411,7 +15414,14 @@
     "composicion": "ninguna",
     "uso": "Repost del reel y quiz sobre foto: sin Remotion."
    },
-   "nota_replan": "26-nov: los cuadros 1 y 2 se reescribieron porque hacían repost del reel descartado (zapata del proyecto anterior). El cuadro 3 no cambia."
+   "nota_replan": "26-nov: los cuadros 1 y 2 se reescribieron porque hacían repost del reel descartado (zapata del proyecto anterior). El cuadro 3 no cambia.",
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1203",
@@ -15485,10 +15495,10 @@
     "facebook"
    ],
    "red_principal": "instagram",
-   "fecha": "2026-12-04T14:00:00Z",
+   "fecha": "2026-12-04T15:15:00Z",
    "fecha_iso": "2026-12-04",
    "fecha_etiqueta": "Vie 4 dic",
-   "hora_ecuador": "09:00",
+   "hora_ecuador": "10:15",
    "semana": "Semana 1 (1-6 dic)",
    "tipo": "valor",
    "producto": "Especialización en Acero con Tutor IA",
@@ -15501,15 +15511,17 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost del post del testimonio del día.",
+     "visual": "Repost del post del testimonio del día (sale a las 10:15, después del post de las 10:00). Debajo de la portada: «Ya está en nuestro perfil 👉 @design_modeling_dg». Sin botón dibujado.",
      "texto": "Lo que cambió para un alumno de Acero. 👉",
-     "sticker": "Ninguno (se toca y lleva al post)."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "10:15 (antes 9:00)"
     },
     {
      "n": 2,
      "visual": "Texto sobre azul.",
      "texto": "¿En qué estás atascado esta semana con tu cálculo?",
-     "sticker": "CAJA DE PREGUNTAS. Las 3 mejores se contestan el lunes."
+     "sticker": "CAJA DE PREGUNTAS. Las 3 mejores se contestan el lunes.",
+     "hora_ecuador": "a mano, después del cuadro 1"
     }
    ],
    "cta": {
@@ -15527,7 +15539,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "ninguna",
     "uso": "Repost del post del testimonio + caja de preguntas."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1207",
@@ -15555,9 +15574,10 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost de la portada del carrusel del día.",
+     "visual": "Portada del carrusel de cuantías (sale el sáb 5-dic, con la portada nueva del 30-nov). Debajo: «Ya está en nuestro perfil 👉 @design_modeling_dg». Sin botón dibujado.",
      "texto": "El ACI te deja 8 % de acero en columnas. La NEC, 3 %. 👀",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "9:00 (sin cambio: el post ya salió)"
     },
     {
      "n": 2,
@@ -15593,7 +15613,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "ninguna",
     "uso": "Repost del carrusel; respuestas de la caja en lámina de marca."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1208",
@@ -15605,10 +15632,10 @@
     "facebook"
    ],
    "red_principal": "instagram",
-   "fecha": "2026-12-08T14:00:00Z",
+   "fecha": "2026-12-08T15:15:00Z",
    "fecha_iso": "2026-12-08",
    "fecha_etiqueta": "Mar 8 dic",
-   "hora_ecuador": "09:00",
+   "hora_ecuador": "10:15",
    "semana": "Semana 2 (7-13 dic)",
    "tipo": "valor",
    "producto": "Máster",
@@ -15623,19 +15650,22 @@
      "n": 1,
      "visual": "Repost del reel del día (los 3 orígenes de Revit).",
      "texto": "Vinculaste estructura y apareció a kilómetros de arquitectura. ¿Te pasó?",
-     "sticker": "QUIZ: «¿Cuál de los 3 orígenes de Revit nunca se mueve?» Origen interno ✅ / Punto base / Punto de reconocimiento"
+     "sticker": "QUIZ: «¿Cuál de los 3 orígenes de Revit nunca se mueve?» Origen interno ✅ / Punto base / Punto de reconocimiento",
+     "hora_ecuador": "se sube a mano entre las 10:15 y las 10:45, después del reel de las 10:00"
     },
     {
      "n": 2,
      "visual": "Foto real del problema: pantalla de Revit con dos modelos vinculados que no coinciden (captura del equipo), con el texto encima.",
      "texto": "El origen interno no se mueve. El punto base es tu referencia local. El de reconocimiento lleva las coordenadas reales. Se acuerda uno antes de modelar.",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "10:45 (antes 9:30)"
     },
     {
      "n": 3,
      "visual": "Cierre invertido ámbar.",
      "texto": "Respóndeme NIVEL y te mando el test para ver si ya estás listo para coordinar disciplinas.",
-     "sticker": "RESPONDER CON «NIVEL»."
+     "sticker": "RESPONDER CON «NIVEL».",
+     "hora_ecuador": "10:46 (antes 9:31)"
     }
    ],
    "cta": {
@@ -15654,7 +15684,14 @@
     "composicion": "ninguna",
     "uso": "Repost del reel de simbología."
    },
-   "nota_replan": "26-nov: los cuadros 1 y 2 se reescribieron porque hacían repost del reel descartado (N+3,00 / N+2,95). El cuadro 2 ya pide una foto del problema, como comentó Dayana. El cuadro 3 no cambia."
+   "nota_replan": "26-nov: los cuadros 1 y 2 se reescribieron porque hacían repost del reel descartado (N+3,00 / N+2,95). El cuadro 2 ya pide una foto del problema, como comentó Dayana. El cuadro 3 no cambia.",
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1209",
@@ -15682,9 +15719,10 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost del reel de Gabriel del día.",
+     "visual": "Portada del post del 25-nov «Te devolvieron la memoria de cálculo. Otra vez.». Debajo: «Ya está en nuestro perfil 👉 @design_modeling_dg». Sin botón dibujado.",
      "texto": "Te devolvieron la memoria… y el cálculo estaba bien. 😤",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "9:00 (sin cambio: el post ya salió)"
     },
     {
      "n": 2,
@@ -15714,7 +15752,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "ninguna",
     "uso": "Repost del reel de Gabriel (ya es selfie de cámara)."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1210",
@@ -15804,9 +15849,10 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost de la portada del carrusel del día.",
+     "visual": "Portada del carrusel de honorarios (sale el dom 13-dic). Debajo: «Sale el domingo 13 a las 10:00 en nuestro perfil 👉 @design_modeling_dg». Sin botón dibujado.",
      "texto": "Ganaste el proyecto. Perdiste plata en la tercera revisión. 💸",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "9:00 (sin cambio)"
     },
     {
      "n": 2,
@@ -15842,7 +15888,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "ninguna",
     "uso": "Repost del carrusel de honorarios."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1214",
@@ -15870,9 +15923,10 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost de la portada del carrusel del día.",
+     "visual": "Portada del carrusel de deflexiones (sale el sáb 19-dic). Debajo: «Sale el sábado 19 a las 10:00 en nuestro perfil 👉 @design_modeling_dg». Sin botón dibujado.",
      "texto": "¿Usas el mismo límite de deflexión para todo? 🤔",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "9:00 (sin cambio)"
     },
     {
      "n": 2,
@@ -15908,7 +15962,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "ninguna",
     "uso": "Repost del carrusel de deflexiones + quiz."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1215",
@@ -15920,10 +15981,10 @@
     "facebook"
    ],
    "red_principal": "instagram",
-   "fecha": "2026-12-15T14:00:00Z",
+   "fecha": "2026-12-15T15:15:00Z",
    "fecha_iso": "2026-12-15",
    "fecha_etiqueta": "Mar 15 dic",
-   "hora_ecuador": "09:00",
+   "hora_ecuador": "10:15",
    "semana": "Semana 3 (14-20 dic)",
    "tipo": "valor",
    "producto": "Especialización en Acero con Tutor IA",
@@ -15938,19 +15999,22 @@
      "n": 1,
      "visual": "Repost del reel de Gabriel del día.",
      "texto": "Ratio 1,4. ¿Subes el perfil o revisas el modelo? 🔩",
-     "sticker": "ENCUESTA: «Subo el perfil» / «Reviso el modelo»"
+     "sticker": "ENCUESTA: «Subo el perfil» / «Reviso el modelo»",
+     "hora_ecuador": "se sube a mano entre las 10:15 y las 10:45, después del reel de Gabriel de las 10:00 (cuando esté grabado)"
     },
     {
      "n": 2,
      "visual": "Texto sobre azul.",
      "texto": "Antes de cambiar la sección: apoyos, longitudes de pandeo y viento.",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "10:45 (antes 9:30)"
     },
     {
      "n": 3,
      "visual": "Cierre invertido ámbar.",
      "texto": "Respóndeme ACERO y te mando las 5 verificaciones.",
-     "sticker": "RESPONDER CON «ACERO»."
+     "sticker": "RESPONDER CON «ACERO».",
+     "hora_ecuador": "10:46 (antes 9:31)"
     }
    ],
    "cta": {
@@ -15968,7 +16032,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "AnatomyConexion-vertical",
     "uso": "Frame 2: los 13 s de la conexión viga-columna a momento como fondo del texto (apoyos y uniones). Frame 1: repost del reel."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1216",
@@ -15996,9 +16067,10 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost del clip del workshop del día.",
+     "visual": "Portada del clip de niveles duplicados (sale el dom 20-dic). Debajo: «Sale el domingo 20 a las 10:00 en nuestro perfil 👉 @design_modeling_dg». Sin botón ni triángulo de play.",
      "texto": "La IA encontró 3 niveles a la misma altura en un modelo real. 👀",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "9:00 (sin cambio)"
     },
     {
      "n": 2,
@@ -16028,7 +16100,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "ninguna",
     "uso": "Repost del clip del workshop."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1217",
@@ -16126,13 +16205,15 @@
      "n": 2,
      "visual": "Portada del video de YouTube de hoy (yt6).",
      "texto": "Hoy en YouTube: la IA dijo 1.880 muros y Revit dice 1.859. ¿Quién contó bien? 👉",
-     "sticker": "ENLACE al video «La IA dijo 1.880 muros. Revit dice 1.859. ¿Quién contó bien?» (yt6, sale hoy a las 10:00)."
+     "sticker": "ENLACE al video «La IA dijo 1.880 muros. Revit dice 1.859. ¿Quién contó bien?» (yt6, sale hoy a las 10:00).",
+     "hora_ecuador": "se sube a mano entre las 10:15 y las 10:45, después del video de YouTube de las 10:00"
     },
     {
      "n": 3,
      "visual": "Lámina simple.",
      "texto": "Del 24 al 25 y del 31 al 1 el equipo descansa. El resto de días respondemos como siempre.",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "10:45 (antes 9:30)"
     }
    ],
    "cta": {
@@ -16152,7 +16233,14 @@
     "uso": "Frame 3 (horario de fiestas): selfie corta de Gabriel con su voz, en la plantilla Faltan cambiando gabriel8.mp4 y words8.json; si no hay selfie, lámina simple.",
     "selfie": "G-03e (opcional)"
    },
-   "pendiente_arte": "Texto de cuadros cambiado: regenerar láminas"
+   "pendiente_arte": "Texto de cuadros cambiado: regenerar láminas",
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1221",
@@ -16282,9 +16370,10 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost del reel del día.",
+     "visual": "Portada del reel «5 tipos de cimentación» (ya publicado). Debajo: «Ya está en nuestro perfil 👉 @design_modeling_dg». Sin botón ni triángulo de play.",
      "texto": "Las 5 cimentaciones y cuándo va cada una. Guárdalo. 📌",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "9:00 (sin cambio: el reel ya está publicado)"
     },
     {
      "n": 2,
@@ -16308,7 +16397,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "ninguna",
     "uso": "Repost del reel de 5 cimentaciones."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-hist-1228",
@@ -16429,10 +16525,10 @@
     "facebook"
    ],
    "red_principal": "instagram",
-   "fecha": "2026-12-30T14:00:00Z",
+   "fecha": "2026-12-30T15:15:00Z",
    "fecha_iso": "2026-12-30",
    "fecha_etiqueta": "Mié 30 dic",
-   "hora_ecuador": "09:00",
+   "hora_ecuador": "10:15",
    "semana": "Semana 5 (28 dic-3 ene) · fiestas",
    "tipo": "valor",
    "producto": "Máster",
@@ -16445,15 +16541,17 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost del post del día.",
+     "visual": "Repost del post del día (sale a las 10:15, después del post de las 10:00). Debajo: «Ya está en nuestro perfil 👉 @design_modeling_dg». Sin botón dibujado.",
      "texto": "La tabla de pesos por varilla. Para tu primer presupuesto de 2027. 📌",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "10:15 (antes 9:00)"
     },
     {
      "n": 2,
      "visual": "Texto sobre azul.",
      "texto": "¿Qué quieres aprender en 2027?",
-     "sticker": "CAJA DE PREGUNTAS (insumo para la matriz de enero)."
+     "sticker": "CAJA DE PREGUNTAS (insumo para la matriz de enero).",
+     "hora_ecuador": "a mano, después del cuadro 1"
     }
    ],
    "cta": {
@@ -16471,7 +16569,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "ninguna",
     "uso": "Repost del post de la tabla + caja de preguntas."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "ene-hist-0104",
@@ -16615,9 +16720,10 @@
    "historias": [
     {
      "n": 1,
-     "visual": "Repost del post del testimonio del día.",
+     "visual": "Portada del post del testimonio del Máster (salió el dom 3-ene). Debajo: «Ya está en nuestro perfil 👉 @design_modeling_dg». Sin botón dibujado.",
      "texto": "De modelar a coordinar: lo que cambió para un egresado del Máster. 👉",
-     "sticker": "Ninguno."
+     "sticker": "Ninguno.",
+     "hora_ecuador": "9:00 (sin cambio: el post ya salió)"
     },
     {
      "n": 2,
@@ -16641,7 +16747,14 @@
     "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
     "composicion": "RutaMaster-vertical",
     "uso": "Frame 1: repost del post del testimonio. Frame 2: RutaMaster-vertical completo bajo la encuesta de bloques."
-   }
+   },
+   "cambios": [
+    {
+     "fecha": "2026-12-01",
+     "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
+     "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+    }
+   ]
   },
   {
    "id": "dic-comu-1202-zapata",
