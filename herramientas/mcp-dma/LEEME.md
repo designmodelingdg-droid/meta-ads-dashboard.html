@@ -97,9 +97,14 @@ scripts/sonda-http.sh https://mcp.dgdesignmodeling.com/mcp
 El código del conector solo existe en `claude/apify-reel-stats-matrix-iihc3x`; la
 rama por defecto del repositorio (`claude/remote-control-setup-GUe3f`) todavía no lo
 tiene. Por eso el dominio está **atado a esa rama** (Settings → Domains → Git
-Branch): cada push a ella vuelve a desplegar y el dominio sirve lo último, sin
-tocar nada. Un push a la rama por defecto dispara un despliegue de producción
-que falla (no encuentra `herramientas/mcp-dma`) y **no afecta al dominio**.
+Branch): cada push a ella crea un despliegue de vista previa y el dominio pasa
+solo a lo último (comprobado el 1-dic con el commit b6b8ff4: la guía
+`coordinacion-navisworks` 1.0.1 salió en el dominio sin tocar nada). Los pushes de
+otras ramas que no tienen la carpeta (por ejemplo `gh-pages`) crean un despliegue
+que falla al no encontrar `herramientas/mcp-dma`: es ruido y **no afecta al dominio**.
+El primer despliegue (creado por API) quedó como producción en
+`mcp-dma-design-modeling-academy-s-projects.vercel.app`; esa URL no se actualiza
+con los pushes y no hay que usarla.
 
 **Cuando el conector se fusione en la rama por defecto:** Vercel → proyecto
 `mcp-dma` → Settings → Domains → `mcp.dgdesignmodeling.com` → Edit → quitar la
