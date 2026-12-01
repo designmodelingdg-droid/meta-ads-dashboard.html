@@ -1908,91 +1908,156 @@
           "fecha_iso": "2026-12-16",
           "hora": "2026-12-16T15:00:00Z",
           "semana": "Semana 3 (14-20 dic)",
-          "id": "dic-ws-clip-muros-reel",
-          "titulo": "La IA dijo 1.880 muros. Revit contó 1.859",
-          "tipo": "problema",
-          "formato_publicacion": "POST (1 imagen 4:5) · del banco de reserva (clip del workshop 17-nov, pasado a imagen)",
+          "id": "dic-conector-mcp-carrusel",
+          "titulo": "Le pides a la IA que revise tu plano y no sabes con qué método lo hizo",
+          "tipo": "solución",
+          "formato_publicacion": "CARRUSEL (8 láminas, 4:5) · conector MCP, CTA «Comenta MCP»",
           "redes": [
             "instagram",
             "facebook",
             "threads"
           ],
-          "intencion": "problema",
-          "intencion_dic": "problema",
-          "producto": "Máster BIM Management + IA por bloques (solo se invita a agendar; nunca precio)",
-          "cta": "Comenta GUIA",
-          "palabra": "GUIA",
+          "intencion": "solución",
+          "intencion_dic": "referencia",
+          "producto": "Conector MCP de Design Modeling Academy (gratis) · lead magnet",
+          "cta": "Comenta MCP (Instagram, OpenReply) · Facebook: enlace directo a https://mcp.dgdesignmodeling.com/conector · Threads: pregunta abierta",
+          "palabra": "MCP",
           "canal_dm": "OpenReply",
           "cta_info": null,
-          "estado": "DISEÑADO (30-nov) · imagen 4:5 · Agregada el 30-nov desde el banco de reserva por pedido de Dayana",
-          "nota": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana. El día quedó libre al pasar a historias la pieza de Navidad. Dolor primero + palabra de recurso viva (GUIA); no repite palabra de la semana.",
+          "estado": "DISEÑADO (1-dic) · aprobado por Dayana el 1-dic («sí, está bien el carrusel») · programado en GHL para el mié 16-dic 10:00",
+          "nota": "Pedido y aprobado por Dayana el 1-dic (pieza al estilo de Df65vcAiGlI con el conector MCP). Ocupa el lugar de dic-ws-clip-muros-reel, que vuelve al banco de reserva. Campaña MCP de OpenReply «cualquier publicación», creada apagada; se enciende el 15-dic.",
           "contenido": {
             "grupo": "GRUPO 1 · Feed",
-            "formato": "post",
-            "formato_detalle": "POST (1 imagen 4:5) · del banco de reserva (clip del workshop 17-nov, pasado a imagen)",
+            "id": "dic-conector-mcp-carrusel",
+            "titulo": "Le pides a la IA que revise tu plano y no sabes con qué método lo hizo",
+            "formato": "carrusel",
+            "formato_detalle": "CARRUSEL (8 láminas, 4:5) · conector MCP, CTA «Comenta MCP»",
             "redes": [
               "instagram",
               "facebook",
               "threads"
             ],
-            "fecha": "2026-12-16",
-            "semana": "Semana 3 (14-20 dic)",
-            "producto": "Máster (Bloque 4 · Especialista BIM + IA)",
-            "audiencia": "Ingeniero o arquitecto que trabaja en Revit y quiere usar IA sobre su modelo",
-            "estado": "DISEÑADO (30-nov) · imagen 4:5 · Agregada el 30-nov desde el banco de reserva por pedido de Dayana",
-            "eje": "NÚCLEO-IA",
-            "pilar": "Clips del workshop IA conectada a Revit (17-nov)",
-            "origen": "Grabación completa del workshop 17-nov (Drive de Dayana, 18-nov)",
-            "video": "https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view",
             "red_principal": "instagram",
-            "id": "dic-ws-clip-muros-reel",
-            "tipo": "problema",
-            "titulo": "La IA dijo 1.880 muros. Revit contó 1.859",
-            "hook": "Le preguntaste a la IA cuántos muros tiene tu modelo y pasaste el número a la tabla de cantidades sin revisarlo.",
-            "caption": "Le preguntaste a la IA cuántos muros tiene tu modelo y pasaste el número a la tabla de cantidades sin revisarlo 👇\n\nLo hicimos en vivo en el workshop del 17 de noviembre, con un modelo real de Revit:\n• ChatGPT, conectado con pyRevit y un servidor MCP de código abierto, respondió en segundos: 1.880 muros y 75 puertas.\n• Lo comprobamos con un filtro de Revit. Las puertas coincidieron: 75. Los muros, no: 1.859.\n\n21 muros de diferencia no se notan en una conversación. Se notan en el metrado, cuando ya lo entregaste.\n\nLa IA lee el modelo. El número que se entrega lo decide quien firma.\n\n¿Tú compruebas lo que te responde la IA o lo pasas directo? 1 = siempre lo compruebo · 2 = lo paso directo. Dinos el número 👇\n\nComenta GUIA y te mando la Guía Revit + IA: los 10 errores de Revit que más tiempo hacen perder, con el prompt para resolver cada uno.\n\n#Revit #BIM #InteligenciaArtificial #BIMManager #DesignModelingAcademy",
-            "video_archivo": "c1-muros.mp4",
-            "cta": {
-              "instagram": "Comenta GUIA",
-              "facebook": "Comenta GUIA",
-              "threads": "Pregunta abierta, sin palabra clave"
-            },
-            "cta_por_red": {
-              "instagram": "Comenta GUIA",
-              "facebook": "Comenta GUIA",
-              "threads": "Pregunta abierta, sin palabra clave"
-            },
-            "notas_produccion": "Clip de 42 s sacado de la grabación del workshop (https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view), tramos 65:12–65:36 (chat) + 65:46–66:30 (Revit). Ya está cortado en vertical 1080×1920 con el gancho arriba, sin la barra lateral de chats y sin silencios largos. Antes de publicar: 1) subtitular (falta la transcripción); 2) escuchar el audio completo, porque los cortes se hicieron por silencios y no se oyó lo que dice Gabriel; 3) confirmar la palabra clave del CTA. Se arma de nuevo con matriz-viral/clips-workshop-1117/build.py.",
+            "fecha": "2026-12-16",
             "fecha_iso": "2026-12-16",
             "fecha_etiqueta": "Mié 16 dic",
             "hora_ecuador": "10:00",
-            "intencion_dic": "problema",
-            "pregunta_cierre": "¿Tú compruebas lo que te responde la IA o lo pasas directo? 1 = siempre lo compruebo · 2 = lo paso directo.",
-            "embudo": {
-              "palabra": "GUIA",
-              "lead_magnet": "Guía Revit + IA: los 10 errores de Revit que más tiempo hacen perder, con el prompt para cada uno (gratis)",
-              "enlace": "https://funnel.dgdesignmodeling.com/acceso-gratis-guia-revit-chatgpt-form",
-              "canal_dm": "OpenReply",
-              "producto_destino": "Máster BIM Management + IA por bloques (solo se invita a agendar; nunca precio)",
-              "dm_texto": "Lo manda OpenReply con la plantilla de GUIA de scripts/openreply_campanas_config.json (la campaña la crea sola la Action cuando sale la publicación).",
-              "nuevo_lead_magnet": false
+            "semana": "Semana 3 (14-20 dic)",
+            "estado": "DISEÑADO (1-dic) · aprobado por Dayana el 1-dic («sí, está bien el carrusel») · programado en GHL para el mié 16-dic 10:00",
+            "propuesta": {
+              "pedido": "Dayana, 1-dic: meter en la matriz de diciembre una pieza al estilo del post https://www.instagram.com/p/Df65vcAiGlI/ (carrusel de un plugin de Revit con «Comment PLUGIN»), hecha con el conector MCP y con CTA «Comenta MCP».",
+              "reemplaza": "dic-ws-clip-muros-reel",
+              "por_que_esa_fecha": "Todos los días del 1-dic al 6-ene ya tienen pieza de feed. La primera pieza del banco de reserva en el feed es la del mié 16-dic (dic-ws-clip-muros-reel, imagen 4:5 con GUIA); la otra es la del lun 21-dic. El 16 es lo más pronto posible y deja más de 2 días para aprobar.",
+              "si_dayana_aprueba": "1) Sale dic-ws-clip-muros-reel del 16-dic y vuelve a banco_reserva (está programada en GHL en Instagram, Facebook y Threads: borrar esas 3 publicaciones, que son nuestras, y crear las del carrusel a las 15:00Z). 2) Dayana crea la campaña MCP en OpenReply con el enlace https://mcp.dgdesignmodeling.com/conector. 3) Comprobar que el formulario de la landing está activo (no responde 503). 4) Revisar el cuadro 1 de historias del 16-dic (dic-hist-1216), que hoy anuncia otro post.",
+              "aprobado": "Dayana, 1-dic, en el chat: «sí, está bien el carrusel». La campaña MCP de OpenReply (cualquier publicación) la creó el coordinador apagada; se enciende el 15-dic."
             },
+            "producto": "Conector MCP de Design Modeling Academy (gratis) · lead magnet",
+            "audiencia": "Ingeniero civil o estructural, empleado o consultor independiente, que ya usa Claude o ChatGPT para revisar planos y memorias de cálculo",
+            "eje": "NÚCLEO-IA",
+            "pilar": "Conector MCP de Design Modeling Academy (publicado el 1-dic-2026)",
+            "tipo": "solución",
+            "intencion_dic": "referencia",
+            "hook": "Le pides a la IA que revise tu plano y no sabes con qué método lo hizo.",
             "slides": [
               {
                 "n": 1,
-                "texto": "Imagen 4:5: ANTES DE ENTREGAR EL METRADO · LA IA DIJO 1.880 MUROS. REVIT CONTÓ 1.859. · ¿Pasaste ese número a la tabla de cantidades? · Tarjeta CHATGPT + MCP: 1.880 muros, en segundos · Tarjeta FILTRO DE REVIT: 1.859 muros, comprobados · Las puertas coincidieron (75). Los muros, no. · COMENTA GUIA",
-                "visual": "Imagen 4:5 con la plantilla de diciembre (plantilla-diciembre/piezas/wsmuros.json)."
+                "texto": "LE PIDES A LA IA QUE REVISE TU PLANO Y NO SABES CON QUÉ MÉTODO LO HIZO · Haz que siga una guía y te cite la fuente → · [captura: la pregunta «Cruza el plano de cimentación con mi memoria de cálculo…», buscar_guias y obtener_guia] · Ilustración con una guía real del conector",
+                "visual": "Portada navy (plantilla de diciembre, piezas/mcp.json) con el recorte superior de la ilustración de la landing.",
+                "imagen": "https://wykwcbohcsqfojsgkfxp.supabase.co/storage/v1/object/public/brand-assets/externos/imagenes/2d4671bd-e081-4998-86db-e2d337b4a945/01-dic-conector-mcp-l1.jpg"
+              },
+              {
+                "n": 2,
+                "texto": "EL PROBLEMA · Sin método, la IA improvisa · Te da un número sin decir de dónde sale · Puede mezclar normas en la misma respuesta · Y la firma del plano es la tuya",
+                "visual": "Crema, lista con checks.",
+                "imagen": "https://wykwcbohcsqfojsgkfxp.supabase.co/storage/v1/object/public/brand-assets/externos/imagenes/5f31bd5b-a0a0-4296-8dd4-5b8cb224b7da/01-dic-conector-mcp-l2.jpg"
+              },
+              {
+                "n": 3,
+                "texto": "CONECTOR MCP · Una dirección que pegas una vez en tu Claude o tu ChatGPT · No instalas nada · No pide cuenta ni clave · Tu IA lee las guías en su versión más nueva",
+                "visual": "Navy, lista con checks.",
+                "imagen": "https://wykwcbohcsqfojsgkfxp.supabase.co/storage/v1/object/public/brand-assets/externos/imagenes/7cccaadd-fe60-48c9-a3d0-5c6341f57cec/01-dic-conector-mcp-l3.jpg"
+              },
+              {
+                "n": 4,
+                "texto": "LO QUE LE DAS A TU IA · 20 guías de Design Modeling Academy · Planos estructurales 5 · Cálculo estructural 5 · BIM + IA 5 · Recursos gratis 5 · Cada una: cuándo usarla, el método paso a paso, qué revisar antes de entregar y los errores frecuentes.",
+                "visual": "Crema, tabla de los 4 bloques (conteo de listar_guias por bloque, 1-dic).",
+                "imagen": "https://wykwcbohcsqfojsgkfxp.supabase.co/storage/v1/object/public/brand-assets/externos/imagenes/fcbdfbe9-15ab-479d-b6fe-d43798c893cb/01-dic-conector-mcp-l4.jpg"
+              },
+              {
+                "n": 5,
+                "texto": "ASÍ RESPONDE · Busca la guía, la sigue y te cita la fuente · [captura: «Sigo la guía Revisión cruzada plano ↔ memoria de cálculo…», la tabla Dato / En la memoria / En el plano, «Marca cada fila: igual · distinto · falta»] · Guía «Revisión cruzada plano ↔ memoria de cálculo» v1.0.0",
+                "visual": "Navy con el recorte de la respuesta de la ilustración de la landing (texto sacado de obtener_guia).",
+                "imagen": "https://wykwcbohcsqfojsgkfxp.supabase.co/storage/v1/object/public/brand-assets/externos/imagenes/fd57ff51-6597-49aa-b2c1-fd1af49ee979/01-dic-conector-mcp-l5.jpg"
+              },
+              {
+                "n": 6,
+                "texto": "CÓMO SE CONECTA · Conectores → Agregar conector personalizado · [ilustración de ajustes: nombre, dirección cortada, Sin inicio de sesión, conector encendido con listar_guias, obtener_guia y buscar_guias] · Claude: también en el plan gratis · ChatGPT: solo Pro, Business y Enterprise/Edu, en la web",
+                "visual": "Crema con la ilustración «cómo se conecta» de la landing.",
+                "imagen": "https://wykwcbohcsqfojsgkfxp.supabase.co/storage/v1/object/public/brand-assets/externos/imagenes/f7db9576-5dfa-4f9f-af5e-5467e8cfd0bf/01-dic-conector-mcp-l6.jpg"
+              },
+              {
+                "n": 7,
+                "texto": "LO QUE NO HACE · Tu agente arma el borrador y te ayuda a revisar. El plano lo firmas tú. · No dibuja en Revit ni en AutoCAD · No calcula por ti ni reemplaza tu norma · No recibe tus planos ni tus archivos",
+                "visual": "Navy, lista con checks.",
+                "imagen": "https://wykwcbohcsqfojsgkfxp.supabase.co/storage/v1/object/public/brand-assets/externos/imagenes/2fd9bd53-5382-4c09-8d32-12d200d9e168/01-dic-conector-mcp-l7.jpg"
+              },
+              {
+                "n": 8,
+                "texto": "¿TU IA TE DICE DE DÓNDE SACÓ EL MÉTODO? · Responde abajo: sí, a veces o nunca 👇 · COMENTA MCP · y te mando el enlace para pedir el conector gratis, con los pasos para Claude y ChatGPT.",
+                "visual": "Cierre navy con la píldora COMENTA MCP.",
+                "imagen": "https://wykwcbohcsqfojsgkfxp.supabase.co/storage/v1/object/public/brand-assets/externos/imagenes/4c89279a-7ee8-421d-b076-2950a3ae6089/01-dic-conector-mcp-l8.jpg"
+              }
+            ],
+            "caption": "Le pides a la IA que revise tu plano… y no sabes con qué método lo hizo 👇\n\nSin método, la IA improvisa: te da un número sin decir de dónde sale y puede mezclar normas en la misma respuesta. Y la firma del plano es la tuya.\n\nPor eso hicimos un conector MCP gratis: una dirección que pegas una vez en tu Claude o tu ChatGPT. No instalas nada y no pide cuenta ni clave.\n\nCon el conector puesto, tu IA consulta 20 guías de Design Modeling Academy (planos estructurales, cálculo estructural, BIM + IA y nuestros recursos gratis), sigue el método paso a paso y te dice de qué guía sale cada paso.\n\nLo que no hace: no dibuja en Revit ni en AutoCAD, no calcula por ti y no recibe tus planos. Tu agente arma el borrador y te ayuda a revisar. El plano lo firmas tú.\n\nFunciona en Claude, también en el plan gratis. En ChatGPT, solo en los planes Pro, Business y Enterprise o Edu, y en la web.\n\n¿Tu IA te dice de dónde sacó el método? Sí, a veces o nunca 👇\n\nComenta MCP y te mando el enlace para pedir el conector, con los pasos para Claude y ChatGPT.\n\n#BIM #InteligenciaArtificial #IngenieriaEstructural #Revit #DesignModelingAcademy",
+            "pregunta_cierre": "¿Tu IA te dice de dónde sacó el método? Sí, a veces o nunca.",
+            "cta": {
+              "instagram": "Comenta MCP",
+              "facebook": "Pide el conector gratis aquí, con los pasos para Claude y ChatGPT 👉 https://mcp.dgdesignmodeling.com/conector",
+              "threads": "Pregunta abierta, sin palabra clave"
+            },
+            "cta_por_red": {
+              "instagram": "Comenta MCP",
+              "facebook": "Pide el conector gratis aquí, con los pasos para Claude y ChatGPT 👉 https://mcp.dgdesignmodeling.com/conector",
+              "threads": "Pregunta abierta, sin palabra clave"
+            },
+            "embudo": {
+              "palabra": "MCP",
+              "lead_magnet": "Conector MCP de Design Modeling Academy: 20 guías de cálculo, BIM + IA y planos para Claude o ChatGPT (gratis)",
+              "enlace": "https://mcp.dgdesignmodeling.com/conector",
+              "canal_dm": "OpenReply",
+              "producto_destino": "Lead magnet gratis (etiquetas lead-conector-mcp y origen-bot-MCP en GHL); sin precio",
+              "dm_texto": "Lo manda la campaña MCP de OpenReply, que crea Dayana. Esta matriz no crea ni toca campañas.",
+              "nuevo_lead_magnet": true
+            },
+            "historias": [
+              {
+                "n": 1,
+                "hora_ecuador": "10:15",
+                "visual": "Portada del carrusel (lámina 1) con el texto «Ya está en nuestro perfil 👉 @design_modeling_dg», sin botón dibujado (plantilla historias2.py).",
+                "texto": "Le pides a la IA que revise tu plano y no sabes con qué método lo hizo.",
+                "sticker": "Ninguno (cuadro programado)."
+              },
+              {
+                "n": 2,
+                "hora_ecuador": "a mano, después del 1",
+                "visual": "Texto sobre azul.",
+                "texto": "¿Tu IA te dice de dónde sacó el método?",
+                "sticker": "ENCUESTA: «Sí, siempre» / «Nunca me lo dice»"
               }
             ],
             "fuentes_tecnicas": [
-              "Fuente técnica: workshop en vivo «IA conectada a Revit» del 17-nov-2026; mismos datos de las piezas aprobadas dic-li-1201 (LinkedIn), yt5 y yt6: ChatGPT + pyRevit + servidor MCP de código abierto en Revit 2026; 1.880 muros y 75 puertas según la IA, 1.859 muros con el filtro de Revit; «el asistente lee el modelo; no modela ni lo modifica».",
-              "Palabra GUIA comprobada el 30-nov: está en la configuración de la Action de OpenReply (crea la campaña por publicación al salir), enlace en 200, sin workflow en GoHighLevel. En Facebook no hay quien conteste GUIA (como NIVEL y MEMORIA)."
+              "Servidor publicado https://mcp.dgdesignmodeling.com/mcp consultado el 1-dic-2026: tools/list devuelve listar_guias, obtener_guia y buscar_guias, todas con readOnlyHint; listar_guias da 20 guías, 5 por bloque (recursos, bim-ia, calculo, planos); buscar_guias «plano memoria no coincide» devuelve primero plano-memoria-revision-cruzada v1.0.0 (validada). Registro: herramientas/mcp-dma/paginas/img/datos-del-servidor.json.",
+              "Planes de ChatGPT y menús: página de gracias del conector (pasos comprobados el 1-dic-2026 en la ayuda oficial de Anthropic y de OpenAI). En Claude funciona también en el plan gratis (un conector personalizado).",
+              "«No recibe tus planos ni tus archivos»: preguntas frecuentes de la landing; el servidor solo recibe el nombre de una guía o las palabras de una búsqueda."
             ],
-            "por_que_funciona": "Es el hallazgo del workshop que ya se cuenta en LinkedIn (1-dic) y en YouTube, pero en el feed se abre con el dolor del que entrega el número sin revisarlo, como pide la lección del 30-nov (dolor que ya vivió + palabra de recurso). En imagen fija para no repetir el short s1 del 2-dic.",
+            "por_que_funciona": "Formato del post de referencia (producto que se muestra lámina a lámina y palabra para comentar), aplicado al núcleo BIM + IA. Abre acusando un hábito concreto del que ya usa IA (pedirle que revise sin saber con qué método) y cierra con una pregunta de tres respuestas antes de la palabra, que es lo que trae comentarios en la cuenta. Le habla al perfil que compra (ingeniero empleado o consultor que ya entrega planos) y lo sube a la escalera con un recurso gratis.",
+            "notas_produccion": "Artes 1080×1350 hechas con la plantilla de diciembre: matriz-viral/entregables/plantilla-diciembre/piezas/mcp.json (python3 gen.py piezas/mcp.json salida/ && node render.js salida/). Las capturas son recortes de las ilustraciones de la landing del conector (herramientas/mcp-dma/paginas/img/), dibujadas con datos reales del servidor; no son capturas de Claude ni de ChatGPT. Imágenes subidas con scripts/programador/subir_img.py (URL en cada lámina). Sin precios. Facebook lleva el enlace directo en el texto (OpenReply solo contesta Instagram); Threads sin palabra ni enlace.",
+            "caption_facebook": "Le pides a la IA que revise tu plano… y no sabes con qué método lo hizo 👇\n\nSin método, la IA improvisa: te da un número sin decir de dónde sale y puede mezclar normas en la misma respuesta. Y la firma del plano es la tuya.\n\nPor eso hicimos un conector MCP gratis: una dirección que pegas una vez en tu Claude o tu ChatGPT. No instalas nada y no pide cuenta ni clave.\n\nCon el conector puesto, tu IA consulta 20 guías de Design Modeling Academy (planos estructurales, cálculo estructural, BIM + IA y nuestros recursos gratis), sigue el método paso a paso y te dice de qué guía sale cada paso.\n\nLo que no hace: no dibuja en Revit ni en AutoCAD, no calcula por ti y no recibe tus planos. Tu agente arma el borrador y te ayuda a revisar. El plano lo firmas tú.\n\nFunciona en Claude, también en el plan gratis. En ChatGPT, solo en los planes Pro, Business y Enterprise o Edu, y en la web.\n\n¿Tu IA te dice de dónde sacó el método? Sí, a veces o nunca 👇\n\nPide el conector gratis aquí, con los pasos para Claude y ChatGPT 👉 https://mcp.dgdesignmodeling.com/conector\n\n#BIM #InteligenciaArtificial #IngenieriaEstructural #Revit #DesignModelingAcademy",
             "cambios": [
               {
-                "fecha": "2026-11-30",
-                "aprobado_por": "Dayana (chat: «si coloca un banco de reserva»)",
-                "que": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana: pasa de clip de video en borrador a imagen 4:5 con dolor primero y palabra GUIA."
+                "fecha": "2026-12-01",
+                "aprobado_por": "Dayana (chat: «sí, está bien el carrusel»)",
+                "que": "Aprobado y programado el 16-dic a las 10:00 en Instagram, Facebook y Threads. En Facebook el CTA pasa a enlace directo a la landing."
               }
             ]
           }
@@ -6335,7 +6400,7 @@
         {
           "fecha": "Mié 16 dic",
           "fecha_iso": "2026-12-16",
-          "hora": "2026-12-16T14:00:00Z",
+          "hora": "2026-12-16T15:15:00Z",
           "semana": "Semana 3 (14-20 dic)",
           "id": "dic-hist-1216",
           "titulo": "La IA encontró 3 niveles a la misma altura",
@@ -6365,7 +6430,7 @@
             "fecha": "2026-12-16",
             "fecha_iso": "2026-12-16",
             "fecha_etiqueta": "Mié 16 dic",
-            "hora_ecuador": "09:00",
+            "hora_ecuador": "10:15",
             "semana": "Semana 3 (14-20 dic)",
             "tipo": "valor",
             "producto": "Máster",
@@ -6378,10 +6443,10 @@
             "historias": [
               {
                 "n": 1,
-                "visual": "Portada del clip de niveles duplicados (sale el dom 20-dic). Debajo: «Sale el domingo 20 a las 10:00 en nuestro perfil 👉 @design_modeling_dg». Sin botón ni triángulo de play.",
-                "texto": "La IA encontró 3 niveles a la misma altura en un modelo real. 👀",
+                "visual": "Portada del carrusel del conector MCP (dic-conector-mcp-carrusel, lámina 1). Debajo: «Ya está en nuestro perfil 👉 @design_modeling_dg». Sin botón dibujado.",
+                "texto": "¿Tu IA te dice con qué método revisó tu plano? 👀",
                 "sticker": "Ninguno.",
-                "hora_ecuador": "9:00 (sin cambio)"
+                "hora_ecuador": "10:15 (después del post de las 10:00)"
               },
               {
                 "n": 2,
@@ -6417,6 +6482,11 @@
                 "fecha": "2026-12-01",
                 "aprobado_por": "Dayana (chat: «Si listo aplica esa regla a esas historias y post por favor»)",
                 "que": "Regla del 1-dic-2026 (Dayana): el cuadro que muestra o anuncia un post sale después del post (10:15 si el post es a las 10:00) y nunca lleva botón dibujado; lleva texto."
+              },
+              {
+                "fecha": "2026-12-01",
+                "aprobado_por": "Dayana (chat: «sí, está bien el carrusel»)",
+                "que": "El cuadro 1 deja de anunciar el clip de niveles (sale el dom 20) y muestra el carrusel del conector MCP del día, a las 10:15 con «Ya está en nuestro perfil». El cuadro 3 se corre a las 10:45 (el 2 es la encuesta, a mano)."
               }
             ]
           }
@@ -8556,6 +8626,84 @@
     }
   ],
   "banco_reserva": [
+    {
+      "id": "dic-ws-clip-muros-reel",
+      "contenido": {
+        "grupo": "GRUPO 1 · Feed",
+        "formato": "post",
+        "formato_detalle": "POST (1 imagen 4:5) · del banco de reserva (clip del workshop 17-nov, pasado a imagen)",
+        "redes": [
+          "instagram",
+          "facebook",
+          "threads"
+        ],
+        "fecha": "Por asignar",
+        "semana": "Banco de reserva",
+        "producto": "Máster (Bloque 4 · Especialista BIM + IA)",
+        "audiencia": "Ingeniero o arquitecto que trabaja en Revit y quiere usar IA sobre su modelo",
+        "estado": "EN RESERVA (1-dic) · salió del 16-dic: su lugar lo ocupa dic-conector-mcp-carrusel (aprobado por Dayana el 1-dic). Sus 3 publicaciones de GHL se borraron. Imagen 4:5 lista para otro hueco.",
+        "eje": "NÚCLEO-IA",
+        "pilar": "Clips del workshop IA conectada a Revit (17-nov)",
+        "origen": "Grabación completa del workshop 17-nov (Drive de Dayana, 18-nov)",
+        "video": "https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view",
+        "red_principal": "instagram",
+        "id": "dic-ws-clip-muros-reel",
+        "tipo": "problema",
+        "titulo": "La IA dijo 1.880 muros. Revit contó 1.859",
+        "hook": "Le preguntaste a la IA cuántos muros tiene tu modelo y pasaste el número a la tabla de cantidades sin revisarlo.",
+        "caption": "Le preguntaste a la IA cuántos muros tiene tu modelo y pasaste el número a la tabla de cantidades sin revisarlo 👇\n\nLo hicimos en vivo en el workshop del 17 de noviembre, con un modelo real de Revit:\n• ChatGPT, conectado con pyRevit y un servidor MCP de código abierto, respondió en segundos: 1.880 muros y 75 puertas.\n• Lo comprobamos con un filtro de Revit. Las puertas coincidieron: 75. Los muros, no: 1.859.\n\n21 muros de diferencia no se notan en una conversación. Se notan en el metrado, cuando ya lo entregaste.\n\nLa IA lee el modelo. El número que se entrega lo decide quien firma.\n\n¿Tú compruebas lo que te responde la IA o lo pasas directo? 1 = siempre lo compruebo · 2 = lo paso directo. Dinos el número 👇\n\nComenta GUIA y te mando la Guía Revit + IA: los 10 errores de Revit que más tiempo hacen perder, con el prompt para resolver cada uno.\n\n#Revit #BIM #InteligenciaArtificial #BIMManager #DesignModelingAcademy",
+        "video_archivo": "c1-muros.mp4",
+        "cta": {
+          "instagram": "Comenta GUIA",
+          "facebook": "Comenta GUIA",
+          "threads": "Pregunta abierta, sin palabra clave"
+        },
+        "cta_por_red": {
+          "instagram": "Comenta GUIA",
+          "facebook": "Comenta GUIA",
+          "threads": "Pregunta abierta, sin palabra clave"
+        },
+        "notas_produccion": "Clip de 42 s sacado de la grabación del workshop (https://drive.google.com/file/d/1XTW8r7X6yoVNHGpKnjdZ7OVAIrv0hS6A/view), tramos 65:12–65:36 (chat) + 65:46–66:30 (Revit). Ya está cortado en vertical 1080×1920 con el gancho arriba, sin la barra lateral de chats y sin silencios largos. Antes de publicar: 1) subtitular (falta la transcripción); 2) escuchar el audio completo, porque los cortes se hicieron por silencios y no se oyó lo que dice Gabriel; 3) confirmar la palabra clave del CTA. Se arma de nuevo con matriz-viral/clips-workshop-1117/build.py.",
+        "fecha_iso": "2026-12-16",
+        "fecha_etiqueta": "Mié 16 dic",
+        "hora_ecuador": "10:00",
+        "intencion_dic": "problema",
+        "pregunta_cierre": "¿Tú compruebas lo que te responde la IA o lo pasas directo? 1 = siempre lo compruebo · 2 = lo paso directo.",
+        "embudo": {
+          "palabra": "GUIA",
+          "lead_magnet": "Guía Revit + IA: los 10 errores de Revit que más tiempo hacen perder, con el prompt para cada uno (gratis)",
+          "enlace": "https://funnel.dgdesignmodeling.com/acceso-gratis-guia-revit-chatgpt-form",
+          "canal_dm": "OpenReply",
+          "producto_destino": "Máster BIM Management + IA por bloques (solo se invita a agendar; nunca precio)",
+          "dm_texto": "Lo manda OpenReply con la plantilla de GUIA de scripts/openreply_campanas_config.json (la campaña la crea sola la Action cuando sale la publicación).",
+          "nuevo_lead_magnet": false
+        },
+        "slides": [
+          {
+            "n": 1,
+            "texto": "Imagen 4:5: ANTES DE ENTREGAR EL METRADO · LA IA DIJO 1.880 MUROS. REVIT CONTÓ 1.859. · ¿Pasaste ese número a la tabla de cantidades? · Tarjeta CHATGPT + MCP: 1.880 muros, en segundos · Tarjeta FILTRO DE REVIT: 1.859 muros, comprobados · Las puertas coincidieron (75). Los muros, no. · COMENTA GUIA",
+            "visual": "Imagen 4:5 con la plantilla de diciembre (plantilla-diciembre/piezas/wsmuros.json)."
+          }
+        ],
+        "fuentes_tecnicas": [
+          "Fuente técnica: workshop en vivo «IA conectada a Revit» del 17-nov-2026; mismos datos de las piezas aprobadas dic-li-1201 (LinkedIn), yt5 y yt6: ChatGPT + pyRevit + servidor MCP de código abierto en Revit 2026; 1.880 muros y 75 puertas según la IA, 1.859 muros con el filtro de Revit; «el asistente lee el modelo; no modela ni lo modifica».",
+          "Palabra GUIA comprobada el 30-nov: está en la configuración de la Action de OpenReply (crea la campaña por publicación al salir), enlace en 200, sin workflow en GoHighLevel. En Facebook no hay quien conteste GUIA (como NIVEL y MEMORIA)."
+        ],
+        "por_que_funciona": "Es el hallazgo del workshop que ya se cuenta en LinkedIn (1-dic) y en YouTube, pero en el feed se abre con el dolor del que entrega el número sin revisarlo, como pide la lección del 30-nov (dolor que ya vivió + palabra de recurso). En imagen fija para no repetir el short s1 del 2-dic.",
+        "cambios": [
+          {
+            "fecha": "2026-11-30",
+            "aprobado_por": "Dayana (chat: «si coloca un banco de reserva»)",
+            "que": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana: pasa de clip de video en borrador a imagen 4:5 con dolor primero y palabra GUIA."
+          },
+          {
+            "fecha": "2026-12-01",
+            "aprobado_por": "Dayana (chat: «sí, está bien el carrusel»)",
+            "que": "Vuelve al banco de reserva: el 16-dic lo ocupa el carrusel del conector MCP."
+          }
+        ]
+      }
+    },
     {
       "id": "dic-ws-clip-niveles-reel",
       "contenido": {
