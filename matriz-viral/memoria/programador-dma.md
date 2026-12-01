@@ -64,6 +64,8 @@ Este repositorio es público: aquí no van teléfonos, correos, llaves, montos d
 **Historias**
 - Las imágenes no llevan notas internas (nada de «graba Gabriel» dentro de la imagen). Lo que graba Gabriel se indica aparte, en texto.
 - Stickers de muestra dibujados en una imagen: ese cuadro se sube a mano con el sticker real.
+- **Cuadro que muestra o anuncia un post (regla de Dayana, 1-dic-2026):** nunca un botón dibujado que parezca tocable («Toca para ver la publicación», «Ver post», triángulo de play, flechas de botón). Por API no se puede poner el sticker que enlaza al post y el botón no hace nada. En su lugar, texto: «Ya está en nuestro perfil 👉 @design_modeling_dg». Si por algo tiene que salir antes del post: «Sale hoy a las 10:00 en nuestro perfil 👉 @design_modeling_dg»; si el post es de otro día, «Sale el domingo 13 a las 10:00 en nuestro perfil 👉 …». La plantilla es `plantilla-diciembre/historias2.py` (opción `perfil`).
+- Los cuadros que no muestran un post no cambian ni de hora ni de arte. La barra dibujada «PALABRA · Enviar» de los cierres «Respóndeme» sigue así mientras Dayana no diga otra cosa (se le preguntó el 1-dic).
 
 **Textos**
 - Copy completo en todas partes: página de aprobación, Drive y publicación.
@@ -92,6 +94,7 @@ El detalle paso a paso está en `.claude/agents/programador-dma.md` y los script
 - TikTok exige que el video esté en la biblioteca de GoHighLevel: se copia con la pieza auxiliar que la app descarta después.
 - Videos con tres entradas (A, B, C): la versión con la entrada A va a Instagram, Facebook y Threads; la de la entrada B, a TikTok y YouTube Shorts; C queda guardada. Una semana después de publicar se compara la retención de los primeros segundos de A y B (Insights de Instagram y estadísticas de TikTok y YouTube) y se anota en la bitácora cuál ganó.
 - Historias: se programan los cuadros estáticos; los anteriores al primer cuadro manual a las 9:00 y los posteriores a las 9:30, para que el manual se suba en medio.
+- **Desde el 1-dic-2026 (Dayana):** el cuadro que muestra o anuncia un post del feed sale **después** del post: 10:15 de Ecuador (15:15Z), o 15 minutos después de la hora real del post si no es a las 10:00. Los cuadros que lo siguen ese día se corren detrás para que la historia se lea en orden: si entre medias hay cuadros a mano, el siguiente programado va a las 10:45 (15:45Z) y la persona sube los suyos entre las 10:15 y las 10:45; si no, 1 minuto después. Si el cuadro del post es manual (repost con sticker), se sube a mano a partir de las 10:15 y los programados que lo siguen van a las 10:45. Si el post ya salió otro día, la hora no cambia (ya existe); si sale otro día posterior, el arte dice «Sale el …» y se avisa a Dayana. `scripts/programador/plan.py` lo hace solo y avisa (AVISO) cuando un cuadro dice «el post del día» y ese día no hay post.
 - Blog: se agenda desde la app en el blog de GoHighLevel, con portada propia y una imagen interna puesta a mano (si no hay ninguna, la app genera dos con IA). La dirección pública es `/post/<slug>`.
 - Correos: la app crea plantillas en GoHighLevel con la plantilla «genérica»; el envío a la lista se programa aparte, con la audiencia que apruebe Dayana.
 - Comunidades: una tarea diaria manda la pieza del día a los grupos de WhatsApp.
@@ -247,6 +250,21 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
   - A va a Instagram, Facebook y Threads; B a TikTok y YouTube Shorts.
   - El texto de TikTok y Shorts es el mismo; solo cambia la entrada del video.
 - Pendiente: comparar la retención de los primeros segundos de A y B una semana después de cada video, y anotar cuál ganó.
+
+**Cambios del 1-dic: historias después del post y sin botón dibujado (Dayana: «Si listo aplica esa regla a esas historias y post por favor»)**
+- Por qué: la historia del 1-dic de las 9:00 mostraba la portada del carrusel con un botón dibujado «Toca para ver la publicación». El botón no hace nada (por API no se puede poner el sticker que enlaza al post) y el post salía a las 10:00: a las 9:00 no existía.
+- Se revisaron una por una las 32 imágenes de cuadros programados del 2-dic al 6-ene (64 publicaciones, Instagram y Facebook, todas nuestras). Las 2 piezas de Navidad que pasaron a historias el 30-nov son manuales y siguen retenidas: no había nada programado de ellas.
+- 9 cuadros mostraban un post con botón dibujado. Arte rehecho con la misma plantilla, solo cambiando el botón por el texto (y quitando el triángulo de play en los dos de reel):
+  - Vie 4-dic c1 (testimonio de Mark) y mié 30-dic c1 (tabla de varillas): el post es de ese día a las 10:00 → el cuadro pasa de 9:00 a 10:15, «Ya está en nuestro perfil».
+  - Lun 7-dic c1 (cuantías, post del sáb 5; además llevaba la portada vieja: se puso la nueva del 30-nov), mié 9-dic c1 (post del 25-nov), mié 23-dic c1 (reel de 5 cimentaciones, ya publicado) y mié 6-ene c1 (testimonio del Máster, post del 3-ene): el post ya existe → siguen a las 9:00, con «Ya está en nuestro perfil».
+  - Vie 11-dic c1 (honorarios, sale el dom 13), lun 14-dic c1 (deflexiones, sale el sáb 19) y mié 16-dic c1 (clip de niveles, sale el dom 20): el post sale días después → siguen a las 9:00 con «Sale el … a las 10:00 en nuestro perfil». Queda a decisión de Dayana mover esos cuadros o cambiar el post que muestran.
+- Orden de los cuadros: el 2, 8 y 15-dic el cuadro 1 es un repost a mano del reel del día (con sticker) y el 18-dic el cuadro 2 es el video de YouTube de las 10:00 con sticker de enlace. Esos se suben a mano a partir de las 10:15, así que los programados que los siguen se corrieron: 2-dic c3, 8-dic c2 y c3, 15-dic c2 y c3, 18-dic c3 → de 9:30/9:31 a 10:45/10:46. El 4 y el 30-dic los cuadros a mano que siguen al del post (caja de preguntas, video de Mark) van después de las 10:15.
+- GoHighLevel: 30 `edit-post` (15 cuadros × Instagram y Facebook), todos 200; ninguno hubo que crearlo de nuevo ni borrarlo. `get-posts` de historias del 2-dic al 6-ene: 64 de 64 coinciden (los 30 con su hora o imagen nueva y los 34 restantes sin cambios). Registro en la carpeta de trabajo: `prog/cambios-01dic-ghl.json` (y la lista de lo manual por día ya corregida en `prog/manual_por_dia_01dic.txt`).
+- Página de aprobación: 13 fichas con la nota «Cambio del 1-dic aprobado por Dayana: sale después del post y sin botón dibujado» y su imagen nueva. Drive: las 9 imágenes nuevas en su carpeta con el mismo nombre; las viejas (nuestras) a la papelera.
+- Matriz: `guiones-completos.json` (visual y `hora_ecuador` por cuadro), `calendario-diciembre.json` (hora de inicio de 5 historias y la regla en `reglas_del_mes`), artefacto y JSON completo regenerados. Verificador en 0 fallas.
+- Para los meses siguientes: `plan.py` calcula la hora del cuadro del post y corre los que siguen; `plantilla-diciembre/historias2.py` ya no dibuja el botón.
+- Pendiente de Dayana: lun 21-dic c1 (a mano) muestra el carrusel del 26-dic y el 28-dic c1 (a mano) el del 29-dic; el 4-ene c1 (a mano) el post del 2-ene, que ya existe. Los cierres «Respóndeme PALABRA» llevan dibujada una barra «PALABRA · Enviar»: no es un post, no se tocó; preguntar si también se quita.
+- Lección: cuando el feed se reordena (Navidad retenida, piezas que cambian de día), revisar las historias que dicen «el post del día»: el 7, 11, 14 y 16-dic mostraban posts de otros días.
 
 **Lecciones para el mes siguiente**
 - Montar las palabras al programar el mes, no cuando ya salió la pieza: las de venta, apagadas y con fecha de encendido; las de recurso, dentro de la configuración del flujo.

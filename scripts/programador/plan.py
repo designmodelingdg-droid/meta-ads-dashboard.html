@@ -46,7 +46,7 @@ def img_urls(d):
     out=[]
     for im in d.get('imagenes') or []:
         a=im['u'].split('/')[-1]
-        out.append(IMG.get(a) or f'FALTA:{a}')
+        out.append(im['u'] if im['u'].startswith('http') else (IMG.get(a) or f'FALTA:{a}'))  # ficha con enlace público directo
     return out
 def vid_url(d):
     for e in d.get('enlaces') or []:
@@ -55,7 +55,23 @@ def vid_url(d):
         if e['t'].startswith('Ver video'): return e['u']
     return None
 def M(urls,typ): return [{'url':u,'type':typ} for u in urls]
-posts=[];manual=[];hold=[]
+posts=[];manual=[];hold=[];avisos=[]
+from datetime import datetime,timedelta
+MUESTRA_POST=re.compile(r'(?i)(repost|portada del (post|carrusel|reel|clip|video)|post del d[ií]a|reel del d[ií]a|clip del workshop del d[ií]a|video de youtube de hoy)')
+DEL_DIA=re.compile(r'(?i)(del d[ií]a|de hoy)')
+def _retenida(d):
+    blob=json.dumps(d,ensure_ascii=False); return any(r in d['id'] or r in blob for r in RET)
+def hora_post_del_dia(day,grupo='feed'):
+    """Hora (UTC) del primer post de ese grupo (feed o youtube) que sale ese día; None si no hay.
+    Una pieza por grabar cuenta: tiene su hora reservada y el cuadro que la muestra la espera."""
+    hs=[]
+    for d in P.values():
+        if d.get('fecha_iso')!=day or d.get('grupo')!=grupo: continue
+        if (d.get('estado_prod') or '').startswith(('DESCARTADA','YA ESCRITA','EN RESERVA')) or _retenida(d): continue
+        h=(HORAS.get(d['id']) or [f'{day}T15:00:00Z'])[0]
+        hs.append(datetime.strptime(h[:16],'%Y-%m-%dT%H:%M'))
+    return min(hs) if hs else None
+def ec(t): return (t-timedelta(hours=5)).strftime('%H:%M')  # hora de Ecuador (UTC-5 todo el año)
 def add(d,red,when,typ,summary,media,extra=None,nota=''):
     body={'accountIds':[ACC[red]],'summary':summary,'media':media,'status':'scheduled','scheduleDate':when,'type':typ,'userId':USER}
     body.update(extra or {})
@@ -66,40 +82,66 @@ for d in sorted(P.values(),key=lambda d:(d['fecha_iso'],d.get('orden') or 999)):
     if g in ('pauta','correos','comunidades','blog'): continue
     if ep.startswith(('DESCARTADA','YA ESCRITA','EN RESERVA')): continue
     if ep.startswith('POR GRABAR'): manual.append((i,d['fecha'],'Falta grabar (Gabriel)')); continue
+    if _retenida(d): hold.append((i,d['fecha'],'Retenida (retener.json)')); continue  # también las historias de una promo retenida
     if g=='historias':
         # Cuadros estáticos: se programan. Cuadros con sticker interactivo, sin imagen o que graba Gabriel: manuales.
+        # Regla del 1-dic-2026 (Dayana): un cuadro que muestra o anuncia un post del feed sale DESPUÉS del post,
+        # 15 minutos después de su hora (10:15 de Ecuador si el post es a las 10:00), y nunca lleva un botón
+        # dibujado («Toca para ver…»): lleva «Ya está en nuestro perfil 👉 @design_modeling_dg». Los cuadros
+        # que lo siguen ese día se corren detrás para que la historia se lea en orden.
         cu={}
         for gl in d.get('guion') or []:
             m=re.match(r'Cuadro (\d+)',gl)
             if not m: continue
             s=re.search(r'Sticker:\s*(.+?)(?:\s·\s|$)',gl); st=s.group(1).strip() if s else ''
-            cu[int(m.group(1))]={'st':st,'img':None,'it':''}
+            cu[int(m.group(1))]={'st':st,'img':None,'it':'','vis':gl}
         for im in d.get('imagenes') or []:
             m=re.match(r'Cuadro (\d+)',im['t'])
-            if m and int(m.group(1)) in cu: cu[int(m.group(1))].update(img=im['u'].split('/')[-1],it=im['t'])
+            if m and int(m.group(1)) in cu: cu[int(m.group(1))].update(img=im['u'].split('/')[-1],url=im['u'] if im['u'].startswith('http') else None,it=im['t'])
         INTER=re.compile(r'(?i)^(ENCUESTA|QUIZ|CAJA|SLIDER|ENLACE|PREGUNTA|CUENTA)')
         def es_manual(c): return (not c['img']) or bool(INTER.match(c['st'])) or ('sticker' in c['it'].lower())
-        orden=sorted(cu); primero=next((n for n in orden if es_manual(cu[n])),None)
-        k0=k1=0
+        orden=sorted(cu)
+        # ¿Qué cuadro muestra un post de HOY? Ese y los que lo siguen esperan a que el post exista.
+        espera=None; post_hoy=None
+        for n in orden:
+            v=cu[n]['vis']
+            if MUESTRA_POST.search(v) and DEL_DIA.search(v):
+                post_hoy=hora_post_del_dia(day,'youtube' if 'youtube' in v.lower() else 'feed')
+                if post_hoy: espera=n
+                else: avisos.append(f'{i} cuadro {n}: muestra «el post del día» pero el {day} no hay post en el feed (¿cambió de día?). Corregir el arte o la fecha.')
+                break
+            if MUESTRA_POST.search(v): avisos.append(f'{i} cuadro {n}: muestra un post de otro día; revisar que el arte diga «Ya está en nuestro perfil» o «Sale el …» y no tenga botón dibujado.')
+        if espera:
+            t0=post_hoy+timedelta(minutes=15)
+        antes_de=[n for n in orden if espera is None or n<espera]
+        primero=next((n for n in antes_de if es_manual(cu[n])),None)
+        k0=k1=k2=0
         for n in orden:
             c=cu[n]
+            tras=espera is not None and n>=espera
             if es_manual(c):
                 por=('sticker '+c['st'][:45]) if c['img'] else ('lo graba Gabriel' if d.get('graba_gabriel') and n==1 else 'sin imagen: repost o video')
-                manual.append((i,d['fecha'],f'Historia · cuadro {n} a mano ({por})' + (' · subir antes de las 9:30' if n==primero else '')))
+                if tras: cuando=f" · subir a mano entre las {ec(t0)} y las {ec(t0+timedelta(minutes=30))} (después del post)"
+                else: cuando=' · subir antes de las 9:30' if n==primero else ''
+                manual.append((i,d['fecha'],f'Historia · cuadro {n} a mano ({por})' + cuando))
                 continue
-            antes=primero is None or n<primero
-            mm=(k0 if antes else 30+k1)
-            if antes: k0+=1
-            else: k1+=1
-            when=f"{day}T14:{mm:02d}:00.000Z" if True else ''
-            u=IMG.get(c['img']) or f"FALTA:{c['img']}"
+            if tras:
+                if n==espera: when=t0
+                else:
+                    when=t0+timedelta(minutes=(30 if any(es_manual(cu[x]) for x in orden if espera<=x<n) else 1)+k2); k2+=1
+                when=when.strftime('%Y-%m-%dT%H:%M:00.000Z')
+            else:
+                antes=primero is None or n<primero
+                mm=(k0 if antes else 30+k1)
+                if antes: k0+=1
+                else: k1+=1
+                when=f"{day}T14:{mm:02d}:00.000Z"
+            u=c.get('url') or IMG.get(c['img']) or f"FALTA:{c['img']}"
             for red in ('instagram','facebook'):
                 body={'accountIds':[ACC[red]],'summary':'','media':M([u],'image/jpeg'),'status':'scheduled','scheduleDate':when,'type':'story','userId':USER,f'{red}PostDetails':{'type':'story'}}
-                posts.append({'key':f"{PREF}-{i}-c{n}-{red}",'pieza':i,'fecha':d['fecha_iso'],'red':red,'nota':f'historia cuadro {n}','body':body})
+                posts.append({'key':f"{PREF}-{i}-c{n}-{red}",'pieza':i,'fecha':d['fecha_iso'],'red':red,'nota':f'historia cuadro {n}'+(' · después del post' if tras else ''),'body':body})
         if d.get('video'): manual.append((i,d['fecha'],'Historia · cuadro de video a mano: '+d['video']['t'][:70]))
         continue
-    blob=json.dumps(d,ensure_ascii=False)
-    if any(r in i or r in blob for r in RET): hold.append((i,d['fecha'],'Retenida (retener.json)')); continue
     cap=d.get('caption') or ''; fmt=d['formato']; redes=d.get('redes') or []
     if g=='feed':
         when=(HORAS.get(i) or [f'{day}T15:00:00Z'])[0].replace('Z','.000Z')
@@ -161,3 +203,4 @@ lims={'threads':500,'instagram':2200,'tiktok':2200,'linkedin':3000,'youtube':500
 print('exceden:',[(p['key'],len(p['body']['summary'])) for p in posts if len(p['body']['summary'])>lims[p['red']]])
 for m in manual: print(' MANUAL',m)
 for m in hold: print(' HOLD',m)
+for a in avisos: print(' AVISO',a)

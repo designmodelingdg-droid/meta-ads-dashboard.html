@@ -6,6 +6,7 @@ Con esto se generaron los carruseles, posts, historias y anuncios de diciembre
 - `gen.py pieza.json salida/` → láminas 1080×1350 (HTML) · `node render.js salida/` las pasa a PNG.
 - `ads.py anuncio.json salida/` → anuncios en 1:1, 3:4, 9:16 y 16:9 · `node render-ads.js salida/`.
 - `historias.py` → cuadros 1080×1920 desde el calendario · `node render-h.js out/hist`.
+- `historias2.py [--limpio]` → los cuadros de historia que se publicaron (foto de fondo + velo azul, v2 del 26-nov). Desde el 1-dic-2026 el cuadro que muestra un post **no lleva botón dibujado** («Toca para ver la publicación», triángulo de play): lleva el texto «Ya está en nuestro perfil 👉 @design_modeling_dg» (opción `perfil` para «Sale el … en nuestro perfil»). Carpeta de trabajo en `HIST_TRABAJO`, salida en `HIST_SALIDA`. La hora del cuadro (después del post) la pone `scripts/programador/plan.py`.
 - `fmt.sh arte.png prefijo` → adapta una foto a los 4 formatos de pauta con el sello DG | ATC.
 - `piezas/` y `ads/`: el texto y la composición de cada pieza. Para cambiar un texto se edita su JSON y se regenera.
 
