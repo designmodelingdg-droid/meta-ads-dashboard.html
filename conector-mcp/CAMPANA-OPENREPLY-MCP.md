@@ -1,6 +1,6 @@
 # Campaña de OpenReply «MCP» · texto para el visto bueno de Dayana
 
-**Estado (1-dic-2026):** texto aprobado (Dayana no pidió cambios). **No está creada:** el conector ya responde en el dominio, pero la landing todavía no existe (falta el formulario nativo en GHL). Se crea **apagada** cuando la landing dé 200 con el formulario; la enciende la sesión principal cuando salga la pieza «Comenta MCP». Sigue la plantilla de la casa
+**Estado (1-dic-2026):** texto aprobado (Dayana no pidió cambios). **No está creada.** Camino B: la landing es `https://mcp.dgdesignmodeling.com/conector` (Vercel, formulario propio que crea el contacto en GHL por API; ya no hay página en `funnel.dgdesignmodeling.com`). La landing da 200, pero el formulario responde «todavía no está activo» hasta que Dayana pegue `GHL_TOKEN` en Vercel. Se crea **apagada** cuando el formulario funcione de punta a punta; la enciende la sesión principal cuando salga la pieza «Comenta MCP». Sigue la plantilla de la casa
 (`scripts/openreply_campanas_config.json`): exigir seguir, pregunta con dos
 respuestas tocables y las 5 respuestas públicas. Botones y respuestas de 20
 caracteres como máximo. Sin precios.
@@ -19,7 +19,7 @@ ninguna campaña de OpenReply escucha hoy la palabra MCP
 | Publicación | la del reel o post que pida «Comenta MCP» (o «cualquier publicación», si Dayana lo prefiere; entonces dispararía también en posts viejos donde alguien escriba MCP) |
 | Disparar también por DM | Sí, si la historia pide responder MCP |
 | Exigir seguir | Sí |
-| Enlace (con medición de clics) | `https://funnel.dgdesignmodeling.com/acceso-gratis-conector-mcp-form` |
+| Enlace (con medición de clics) | `https://mcp.dgdesignmodeling.com/conector` |
 | Botón | `Quiero el conector` (18) |
 
 **Mensaje de «sígueme»**
@@ -49,7 +49,7 @@ Botón: `Ya te sigo ✅` · Si no sigue todavía: «Veo que aún no me sigues �
 > **Para decidir:** la regla del agente dice que la respuesta pública lleve
 > siempre el enlace, como red de seguridad si el DM falla. Las 5 de la casa no lo
 > llevan. Si Dayana quiere seguir la regla en esta campaña, la variante sería:
-> «¡Te lo mandé por DM! 📩 Si no llega: funnel.dgdesignmodeling.com/acceso-gratis-conector-mcp-form».
+> «¡Te lo mandé por DM! 📩 Si no llega: mcp.dgdesignmodeling.com/conector».
 
 **Por qué esa pregunta:** dice qué pasos va a necesitar la persona (en ChatGPT
 el conector solo está en Pro, Business y Enterprise o Edu, y en la web), así el
@@ -62,7 +62,7 @@ bueno), el bloque para `scripts/openreply_campanas_config.json` → `palabras`:
 "MCP": {
   "variantes": ["MPC"],
   "recurso": "Conector MCP de guías para tu IA",
-  "enlace": "https://funnel.dgdesignmodeling.com/acceso-gratis-conector-mcp-form",
+  "enlace": "https://mcp.dgdesignmodeling.com/conector",
   "boton": "Quiero el conector",
   "dm": "¡Listo {username}! 🙌 Aquí tienes el conector de Design Modeling Academy: 20 guías de cálculo, BIM y planos para tu Claude o ChatGPT. Llena el formulario y en la página siguiente te damos la dirección y los pasos para pegarla. Tu agente arma el borrador y te ayuda a revisar; el plano lo firmas tú. {link}",
   "seguir": "¡Hola {username}! 👋 Antes de mandarte el conector de guías para tu IA, sígueme en @design_modeling_dg. Toca el botón cuando ya me sigas y te lo envío al instante.",

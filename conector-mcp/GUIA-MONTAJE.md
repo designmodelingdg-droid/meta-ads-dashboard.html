@@ -1,16 +1,18 @@
-# Conector MCP de Design Modeling Academy · paquete de montaje en GoHighLevel
+# Conector MCP de Design Modeling Academy · montaje (camino B)
 
-Para **Ester y Aylin** (o la sesión de navegador del Mac de Dayana). Preparado el
-1-dic-2026. **No se monta nada hasta el Paso 0.**
+Preparado el 1-dic-2026. **Camino B, elegido por Dayana el 1-dic-2026:** la landing
+y la gracias NO viven en GHL. Se sirven desde el mismo Vercel del conector, con un
+formulario propio que crea o actualiza el contacto en GoHighLevel por la API de
+contactos. En GHL no hay que crear formulario, ni páginas, ni workflow.
 
 ```
 Palabra:        MCP  (la contesta OpenReply en Instagram; ver CAMPANA-OPENREPLY-MCP.md)
-Landing:        https://funnel.dgdesignmodeling.com/acceso-gratis-conector-mcp-form
-Gracias:        https://funnel.dgdesignmodeling.com/acceso-gratis-conector-mcp-gracias   ← propuesta, confirmar
-Conector:       https://mcp.dgdesignmodeling.com/mcp                                     ← PUBLICADO 1-dic-2026
-Etiquetas:      lead-conector-mcp · origen-bot-MCP
-HTML:           conector-mcp/ghl-landing.html · conector-mcp/ghl-gracias.html
-Servidor:       herramientas/mcp-dma/ (código, guías y pruebas)
+Landing:        https://mcp.dgdesignmodeling.com/conector                ← PUBLICADA 1-dic-2026
+Gracias:        https://mcp.dgdesignmodeling.com/conector/gracias        ← PUBLICADA 1-dic-2026
+Conector:       https://mcp.dgdesignmodeling.com/mcp                     ← PUBLICADO 1-dic-2026
+Formulario:     POST /api/lead → GHL contacts/upsert                     ← falta GHL_TOKEN (Dayana)
+Etiquetas:      lead-conector-mcp · origen-bot-MCP   (las pone /api/lead, sin workflow)
+Código:         herramientas/mcp-dma/  (paginas/, api/lead.js, lib/lead.js; detalle en su LEEME.md)
 ```
 
 ## Qué es
@@ -18,128 +20,83 @@ Servidor:       herramientas/mcp-dma/ (código, guías y pruebas)
 Un «conector» que la persona pega una vez en su Claude o ChatGPT. Con él, su
 agente de IA lee 20 guías de Design Modeling Academy (cálculo estructural, BIM +
 IA y planos estructurales) cuando las necesita, en su versión más nueva. Comenta
-MCP → OpenReply le manda el formulario → lo llena → la página de gracias le da la
-dirección y los pasos de cada app.
+MCP → OpenReply le manda el enlace de la landing → llena el formulario → la página
+de gracias le da la dirección y los pasos de cada app, y el contacto queda en GHL.
 
-## Paso 0 · Antes de tocar GHL (bloquea todo lo demás)
+## Estado al 1-dic-2026: camino B
 
-1. ✅ **Hecho el 1-dic-2026.** El servidor está publicado en `https://mcp.dgdesignmodeling.com/mcp`
-   (Vercel, proyecto `mcp-dma`; DNS en Hostinger; detalle en `herramientas/mcp-dma/LEEME.md`,
-   «Dónde está publicado»). Se vuelve a comprobar así: Comprobación: `herramientas/mcp-dma/scripts/sonda-http.sh https://mcp.dgdesignmodeling.com/mcp`
-   devuelve las tres herramientas y las guías.
-2. **Agregarlo de verdad en Claude (web)** siguiendo la página de gracias, y en
-   un chat pedir «Usa el conector de Design Modeling Academy y dime qué guías
-   tienes». Tiene que listar 20.
-3. **Acordar los slugs tal cual** antes de escribir un solo enlace. La landing es
-   la que pidió Dayana: `acceso-gratis-conector-mcp-form`. La gracias que
-   propongo es `acceso-gratis-conector-mcp-gracias`. Quien las cree en GHL
-   confirma el slug exacto con que quedaron (el 26-ago, una «s» de más obligó a
-   tocar siete archivos).
+**Por qué no el formulario nativo de GHL:** la API de GHL no crea formularios (solo
+`get-forms` y `get-forms-submissions`) y la API de workflows de esta subcuenta
+responde **403 `WORKFLOW_API_NOT_ENABLED_FOR_LOCATION`**, así que tampoco se podía
+montar por API el workflow de etiquetas. Con el camino B no hace falta ninguno de
+los dos: el formulario es nuestro y las etiquetas van en la misma llamada.
 
-Si el servidor no responde, la página de gracias entregaría una dirección que no
-funciona. Por eso no se publica antes.
+| Pieza | Estado |
+|---|---|
+| Servidor MCP `/mcp` | ✅ Publicado y comprobado (sonda + SDK oficial) |
+| Landing `/conector` | ✅ Publicada (200). Formulario: nombre y apellido, correo, WhatsApp con prefijo (Ecuador por defecto), botón «Quiero el conector», campo trampa contra robots |
+| Gracias `/conector/gracias` | ✅ Publicada (200). Dirección con botón Copiar, pasos de Claude (web y escritorio) y ChatGPT (solo web; solo Pro, Business, Enterprise o Edu), WhatsApp y agenda |
+| `POST /api/lead` | ✅ Desplegado. Hoy responde **503 «El formulario todavía no está activo»** porque falta el token |
+| `GHL_LOCATION_ID` en Vercel | ✅ Creada (Production y Preview) |
+| `GHL_TOKEN` en Vercel | ⬜ **Falta: la pega Dayana** (abajo) |
+| Prueba real de punta a punta | ⬜ Después del token |
+| Campaña de OpenReply | ⬜ No creada; el documento ya enlaza a `/conector`. Se crea **apagada** cuando pase la prueba |
+| Los HTML de GHL (`ghl-landing.html`, `ghl-gracias.html`) | Quedan como borradores de referencia; **no se pegan en GHL** |
 
-## Estado al 1-dic-2026 y qué falta (fase 2)
+**El upsert de GHL no duplica:** si el correo o el teléfono ya existen en la
+subcuenta, actualiza ese contacto y le suma las dos etiquetas. `origen-bot-MCP` se
+pone siempre: casi todo el tráfico llega por el bot de Instagram, y la landing no
+puede distinguir de dónde vino la persona.
 
-- **Servidor:** publicado y comprobado (sonda + SDK oficial, 8/8) en el dominio.
-- **Formulario y páginas en GHL: no se pueden crear por API.** Comprobado el 1-dic
-  con el conector de GHL: para formularios solo hay lectura (`get-forms`,
-  `get-forms-submissions`; ningún formulario se llama «MCP» todavía) y para
-  embudos solo lectura más `create-redirect`. **Lo que sí se puede ya por API:
-  crear workflows** (`create-workflow`, nacen en *draft* y se publican con
-  `update-workflow-status`). Eso cambia lo que decía el CLAUDE.md del agente de
-  recursos (25-ago: «de los workflows la API solo da la lista»).
-- **La única pieza que tiene que crear una persona en GHL: el formulario nativo
-  «Conector MCP»** (Paso 1, gratis). Con su URL de widget, el resto se puede hacer
-  desde aquí:
-  - **Opción A (recomendada, «aquí mismo»):** la landing y la gracias se sirven
-    desde el mismo Vercel del conector (`mcp.dgdesignmodeling.com/acceso-gratis-conector-mcp-form`
-    y `…-gracias`) con el formulario nativo incrustado; el workflow de etiquetas
-    (Form Submitted → `lead-conector-mcp` · `origen-bot-MCP`) se crea por API en
-    *draft* y se publica tras llenarlo una vez de verdad. Nada pago, ninguna llave
-    nueva.
-  - **Opción B:** una persona crea también los dos pasos de embudo en GHL con los
-    slugs de arriba y pega `ghl-landing.html` y `ghl-gracias.html` (Paso 2).
-  - No se usa el *Inbound Webhook* (premium, cobra por ejecución) ni la API de
-    contactos desde Vercel (pediría guardar una llave de GHL).
-- **Campaña MCP de OpenReply:** no creada. Se crea **apagada** cuando la landing dé
-  200 con el formulario funcionando (ver `CAMPANA-OPENREPLY-MCP.md`).
+## Paso 1 · El token (Dayana, una sola vez)
 
-## Paso 1 · El formulario nativo
+1. GHL → la subcuenta → **Settings → Private Integrations → Create new integration**.
+   Nombre «Landing conector MCP». Permisos: **View Contacts** y **Edit Contacts**,
+   nada más. Copiar el token (empieza con `pit-`); GHL lo muestra una sola vez.
+2. Vercel → equipo «Design Modeling Academy's projects» → proyecto `mcp-dma` →
+   **Settings → Environment Variables → Add**: nombre `GHL_TOKEN`, valor el token,
+   tipo **Sensitive**, entornos **Production y Preview**. El token no se pega en
+   ningún archivo del repositorio (es público) ni en un chat.
+3. **Deployments** → el último despliegue de la rama → **Redeploy** (las variables
+   nuevas solo las lee un despliegue nuevo).
 
-GHL → **Sites → Forms → New Form**, nombre `Conector MCP`. Campos:
+## Paso 2 · Prueba de punta a punta (sin esto no sale la pieza con «Comenta MCP»)
 
-| Campo | Tipo | Obligatorio |
-|---|---|---|
-| Nombre y apellido | Texto | Sí |
-| Correo | Email | Sí |
-| WhatsApp | Teléfono | Sí |
+1. Abrir `https://mcp.dgdesignmodeling.com/conector` en el móvil.
+2. Llenar el formulario con datos propios → aterriza en `/conector/gracias`.
+3. La gracias muestra `https://mcp.dgdesignmodeling.com/mcp` y el botón copia.
+4. GHL → Contactos: el contacto está, con `lead-conector-mcp` y `origen-bot-MCP`,
+   el WhatsApp en formato +593… y la fuente «Landing conector MCP».
+5. Pegar la dirección en Claude (web) con «Sin inicio de sesión» → «Usa el conector
+   de Design Modeling Academy y dime qué guías tienes» lista 20.
+6. Borrar el contacto de prueba.
+7. Si el paso 2 muestra «No pudimos registrar tus datos»: Vercel → `mcp-dma` →
+   Logs, buscar `[lead]`. Dice el código de GHL: 401 o 403 es el token o sus
+   permisos; 422 es un dato que GHL rechazó. El log nunca muestra el token ni los
+   datos de la persona.
 
-Botón: **«Quiero el conector»**.
-**On Submit → Redirect URL:** la página de gracias (Paso 2), con el slug confirmado.
+Después: crear la campaña de OpenReply **apagada** con `CAMPANA-OPENREPLY-MCP.md` y
+avisar a Patricio (paso 13 de la casa) con la palabra `MCP` y el enlace
+`https://mcp.dgdesignmodeling.com/conector`.
 
-> **Decisión para Dayana:** pidió un formulario corto (nombre, correo, WhatsApp).
-> La regla de la casa es que todo formulario de recursos lleve también
-> «¿Cuál es tu perfil actualmente?» mapeado al campo `{{contact.cul_es_tu_perfil_actualmente}}`
-> (con `cul_`, sin la `a`). No lo añadí; si lo quiere, va como cuarto campo.
+## Opcional, sin hacer
 
-### Si el formulario se clona de otro (casi siempre)
+- **Notificación interna o correo con la dirección** cuando entra un contacto: hoy
+  no hay workflow (la API de workflows da 403). Se puede montar a mano en GHL con el
+  disparador «Contact Tag Added → `lead-conector-mcp`». La página no promete ningún
+  envío por correo ni WhatsApp, así que no es obligatorio.
+- **Pregunta de perfil.** La regla de la casa pide «¿Cuál es tu perfil
+  actualmente?» (`{{contact.cul_es_tu_perfil_actualmente}}`). Dayana pidió un
+  formulario corto y no se añadió; si lo quiere, va como cuarto campo en
+  `paginas/conector.html` y en `lib/lead.js` (campo personalizado del upsert).
 
-Revisar **cada vez**, porque el clon lo hereda todo:
-
-- [ ] **Reglas condicionales**: borrar cualquier regla. Una regla «si nombre o correo o teléfono está lleno → redirigir a …» gana sobre el destino por defecto en el 100 % de los envíos (pasó en los ocho formularios el 25-ago).
-- [ ] Destino por defecto: la gracias de **este** recurso.
-- [ ] Texto del botón: «Quiero el conector», no el del original.
-- [ ] Asunto del correo de notificación.
-- [ ] Nombres de los campos.
-
-Después: `python3 scripts/formularios_destino.py` y **llenarlo de verdad una vez**.
-
-## Paso 2 · Las dos páginas
-
-Funnel nuevo (o dentro del de recursos), dos pasos:
-
-| Paso | Slug | Contenido |
-|---|---|---|
-| 1 | `acceso-gratis-conector-mcp-form` | `ghl-landing.html` en un Custom Code a ancho completo, sin padding |
-| 2 | `acceso-gratis-conector-mcp-gracias` (confirmar) | `ghl-gracias.html` igual |
-
-En `ghl-landing.html`, buscar `const GHL_FORM_IFRAME_URL = '';` y pegar entre las
-comillas la URL del widget del formulario
-(`https://api.leadconnectorhq.com/widget/form/XXXX`). Mientras esté vacía, la
-página muestra un aviso naranja en lugar del formulario: es a propósito.
-
-En `ghl-gracias.html`, `const URL_CONECTOR` ya trae `https://mcp.dgdesignmodeling.com/mcp`.
-Si el hosting termina en otra dirección, se cambia ahí (y en la campaña de OpenReply).
-
-**Ojo con los clones de página:** si el paso del embudo se duplica de otro
-recurso, conserva su URL. Se revisa la URL del paso, no solo lo que se ve.
-
-Comprobación: las dos URLs dan **200** por HTTP, y la gracias muestra la dirección.
-
-## Paso 3 · Etiquetas y workflow del formulario
-
-Workflow `✅ Formulario · Conector MCP`:
-
-- **Disparador:** Form Submitted → formulario `Conector MCP`.
-- **Acciones:** añadir etiquetas `lead-conector-mcp` y `origen-bot-MCP` (esta
-  segunda solo si el contacto vino de Instagram; si no se puede distinguir, solo
-  la primera) → notificación interna.
-- **Opcional:** un correo con la dirección del conector y el enlace a la gracias
-  (es la misma información; sirve si cierran la pestaña). **No prometer en la
-  página ningún envío por correo o WhatsApp** que no esté montado: hoy la página
-  no lo promete.
-- Publicar el workflow (no dejarlo en *draft*) y borrar copias a medias.
-
-Comprobación: llenar el formulario una vez y abrir la ficha del contacto: dos
-etiquetas, WhatsApp guardado.
-
-## Paso 4 · Hub de recursos
+## Después · Hub de recursos
 
 Sumar la tarjeta del conector a `recursos/index.html`, regenerar con
 `python3 scripts/build_ghl_landing.py recursos` y volver a pegar en GHL. Imagen de
 tarjeta 1672 × 941, fondo claro. **Lo hace el agente de recursos cuando el
-servidor esté publicado**; no está hecho.
+formulario funcione de punta a punta**; no está hecho. El enlace de la tarjeta es
+`https://mcp.dgdesignmodeling.com/conector`.
 
 ## Lo que queda fuera de este paquete, y por qué
 
@@ -158,13 +115,3 @@ servidor esté publicado**; no está hecho.
   gratis para tu Claude o ChatGPT con 20 guías de cálculo, BIM y planos. Llena el
   formulario y te damos la dirección: [enlace]».
 
-## Prueba de punta a punta (sin esto no sale la pieza con «Comenta MCP»)
-
-1. Comentar `MCP` desde una cuenta ajena en Instagram → llega el DM de «sígueme» o
-   el del formulario.
-2. El enlace abre la landing (200).
-3. Llenar el formulario → aterriza en la gracias de este recurso, no en otra.
-4. La gracias muestra `https://mcp.dgdesignmodeling.com/mcp` y el botón copia.
-5. Pegar la dirección en Claude (web) con «Sin inicio de sesión» → el chat lista 20 guías.
-6. El contacto está en el CRM con sus etiquetas.
-7. Borrar el contacto de prueba.

@@ -23,9 +23,10 @@ no inventar normas, recordar que la persona firma).
 
 Transporte **Streamable HTTP sin estado** en `/mcp` (POST). `GET /mcp` responde
 405, que es lo que corresponde sin sesiones. La raíz `/` devuelve una ficha JSON.
-Todas las herramientas llevan `readOnlyHint: true`. El servidor no guarda nada, no
-llama a ningún servicio externo y no tiene secretos: todo lo que entrega está en
-`lib/guias-datos.js`.
+Todas las herramientas llevan `readOnlyHint: true`. El servidor MCP no guarda nada,
+no llama a ningún servicio externo y no tiene secretos: todo lo que entrega está en
+`lib/guias-datos.js`. (La única pieza que habla con fuera es el formulario de la
+landing, `/api/lead`, y no comparte código con `/mcp`: ver «La landing y el formulario».)
 
 ## Las guías
 
@@ -70,9 +71,9 @@ servidor se lo avisa al agente para que no lo presente como definitivo.
 ```bash
 cd herramientas/mcp-dma
 npm install
-npm test                    # 30 pruebas: reglas de contenido, cliente MCP oficial y la función de Vercel
+npm test                    # 56 pruebas: reglas de contenido, cliente MCP oficial, la función de Vercel y el formulario
 scripts/sonda-http.sh       # JSON-RPC crudo, sin SDK: initialize, tools/list, listar, buscar, obtener
-npm start                   # http://localhost:8787/mcp
+npm start                   # http://localhost:8787/mcp · /conector · /conector/gracias (sin variables, el formulario da 503)
 MCP_URL=https://mcp.dgdesignmodeling.com/mcp node --test test/cliente.test.mjs   # contra el servidor publicado
 scripts/sonda-http.sh https://mcp.dgdesignmodeling.com/mcp
 ```
@@ -86,7 +87,8 @@ scripts/sonda-http.sh https://mcp.dgdesignmodeling.com/mcp
 |---|---|
 | URL pública | **https://mcp.dgdesignmodeling.com/mcp** (ficha en `/`) |
 | Vercel | equipo «Design Modeling Academy's projects» (plan Pro) · proyecto **`mcp-dma`** (`prj_wrWxeeNaOeynnelQIyIUPUh6rMwe`) |
-| Repositorio | `designmodelingdg-droid/meta-ads-dashboard.html` · Root Directory `herramientas/mcp-dma` · Framework: ninguno · sin build · sin variables |
+| Repositorio | `designmodelingdg-droid/meta-ads-dashboard.html` · Root Directory `herramientas/mcp-dma` · Framework: ninguno · sin build |
+| Variables | `GHL_LOCATION_ID` (no secreta) y `GHL_TOKEN` (secreta, la pega Dayana). Solo las usa `/api/lead`; `/mcp` no lee ninguna |
 | Dominio | `mcp.dgdesignmodeling.com` añadido al proyecto **atado a la rama `claude/apify-reel-stats-matrix-iihc3x`** |
 | DNS (Hostinger) | un solo registro nuevo: `mcp` CNAME `61545335420f7b1f.vercel-dns-016.com.` (TTL 14400). Ningún otro registro se tocó |
 | Protección | Vercel Authentication **apagada en este proyecto** (el conector es público; no hay nada privado: el repositorio es público) |
@@ -115,6 +117,64 @@ incluido (costo adicional esperado 0 USD).
 
 **Alternativas** (no usadas): Render o Railway con `npm start`, o el hosting de
 Hostinger con Node.js. El paso de DNS sería el mismo.
+
+## La landing y el formulario (camino B, 1-dic-2026)
+
+Dayana eligió servir la landing y la gracias desde este mismo Vercel, con un
+formulario propio, en lugar de un formulario nativo de GHL (la API de GHL no crea
+formularios y la de workflows da 403 `WORKFLOW_API_NOT_ENABLED_FOR_LOCATION`).
+
+| Ruta | Qué es | Archivo |
+|---|---|---|
+| `/conector` | Landing con el formulario (nombre y apellido, correo, WhatsApp con prefijo; Ecuador por defecto) | `paginas/conector.html` · `.css` · `.js` |
+| `/conector/gracias` | La dirección del conector y los pasos en Claude y ChatGPT (`noindex`) | `paginas/gracias.html` · `.css` · `.js` |
+| `POST /api/lead` | Valida y crea o actualiza el contacto en GHL | `api/lead.js` → `lib/lead.js` |
+
+**Flujo.** El navegador valida y manda JSON por `fetch` a `/api/lead`. Si responde
+200 va a `/conector/gracias`; si no, muestra el motivo (con enlace a WhatsApp) y
+deja lo escrito. `/api/lead` vuelve a validar todo y llama a
+`POST https://services.leadconnectorhq.com/contacts/upsert` (`Version: 2021-07-28`)
+con `firstName`, `lastName` (si hay), `email`, `phone` en E.164, las etiquetas
+`lead-conector-mcp` y `origen-bot-MCP` y `source: "Landing conector MCP"`. El *upsert*
+no duplica: si el correo o el teléfono ya existen, actualiza ese contacto.
+
+**Respuestas de `/api/lead`:** 200 bien (también, a propósito, cuando un robot llena
+el campo trampa `sitio_web`: no se llama a GHL) · 400 campos inválidos o JSON roto
+(trae `campos` con el mensaje de cada uno) · 403 `Origin` que no es
+`https://mcp.dgdesignmodeling.com` ni una vista previa del proyecto
+(`mcp-<hash>-…` o `mcp-dma-git-…-design-modeling-academy-s-projects.vercel.app`) ·
+405 si no es POST · 413 más de 4 KB · 415 si no es JSON · **503 «El formulario
+todavía no está activo»** si falta `GHL_TOKEN` o `GHL_LOCATION_ID` · 502 mensaje
+genérico si GHL no responde 2xx o no se le alcanza.
+
+**Qué queda en el log de Vercel** (Runtime Logs): solo `[lead] formulario inactivo:
+falta …` o `[lead] GHL respondió <estado>: <mensaje de GHL>`. Del mensaje de GHL se
+tachan correos, números, el nombre y cualquier token. Nunca se registra el token ni
+un dato del visitante; un envío correcto no escribe nada. Las pruebas lo comprueban.
+
+**Seguridad de las páginas** (`vercel.json`): CSP estricta (sin scripts ni estilos
+en línea: todo en archivos de `paginas/`; solo Google Fonts, el logo del CDN de GHL
+y el iframe de agenda de GHL), `X-Frame-Options: DENY`, `Referrer-Policy`,
+`Permissions-Policy` y `Cross-Origin-Opener-Policy`. `server.js` sirve las mismas
+páginas con las mismas cabeceras para verlas en local.
+
+### Activarlo: el token (lo hace Dayana)
+
+1. GHL → subcuenta → **Settings → Private Integrations → Create new integration**,
+   nombre «Landing conector MCP», con los permisos **View Contacts** y **Edit
+   Contacts** (nada más). Copiar el token (`pit-…`): solo se muestra una vez.
+2. Vercel → proyecto `mcp-dma` → **Settings → Environment Variables** → `GHL_TOKEN`,
+   tipo **Sensitive**, en **Production y Preview**. No se pega en ningún archivo ni
+   en un chat.
+3. Volver a desplegar (Deployments → el último → Redeploy), porque las variables
+   nuevas solo las ve un despliegue nuevo.
+4. Prueba de punta a punta: llenar `/conector` con datos propios → aterriza en la
+   gracias → el contacto está en GHL con las dos etiquetas y el WhatsApp en +593… →
+   borrar el contacto de prueba. Si da 502, mirar el log de Vercel: dice el código
+   de GHL (401: token o permisos; 422: dato rechazado).
+
+`GHL_LOCATION_ID` ya está creada en Production y Preview (ver el estado en
+`conector-mcp/GUIA-MONTAJE.md`).
 
 ## Qué NO hace
 
