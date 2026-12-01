@@ -266,6 +266,12 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - Pendiente de Dayana: lun 21-dic c1 (a mano) muestra el carrusel del 26-dic y el 28-dic c1 (a mano) el del 29-dic; el 4-ene c1 (a mano) el post del 2-ene, que ya existe. Los cierres «Respóndeme PALABRA» llevan dibujada una barra «PALABRA · Enviar»: no es un post, no se tocó; preguntar si también se quita.
 - Lección: cuando el feed se reordena (Navidad retenida, piezas que cambian de día), revisar las historias que dicen «el post del día»: el 7, 11, 14 y 16-dic mostraban posts de otros días.
 
+**Navisworks fuera (1-dic; Dayana: «vamos a sacar esa parte o ese producto porque no me está funcionando»)**
+- El checklist de coordinación en Navisworks deja de ser producto: no se ofrece en piezas, historias, DM, hub, correo ni en el conector MCP, y no se le crea campaña ni palabra. Su formulario `acceso-gratis-navisworks-checklist-form` nunca se publicó en GHL (da 404).
+- Lo que se quitó: la landing de Pages `navisworks-checklist/` ahora manda al hub de recursos; `navisworks-checklist/GUIA-MONTAJE.md` quedó marcado RETIRADO (su Paso 4, cambiar el enlace de la campaña al formulario, queda anulado); la nota de diciembre dice que NAVISWORKS se retiró.
+- Lo que NO se tocó: la campaña vieja de OpenReply «CHECKLIST NAVISWORKS» (atada al post de septiembre DdRyKTvm9mI, escucha BIM e IA) sigue mandando a `navisworks-checklist/guia.html?acceso=dm2026`, que da 200. Por eso `guia.html` y `gracias-agenda.html` siguen en Pages. Si Dayana apaga esa campaña, se retiran también.
+- La guía `coordinacion-navisworks` del conector MCP se queda como método (v1.0.1): no ofrece el checklist.
+
 **Lecciones para el mes siguiente**
 - Montar las palabras al programar el mes, no cuando ya salió la pieza: las de venta, apagadas y con fecha de encendido; las de recurso, dentro de la configuración del flujo.
 - Antes de añadir una palabra a la configuración del flujo, probar los textos del mes con `palabra_del_caption`: BIM rompe dos clips de NIVEL («…en qué nivel BIM estás») y MÁSTER o TEMARIO dejan sin campaña a las piezas que piden dos palabras. COTIZA y DIPLOMADO se probaron y no rompen nada.

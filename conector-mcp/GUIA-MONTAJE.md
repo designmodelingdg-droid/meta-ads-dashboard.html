@@ -7,7 +7,7 @@ Para **Ester y Aylin** (o la sesión de navegador del Mac de Dayana). Preparado 
 Palabra:        MCP  (la contesta OpenReply en Instagram; ver CAMPANA-OPENREPLY-MCP.md)
 Landing:        https://funnel.dgdesignmodeling.com/acceso-gratis-conector-mcp-form
 Gracias:        https://funnel.dgdesignmodeling.com/acceso-gratis-conector-mcp-gracias   ← propuesta, confirmar
-Conector:       https://mcp.dgdesignmodeling.com/mcp                                     ← todavía no existe
+Conector:       https://mcp.dgdesignmodeling.com/mcp                                     ← PUBLICADO 1-dic-2026
 Etiquetas:      lead-conector-mcp · origen-bot-MCP
 HTML:           conector-mcp/ghl-landing.html · conector-mcp/ghl-gracias.html
 Servidor:       herramientas/mcp-dma/ (código, guías y pruebas)
@@ -23,9 +23,9 @@ dirección y los pasos de cada app.
 
 ## Paso 0 · Antes de tocar GHL (bloquea todo lo demás)
 
-1. **El servidor tiene que estar publicado** en `https://mcp.dgdesignmodeling.com/mcp`
-   (propuesta y pasos en `herramientas/mcp-dma/LEEME.md`, sección «Publicarlo»;
-   lo aprueba Dayana). Comprobación: `herramientas/mcp-dma/scripts/sonda-http.sh https://mcp.dgdesignmodeling.com/mcp`
+1. ✅ **Hecho el 1-dic-2026.** El servidor está publicado en `https://mcp.dgdesignmodeling.com/mcp`
+   (Vercel, proyecto `mcp-dma`; DNS en Hostinger; detalle en `herramientas/mcp-dma/LEEME.md`,
+   «Dónde está publicado»). Se vuelve a comprobar así: Comprobación: `herramientas/mcp-dma/scripts/sonda-http.sh https://mcp.dgdesignmodeling.com/mcp`
    devuelve las tres herramientas y las guías.
 2. **Agregarlo de verdad en Claude (web)** siguiendo la página de gracias, y en
    un chat pedir «Usa el conector de Design Modeling Academy y dime qué guías
@@ -38,6 +38,32 @@ dirección y los pasos de cada app.
 
 Si el servidor no responde, la página de gracias entregaría una dirección que no
 funciona. Por eso no se publica antes.
+
+## Estado al 1-dic-2026 y qué falta (fase 2)
+
+- **Servidor:** publicado y comprobado (sonda + SDK oficial, 8/8) en el dominio.
+- **Formulario y páginas en GHL: no se pueden crear por API.** Comprobado el 1-dic
+  con el conector de GHL: para formularios solo hay lectura (`get-forms`,
+  `get-forms-submissions`; ningún formulario se llama «MCP» todavía) y para
+  embudos solo lectura más `create-redirect`. **Lo que sí se puede ya por API:
+  crear workflows** (`create-workflow`, nacen en *draft* y se publican con
+  `update-workflow-status`). Eso cambia lo que decía el CLAUDE.md del agente de
+  recursos (25-ago: «de los workflows la API solo da la lista»).
+- **La única pieza que tiene que crear una persona en GHL: el formulario nativo
+  «Conector MCP»** (Paso 1, gratis). Con su URL de widget, el resto se puede hacer
+  desde aquí:
+  - **Opción A (recomendada, «aquí mismo»):** la landing y la gracias se sirven
+    desde el mismo Vercel del conector (`mcp.dgdesignmodeling.com/acceso-gratis-conector-mcp-form`
+    y `…-gracias`) con el formulario nativo incrustado; el workflow de etiquetas
+    (Form Submitted → `lead-conector-mcp` · `origen-bot-MCP`) se crea por API en
+    *draft* y se publica tras llenarlo una vez de verdad. Nada pago, ninguna llave
+    nueva.
+  - **Opción B:** una persona crea también los dos pasos de embudo en GHL con los
+    slugs de arriba y pega `ghl-landing.html` y `ghl-gracias.html` (Paso 2).
+  - No se usa el *Inbound Webhook* (premium, cobra por ejecución) ni la API de
+    contactos desde Vercel (pediría guardar una llave de GHL).
+- **Campaña MCP de OpenReply:** no creada. Se crea **apagada** cuando la landing dé
+  200 con el formulario funcionando (ver `CAMPANA-OPENREPLY-MCP.md`).
 
 ## Paso 1 · El formulario nativo
 

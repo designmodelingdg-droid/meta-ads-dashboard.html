@@ -6,7 +6,8 @@ Modeling Academy, siempre en su versión más nueva. Se conecta pegando una
 dirección en el menú de conectores de la app; no hay nada que instalar.
 
 Pedido por Dayana el 1-dic-2026, a partir del conector de Bruno Builders.
-Fase 1: código, guías, pruebas y propuesta de hosting. **Nada publicado.**
+Fase 1 (1-dic-2026): código, guías y pruebas. Fase 2 (1-dic-2026, aprobada por Dayana):
+**publicado en https://mcp.dgdesignmodeling.com/mcp** (Vercel + Hostinger). Ver «Dónde está publicado».
 
 ## Qué expone
 
@@ -79,51 +80,36 @@ scripts/sonda-http.sh https://mcp.dgdesignmodeling.com/mcp
 `test/cliente.test.mjs` usa el cliente oficial `@modelcontextprotocol/sdk` con
 `StreamableHTTPClientTransport`, el mismo camino que recorre un conector remoto.
 
-## Publicarlo (propuesta; no se ha creado nada)
+## Dónde está publicado (1-dic-2026)
 
-**Qué usa ya la empresa (comprobado el 1-dic-2026):**
+| | |
+|---|---|
+| URL pública | **https://mcp.dgdesignmodeling.com/mcp** (ficha en `/`) |
+| Vercel | equipo «Design Modeling Academy's projects» (plan Pro) · proyecto **`mcp-dma`** (`prj_wrWxeeNaOeynnelQIyIUPUh6rMwe`) |
+| Repositorio | `designmodelingdg-droid/meta-ads-dashboard.html` · Root Directory `herramientas/mcp-dma` · Framework: ninguno · sin build · sin variables |
+| Dominio | `mcp.dgdesignmodeling.com` añadido al proyecto **atado a la rama `claude/apify-reel-stats-matrix-iihc3x`** |
+| DNS (Hostinger) | un solo registro nuevo: `mcp` CNAME `61545335420f7b1f.vercel-dns-016.com.` (TTL 14400). Ningún otro registro se tocó |
+| Protección | Vercel Authentication **apagada en este proyecto** (el conector es público; no hay nada privado: el repositorio es público) |
+| Comprobado | `scripts/sonda-http.sh` y `MCP_URL=… node --test test/cliente.test.mjs` (SDK oficial, 8/8) contra la URL de Vercel y contra el dominio |
 
-- El DNS de `dgdesignmodeling.com` está en **Hostinger** (servidores
-  `ns1/ns2.dns-parking.com`, SOA `dns.hostinger.com`).
-- `openreply.dgdesignmodeling.com` y `contenido.dgdesignmodeling.com` son un
-  **CNAME a Vercel** (`*.vercel-dns-01x.com`) y responden con `Server: Vercel`.
-- El equipo de Vercel «Design Modeling Academy's projects» tiene 9 proyectos,
-  entre ellos `openreply`. `funnel.` es GoHighLevel.
-- `mcp.dgdesignmodeling.com` hoy no existe.
+### La rama, y qué hacer cuando se fusione
 
-**Recomendación: Vercel**, igual que OpenReply. Es una función sin estado que
-responde en milisegundos: no necesita servidor encendido, base de datos ni
-variables de entorno.
+El código del conector solo existe en `claude/apify-reel-stats-matrix-iihc3x`; la
+rama por defecto del repositorio (`claude/remote-control-setup-GUe3f`) todavía no lo
+tiene. Por eso el dominio está **atado a esa rama** (Settings → Domains → Git
+Branch): cada push a ella vuelve a desplegar y el dominio sirve lo último, sin
+tocar nada. Un push a la rama por defecto dispara un despliegue de producción
+que falla (no encuentra `herramientas/mcp-dma`) y **no afecta al dominio**.
 
-Pasos (los hace quien administre Vercel y el DNS, con el visto bueno de Dayana):
+**Cuando el conector se fusione en la rama por defecto:** Vercel → proyecto
+`mcp-dma` → Settings → Domains → `mcp.dgdesignmodeling.com` → Edit → quitar la
+Git Branch (que quede en Production). Comprobar después con la sonda.
 
-1. Vercel → **Add New → Project** → importar `designmodelingdg-droid/meta-ads-dashboard.html`.
-2. **Root Directory:** `herramientas/mcp-dma`. Framework: **Other**. Sin comando de
-   build. Sin variables de entorno.
-3. Rama de producción: la que se decida (hoy el código está en
-   `claude/apify-reel-stats-matrix-iihc3x`). Comprobar en **Deployment Protection**
-   que el dominio de producción responde sin pedir inicio de sesión: el
-   conector tiene que ser público.
-4. **Settings → Domains → Add** `mcp.dgdesignmodeling.com`. Vercel muestra un
-   registro **CNAME** para `mcp`.
-5. Hostinger → DNS de `dgdesignmodeling.com` → añadir ese CNAME (`mcp` → el valor
-   que dé Vercel).
-6. Comprobar: `scripts/sonda-http.sh https://mcp.dgdesignmodeling.com/mcp` y la
-   prueba con `MCP_URL`. Después, conectarlo de verdad en Claude (web) y ver que
-   lista las 20 guías.
+**Costo:** el equipo está en **Pro**; una función con este tráfico cabe en el uso
+incluido (costo adicional esperado 0 USD).
 
-**Costo:** si el equipo de Vercel está en **Pro**, el costo adicional esperado es
-**0 USD**: una función con poco tráfico cabe en el uso incluido (las invocaciones
-extra se cobran a 0,60 USD por millón, según la página de uso justo de Vercel). Si
-el equipo está en **Hobby** (gratis), cabe en el uso incluido (1.000.000 de
-invocaciones al mes), pero hay que confirmar en los términos de Vercel que un
-recurso comercial puede ir en Hobby; si no, Pro cuesta 20 USD por usuario al mes.
-**No pude leer el plan del equipo desde aquí**: se ve en Vercel → Settings → Billing.
-
-**Alternativas** (no recomendadas, por si Vercel no sirve): Render o Railway con
-`npm start` (servidor Node siempre encendido; un plan gratis que se duerme hace
-que el conector tarde en responder la primera vez), o el hosting de Hostinger si
-el plan admite Node.js. En todos los casos el paso de DNS es el mismo.
+**Alternativas** (no usadas): Render o Railway con `npm start`, o el hosting de
+Hostinger con Node.js. El paso de DNS sería el mismo.
 
 ## Qué NO hace
 

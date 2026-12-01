@@ -1,6 +1,6 @@
 # Campaña de OpenReply «MCP» · texto para el visto bueno de Dayana
 
-**Estado:** borrador. **No está creada.** Sigue la plantilla de la casa
+**Estado (1-dic-2026):** texto aprobado (Dayana no pidió cambios). **No está creada:** el conector ya responde en el dominio, pero la landing todavía no existe (falta el formulario nativo en GHL). Se crea **apagada** cuando la landing dé 200 con el formulario; la enciende la sesión principal cuando salga la pieza «Comenta MCP». Sigue la plantilla de la casa
 (`scripts/openreply_campanas_config.json`): exigir seguir, pregunta con dos
 respuestas tocables y las 5 respuestas públicas. Botones y respuestas de 20
 caracteres como máximo. Sin precios.

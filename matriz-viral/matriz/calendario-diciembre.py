@@ -223,7 +223,7 @@ def embudo_mes():
             {"palabra": "TEMARIO", "lead_magnet": "Temario de Acero (venta, no recurso)", "enlace": "https://drive.google.com/file/d/1K0cRiCofWt__tw-Yge21nJ2Wg25EpHlC/view?usp=sharing", "producto": "Especialización en Acero con Tutor IA", "canal": "OpenReply → persona / WhatsApp"},
             {"palabra": "MÁSTER", "lead_magnet": "Información + cita de 20 minutos por WhatsApp (venta)", "enlace": "https://wa.me/593984372010", "producto": "Máster por bloques (cohorte de febrero)", "canal": "OpenReply → WhatsApp"},
         ],
-        "no_se_usan_en_dic": "DYNAMO y NAVISWORKS siguen vivas pero no entran este mes: ninguna pieza del feed tiene un síntoma de esos recursos (y el verificador todavía no las tiene en su lista viva).",
+        "no_se_usan_en_dic": "DYNAMO sigue viva pero no entra este mes: ninguna pieza del feed tiene un síntoma de ese recurso (y el verificador todavía no la tiene en su lista viva). El checklist de NAVISWORKS se retiró el 1-dic (Dayana: no estaba funcionando): no se ofrece.",
         "por_pieza": filas,
         "conteo": dict(por_palabra),
     }
@@ -367,7 +367,7 @@ def main():
              "calendario": filas_de("GRUPO 6")},
         ],
         "lead_magnets": {
-            "nota": "No hay lead magnet nuevo en diciembre. Se usan los que existen, cada uno con su producto. DYNAMO y NAVISWORKS siguen vivas pero no entran este mes.",
+            "nota": "No hay lead magnet nuevo en diciembre. Se usan los que existen, cada uno con su producto. DYNAMO sigue viva pero no entra este mes. El checklist de NAVISWORKS se retiró el 1-dic: no se ofrece.",
             "nuevo": [],
             "respaldo": [{"nombre": x["lead_magnet"], "palabra": x["palabra"], "por_que": f"Lleva a {x['producto']} · {x['canal']}"} for x in embudo_mes()["palabras"][:7]],
             "mapa_cta": [{"palabra": k, "fecha": ", ".join(r["fecha"] for r in embudo_mes()["por_pieza"] if r["palabra"] == k),

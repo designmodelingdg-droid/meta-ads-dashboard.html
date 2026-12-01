@@ -2,7 +2,7 @@
 id: coordinacion-navisworks
 titulo: Coordinación BIM en Navisworks: del NWC a la reunión sin una lista infinita de choques
 bloque: bim-ia
-version: 1.0.0
+version: 1.0.1
 fecha: 2026-12-01
 estado: validada
 resumen: Las 7 fases de un ciclo de coordinación con Clash Detective, la tabla de tipos y tolerancias de arranque por par de disciplinas y los 4 errores que convierten la detección en ruido.
@@ -64,7 +64,7 @@ Las tolerancias son **valores de arranque, no de norma**: manda el BEP.
 
 ## Fuentes y qué falta confirmar
 
-Checklist de coordinación BIM en Navisworks de Design Modeling Academy, comprobado contra la documentación oficial de Navisworks Manage 2026 y 2027 (help.autodesk.com): tipos de test, estados, reglas, sets, lector de Revit e informes. Nada pendiente.
+Método de coordinación de Design Modeling Academy, comprobado contra la documentación oficial de Navisworks Manage 2026 y 2027 (help.autodesk.com): tipos de test, estados, reglas, sets, lector de Revit e informes. Nada pendiente.
 
 ## El plano lo firmas tú
 
