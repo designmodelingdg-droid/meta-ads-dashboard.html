@@ -6,7 +6,7 @@ import { createServer, request } from 'node:http';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import { manejarLead, validarLead, telefonoE164, partirNombre, origenPermitido, tachar, URL_GHL_UPSERT, ETIQUETAS, FUENTE } from '../lib/lead.js';
+import { manejarLead, validarLead, telefonoE164, partirNombre, origenPermitido, tachar, URL_GHL_UPSERT, URL_GHL_DUPLICADO, urlEtiquetas, ETIQUETAS, FUENTE } from '../lib/lead.js';
 import handlerVercel from '../api/lead.js';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -38,11 +38,25 @@ function levantar(manejador) {
 }
 
 // Un fetch de GHL simulado que guarda lo que recibió.
-function ghlSimulado(estado, cuerpo) {
+// Con `estado` 2xx: la búsqueda de duplicados contesta «no existe» (o el contacto de
+// `existente`, por correo o por teléfono), las etiquetas contestan 201 y el upsert
+// devuelve `cuerpo`. Con un estado de error, la primera llamada ya falla con `cuerpo`.
+function ghlSimulado(estado, cuerpo, { existente = null, fallaEtiquetas = null } = {}) {
   const llamadas = [];
-  const fn = async (url, opciones) => {
-    llamadas.push({ url, opciones, cuerpo: JSON.parse(opciones.body) });
-    return new Response(typeof cuerpo === 'string' ? cuerpo : JSON.stringify(cuerpo), { status: estado, headers: { 'Content-Type': 'application/json' } });
+  const fn = async (url, opciones = {}) => {
+    const u = new URL(url);
+    llamadas.push({ url, ruta: u.pathname, query: Object.fromEntries(u.searchParams), opciones, cuerpo: opciones.body ? JSON.parse(opciones.body) : null });
+    let st = estado;
+    let c = cuerpo;
+    if (estado >= 200 && estado < 300) {
+      if (u.pathname === '/contacts/search/duplicate') {
+        const hay = existente && ((existente.por === 'correo' && u.searchParams.has('email')) || (existente.por === 'telefono' && u.searchParams.has('number')));
+        c = { contact: hay ? { id: existente.id, firstName: 'Nombre de antes', source: 'Otro origen' } : null };
+      } else if (u.pathname.endsWith('/tags')) {
+        if (fallaEtiquetas) { st = fallaEtiquetas; c = { message: 'no se pudo etiquetar' }; } else { st = 201; c = { tags: ETIQUETAS }; }
+      }
+    }
+    return new Response(typeof c === 'string' ? c : JSON.stringify(c), { status: st, headers: { 'Content-Type': 'application/json' } });
   };
   fn.llamadas = llamadas;
   return fn;
@@ -212,8 +226,14 @@ describe('/api/lead', () => {
     assert.equal(r.estado, 200);
     assert.deepEqual(r.json, { ok: true });
     assert.equal(r.cabeceras['cache-control'], 'no-store');
-    assert.equal(ghl.llamadas.length, 1);
-    const [l] = ghl.llamadas;
+    // Primero busca por correo y por teléfono; como no existe, lo crea con el upsert.
+    assert.equal(ghl.llamadas.length, 3);
+    const [porCorreo, porTelefono, l] = ghl.llamadas;
+    assert.equal(porCorreo.ruta, '/contacts/search/duplicate');
+    assert.deepEqual(porCorreo.query, { locationId: LOCATION, email: 'prueba@example.com' });
+    assert.deepEqual(porTelefono.query, { locationId: LOCATION, number: '+593991234567' });
+    assert.equal(porCorreo.opciones.method, 'GET');
+    assert.equal(porCorreo.opciones.headers.Authorization, `Bearer ${TOKEN}`);
     assert.equal(l.url, URL_GHL_UPSERT);
     assert.equal(l.opciones.method, 'POST');
     assert.equal(l.opciones.headers.Authorization, `Bearer ${TOKEN}`);
@@ -230,7 +250,7 @@ describe('/api/lead', () => {
   test('sin apellido no se manda lastName', async () => {
     preparar();
     await pedir(puerto, { cuerpo: { ...VALIDO, nombre: 'Ana' } });
-    assert.equal('lastName' in ghl.llamadas[0].cuerpo, false);
+    assert.equal('lastName' in ghl.llamadas.find((x) => x.url === URL_GHL_UPSERT).cuerpo, false);
   });
 
   test('GHL responde 4xx → 502 genérico; el log lleva estado y mensaje, sin datos ni token', async () => {
@@ -251,6 +271,51 @@ describe('/api/lead', () => {
     const r = await pedir(puerto, { cuerpo: VALIDO });
     assert.equal(r.estado, 502);
     assert.match(cap.lineas.join('\n'), /GHL respondió 401: Unauthorized/);
+  });
+
+  test('contacto que ya existe (por correo): solo se le añaden las etiquetas; nombre y source no se tocan', async () => {
+    preparar(200, { contact: { id: 'no-debe-usarse' } });
+    ghl = ghlSimulado(200, {}, { existente: { por: 'correo', id: 'c-viejo-1' } });
+    const r = await pedir(puerto, { cuerpo: VALIDO });
+    assert.equal(r.estado, 200);
+    assert.deepEqual(r.json, { ok: true });
+    assert.equal(ghl.llamadas.length, 2, 'busca por correo y etiqueta; no busca por teléfono ni hace upsert');
+    const [busca, etiqueta] = ghl.llamadas;
+    assert.equal(busca.url.startsWith(URL_GHL_DUPLICADO), true);
+    assert.equal(etiqueta.url, urlEtiquetas('c-viejo-1'));
+    assert.equal(etiqueta.opciones.method, 'POST');
+    assert.deepEqual(etiqueta.cuerpo, { tags: ETIQUETAS }, 'solo las etiquetas: ni nombre, ni source, ni correo');
+    assert.ok(!ghl.llamadas.some((x) => x.url === URL_GHL_UPSERT));
+    assert.equal(cap.lineas.length, 0);
+  });
+
+  test('contacto que ya existe (solo por teléfono): busca por correo, luego por teléfono, y solo etiqueta', async () => {
+    preparar();
+    ghl = ghlSimulado(200, {}, { existente: { por: 'telefono', id: 'c-viejo-2' } });
+    const r = await pedir(puerto, { cuerpo: VALIDO });
+    assert.equal(r.estado, 200);
+    assert.deepEqual(ghl.llamadas.map((x) => x.ruta), ['/contacts/search/duplicate', '/contacts/search/duplicate', '/contacts/c-viejo-2/tags']);
+    assert.deepEqual(ghl.llamadas[1].query, { locationId: LOCATION, number: '+593991234567' });
+    assert.deepEqual(ghl.llamadas[2].cuerpo, { tags: ETIQUETAS });
+    assert.ok(!ghl.llamadas.some((x) => x.url === URL_GHL_UPSERT));
+  });
+
+  test('si la búsqueda falla no se escribe nada en GHL → 502', async () => {
+    preparar(500, { message: 'error interno' });
+    const r = await pedir(puerto, { cuerpo: VALIDO });
+    assert.equal(r.estado, 502);
+    assert.equal(ghl.llamadas.length, 1);
+    assert.equal(ghl.llamadas[0].opciones.method, 'GET');
+    assert.match(cap.lineas.join('\n'), /GHL respondió 500: error interno/);
+  });
+
+  test('si añadir las etiquetas falla → 502, sin upsert de respaldo', async () => {
+    preparar();
+    ghl = ghlSimulado(200, {}, { existente: { por: 'correo', id: 'c-viejo-3' }, fallaEtiquetas: 422 });
+    const r = await pedir(puerto, { cuerpo: VALIDO });
+    assert.equal(r.estado, 502);
+    assert.ok(!ghl.llamadas.some((x) => x.url === URL_GHL_UPSERT));
+    assert.match(cap.lineas.join('\n'), /GHL respondió 422: no se pudo etiquetar/);
   });
 
   test('GHL inalcanzable → 502', async () => {
@@ -280,7 +345,7 @@ test('api/lead.js (la función de Vercel) lee process.env y usa el fetch global;
     const r = await pedir(srv.address().port, { cuerpo: VALIDO });
     assert.equal(r.estado, 502);
     assert.equal(ghl.llamadas.length, 1);
-    assert.equal(ghl.llamadas[0].cuerpo.locationId, LOCATION);
+    assert.equal(ghl.llamadas[0].query.locationId, LOCATION);
     assert.ok(!r.texto.includes(TOKEN));
     assert.equal(lineas.length, 1);
     assert.ok(!lineas[0].includes(TOKEN), 'el token no aparece en el log');

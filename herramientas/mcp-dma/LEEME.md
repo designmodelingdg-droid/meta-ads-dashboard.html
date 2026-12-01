@@ -71,7 +71,7 @@ servidor se lo avisa al agente para que no lo presente como definitivo.
 ```bash
 cd herramientas/mcp-dma
 npm install
-npm test                    # 56 pruebas: reglas de contenido, cliente MCP oficial, la función de Vercel y el formulario
+npm test                    # 60 pruebas: reglas de contenido, cliente MCP oficial, la función de Vercel y el formulario
 scripts/sonda-http.sh       # JSON-RPC crudo, sin SDK: initialize, tools/list, listar, buscar, obtener
 npm start                   # http://localhost:8787/mcp · /conector · /conector/gracias (sin variables, el formulario da 503)
 MCP_URL=https://mcp.dgdesignmodeling.com/mcp node --test test/cliente.test.mjs   # contra el servidor publicado
@@ -132,11 +132,18 @@ formularios y la de workflows da 403 `WORKFLOW_API_NOT_ENABLED_FOR_LOCATION`).
 
 **Flujo.** El navegador valida y manda JSON por `fetch` a `/api/lead`. Si responde
 200 va a `/conector/gracias`; si no, muestra el motivo (con enlace a WhatsApp) y
-deja lo escrito. `/api/lead` vuelve a validar todo y llama a
-`POST https://services.leadconnectorhq.com/contacts/upsert` (`Version: 2021-07-28`)
-con `firstName`, `lastName` (si hay), `email`, `phone` en E.164, las etiquetas
-`lead-conector-mcp` y `origen-bot-MCP` y `source: "Landing conector MCP"`. El *upsert*
-no duplica: si el correo o el teléfono ya existen, actualiza ese contacto.
+deja lo escrito. `/api/lead` vuelve a validar todo y, con `Version: 2021-07-28`:
+
+1. Busca si el contacto ya existe: `GET /contacts/search/duplicate?locationId=…&email=…`
+   y, si no aparece, lo mismo con `number=` (teléfono en E.164).
+2. **Si existe, solo le añade las etiquetas** `lead-conector-mcp` y `origen-bot-MCP`
+   (`POST /contacts/{id}/tags`). No se toca el nombre, el `source` ni ningún otro campo.
+   *Por qué (1-dic-2026):* en la prueba de Dayana el *upsert* le cambió el `source` (quedó
+   «Landing conector MCP») y el nombre a un contacto que ya existía.
+3. **Si no existe, lo crea** con `POST /contacts/upsert`: `firstName`, `lastName` (si hay),
+   `email`, `phone`, las dos etiquetas y `source: "Landing conector MCP"`.
+
+Si la búsqueda falla, no se escribe nada (502): mejor un error que pisar un contacto.
 
 **Respuestas de `/api/lead`:** 200 bien (también, a propósito, cuando un robot llena
 el campo trampa `sitio_web`: no se llama a GHL) · 400 campos inválidos o JSON roto

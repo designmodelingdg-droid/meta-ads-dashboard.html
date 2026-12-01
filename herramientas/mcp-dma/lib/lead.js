@@ -1,7 +1,7 @@
 // Formulario de la landing /conector → contacto en GoHighLevel (API de contactos).
 //
-// Lo usa la función de Vercel api/lead.js. No guarda nada: valida, llama a
-// POST /contacts/upsert de GHL y responde. Lee dos variables de entorno:
+// Lo usa la función de Vercel api/lead.js. No guarda nada: valida, busca el
+// contacto en GHL y responde. Lee dos variables de entorno:
 //   GHL_LOCATION_ID  la subcuenta (no es secreta)
 //   GHL_TOKEN        token privado de la subcuenta (SECRETO: solo vive en Vercel)
 //
@@ -10,8 +10,15 @@
 //   · del visitante no se registra nada (ni nombre, ni correo, ni teléfono);
 //   · de GHL solo se registra el código de estado y su mensaje de error, con los
 //     datos del visitante tachados por si GHL los repite en el mensaje.
+//   · un contacto que YA existe en GHL no se toca: solo se le añaden las dos
+//     etiquetas. Nombre, source y demás campos se quedan como estaban (1-dic-2026:
+//     la prueba de Dayana mostró que el upsert le cambiaba el source y el nombre a
+//     un contacto viejo). Solo si no existe se crea con el upsert.
 
-export const URL_GHL_UPSERT = 'https://services.leadconnectorhq.com/contacts/upsert';
+export const URL_GHL = 'https://services.leadconnectorhq.com';
+export const URL_GHL_UPSERT = `${URL_GHL}/contacts/upsert`;
+export const URL_GHL_DUPLICADO = `${URL_GHL}/contacts/search/duplicate`;
+export const urlEtiquetas = (id) => `${URL_GHL}/contacts/${encodeURIComponent(id)}/tags`;
 export const VERSION_GHL = '2021-07-28';
 export const ETIQUETAS = ['lead-conector-mcp', 'origen-bot-MCP'];
 export const FUENTE = 'Landing conector MCP';
@@ -122,27 +129,59 @@ function mensajeDeGhl(json, texto) {
   return texto ? String(texto) : 'sin mensaje';
 }
 
-// Llama a GHL. Devuelve { ok: true } o { ok: false, estado, mensaje } (mensaje ya tachado).
-export async function enviarAGhl(datos, { token, locationId, fetchImpl = globalThis.fetch } = {}) {
-  const cuerpo = { locationId, firstName: datos.firstName, email: datos.email, phone: datos.phone, tags: ETIQUETAS, source: FUENTE };
-  if (datos.lastName) cuerpo.lastName = datos.lastName;
-  const prohibidos = [token, datos.email, datos.phone, datos.phone?.slice(1), datos.firstName, datos.lastName];
+// Una llamada a GHL. Devuelve { ok, estado, json } o { ok: false, estado, mensaje } (mensaje ya tachado).
+async function llamarGhl(fetchImpl, url, { token, metodo = 'GET', cuerpo } = {}, prohibidos = []) {
+  const headers = { Authorization: `Bearer ${token}`, Version: VERSION_GHL, Accept: 'application/json' };
+  if (cuerpo !== undefined) headers['Content-Type'] = 'application/json';
   let r;
   try {
-    r = await fetchImpl(URL_GHL_UPSERT, {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${token}`, Version: VERSION_GHL, 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify(cuerpo),
+    r = await fetchImpl(url, {
+      method: metodo,
+      headers,
+      ...(cuerpo !== undefined ? { body: JSON.stringify(cuerpo) } : {}),
       signal: AbortSignal.timeout(ESPERA_GHL_MS),
     });
   } catch (e) {
     return { ok: false, estado: 0, mensaje: tachar(e?.name === 'TimeoutError' ? 'GHL no respondió a tiempo' : `sin conexión con GHL (${e?.name || 'error'})`, prohibidos) };
   }
-  if (r.ok) return { ok: true };
   let texto = '';
   let json = null;
-  try { texto = await r.text(); json = JSON.parse(texto); } catch { /* el cuerpo no era JSON */ }
+  try { texto = await r.text(); json = texto ? JSON.parse(texto) : null; } catch { /* el cuerpo no era JSON */ }
+  if (r.ok) return { ok: true, estado: r.status, json };
   return { ok: false, estado: r.status, mensaje: tachar(mensajeDeGhl(json, texto), prohibidos) };
+}
+
+// Busca un contacto que ya exista: primero por correo y, si no, por teléfono
+// (GET /contacts/search/duplicate). Devuelve { ok: true, id } (id null si no hay) o el error.
+export async function buscarContacto(datos, { token, locationId, fetchImpl = globalThis.fetch, prohibidos = [] } = {}) {
+  for (const [campo, valor] of [['email', datos.email], ['number', datos.phone]]) {
+    if (!valor) continue;
+    const url = `${URL_GHL_DUPLICADO}?${new URLSearchParams({ locationId, [campo]: valor })}`;
+    const r = await llamarGhl(fetchImpl, url, { token }, prohibidos);
+    if (!r.ok) return r;
+    const id = r.json?.contact?.id;
+    if (id) return { ok: true, id: String(id) };
+  }
+  return { ok: true, id: null };
+}
+
+// Manda el lead a GHL. Si el contacto ya existe, SOLO le añade las etiquetas
+// (POST /contacts/{id}/tags): no se cambia el nombre, el source ni ningún otro campo.
+// Si no existe, lo crea con POST /contacts/upsert como antes.
+// Devuelve { ok: true, existente } o { ok: false, estado, mensaje } (mensaje ya tachado).
+export async function enviarAGhl(datos, { token, locationId, fetchImpl = globalThis.fetch } = {}) {
+  const prohibidos = [token, datos.email, datos.phone, datos.phone?.slice(1), datos.firstName, datos.lastName];
+  const b = await buscarContacto(datos, { token, locationId, fetchImpl, prohibidos });
+  // Si no se puede buscar, no se escribe nada: mejor un error que pisar un contacto.
+  if (!b.ok) return b;
+  if (b.id) {
+    const r = await llamarGhl(fetchImpl, urlEtiquetas(b.id), { token, metodo: 'POST', cuerpo: { tags: ETIQUETAS } }, prohibidos);
+    return r.ok ? { ok: true, existente: true } : r;
+  }
+  const cuerpo = { locationId, firstName: datos.firstName, email: datos.email, phone: datos.phone, tags: ETIQUETAS, source: FUENTE };
+  if (datos.lastName) cuerpo.lastName = datos.lastName;
+  const r = await llamarGhl(fetchImpl, URL_GHL_UPSERT, { token, metodo: 'POST', cuerpo }, prohibidos);
+  return r.ok ? { ok: true, existente: false } : r;
 }
 
 function responder(res, estado, cuerpo) {
