@@ -1207,7 +1207,34 @@
      "canal_dm": "OpenReply",
      "cta_info": null,
      "estado": "DISEÑADO (30-nov) · imagen 4:5 · Agregada el 30-nov desde el banco de reserva por pedido de Dayana",
-     "nota": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana. El día quedó libre al pasar a historias la pieza de Navidad. Dolor primero + palabra de recurso viva (GUIA); no repite palabra de la semana."
+     "nota": "Agregada el 30-nov desde el banco de reserva por pedido de Dayana. El día quedó libre al pasar a historias la pieza de Navidad. Dolor primero + palabra de recurso viva (GUIA); no repite palabra de la semana.",
+     "reemplazada_si_se_aprueba": "dic-conector-mcp-carrusel"
+    },
+    {
+     "fecha": "Mié 16 dic",
+     "fecha_iso": "2026-12-16",
+     "hora": "2026-12-16T15:00:00Z",
+     "semana": "Semana 3 (14-20 dic)",
+     "id": "dic-conector-mcp-carrusel",
+     "titulo": "Le pides a la IA que revise tu plano y no sabes con qué método lo hizo",
+     "tipo": "solución",
+     "formato_publicacion": "CARRUSEL (8 láminas, 4:5) · conector MCP, CTA «Comenta MCP» · PROPUESTA POR APROBAR",
+     "redes": [
+      "instagram",
+      "facebook",
+      "threads"
+     ],
+     "intencion": "solución",
+     "intencion_dic": "referencia",
+     "producto": "Conector MCP de Design Modeling Academy (gratis) · lead magnet",
+     "cta": "Comenta MCP",
+     "palabra": "MCP",
+     "canal_dm": "OpenReply",
+     "cta_info": null,
+     "estado": "POR APROBAR (propuesta del 1-dic) · artes listas · NO programada en GHL hasta el «sí» de Dayana",
+     "por_aprobar": true,
+     "reemplaza": "dic-ws-clip-muros-reel",
+     "nota": "Pedido de Dayana del 1-dic (pieza al estilo de Df65vcAiGlI con el conector MCP y «Comenta MCP»). Todos los días del mes ya tienen feed: reemplaza a la primera pieza del banco de reserva que está en el feed (dic-ws-clip-muros-reel), que sigue programada en GHL hasta que Dayana diga sí. Si aprueba: la de muros vuelve a banco_reserva, se borran sus 3 publicaciones de GHL y se programa esta; Dayana crea la campaña MCP en OpenReply (enlace https://mcp.dgdesignmodeling.com/conector)."
     },
     {
      "fecha": "Jue 17 dic",
@@ -3209,5 +3236,17 @@
    "dic-ws-clip-conexion-reel": "2026-12-21",
    "pedido": "Dayana, 30-nov: «si coloca un banco de reserva»"
   }
+ },
+ "propuesta_01dic_mcp": {
+  "fecha": "2026-12-01",
+  "pedido": "Dayana, 1-dic: carrusel al estilo de https://www.instagram.com/p/Df65vcAiGlI/, hecho con el conector MCP, CTA «Comenta MCP» (la campaña de OpenReply MCP lleva a https://mcp.dgdesignmodeling.com/conector).",
+  "pieza": "dic-conector-mcp-carrusel",
+  "fecha_propuesta": "2026-12-16",
+  "hora": "2026-12-16T15:00:00Z",
+  "reemplaza": "dic-ws-clip-muros-reel",
+  "por_que": "No hay ningún día del 1-dic al 6-ene sin pieza de feed. Las dos piezas del banco de reserva que entraron al feed el 30-nov son la del 16-dic y la del 21-dic; la del 16 es la primera que deja más de 2 días para aprobar.",
+  "estado": "por aprobar",
+  "mientras_tanto": "Las dos piezas del 16-dic quedan en el calendario: la de muros sigue programada en GHL y la del conector no se programa. Por eso el reparto del verificador cuenta las dos hasta que Dayana decida.",
+  "hoja_de_contacto": "Artes en las URL de cada lámina de guiones-completos.json (dic-conector-mcp-carrusel)."
  }
 }
