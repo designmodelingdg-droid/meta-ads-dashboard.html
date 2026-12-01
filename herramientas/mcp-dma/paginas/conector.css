@@ -63,7 +63,16 @@ body{background:var(--navy2)}
 .mcp .pico{background:var(--navy2);color:#fff;padding:88px 0 96px}
 .mcp .pico h2.t{color:#fff}
 .mcp .pico p.lead{color:#c3d1dc}
-.mcp .chat{margin-top:34px;display:grid;gap:14px;max-width:760px;margin-left:auto}
+.mcp .pico-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:48px;align-items:start;margin-top:34px}
+.mcp .chat{display:grid;gap:14px;max-width:760px;position:sticky;top:24px}
+/* Imágenes del conector: ilustraciones con datos reales del servidor */
+.mcp .figura img{display:block;width:100%;height:auto;border-radius:14px}
+.mcp .figura figcaption{margin-top:12px;font-size:.86rem;line-height:1.5;color:var(--tinta2);max-width:60ch}
+.mcp .conecta-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:start;margin-top:28px}
+.mcp .conecta-grid .pasos{margin-top:4px}
+.mcp .figura-conecta{max-width:720px}
+.mcp .figura-conecta img{box-shadow:0 22px 44px -26px rgba(0,30,48,.55)}
+.mcp .pico .figura figcaption{color:#a9bccb}
 .mcp .burbuja{background:#0c3550;border:1px solid #1a4a68;box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 10px 24px rgba(0,8,14,.35);border-radius:14px 14px 4px 14px;padding:16px 20px;font-size:1.06rem;line-height:1.55;color:#eef4f8;letter-spacing:.005em}
 .mcp .burbuja small{display:block;font-family:'Overpass',sans-serif;font-weight:800;color:var(--naranja-c);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
 
@@ -105,7 +114,9 @@ body{background:var(--navy2)}
   .mcp section.tramo{padding:52px 0 46px}
   .mcp section.sin-arriba{padding-top:4px}
   .mcp .pico{padding:60px 0 64px}
-  .mcp .chat{margin-left:0}
+  .mcp .pico-grid{grid-template-columns:1fr;gap:30px}
+  .mcp .chat{position:static}
+  .mcp .conecta-grid{grid-template-columns:1fr;gap:30px}
 }
 @media (max-width:420px){
   .mcp .form-card{padding:22px 18px 18px}

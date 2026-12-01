@@ -17,11 +17,12 @@ const cabecerasPaginas = Object.fromEntries(
   config.headers.find((h) => h.source.startsWith('/(conector')).headers.map((h) => [h.key, h.value]),
 );
 const PAGINAS = { '/conector': 'conector.html', '/conector/gracias': 'gracias.html' };
-const TIPOS = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
+const TIPOS = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.webp': 'image/webp' };
 
 async function servirPagina(res, archivo) {
   const ext = archivo.slice(archivo.lastIndexOf('.'));
-  if (!TIPOS[ext] || archivo.includes('/') || archivo.includes('..')) return false;
+  // Solo archivos de paginas/ y de paginas/img/ (las imágenes de la landing), sin subir de carpeta.
+  if (!TIPOS[ext] || archivo.includes('..') || !/^(img\/)?[\w.-]+$/.test(archivo)) return false;
   try {
     const contenido = await readFile(join(raiz, 'paginas', archivo));
     res.statusCode = 200;

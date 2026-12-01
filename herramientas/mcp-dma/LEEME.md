@@ -158,6 +158,24 @@ y el iframe de agenda de GHL), `X-Frame-Options: DENY`, `Referrer-Policy`,
 `Permissions-Policy` y `Cross-Origin-Opener-Policy`. `server.js` sirve las mismas
 páginas con las mismas cabeceras para verlas en local.
 
+**Las imágenes de la landing** (pedido de Dayana del 1-dic: «le hace falta imágenes
+de lo que hace») están en `paginas/img/` y se sirven desde el mismo proyecto, así que
+la CSP no cambia (`img-src 'self'`). Son dos ilustraciones en WebP, con una ventana de
+chat genérica («Tu asistente de IA»), sin logo ni interfaz de Anthropic u OpenAI:
+
+- `conector-como-se-conecta.webp`: Conectores → Agregar conector personalizado →
+  el conector encendido con las herramientas que devuelve `tools/list`. La dirección
+  va cortada (`…/•••`): la completa se da en la gracias, después del formulario.
+- `conector-conversacion.webp`: la pregunta «Cruza el plano de cimentación con mi
+  memoria…», la búsqueda, la guía que se abre y la respuesta con su fuente. La
+  consulta, el título, la versión, las filas de la tabla, el error frecuente y la
+  frase final salen de llamadas reales al servidor.
+
+Se rehacen con `node herramientas/mcp-dma/scripts/imagenes-landing.mjs` desde la
+raíz del repositorio (necesita Playwright). El script consulta el servidor publicado
+y deja lo que leyó en `paginas/img/datos-del-servidor.json`. Si una guía cambia de
+versión, se vuelve a correr y se suben las imágenes nuevas.
+
 ### Activarlo: el token (lo hace Dayana)
 
 1. GHL → subcuenta → **Settings → Private Integrations → Create new integration**,
