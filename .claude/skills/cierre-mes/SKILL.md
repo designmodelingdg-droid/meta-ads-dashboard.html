@@ -183,6 +183,26 @@ rescate.
 
 ## 7. La presentación (Gamma)
 
+**Regla de Dayana (1-dic-2026): la presentación para el equipo NO lleva cifras
+de dinero ni número de ventas.** Nada de dólares, facturación, cobrado, ticket,
+inversión, CPL, ROAS, metas en $ ni precios. La meta se dice como cumplida o no
+(«no llegamos», «quedamos lejos / cerca») y la comparación con el mes anterior,
+en palabras («mejor que octubre», «igual», «peor»). Lleva siempre: los mejores
+anuncios de pauta con su imagen y por qué funcionaron, los mejores posts de
+Instagram y de Facebook con su imagen (portada desde el embed público
+`instagram.com/p/<code>/embed/captioned/` o la imagen del repo/Drive, publicada
+por GitHub Pages), lo que funcionó y lo que no, qué repetimos y qué no, cómo le
+fue a cada área en palabras, y lo nuevo del mes que abre. Máximo 12
+diapositivas. Las cifras de dinero van solo en el documento para Dayana
+(`cierres/<mes>.json`). Lo que sigue en esta sección (conciliación, tablas con
+montos, metas en $) es para ese documento, no para el mazo del equipo.
+
+Estructura del mazo del equipo: portada · cómo nos fue (meta sí/no, vs mes
+anterior en palabras) · pauta: lo que funcionó (anuncios con imagen) · pauta: lo
+que no · Instagram: mejores posts con imagen · Facebook: mejores y lo que no
+funcionó · cómo le fue a cada área · qué hicimos bien y repetimos · qué no
+repetimos · lo nuevo del mes · qué ajustamos · próximos pasos por persona.
+
 **Tarjeta obligatoria: la conciliación de las fuentes.** Nunca presentar una
 sola cifra de facturación. En agosto había cuatro fuentes dando cuatro números
 para el mismo mes, con $4.684,12 de dispersión, y la que se presentó era la más
@@ -242,6 +262,12 @@ Cuatro cosas que agosto enseñó sobre el método mismo:
 
 ## Reglas no negociables
 
+0. **La presentación para el equipo NO lleva cifras de dinero ni número de
+   ventas (Dayana, 1-dic-2026):** la meta se dice como cumplida o no y la
+   comparación en palabras; lleva siempre los mejores anuncios de pauta y los
+   mejores posts de Instagram y Facebook con su imagen, lo que funcionó y lo que
+   no, qué repetimos y qué no, y lo nuevo del mes. Las cifras de dinero van solo
+   en el documento para Dayana (`cierres/<mes>.json`).
 1. **La facturación del mes sale de las pasarelas, nunca del CRM.** Leer
    `matriz-viral/fuentes/ingresos/` antes que cualquier otra cosa. El número de
    GoHighLevel sirve para la mezcla y la atribución, jamás como el ingreso del
