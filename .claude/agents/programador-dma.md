@@ -128,6 +128,7 @@ Es la de las últimas campañas (desde el 19-nov-2026). Los textos por palabra e
 | Instagram y Facebook | El de la ficha, completo | Reel si la pieza es solo video; si no, publicación con las imágenes en orden (Instagram, máximo 10) |
 | Threads | Gancho + pregunta de cierre, y lo que quepa en 500 caracteres | Sin palabra clave y sin hashtags |
 | TikTok | El de la ficha sin los párrafos de «comenta PALABRA» | Video alojado en GoHighLevel |
+| TikTok y Shorts de carruseles y posts (desde el 1-dic-2026) | TikTok: el de la ficha sin «comenta», terminando con «Comenta PALABRA y te mando …»; Short: gancho + enlace del recurso + «Design Modeling Academy» | Video vertical con las láminas y música de la casa, mismo día a las 12:00 de Ecuador (ver la bitácora de diciembre de la memoria) |
 | YouTube Shorts | Igual que TikTok; el título es el de la ficha (máximo 100) | `type: short` |
 | YouTube largo | Descripción = texto de la ficha; portada en `media[0].thumbnail` | `type: video`, público |
 | LinkedIn (página) | El de la ficha; el enlace va como primer comentario (`followUpComment`) | Con `pdf` en la ficha: `postAsPdf` |
