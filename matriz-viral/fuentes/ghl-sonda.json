@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30",
+  "generado": "2026-12-01",
   "location": "nkKbOarn5IwHeMv48uY9",
   "nota": "Sonda: comprueba QUE endpoints responden con nuestro token. No baja datos de negocio. Lo importante es si abren 'cursos · productos' y 'membresias': ahi vive el progreso de los alumnos, que Windsor NO expone.",
   "resultados": {
@@ -121,7 +121,7 @@
     "workflows": {
       "ok": true,
       "http": 200,
-      "registros": "158+",
+      "registros": "159+",
       "claves": [
         "traceId",
         "workflows"
@@ -131,7 +131,7 @@
     "etiquetas": {
       "ok": true,
       "http": 200,
-      "registros": "657+",
+      "registros": "661+",
       "claves": [
         "tags",
         "traceId"
@@ -162,7 +162,7 @@
     "pagos · órdenes": {
       "ok": true,
       "http": 200,
-      "registros": 226,
+      "registros": 227,
       "claves": [
         "data",
         "totalCount",
@@ -184,7 +184,7 @@
     "pagos · transacciones": {
       "ok": true,
       "http": 200,
-      "registros": 492,
+      "registros": 494,
       "claves": [
         "data",
         "totalCount",
@@ -221,19 +221,73 @@
         "updatedAt",
         "version"
       ],
-      "total": 158,
+      "total": 159,
       "lista": [
+        {
+          "nombre": "✅ Comentario NAVIDAD - Promo Navidad",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "a30268a0-ca69-4527-9c0c-7b563fa03624"
+        },
+        {
+          "nombre": "✅ Lead Recontacto Máster BIM+IA",
+          "estado": "draft",
+          "actualizado": "2026-11-30",
+          "id": "1239b4c0-cdfc-4fab-a84b-f4e05874a9ea"
+        },
+        {
+          "nombre": "✅ Palabras Claves en  Estados WS",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "573cd148-8abd-4968-b466-8fbec1d4bd15"
+        },
+        {
+          "nombre": "✅ Palabras Claves en Historias IG",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "d0430404-2323-4e27-a4d7-28316b6ba8b9"
+        },
+        {
+          "nombre": "✅ Reportar Eventos de Acceso/Revocado de Productos",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "1e07eba3-fba6-4fe4-b297-9d1cea418a46"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 1 TEMARIO",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "475cbc2b-779b-4edb-9052-7d0ae463222d"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 2 REVISIÓN",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "d0a6180f-b9aa-46b8-8a10-0ff3cda947e3"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 3 DIAGNOSTICO",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "6569fdf2-d786-464a-bd26-fb9cb3b4ac83"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 4 CITA",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "07e2f9f4-8591-491c-ae98-72fc53846160"
+        },
+        {
+          "nombre": "✅ TikTok DM – Entrega lead magnets",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "ca9f4186-991a-45f7-9dba-184287170adb"
+        },
         {
           "nombre": "✅ Seguimientos 1,2,3 y 4 Especialización Acero",
           "estado": "published",
           "actualizado": "2026-11-27",
           "id": "87fe06b9-861b-4226-8b97-f79aa95c7109"
-        },
-        {
-          "nombre": "✅ Lead Recontacto Máster BIM+IA",
-          "estado": "published",
-          "actualizado": "2026-11-25",
-          "id": "1239b4c0-cdfc-4fab-a84b-f4e05874a9ea"
         },
         {
           "nombre": "✅ Acceso CAMPUS Curso Colección Autodesk+IA",
@@ -264,24 +318,6 @@
           "estado": "published",
           "actualizado": "2026-11-23",
           "id": "cc5d67c7-64e4-4037-9933-3b79c3ae2f69"
-        },
-        {
-          "nombre": "✅ Palabras Claves en  Estados WS",
-          "estado": "published",
-          "actualizado": "2026-11-23",
-          "id": "573cd148-8abd-4968-b466-8fbec1d4bd15"
-        },
-        {
-          "nombre": "✅ Palabras Claves en Historias IG",
-          "estado": "published",
-          "actualizado": "2026-11-23",
-          "id": "d0430404-2323-4e27-a4d7-28316b6ba8b9"
-        },
-        {
-          "nombre": "✅ TikTok DM – Entrega lead magnets",
-          "estado": "published",
-          "actualizado": "2026-11-23",
-          "id": "ca9f4186-991a-45f7-9dba-184287170adb"
         },
         {
           "nombre": "ACCESO CURSOS LMS",
@@ -422,12 +458,6 @@
           "id": "506bc185-2369-4173-b5a4-be192e0d32e6"
         },
         {
-          "nombre": "✅ Comentario COMBO - Especializacion + Diplomado",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "cc4652c0-c4f4-4735-999c-82398cbd8dac"
-        },
-        {
           "nombre": "✅ Comentario COTIZA - Cotizador de Honorarios",
           "estado": "published",
           "actualizado": "2026-11-19",
@@ -500,12 +530,6 @@
           "id": "f82b8625-799f-46db-93c4-7cd780e41261"
         },
         {
-          "nombre": "✅ Inscripción Máster - Oferta Workshop Revit + IA (SMS interno)",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "482775fc-5490-4624-b042-51cca263d1d2"
-        },
-        {
           "nombre": "✅ Lead Ads x WhatsApp SMS",
           "estado": "published",
           "actualizado": "2026-11-19",
@@ -552,12 +576,6 @@
           "estado": "published",
           "actualizado": "2026-11-19",
           "id": "894006f4-2edc-4158-8c68-101a6af3288f"
-        },
-        {
-          "nombre": "✅ Reportar Eventos de Acceso/Revocado de Productos",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "1e07eba3-fba6-4fe4-b297-9d1cea418a46"
         },
         {
           "nombre": "✅ Reunión Concretada + Regalo",
@@ -702,12 +720,6 @@
           "estado": "draft",
           "actualizado": "2026-11-13",
           "id": "4e265fa3-183a-40a9-8a7c-21f4409576f4"
-        },
-        {
-          "nombre": "✅ Comentario SUSTO - Promo Halloween",
-          "estado": "draft",
-          "actualizado": "2026-11-10",
-          "id": "a30268a0-ca69-4527-9c0c-7b563fa03624"
         },
         {
           "nombre": "CAMPUS DMA · Curso del mes: abrir automático (día 1)",
@@ -1128,12 +1140,6 @@
           "estado": "draft",
           "actualizado": "2026-07-03",
           "id": "7a5bbaf0-970b-4aad-8f7c-9f74b54a640e"
-        },
-        {
-          "nombre": "⛔ CLIENTES INTERESADOS MASTER",
-          "estado": "draft",
-          "actualizado": "2026-06-29",
-          "id": "fe8c9511-4f96-45a6-b595-1259d9cc693f"
         },
         {
           "nombre": "[OLYMPUS] Sales Agent SOMBRA · webhook (NO publicar sin OK)",
