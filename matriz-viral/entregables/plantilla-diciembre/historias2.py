@@ -48,7 +48,13 @@ F = {
  'dic-hist-1211': [(1, 'repost', dict(cover=FEED + 'honor-1.jpg', perfil='Sale el domingo 13 a las 10:00 en nuestro perfil 👉 <b>@design_modeling_dg</b>'))],
  'dic-hist-1214': [(1, 'repost', dict(cover=FEED + 'deflex-1.jpg', perfil='Sale el sábado 19 a las 10:00 en nuestro perfil 👉 <b>@design_modeling_dg</b>')), (3, 'cajaresp', dict(bg=10))],
  'dic-hist-1215': [(1, 'reelgab', dict(stk='auto')), (2, 'texto', dict(bg=14)), (3, 'cierre', dict(bg=7))],
- 'dic-hist-1216': [(1, 'repost', dict(cover=FEED + 'mcp-1.jpg')), (2, 'texto', dict(bg=13, stk='auto')), (3, 'cierre', dict(bg=43))],
+ # 1-dic (Dayana: «Sí, entonces cambio los cuadros 2 y 3»): la historia entera es del conector MCP. Cuadro 2 = encuesta
+ # a mano (se publica la versión --limpio y Dayana pone el sticker real); cuadro 3 = «Comenta MCP en el carrusel», sin botón
+ # ni caja de respuesta (las respuestas a historias no pasan por OpenReply). Facebook lleva su versión: ahí OpenReply no
+ # contesta y el carrusel de Facebook trae el enlace directo.
+ 'dic-hist-1216': [(1, 'repost', dict(cover=FEED + 'mcp-1.jpg')), (2, 'texto', dict(bg=25, stk='auto', kicker='Le pediste que revise tu plano…')),
+                   (3, 'comenta', dict(bg=43, palabra='MCP', sub='en el carrusel y te mando el enlace para pedir el conector gratis.', det='20 guías de cálculo, BIM y planos de Design Modeling Academy para tu Claude (también en el plan gratis) o tu ChatGPT (Pro, Business y Enterprise/Edu, en la web)')),
+                   (3, 'comenta', dict(bg=43, sufijo='-facebook', tit='Pide el conector gratis', sub='El enlace está en el carrusel de hoy, en la página de Design Modeling Academy.', perfil='', det='20 guías de cálculo, BIM y planos de Design Modeling Academy para tu Claude (también en el plan gratis) o tu ChatGPT (Pro, Business y Enterprise/Edu, en la web)'))],
  'dic-hist-1217': [(1, 'gabriel', dict(tit='¿Cuántas veces te devolvieron un cálculo que estaba bien?'))],
  'dic-hist-1218': [(1, 'texto', dict(bg=32, stk='auto')), (2, 'yt', dict(thumb=YT6, tit='Le preguntamos a un modelo cuántos muros tiene (y lo comprobamos)')), (3, 'texto', dict(bg=42, kicker='Horario de fiestas'))],
  'dic-hist-1221': [(1, 'repost', dict(cover=FIN + 'doble/doble-1.jpg', stk='auto')), (2, 'cierre', dict(bg=44))],
@@ -127,6 +133,7 @@ h2{font-family:'Oswald';font-weight:600;line-height:1.14;text-shadow:0 4px 26px 
 .blq i{flex:0 0 68px;height:68px;border-radius:50%;border:4px solid #F08A3C;color:#F08A3C;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:34px}
 .blq.m{background:#E07A2E;border-color:#E07A2E}.blq.m i{border-color:#fff;color:#fff}
 .limpio .stk,.limpio .lnk,.limpio .nota,.limpio .reply{visibility:hidden}
+.det{font-family:'Barlow';font-weight:600;font-size:32px;line-height:1.3;color:#C9D6EA;margin-top:40px;text-shadow:0 3px 16px rgba(4,12,28,.9)}
 .perfil{align-self:center;margin-top:36px;font-family:'Oswald';font-weight:500;font-size:44px;line-height:1.25;text-align:center;color:#F7F2EA;text-shadow:0 3px 20px rgba(4,12,28,.85)}.perfil b{font-weight:600;color:#F08A3C}
 """
 FUENTES = ("file://" + PL + "fonts/local.css") if os.path.exists(PL + 'fonts/local.css') else "https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@700&family=Barlow:wght@500;600;700&family=Montserrat:wght@600;700;800&family=Oswald:wght@500;600;700&display=swap"
@@ -231,6 +238,11 @@ for e in cal['grupos'][4]['calendario']:
             resto = re.sub(r'^Respóndeme\s+' + re.escape(kw) + r'\s*', '', t)
             body = f"<div class='raya'></div><h1 style='font-size:112px'>Respóndeme</h1><div><span class='pill'>{esc(kw)}</span></div><p class='sub'>{esc(resto)}</p><div class='reply'><span>{esc(kw)}</span><em>Enviar</em></div>" + NOTA.replace('el sticker real se añade en Instagram', 'así responde la persona a la historia')
             f = page(body, o['bg'], fuerte=o.get('fuerte', 0)); nota += f" · cierre con foto de fondo · se responde con «{kw}»"
+        elif tipo == 'comenta':  # cierre que manda a comentar en el post (o, en Facebook, a su enlace); sin botón ni caja de respuesta
+            cab = f"<h1 style='font-size:112px'>Comenta</h1><div><span class='pill'>{esc(o['palabra'])}</span></div>" if o.get('palabra') else f"<h1 style='font-size:118px'>{esc(o['tit'])}</h1>"
+            pf = perfil(o).replace("class='perfil'", "class='perfil' style='align-self:flex-start;text-align:left'") if o.get('perfil') != '' else ''
+            body = f"<div class='raya'></div>{cab}<p class='sub'>{esc(o['sub'])}</p>{pf}<p class='det'>{esc(o['det'])}</p>"
+            f = page(body, o['bg'], fuerte=o.get('fuerte', 0)); nota += ' · cierre sin botón: manda a ' + ('comentar ' + o['palabra'] + ' en el post' if o.get('palabra') else 'pedirlo con el enlace del post') + (' · versión de Facebook' if o.get('sufijo') == '-facebook' else '')
         elif tipo == 'gabriel':
             body = f"<div class='chip'>🎥 GRABA GABRIEL · selfie 10-15 s</div><div class='gfoto'><img src='{src(GAB)}'><u>foto real de referencia</u></div><div class='lab'>Lo que dice a cámara</div><div class='dice'>«{esc(t)}»</div><div class='lab'>Título en pantalla</div><div class='capt'>{esc(o['tit'])}</div>"
             f = page(body, GAB, blur=1, plano=1)
@@ -258,7 +270,7 @@ for e in cal['grupos'][4]['calendario']:
             f = page(body, o['bg'], fuerte=o.get('fuerte', 0))
             nota += ' · PLANTILLA de respuestas de la caja (se llena el lunes)'
         if stk: nota += ' · sticker: ' + s
-        fn = f"{pid}-{n}"
+        fn = f"{pid}-{n}{o.get('sufijo', '')}"
         open(os.path.join(OUT, fn + '.html'), 'w').write(f)
         frames.append(dict(n=n, archivo=fn, nota=nota))
     man[pid] = frames
