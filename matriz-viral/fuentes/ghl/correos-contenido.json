@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30",
+ "generado": "2026-12-01",
  "carpetas": [
   {
    "id": "674fcf2563dbf77bbc1ae87d",
@@ -4603,7 +4603,7 @@
   "fallos": 0,
   "sin_enlace": 0
  },
- "workflows_en_la_cuenta": 161,
+ "workflows_en_la_cuenta": 159,
  "flujos": [
   {
    "id": "9d19091c-0736-47b5-801a-76ac64ff0736",
@@ -4726,18 +4726,6 @@
    "actualizado": "2026-07-17T00:27:39.218Z"
   },
   {
-   "id": "475cbc2b-779b-4edb-9052-7d0ae463222d",
-   "nombre": "Seguimiento Master 1 TEMARIO",
-   "estado": "draft",
-   "actualizado": "2026-11-30T21:50:54.852Z"
-  },
-  {
-   "id": "d0a6180f-b9aa-46b8-8a10-0ff3cda947e3",
-   "nombre": "Seguimiento Master 2 REVISIÓN",
-   "estado": "draft",
-   "actualizado": "2026-11-30T22:07:57.081Z"
-  },
-  {
    "id": "aebf8b62-c23c-4d50-bf88-4d6f1b492714",
    "nombre": "[OLYMPUS] BOT CALIFICO -> LEAD CALIFICADO (CRM-first)",
    "estado": "published",
@@ -4832,12 +4820,6 @@
    "nombre": "⛔ Avisos a Inscritos Diplomado (Nueva Comunidad)",
    "estado": "draft",
    "actualizado": "2026-09-01T18:08:36.955Z"
-  },
-  {
-   "id": "fe8c9511-4f96-45a6-b595-1259d9cc693f",
-   "nombre": "⛔ CLIENTES INTERESADOS MASTER",
-   "estado": "draft",
-   "actualizado": "2026-06-29T23:40:33.751Z"
   },
   {
    "id": "8b6f7d28-6bc8-4d94-a0ec-151e95f372c2",
@@ -5356,12 +5338,6 @@
    "actualizado": "2026-11-19T19:04:06.744Z"
   },
   {
-   "id": "482775fc-5490-4624-b042-51cca263d1d2",
-   "nombre": "✅ Inscripción Máster - Oferta Workshop Revit + IA (SMS interno)",
-   "estado": "published",
-   "actualizado": "2026-11-19T19:04:06.744Z"
-  },
-  {
    "id": "fbbb4bec-482e-47d7-97c6-2f6ee8cdc3f4",
    "nombre": "✅ Lead Ads x WhatsApp SMS",
    "estado": "published",
@@ -5437,7 +5413,7 @@
    "id": "1e07eba3-fba6-4fe4-b297-9d1cea418a46",
    "nombre": "✅ Reportar Eventos de Acceso/Revocado de Productos",
    "estado": "published",
-   "actualizado": "2026-11-19T19:04:06.744Z"
+   "actualizado": "2026-11-30T22:26:33.855Z"
   },
   {
    "id": "537e4dc4-7c0d-4617-8b4c-7c31b8153e7d",
@@ -5462,6 +5438,18 @@
    "nombre": "✅ Seguimiento Correo + Oportunidad Futura (Cursos)",
    "estado": "published",
    "actualizado": "2026-11-19T19:04:06.744Z"
+  },
+  {
+   "id": "475cbc2b-779b-4edb-9052-7d0ae463222d",
+   "nombre": "✅ Seguimiento Master 1 TEMARIO",
+   "estado": "published",
+   "actualizado": "2026-11-30T22:19:24.567Z"
+  },
+  {
+   "id": "d0a6180f-b9aa-46b8-8a10-0ff3cda947e3",
+   "nombre": "✅ Seguimiento Master 2 REVISIÓN",
+   "estado": "published",
+   "actualizado": "2026-11-30T22:22:02.046Z"
   },
   {
    "id": "6569fdf2-d786-464a-bd26-fb9cb3b4ac83",
@@ -5573,8 +5561,8 @@
   }
  ],
  "flujos_por_estado": {
-  "draft": 92,
-  "published": 69
+  "draft": 89,
+  "published": 70
  },
  "limite_conocido": "La API no dice que workflow usa que plantilla: GET /workflows/ solo devuelve metadatos."
 }

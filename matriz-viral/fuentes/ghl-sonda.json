@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30",
+  "generado": "2026-12-01",
   "location": "nkKbOarn5IwHeMv48uY9",
   "nota": "Sonda: comprueba QUE endpoints responden con nuestro token. No baja datos de negocio. Lo importante es si abren 'cursos · productos' y 'membresias': ahi vive el progreso de los alumnos, que Windsor NO expone.",
   "resultados": {
@@ -121,7 +121,7 @@
     "workflows": {
       "ok": true,
       "http": 200,
-      "registros": "160+",
+      "registros": "159+",
       "claves": [
         "traceId",
         "workflows"
@@ -162,7 +162,7 @@
     "pagos · órdenes": {
       "ok": true,
       "http": 200,
-      "registros": 226,
+      "registros": 227,
       "claves": [
         "data",
         "totalCount",
@@ -184,7 +184,7 @@
     "pagos · transacciones": {
       "ok": true,
       "http": 200,
-      "registros": 493,
+      "registros": 494,
       "claves": [
         "data",
         "totalCount",
@@ -221,14 +221,8 @@
         "updatedAt",
         "version"
       ],
-      "total": 160,
+      "total": 159,
       "lista": [
-        {
-          "nombre": "Seguimiento Master 1 TEMARIO",
-          "estado": "draft",
-          "actualizado": "2026-11-30",
-          "id": "475cbc2b-779b-4edb-9052-7d0ae463222d"
-        },
         {
           "nombre": "✅ Comentario NAVIDAD - Promo Navidad",
           "estado": "published",
@@ -252,6 +246,24 @@
           "estado": "published",
           "actualizado": "2026-11-30",
           "id": "d0430404-2323-4e27-a4d7-28316b6ba8b9"
+        },
+        {
+          "nombre": "✅ Reportar Eventos de Acceso/Revocado de Productos",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "1e07eba3-fba6-4fe4-b297-9d1cea418a46"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 1 TEMARIO",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "475cbc2b-779b-4edb-9052-7d0ae463222d"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 2 REVISIÓN",
+          "estado": "published",
+          "actualizado": "2026-11-30",
+          "id": "d0a6180f-b9aa-46b8-8a10-0ff3cda947e3"
         },
         {
           "nombre": "✅ Seguimiento Master 3 DIAGNOSTICO",
@@ -518,12 +530,6 @@
           "id": "f82b8625-799f-46db-93c4-7cd780e41261"
         },
         {
-          "nombre": "✅ Inscripción Máster - Oferta Workshop Revit + IA (SMS interno)",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "482775fc-5490-4624-b042-51cca263d1d2"
-        },
-        {
           "nombre": "✅ Lead Ads x WhatsApp SMS",
           "estado": "published",
           "actualizado": "2026-11-19",
@@ -570,12 +576,6 @@
           "estado": "published",
           "actualizado": "2026-11-19",
           "id": "894006f4-2edc-4158-8c68-101a6af3288f"
-        },
-        {
-          "nombre": "✅ Reportar Eventos de Acceso/Revocado de Productos",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "1e07eba3-fba6-4fe4-b297-9d1cea418a46"
         },
         {
           "nombre": "✅ Reunión Concretada + Regalo",
@@ -1140,12 +1140,6 @@
           "estado": "draft",
           "actualizado": "2026-07-03",
           "id": "7a5bbaf0-970b-4aad-8f7c-9f74b54a640e"
-        },
-        {
-          "nombre": "⛔ CLIENTES INTERESADOS MASTER",
-          "estado": "draft",
-          "actualizado": "2026-06-29",
-          "id": "fe8c9511-4f96-45a6-b595-1259d9cc693f"
         },
         {
           "nombre": "[OLYMPUS] Sales Agent SOMBRA · webhook (NO publicar sin OK)",
