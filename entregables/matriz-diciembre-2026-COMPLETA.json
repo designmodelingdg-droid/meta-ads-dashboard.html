@@ -2039,10 +2039,17 @@
               },
               {
                 "n": 2,
-                "hora_ecuador": "a mano, después del 1",
-                "visual": "Texto sobre azul.",
+                "hora_ecuador": "a mano, entre las 10:15 y las 10:45",
+                "visual": "Fondo limpio con el titular (historias2.py --limpio); el sticker real lo pone Dayana.",
                 "texto": "¿Tu IA te dice de dónde sacó el método?",
-                "sticker": "ENCUESTA: «Sí, siempre» / «Nunca me lo dice»"
+                "sticker": "ENCUESTA: «Sí» / «Nunca»"
+              },
+              {
+                "n": 3,
+                "hora_ecuador": "10:45",
+                "visual": "Cierre «Comenta MCP» sin botón (en Facebook, al enlace del carrusel). Ver dic-hist-1216.",
+                "texto": "Comenta MCP en el carrusel 👉 ya está en nuestro perfil @design_modeling_dg y te mando el enlace para pedir el conector gratis.",
+                "sticker": "Ninguno (cuadro programado)."
               }
             ],
             "fuentes_tecnicas": [
@@ -6405,7 +6412,7 @@
           "hora": "2026-12-16T15:15:00Z",
           "semana": "Semana 3 (14-20 dic)",
           "id": "dic-hist-1216",
-          "titulo": "La IA encontró 3 niveles a la misma altura",
+          "titulo": "¿Tu IA te dice con qué método revisó tu plano?",
           "tipo": "valor",
           "formato_publicacion": "HISTORIAS (3 frames)",
           "redes": [
@@ -6413,9 +6420,9 @@
             "facebook"
           ],
           "idea": {
-            "titulo": "La IA encontró 3 niveles a la misma altura",
+            "titulo": "¿Tu IA te dice con qué método revisó tu plano?",
             "formato": "HISTORIAS (3 frames)",
-            "desarrollo": "La IA encontró 3 niveles a la misma altura en un modelo real. 👀"
+            "desarrollo": "Historia del conector MCP: portada del carrusel (10:15), encuesta a mano «¿Tu IA te dice de dónde sacó el método?» y cierre «Comenta MCP en el carrusel» (10:45)."
           },
           "destacada": "🎯 BIM + IA",
           "nota_hora": "1-dic: sin botón dibujado en el cuadro del post; horas por cuadro en guiones-completos.json (hora_ecuador).",
@@ -6435,11 +6442,11 @@
             "hora_ecuador": "10:15",
             "semana": "Semana 3 (14-20 dic)",
             "tipo": "valor",
-            "producto": "Máster",
+            "producto": "Conector MCP de Design Modeling Academy (gratis) · lead magnet",
             "estado": "COMPLETA",
-            "titulo": "La IA encontró 3 niveles a la misma altura",
-            "eje": "NÚCLEO-BIM",
-            "hook": "La IA encontró 3 niveles a la misma altura en un modelo real. 👀",
+            "titulo": "¿Tu IA te dice con qué método revisó tu plano?",
+            "eje": "NÚCLEO-IA",
+            "hook": "¿Tu IA te dice con qué método revisó tu plano? 👀",
             "destacada": "🎯 BIM + IA",
             "gabriel_a_camara": false,
             "historias": [
@@ -6452,32 +6459,36 @@
               },
               {
                 "n": 2,
-                "visual": "Texto sobre azul.",
-                "texto": "¿Revisas niveles duplicados antes de entregar?",
-                "sticker": "ENCUESTA: «Siempre» / «Nunca lo pensé»"
+                "visual": "Fondo limpio (historias2.py --limpio): foto de manos sobre un plano con velo azul, la línea «Le pediste que revise tu plano…» y el titular. Sin el sticker dibujado: Dayana pone encima el sticker real de ENCUESTA desde el teléfono, en el hueco de abajo.",
+                "texto": "¿Tu IA te dice de dónde sacó el método?",
+                "sticker": "ENCUESTA: «Sí» / «Nunca»",
+                "hora_ecuador": "a mano, entre las 10:15 y las 10:45 (lo sube Dayana desde el teléfono)"
               },
               {
                 "n": 3,
-                "visual": "Cierre invertido ámbar.",
-                "texto": "Respóndeme NIVEL y te mando el test de nivel BIM.",
-                "sticker": "RESPONDER CON «NIVEL»."
+                "visual": "Cierre con foto de fondo (holograma) y velo azul: «Comenta» + píldora MCP + «en el carrusel y te mando el enlace para pedir el conector gratis» + «Ya está en nuestro perfil 👉 @design_modeling_dg» + una línea pequeña con lo que trae el conector. Sin botón dibujado ni caja de respuesta. Facebook lleva su versión (texto_facebook): allí OpenReply no contesta y el carrusel de Facebook trae el enlace directo.",
+                "texto": "Comenta MCP en el carrusel 👉 ya está en nuestro perfil @design_modeling_dg y te mando el enlace para pedir el conector gratis.",
+                "texto_facebook": "Pide el conector gratis: el enlace está en el carrusel de hoy, en la página de Design Modeling Academy.",
+                "detalle": "20 guías de cálculo, BIM y planos de Design Modeling Academy para tu Claude (también en el plan gratis) o tu ChatGPT (Pro, Business y Enterprise/Edu, en la web).",
+                "sticker": "Ninguno (cuadro programado). Manda a comentar en el carrusel porque las respuestas a historias no pasan por OpenReply (llegan como DM a GoHighLevel y ahí no hay flujo de MCP).",
+                "hora_ecuador": "10:45"
               }
             ],
             "cta": {
-              "instagram": "Respóndeme NIVEL",
-              "facebook": "Respóndeme NIVEL"
+              "instagram": "Comenta MCP en el carrusel",
+              "facebook": "Pide el conector gratis con el enlace del carrusel"
             },
             "estructura_historia": "valor 3 tiempos",
             "origen": "matriz diciembre 2026 / enero 2027",
-            "notas_produccion": "Máximo 4 frames. Las respuestas a la historia llegan como DM: si la palabra la escucha una automatización (OpenReply; ZAPATA en GHL), responde sola; si no, una persona del equipo contesta el mismo día con el nombre y una pregunta al final. PRODUCCIÓN: ninguna · Repost del clip del workshop.",
+            "notas_produccion": "Historia entera del conector MCP (carrusel dic-conector-mcp-carrusel, 10:00). Cuadros 1 (10:15) y 3 (10:45) programados en GoHighLevel en Instagram y Facebook; el 2 (encuesta) lo sube Dayana a mano con el sticker real. Las respuestas a historias llegan como DM a GoHighLevel y no pasan por OpenReply, que es quien contesta MCP: por eso la historia no pide responder con una palabra, manda a comentar MCP en el carrusel (Instagram). En Facebook el cuadro 3 manda al enlace del carrusel. Artes con historias2.py (cuadro 2 en --limpio). Sin precios.",
             "cta_por_red": {
-              "instagram": "Respóndeme NIVEL",
-              "facebook": "Respóndeme NIVEL"
+              "instagram": "Comenta MCP en el carrusel",
+              "facebook": "Pide el conector gratis con el enlace del carrusel"
             },
             "produccion": {
-              "proyecto_remotion": "/home/user/videos-dma/proyectos/historias-dma",
+              "proyecto_remotion": "ninguno",
               "composicion": "ninguna",
-              "uso": "Repost del clip del workshop."
+              "uso": "Cuadros de imagen con matriz-viral/entregables/plantilla-diciembre/historias2.py."
             },
             "cambios": [
               {
@@ -6489,6 +6500,11 @@
                 "fecha": "2026-12-01",
                 "aprobado_por": "Dayana (chat: «sí, está bien el carrusel»)",
                 "que": "El cuadro 1 deja de anunciar el clip de niveles (sale el dom 20) y muestra el carrusel del conector MCP del día, a las 10:15 con «Ya está en nuestro perfil». El cuadro 3 se corre a las 10:45 (el 2 es la encuesta, a mano)."
+              },
+              {
+                "fecha": "2026-12-01",
+                "aprobado_por": "Dayana (chat: «Sí, entonces cambio los cuadros 2 y 3»)",
+                "que": "La historia entera pasa a ser del conector MCP. Cuadro 2: encuesta a mano «¿Tu IA te dice de dónde sacó el método?» («Sí» / «Nunca»). Cuadro 3 (10:45): «Comenta MCP en el carrusel…» sin botón (en Facebook, al enlace del carrusel). Sale lo de niveles duplicados y «Respóndeme NIVEL»."
               }
             ]
           }
