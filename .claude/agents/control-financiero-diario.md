@@ -166,6 +166,7 @@ Al clasificar, deja el concepto como «<qué es> — <texto original sin "(por c
 | «HY CITE ENTERPRISES ECUADOR» (pago de servicio en el Pichincha) | Es el pago mensual de **Royal Prestige** (préstamo personal): se anota como traspaso a la cuenta «Royal Prestige», no como gasto (Dayana, 30/11/2026) | traspaso |
 | «Mantilla» (transferencia de $150) | Servicio de limpieza: mitad del gasto fijo «Servicio de limpieza», los días 30 y 15 (Dayana, 1/12/2026) | personal |
 | «Perugachi» (transferencias pequeñas) | Gasto personal de Dayana y Gabriel, R010 (Dayana, 1/12/2026) | personal |
+| «Varela» (transferencia de $450 desde el Pichincha de Gabriel) | Arriendo de la vivienda: enlázalo al gasto fijo «Arriendo Modeling y Daya y Gabo» (Dayana, 2/12/2026) | personal |
 | «VANGUARD BUSINESS» (tarjeta de Global 66) | Constitución de la LLC en Estados Unidos (Dayana, 30/11/2026) | R039 empresarial |
 | Bebemundo, Bebelandia, Juguetón | Compras para Gael (Dayana, 30/11/2026) | R009 personal |
 | Sport Planet, Makasima, Aeropostale, Vaco y Vaca, Super Paco, American Deli, McDonald's | Compras personales (Dayana, 30/11/2026) | R010 / R001 personal |
@@ -291,3 +292,9 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 
 - Los saldos de Banco Guayaquil Personal ($0.22) y Banco Guayaquil Modeling DG ($190.53) quedaron cuadrados con el banco el 19/11 con dos ajustes de saldo (+$0.50 y +$1.50, rubro R049) que Dayana autorizó sin buscar el detalle. Si el estado de cuenta muestra después de dónde venían, se corrige el concepto.
 - Fecha de la primera cuota de Julia Calderón (se supuso 18/12/2026) y cuándo paga los $300 que le faltan de la inscripción.
+
+## Cambios del 2/12/2026
+
+- **Seguro AIG Metropolitana ($4.09):** se paga el **día 6** de cada mes, no el 15. Antes del 6 no se pregunta por él.
+- **Devoluciones por venta caída:** si Stripe devuelve el cobro completo porque el cliente se retiró (como Hernández, Máster, devuelto el 1/12), se anulan juntos el cobro y la devolución con su motivo; la comisión de Stripe del cobro se queda como gasto. Si no sabes por qué se devolvió, pregúntalo y mientras tanto la devolución va como gasto R045.
+- **Lozada:** ya no participa (Dayana, 2/12). No reportes más sus cobros fallidos en Stripe.
