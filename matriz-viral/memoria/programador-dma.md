@@ -72,7 +72,7 @@ Este repositorio es público: aquí no van teléfonos, correos, llaves, montos d
 **Video**
 - Tipografías Bebas Neue y Montserrat; azul marino #0D1E3A, naranja #E8893A, cobre #D78631.
 - Subtítulos de 1 a 3 palabras; algo cambia en pantalla cada 1 a 3 segundos; sin silencios; música de fondo por debajo de la voz; volumen final a −14 LUFS.
-- Los shorts del workshop sirven también como reel de Instagram.
+- Los shorts del workshop sirven también como reel de Instagram. **Y también como video de TikTok** (Dayana, 2-dic): los 8 (s1…s8) quedaron programados en TikTok a la misma hora que en Instagram (18:00 de Ecuador); s1 salió el 2-dic a las 18:56. Los videos se copiaron a la biblioteca de GHL con piezas auxiliares descartadas (variante de copiar_a_ghl.py con la URL directa).
 - Videos que graba Gabriel (desde el 30-nov-2026, aprobado por Dayana: «Si dale pues está bien»):
   - Tres entradas de 3 segundos: A para Instagram, Facebook y Threads; B para TikTok y YouTube Shorts; C de reserva. Gabriel graba las tres, una toma cada una, y el cuerpo una sola vez. Cada entrada cumple al menos 3 de BRENS (grande, identificable, fácil, nuevo, creíble).
   - La portada y el título se deciden antes de grabar, y la primera frase cumple la portada. Sin saludo ni logo al inicio: arranca ya hablando.
