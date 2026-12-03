@@ -407,3 +407,15 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - **Nunca** se responde que un error «fue a propósito para ver quién se daba cuenta»: se reconoce, se agradece y se corrige.
 - **Cómo se resolvió (Dayana, 3-dic):** el reel NO se archiva (le fue bien). Claude respondió a los dos ingenieros (reconoce el error del dibujo, dice que la animación se hizo con IA y faltó revisarla, y que los números sí están bien) y publicó en Instagram un comentario «📌 Corrección…» que Dayana fija a mano. La versión corregida del video queda guardada (supabase …/77f5fc40-…/01-2026-12-03-zapata-se-levanta-corregido.mp4) por si se quiere usar. Encuadre honesto que encaja con la marca: «la IA ayuda, pero el criterio es del ingeniero». Nunca decir que el error fue «una prueba».
 - **Portadas de reels (Dayana, 3-dic):** en la cuadrícula del perfil Instagram recorta el reel a 3:4, es decir, la franja de y = 240 a y = 1680 en un video de 1080 × 1920. El título del reel de las 6 uniones empezaba en y ≈ 240 y salió cortado. Regla: la portada (el primer cuadro, o la que se sube aparte) tiene el logo, el título y el dibujo DENTRO de esa franja, centrados, sin subtítulos encima. Antes de programar un reel, se comprueba recortando el primer cuadro a 1080 × 1440 desde y = 240. Se rehicieron las portadas de las 6 uniones y de la zapata (con el dibujo corregido), y Dayana las cambia desde la app (Editar → Editar portada).
+
+## 3-dic · Lo que Dayana aprendió grabando (regla para los meses que vienen)
+- **Faltó contenido de valor.** Los videos de diciembre para Gabriel salieron casi todos de venta. Cada mes la matriz lleva **4 tipos de contenido distintos** para probar cuál funciona y quedarse con el ganador:
+  1. **Problema** que lleva a la venta (acusar un hábito, el dolor).
+  2. **Tutorial** corto (paso a paso real, 30-45 s).
+  3. **Dato** técnico interesante (30-45 s).
+  4. **Venta / prueba social**.
+- **YouTube → Instagram y Facebook.** Los videos largos del workshop sí son de valor: se cortan en verticales para IG y FB, con el «cachito» del workshop explicado (por ejemplo, conectar el MCP paso a paso a partir del video largo de Gabriel).
+- **Vimeo todos los meses.** Sacar fragmentos de las clases grabadas por la API de Vimeo: colección BIM Magia (12 cursos), los bloques del Máster (sobre todo la parte de IA) y Acero, donde Gabriel explica cómo se hace. Así no hace falta que Gabriel grabe valor cada vez.
+- **Edición «pro» de tutoriales:** no poner la pantalla completa. La cámara sigue el cursor y los clics de Gabriel y hace zoom para que se lea en vertical (referencia de Dayana: https://www.instagram.com/reel/DdkrVGsOcLz/).
+- **Flujo de revisión:** pasarle a Dayana los videos uno por uno. Ella corrige, se corrige, y recién entonces se programa (video corregido → video programado).
+- **Carpetas de Ester (ADS):** los videos de pauta se suben dentro de cada carpeta como ella lo pidió en el grupo de Marketing, y se le avisa para que los mande a Marketing.
