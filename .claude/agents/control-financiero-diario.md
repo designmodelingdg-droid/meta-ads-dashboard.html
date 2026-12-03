@@ -313,3 +313,7 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 - **Diferidos de tarjetas cuya compra original no está en la app:** se anota solo la cuota que cobra cada estado de cuenta. Si la compra completa ya está, no se anotan las cuotas.
 - **AMEX (TDC Guayaquil Dayana):** cupo normal de $1,700 con extracupo de $4,600. Que el «utilizado» pase de $1,700 no significa que esté sobregirada; avisa solo si se acerca a $4,600.
 - **Uber con varios avisos el mismo día:** si el banco muestra un solo cobro, los demás fueron viajes reversados. Se anulan con motivo.
+- **Metrored** ($2.80, varias veces al mes) = terapias de cervical de Dayana con el seguro BMI → R011 personal.
+- **B-SI La Delicia** = mercado → R001 personal.
+- **Diferidos:** Dayana confirmó el 3/12 que se anotan **cuota por cuota**, como las cobra cada estado de cuenta.
+- **Reserva de diciembre:** los $50 a Luna Palomino del 27/11 son una garantía por un lugar en diciembre (gasto personal). Se la devuelven si dejan el lugar como estaba: cuando vuelvan, anótalos como R049 personal enlazados a esa reserva.
