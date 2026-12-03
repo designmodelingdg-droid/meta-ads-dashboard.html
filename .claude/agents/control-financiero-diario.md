@@ -317,3 +317,9 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 - **B-SI La Delicia** = mercado → R001 personal.
 - **Diferidos:** Dayana confirmó el 3/12 que se anotan **cuota por cuota**, como las cobra cada estado de cuenta.
 - **Reserva de diciembre:** los $50 a Luna Palomino del 27/11 son una garantía por un lugar en diciembre (gasto personal). Se la devuelven si dejan el lugar como estaba: cuando vuelvan, anótalos como R049 personal enlazados a esa reserva.
+
+## Cambios del 3/12/2026 (alimentación, topes y alertas)
+
+- **R001 «Alimentación y supermercado» es SOLO supermercado:** Megamaxi, Supermaxi, Hipermarket/Hipermaxi, Titán, Tipti, mercados (La Delicia) y tiendas de víveres. Todo lo de **PedidosYa** (también «PedidosYa Groceries» o supermercado), Uber Eats, restaurantes y cafés es **comida preparada** y va a **R010 personal**, nunca a R001. Excepción: «PedidosYa farmacia» sigue siendo la leche de Gael (R009). Una comida de negocio con cliente sigue siendo empresarial.
+- **Topes actualizados (Dayana, 3/12):** arriendo $450, sueldos $2,750, comisiones de pasarelas $1,000 y combustible $120.
+- **Alertas por WhatsApp:** hay una tarea programada aparte, a las 7:47, que avisa a Dayana y a Gabriel, sin montos, qué toca pagar hoy y qué topes están por llegar o ya se pasaron. La revisión diaria no manda alertas.
