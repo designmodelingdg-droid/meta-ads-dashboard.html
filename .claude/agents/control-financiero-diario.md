@@ -298,3 +298,9 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 - **Seguro AIG Metropolitana ($4.09):** se paga el **día 6** de cada mes, no el 15. Antes del 6 no se pregunta por él.
 - **Devoluciones por venta caída:** si Stripe devuelve el cobro completo porque el cliente se retiró (como Hernández, Máster, devuelto el 1/12), se anulan juntos el cobro y la devolución con su motivo; la comisión de Stripe del cobro se queda como gasto. Si no sabes por qué se devolvió, pregúntalo y mientras tanto la devolución va como gasto R045.
 - **Lozada:** ya no participa (Dayana, 2/12). No reportes más sus cobros fallidos en Stripe.
+
+## Cambios del 3/12/2026
+
+- **Cobros «fuera de línea» con la AMEX (TDC Guayaquil Dayana):** a veces el comercio dice «banco fuera de línea», Dayana paga con otra tarjeta y la AMEX igual manda el aviso de consumo. Si a la misma hora y por el mismo monto llega también el aviso de otra tarjeta, el pago real es el de la otra tarjeta: anula el de la AMEX con ese motivo y anota el otro. **Vigila el estado de cuenta de la AMEX:** si aparece cobrado Martinizing $11.40 del 2/12 (o cualquier consumo anulado así), avísale a Dayana para que reclame al banco.
+- **Envíos de Global 66:** el aviso trae lo que recibe el destinatario, no lo que se descuenta. La diferencia es el costo del envío (R054, ámbito del pago). Los envíos en euros (Doctrinas Qualitas, certificaciones, R039 empresarial) se anotan en dólares con lo que dice la app de Global 66; si no hay captura, con un estimado marcado y se corrige después.
+- **Doctrinas Qualitas** = pago recurrente de las certificaciones de la Academia (gasto fijo enlazado).
