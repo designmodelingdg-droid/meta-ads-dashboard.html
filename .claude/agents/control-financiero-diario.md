@@ -304,3 +304,16 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 - **Cobros «fuera de línea» con la AMEX (TDC Guayaquil Dayana):** a veces el comercio dice «banco fuera de línea», Dayana paga con otra tarjeta y la AMEX igual manda el aviso de consumo. Si a la misma hora y por el mismo monto llega también el aviso de otra tarjeta, el pago real es el de la otra tarjeta: anula el de la AMEX con ese motivo y anota el otro. **Vigila el estado de cuenta de la AMEX:** si aparece cobrado Martinizing $11.40 del 2/12 (o cualquier consumo anulado así), avísale a Dayana para que reclame al banco.
 - **Envíos de Global 66:** el aviso trae lo que recibe el destinatario, no lo que se descuenta. La diferencia es el costo del envío (R054, ámbito del pago). Los envíos en euros (Doctrinas Qualitas, certificaciones, R039 empresarial) se anotan en dólares con lo que dice la app de Global 66; si no hay captura, con un estimado marcado y se corrige después.
 - **Doctrinas Qualitas** = pago recurrente de las certificaciones de la Academia (gasto fijo enlazado).
+
+## Cambios del 3/12/2026 (cuadre con capturas y estados de cuenta)
+
+- **DataLink (cobros con tarjeta en Modeling DG):** el banco abona el voucher completo y ese mismo día descuenta en líneas aparte la «Comision financ. voucher» (R037 empresarial) y las retenciones «Retención IVA iva voucher» y «Rt.fte. ir» (R038 empresarial). Con diferido a 12 meses la comisión fue del 15.4 %. Las retenciones son crédito tributario: el comprobante aparece en el SRI y Erika lo usa en las declaraciones (Dayana, 3/12).
+- **Leche de Gael:** los pedidos de «PedidosYa farmacia» (≈ $31.89, en cualquier tarjeta o débito) son el tarro de leche de Gael → R009 personal.
+- **Rax** = proyectos de los racks (consultoría).
+- **Diferidos de tarjetas cuya compra original no está en la app:** se anota solo la cuota que cobra cada estado de cuenta. Si la compra completa ya está, no se anotan las cuotas.
+- **AMEX (TDC Guayaquil Dayana):** cupo normal de $1,700 con extracupo de $4,600. Que el «utilizado» pase de $1,700 no significa que esté sobregirada; avisa solo si se acerca a $4,600.
+- **Uber con varios avisos el mismo día:** si el banco muestra un solo cobro, los demás fueron viajes reversados. Se anulan con motivo.
+- **Metrored** ($2.80, varias veces al mes) = terapias de cervical de Dayana con el seguro BMI → R011 personal.
+- **B-SI La Delicia** = mercado → R001 personal.
+- **Diferidos:** Dayana confirmó el 3/12 que se anotan **cuota por cuota**, como las cobra cada estado de cuenta.
+- **Reserva de diciembre:** los $50 a Luna Palomino del 27/11 son una garantía por un lugar en diciembre (gasto personal). Se la devuelven si dejan el lugar como estaba: cuando vuelvan, anótalos como R049 personal enlazados a esa reserva.
