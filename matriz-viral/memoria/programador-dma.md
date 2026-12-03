@@ -394,3 +394,8 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - Si la matriz del mes se sincroniza con la app, no aprobarla ahí: lo programado en GoHighLevel se publicaría dos veces.
 - `edit-post` de GoHighLevel no cambia el tipo de una publicación (reel → post). Para cambiar el formato hay que crear la nueva y borrar la vieja, solo si es nuestra.
 - Antes de proponer «cartel final con pregunta» para un video, abrir el archivo final: los dos clips de diciembre ya lo tenían.
+
+### 3-dic · Historia montada por Claude (pedido de Dayana a las 22:50 del 2-dic)
+- Cuadro 1 (selfie de Gabriel con título arriba, 9 s) a las 9:25, IG y FB. Testimonio de Mark en versión de 30 s (Dayana pidió 30 s: en Instagram entra en un cuadro, en Facebook se parte en dos) a las 9:33. El cierre TEMARIO pasó de 9:31 a 9:36 para que vaya después del testimonio. La cita de Mark sigue a las 9:30.
+- Ese día los avisos de las 7:12 y 9:04 NO deben pedirle que suba esos cuadros a mano: ya van solos.
+- Cuando Dayana mande el video de Gabriel, el método es: título arriba en caja azul marino con borde naranja (Oswald, fuente en dg-contenido-ia/public/fonts; las de carruseles-video/fonts están dañadas), 1080×1920, voz a −14 LUFS, y programarlo en la historia en su orden.
