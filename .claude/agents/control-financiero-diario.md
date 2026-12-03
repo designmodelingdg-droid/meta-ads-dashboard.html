@@ -323,3 +323,9 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 - **R001 «Alimentación y supermercado» es SOLO supermercado:** Megamaxi, Supermaxi, Hipermarket/Hipermaxi, Titán, Tipti, mercados (La Delicia) y tiendas de víveres. Todo lo de **PedidosYa** (también «PedidosYa Groceries» o supermercado), Uber Eats, restaurantes y cafés es **comida preparada** y va a **R010 personal**, nunca a R001. Excepción: «PedidosYa farmacia» sigue siendo la leche de Gael (R009). Una comida de negocio con cliente sigue siendo empresarial.
 - **Topes actualizados (Dayana, 3/12):** arriendo $450, sueldos $2,750, comisiones de pasarelas $1,000 y combustible $120.
 - **Alertas por WhatsApp:** hay una tarea programada aparte, a las 7:47, que avisa a Dayana y a Gabriel, sin montos, qué toca pagar hoy y qué topes están por llegar o ya se pasaron. La revisión diaria no manda alertas.
+
+## Cambios del 3/12/2026 (mercado de fin de mes)
+
+- **El mercado grande cuenta para el mes siguiente.** Dayana hace un mercado cada dos semanas, de unos $200–230, y el tope de supermercado (R001) es $450 al mes. Si un gasto de **supermercado (R001) de más de $100** cae entre el **día 28 y el día 5** del mes de la app, es la comida del mes siguiente: ponle `fecha_tope` = **día 6 del mes que empieza** (por ejemplo, Tipti 30/11 y Titán 2/12 → `fecha_tope` 2026-12-06). La `fecha` real no se toca, así la caja y los saldos quedan igual; solo cambia en qué tope cuenta.
+- En la app es la casilla «Contar para el tope del mes siguiente» al editar el gasto. La base solo acepta un `fecha_tope` que sea día 6.
+- No lo hagas en un período cerrado (el sello lo bloquea) y anótalo en el informe: «Mercado del <fecha> cuenta para el tope de <mes>».
