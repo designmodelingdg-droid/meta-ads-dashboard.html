@@ -26,7 +26,7 @@ const MASTER_FX: ProFx[] = [
 const MASTER: ProCfg = { fix: { "guía": "IA", "Magía": "+ IA", "ayenda": "agenda", "autoress": "universidades" }, fx: MASTER_FX, tag: "MÁSTER BIM + IA" };
 const ACERO_FX: ProFx[] = [
   { kind: "logos", word: "^REVIT$", off: -0.1, dur: 6.2, title: "LOS PROGRAMAS QUE VAS A DOMINAR", items: [
-    { img: REVIT, label: "REVIT" }, { img: ROBOT, label: "ROBOT", word: "^ROBOESTRUTURA$" }, { img: "pro/c-advance.jpg", label: "ADVANCE STEEL", word: "^STEEL$", full: true }] },
+    { img: REVIT, label: "REVIT" }, { img: ROBOT, label: "ROBOT", word: "^ROBOESTRU" }, { img: "pro/c-advance.jpg", label: "ADVANCE STEEL", word: "^STEEL$", full: true }] },
   { kind: "photos", word: "^NAVES$", off: -0.15, dur: 1.4, imgs: ["pro/clase-robot.jpg", "pro/clase-advance.jpg", "pro/c-robot.jpg"], small: "lo que vas a calcular tú", title: "NAVES · VIVIENDAS|UNIONES" },
   { kind: "check", word: "^VIVIENDAS$", off: -0.1, dur: 3.2, title: "LO QUE VAS A CALCULAR TÚ", items: [
     { t: "NAVES INDUSTRIALES" }, { t: "VIVIENDAS", word: "^VIVIENDAS$" },
@@ -34,10 +34,32 @@ const ACERO_FX: ProFx[] = [
   { kind: "card", word: "^225$", off: -0.05, dur: 2.4, small: "todo por", big: "$225|CON TUTOR IA" },
   { kind: "photos", word: "^CERTIFICACIÓN$", off: -0.05, dur: 2.0, imgs: ["pro/cert-autodesk.jpg"], small: "vas a obtener la", title: "CERTIFICACIÓN|AUTODESK" },
   { kind: "logos", word: "^REVIT$", nth: 2, off: -0.1, dur: 3.0, title: "TODO EL SECTOR AEC", items: [
-    { img: REVIT, label: "REVIT" }, { img: ROBOT, label: "ROBOT", word: "^ROBOESTRUTURA$", nth: 2 }, { img: "pro/c-advance.jpg", label: "ADVANCE STEEL", word: "^STEEL$", nth: 2, full: true }, { img: "pro/autodesk-training.png", label: "AUTODESK" }] },
+    { img: REVIT, label: "REVIT" }, { img: ROBOT, label: "ROBOT", word: "^ROBOESTRU", nth: 2 }, { img: "pro/c-advance.jpg", label: "ADVANCE STEEL", word: "^STEEL$", nth: 2, full: true }, { img: "pro/autodesk-training.png", label: "AUTODESK" }] },
 ];
-const ACERO: ProCfg = { fix: { "guía": "IA", "Advan": "Advance" }, merge: [[["Roboestrutura", "de", "análisis"], "Robot Structural Analysis"]], fx: ACERO_FX, tag: "ESPECIALIZACIÓN EN ACERO" };
+const ACERO: ProCfg = { fix: { "guía": "IA", "Advan": "Advance", "AdBank": "Advance", "Outbound": "Advance" }, merge: [[["Roboestrutura", "de", "análisis"], "Robot Structural Analysis"], [["Roboestructura", "de", "análisis"], "Robot Structural Analysis"]], fx: ACERO_FX, tag: "ESPECIALIZACIÓN EN ACERO" };
+
+const ROBOTCFG: ProCfg = { tag: "ROBOT · ACERO", fix: { "robo": "Robot", "0": "ACERO", "cero": "ACERO", "realizo": "realizo" }, fx: [
+  { kind: "logos", word: "^SECCIÓN$", dur: 2.2, title: "ROBOT STRUCTURAL ANALYSIS", items: [{ img: ROBOT, label: "ROBOT" }] },
+  { kind: "card", word: "^INERCIA$", off: 0.3, dur: 1.1, small: "¿cambiarla por una sección de", big: "MAYOR|INERCIA?" },
+  { kind: "check", word: "^VERIFICAR$", dur: 13.6, title: "ANTES DE CAMBIAR EL PERFIL, REVISA", items: [
+    { t: "LONGITUD DE PANDEO", word: "^PANDEO$" }, { t: "DISTRIBUCIÓN DE PERFILES", word: "^DISTRIBUCIÓN$" }, { t: "MATERIALES, PERFILES Y CARGAS", word: "^CARGAS$" }] },
+  { kind: "photos", word: "^MODELO$", off: -0.1, dur: 1.4, imgs: ["pro/clase-robot.jpg", "pro/c-robot.jpg"], small: "revisa que", title: "TU MODELO|ESTÉ BIEN EJECUTADO" },
+] };
+const REVITBIM: ProCfg = { tag: "REVIT ≠ BIM", fix: { "TestNivel": "TEST", "Modela": "Modelas" }, fx: [
+  { kind: "logos", word: "^REVIT$", dur: 2.6, title: "REVIT ES UN PROGRAMA…", items: [{ img: REVIT, label: "REVIT" }, { label: "BIM", word: "^BIM$" }] },
+  { kind: "check", word: "^PARÁMETROS$", off: -0.1, dur: 2.9, title: "LO QUE LO CONVIERTE EN BIM", items: [
+    { t: "PARÁMETROS", word: "^PARÁMETROS$" }, { t: "INFORMACIÓN", word: "^INFORMACIÓN$", nth: 2 }, { t: "NIVEL DE DETALLE", word: "^DETALLE$" }] },
+  { kind: "card", word: "^REALMENTE$", off: 0.1, dur: 1.2, small: "eso es", big: "REALMENTE|BIM" },
+  { kind: "logos", word: "^COORDINATOR$", off: -0.3, dur: 2.0, title: "DE BIM COORDINATOR A BIM MANAGER", items: [{ label: "BIM COORD." }, { label: "BIM MANAGER", word: "^MANAGER$" }] },
+] };
+const ENE: ProCfg = { tag: "ESPECIALIZACIÓN EN ACERO", fix: { "guía": "IA" }, merge: [[["24", "-7"], "24/7"]], fx: [
+  { kind: "card", word: "^ONLINE$", off: -0.3, dur: 1.3, small: "a tu ritmo", big: "100 %|ONLINE" },
+  { kind: "logos", word: "^DISEÑAR$", off: -0.1, dur: 3.0, title: "DISEÑAR · CALCULAR · MODELAR", items: [{ img: ROBOT, label: "ROBOT" }, { img: REVIT, label: "REVIT", word: "^CALCULAR$" }, { img: "pro/c-advance.jpg", label: "ADVANCE STEEL", word: "^MODELAR$", full: true }] },
+  { kind: "card", word: "^24$", off: -0.1, dur: 1.6, small: "tutor de IA", big: "24/7|CONTIGO" },
+  { kind: "card", word: "^2027$", off: 0.3, dur: 1.2, small: "en diciembre de", big: "2027…|¿LO MISMO?", tone: "cream" },
+] };
 export const PRO: Record<string, ProCfg> = {
+  "robot-a": ROBOTCFG, "robot-b": ROBOTCFG, "revit-a": REVITBIM, "revit-b": REVITBIM, "ene-a": ENE, "ene-b": ENE,
   "master-1": MASTER, "master-2": MASTER, "master-3": MASTER, "master-4": MASTER, "master-5": MASTER,
   "acero-1": ACERO, "acero-2": ACERO, "acero-3": ACERO, "acero-h2": ACERO,
 };

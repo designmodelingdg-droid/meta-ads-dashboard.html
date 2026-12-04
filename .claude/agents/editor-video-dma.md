@@ -57,6 +57,11 @@ Cuándo: siempre en YouTube (intro de 60-90 s), reels de valor y pauta del Mást
 - Antes de entregar: `ffmpeg -af volumedetect` en el cierre (sin voz) tiene que dar ≈ −30 a −40 dB, nunca −91 dB (mudo).
 - Portada: los primeros 0,45 s son la portada (gancho grande + etiqueta del programa, dentro del recorte 3:4, y 240–1680). Los efectos que se disparan por palabra solo cuentan después del gancho.
 
+## Tutoriales cortos desde clases de Vimeo («la cámara sigue el cursor», 4-dic-2026)
+1. Elegir tramos con pasos en pantalla (transcripciones en la rama `vimeo-clips`; workflow «Vimeo — clips de clases», modo transcribir/recortar, máx. 90 s por tramo). Revisar que no se vean alumnos ni el panel de participantes.
+2. `tuto_prep.py <tramo> <carpeta>` (transcribe, quita pausas, acelera 1,15) → `tuto_recorte.py <carpeta> "a-b,c-d"` para dejar 30-45 s.
+3. `seguir_cursor.py` calcula la cámara (ignora barra de título y de tareas); `scripts/tutos.py` arma los datos; composición `tuto-<id>` (Tuto.tsx): etiqueta + gancho arriba, pantalla con zoom que sigue la acción y aro naranja, subtítulos abajo, portada y cierre con palabra (NIVEL en Revit/BIM + IA, ACERO en Acero). Música `original` bajita.
+
 ## Dónde va cada video aprobado
 - **Pauta**: carpeta de Ester del producto en Drive (ADS › 70% NAVIDAD / MASTER BIM+IA / ESP ACERO), dentro de su formato (Formato 9:16, Formato 1:1). Después se le avisa a Ester para que se lo mande a Fabián.
 - **Orgánico**: Contenido RRSS › INSTAGRAM+FACEBOOK › Reels › carpeta de su fecha.
