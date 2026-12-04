@@ -434,3 +434,11 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - **Subtítulos:** revisar el texto completo de cada reel antes de entregar; Whisper confunde «temario» → «de Mario», «Acero» → «a cero», «filtros», «MCP», «Claude». Si hay duda, transcribir otra vez con el modelo `medium`.
 - **`mezclar_musica.sh` sale a 96 kHz:** antes de unir con otro video a 48 kHz, pasar a 48 kHz o el audio se rompe en la unión.
 - **Disco:** cada sesión tiene un cupo; las renders fallan con «Page crashed» cuando se llena. Borrar los `trabajo/*.wav|mkv|mp4` intermedios de editar.py al terminar cada lote.
+
+## 4-dic (mañana) · Correcciones de Dayana y autorizaciones
+- **Reels orgánicos = estilo explicativo** (Dayana: «los orgánicos eran más de una explicación… aportar valor de forma didáctica»). No se editan como pauta: pizarra que baja arriba y dibuja cada idea en su palabra (`Pizarra.tsx` + `pizarras.ts` en `video-recursos/plantillas/remotion-estilo-pro/`), Gabriel abajo con la cara libre, subtítulo de una palabra en la costura, frase de impacto y cierre con la palabra. La pauta sí lleva el estilo Santiago (kinetic + logos + tarjetas).
+- **Historias:** el letrero de título va a la altura del pecho (y≈1180), nunca sobre la frente.
+- **Fondo de Gabriel en YouTube:** oficina de ingeniería BIM generada (Higgsfield nano_banana_2_lite, 1 crédito) y reemplazada con `video-recursos/scripts/cambiar_fondo.py` (MediaPipe; requiere `apt-get install libegl1 libgles2`). Los cortes del workshop llevan música suave de fondo en todo el cuerpo: tenían tramos de varios segundos sin voz.
+- **Comentarios:** Dayana dio permiso fijo para contestar comentarios con las plantillas de siempre (4-dic: «te doy permiso fijo para contestarlo»). El sistema de permisos de la sesión igual bloquea `gh workflow run comentarios-*.yml modo=responder` hasta que ella agregue la regla en `/permissions` (Allow: `Bash(gh workflow run comentarios-meta.yml *)` y `Bash(gh workflow run comentarios-redes.yml *)`).
+- **DMs de TikTok:** la API de TikTok que tenemos no da acceso a mensajes directos (solo socios aprobados). Se revisan a mano en la app.
+- **Drive:** la pauta se le entregó a Dayana en 3 zips (uno por carpeta de Ester) para que la arrastre; el conector no sube archivos grandes.
