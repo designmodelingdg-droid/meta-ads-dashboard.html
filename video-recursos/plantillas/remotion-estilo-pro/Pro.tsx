@@ -8,6 +8,8 @@ import { BEBAS, MONT, OR, FPS, F, clamp, Logos } from "./brand";
 import { SELFIES, SelfieData } from "./selfies";
 import { PORTADA_FEED, PRO, ProFx } from "./pro-data";
 import { END } from "./Selfie";
+import { Pizarra, Costura, Impacto, planificar, splitAmt, atW } from "./Pizarra";
+import { pizarraDe } from "./pizarras";
 
 export const SERIF = "SerifLocal";
 if (typeof document !== "undefined") {
@@ -325,7 +327,7 @@ const StoryTitle: React.FC<{ lines: string[]; tag?: string }> = ({ lines, tag })
   const f = useCurrentFrame(); const k = spring({ frame: f - 3, fps: FPS, config: { damping: 15, stiffness: 160 } });
   const size = Math.min(92, 920 / (Math.max(...lines.map((l) => l.length)) * 0.44));
   return (
-    <div style={{ position: "absolute", left: 60, right: 60, top: 250, display: "flex", flexDirection: "column", alignItems: "center", opacity: Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * -30}px) scale(${0.94 + 0.06 * k})` }}>
+    <div style={{ position: "absolute", left: 60, right: 60, top: 1180, display: "flex", flexDirection: "column", alignItems: "center", opacity: Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * 30}px) scale(${0.94 + 0.06 * k})` }}>
       {tag && <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 26, letterSpacing: ".06em", color: "#0D1E3A", background: OR, borderRadius: 999, padding: "7px 20px", marginBottom: -16, zIndex: 2 }}>{tag}</div>}
       <div style={{ background: "rgba(7,20,37,.9)", border: `3px solid ${OR}`, borderRadius: 24, padding: "30px 34px 22px", boxShadow: "0 20px 50px rgba(0,0,0,.45), 0 0 30px rgba(232,137,58,.25)", textAlign: "center" }}>
         {lines.map((l, i) => <div key={i} style={{ fontFamily: BEBAS, fontSize: size, lineHeight: 0.98, color: i === lines.length - 1 ? OR : "#fff", textShadow: i === lines.length - 1 ? GLOW : "none" }}>{l}</div>)}
@@ -344,19 +346,27 @@ export const Pro: React.FC<{ id: string; sq?: boolean }> = ({ id, sq = false }) 
   const push = interpolate(t - last, [0, 0.25], [0.04, 0], clamp);
   const blur = interpolate(t - last, [0, 0.12], [10, 0], clamp);
   const body = d.words.filter((w) => w.s >= (d.hookHasta ?? 3));
-  const fxs = cfg.fx.map((x) => { const r = at(body, x.word, x.nth ?? 1); return { x, s0: r < 0 ? -1 : r + (x.off ?? 0) }; }).filter((o) => o.s0 >= 0);
+  const piz = !sq && !cfg.historia ? pizarraDe(id) : undefined;
+  const finPiz = piz ? atW(ws, piz.fin, 1, (d.hookHasta ?? 3)) : -1;
+  const plan = piz ? planificar(ws, piz.lams, finPiz > 0 ? finPiz - 0.05 : d.dur, (d.hookHasta ?? 3) - 0.1) : [];
+  const m = piz ? splitAmt(plan, t) : 0;
+  const enImpacto = (tt: number) => plan.some((x) => "impacto" in x.l && tt >= x.t0 && tt < x.t1);
+  const fxs = (piz ? [] : cfg.fx).map((x) => { const r = at(body, x.word, x.nth ?? 1); return { x, s0: r < 0 ? -1 : r + (x.off ?? 0) }; }).filter((o) => o.s0 >= 0);
   const busy = (tt: number) => tt < 0.5 || fxs.some(({ x, s0 }) => (x.kind === "card" || x.kind === "check" || x.kind === "photos") && tt >= s0 && tt <= s0 + x.dur);
   const H = sq ? 1080 : 1920;
   return (
     <AbsoluteFill style={{ background: NIGHT, overflow: "hidden" }}>
-      <AbsoluteFill style={{ transform: `scale(${base + push + 0.01 * (t - Math.max(0, last))})`, transformOrigin: `50% ${d.cara ?? 38}%`, filter: `contrast(1.08) brightness(.9) saturate(.95)` }}>
+      <AbsoluteFill style={{ transform: `translateY(${m * (1340 - 1920 * (d.cara ?? 38) / 100)}px) scale(${base + push + 0.01 * (t - Math.max(0, last))})`, transformOrigin: `50% ${d.cara ?? 38}%`, filter: `contrast(1.08) brightness(.9) saturate(.95)` }}>
         <OffthreadVideo src={staticFile(`selfie/${d.src}`)} style={sq ? { position: "absolute", width: 1080, height: 1920, left: 0, top: -300 } : { width: "100%", height: "100%", objectFit: "cover" }} />
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 140% 95% at 50% 40%, rgba(7,20,37,0) 62%, rgba(7,20,37,.35) 100%)" }} />
       <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(7,20,37,0) 50%, rgba(7,20,37,.55) 100%)` }} />
       <Grain />
       {cfg.historia ? <StoryTitle lines={cfg.historia} tag={cfg.tag} /> : <HookPro d={d} top={sq ? 745 : 1080} sq={sq} />}
-      <Kinetic words={ws} keys={new RegExp(d.keys ?? "\\d")} top={sq ? 755 : 1090} sq={sq} from={cfg.historia ? 0.1 : (d.hookHasta ?? 3) + 0.25} mute={cfg.historia ? () => false : busy} />
+      <Kinetic words={ws} keys={new RegExp(d.keys ?? "\\d")} top={sq ? 755 : cfg.historia ? 1430 : 1090} sq={sq} from={cfg.historia ? 0.1 : (d.hookHasta ?? 3) + 0.25} mute={cfg.historia ? () => false : piz ? (tt: number) => splitAmt(plan, tt) > 0.02 || enImpacto(tt) : busy} />
+      {piz && <Pizarra plan={plan} ws={ws} />}
+      {piz && <Costura ws={ws} m={m} />}
+      {piz && <Impacto plan={plan} />}
       {fxs.map(({ x, s0 }, i) => x.kind === "glow" ? <GlowName key={i} fx={x} s0={s0} top={sq ? 700 : 420} sq={sq} /> : null)}
       {fxs.map(({ x, s0 }, i) => x.kind === "check" ? <Check key={i} fx={x} s0={s0} ws={body} top={sq ? 470 : 1000} sq={sq} /> : null)}
       {!cfg.historia && <Glass d={d} bottom={sq ? 24 : 150} />}
