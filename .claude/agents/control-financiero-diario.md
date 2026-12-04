@@ -304,3 +304,29 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 - **Cobros «fuera de línea» con la AMEX (TDC Guayaquil Dayana):** a veces el comercio dice «banco fuera de línea», Dayana paga con otra tarjeta y la AMEX igual manda el aviso de consumo. Si a la misma hora y por el mismo monto llega también el aviso de otra tarjeta, el pago real es el de la otra tarjeta: anula el de la AMEX con ese motivo y anota el otro. **Vigila el estado de cuenta de la AMEX:** si aparece cobrado Martinizing $11.40 del 2/12 (o cualquier consumo anulado así), avísale a Dayana para que reclame al banco.
 - **Envíos de Global 66:** el aviso trae lo que recibe el destinatario, no lo que se descuenta. La diferencia es el costo del envío (R054, ámbito del pago). Los envíos en euros (Doctrinas Qualitas, certificaciones, R039 empresarial) se anotan en dólares con lo que dice la app de Global 66; si no hay captura, con un estimado marcado y se corrige después.
 - **Doctrinas Qualitas** = pago recurrente de las certificaciones de la Academia (gasto fijo enlazado).
+
+## Cambios del 3/12/2026 (cuadre con capturas y estados de cuenta)
+
+- **DataLink (cobros con tarjeta en Modeling DG):** el banco abona el voucher completo y ese mismo día descuenta en líneas aparte la «Comision financ. voucher» (R037 empresarial) y las retenciones «Retención IVA iva voucher» y «Rt.fte. ir» (R038 empresarial). Con diferido a 12 meses la comisión fue del 15.4 %. Las retenciones son crédito tributario: el comprobante aparece en el SRI y Erika lo usa en las declaraciones (Dayana, 3/12).
+- **Leche de Gael:** los pedidos de «PedidosYa farmacia» (≈ $31.89, en cualquier tarjeta o débito) son el tarro de leche de Gael → R009 personal.
+- **Rax** = proyectos de los racks (consultoría).
+- **Diferidos de tarjetas cuya compra original no está en la app:** se anota solo la cuota que cobra cada estado de cuenta. Si la compra completa ya está, no se anotan las cuotas.
+- **AMEX (TDC Guayaquil Dayana):** cupo normal de $1,700 con extracupo de $4,600. Que el «utilizado» pase de $1,700 no significa que esté sobregirada; avisa solo si se acerca a $4,600.
+- **Uber con varios avisos el mismo día:** si el banco muestra un solo cobro, los demás fueron viajes reversados. Se anulan con motivo.
+- **Metrored** ($2.80, varias veces al mes) = terapias de cervical de Dayana con el seguro BMI → R011 personal.
+- **B-SI La Delicia** = mercado → R001 personal.
+- **Diferidos:** Dayana confirmó el 3/12 que se anotan **cuota por cuota**, como las cobra cada estado de cuenta.
+- **Reserva de diciembre:** los $50 a Luna Palomino del 27/11 son una garantía por un lugar en diciembre (gasto personal). Se la devuelven si dejan el lugar como estaba: cuando vuelvan, anótalos como R049 personal enlazados a esa reserva.
+
+## Cambios del 3/12/2026 (alimentación, topes y alertas)
+
+- **R001 «Alimentación y supermercado» es SOLO supermercado:** Megamaxi, Supermaxi, Hipermarket/Hipermaxi, Titán, Tipti, mercados (La Delicia) y tiendas de víveres. Todo lo de **PedidosYa** (también «PedidosYa Groceries» o supermercado), Uber Eats, restaurantes y cafés es **comida preparada** y va a **R010 personal**, nunca a R001. Excepción: «PedidosYa farmacia» sigue siendo la leche de Gael (R009). Una comida de negocio con cliente sigue siendo empresarial.
+- **Topes actualizados (Dayana, 3/12):** arriendo $450, sueldos $2,750, comisiones de pasarelas $1,000 y combustible $120.
+- **Alertas por WhatsApp:** hay una tarea programada aparte, a las 7:47, que avisa a Dayana y a Gabriel, sin montos, qué toca pagar hoy y qué topes están por llegar o ya se pasaron. La revisión diaria no manda alertas.
+
+## Cambios del 3/12/2026 (mercado de fin de mes)
+
+- **El mercado grande cuenta para el mes siguiente.** Dayana hace un mercado cada dos semanas, de unos $200–230, y el tope de supermercado (R001) es $450 al mes. Si un gasto de **supermercado (R001) de más de $100** cae entre el **día 28 y el día 5** del mes de la app, es la comida del mes siguiente: ponle `fecha_tope` = **día 6 del mes que empieza** (por ejemplo, Tipti 30/11 y Titán 2/12 → `fecha_tope` 2026-12-06). La `fecha` real no se toca, así la caja y los saldos quedan igual; solo cambia en qué tope cuenta.
+- En la app es la casilla «Contar para el tope del mes siguiente» al editar el gasto. La base solo acepta un `fecha_tope` que sea día 6.
+- No lo hagas en un período cerrado (el sello lo bloquea) y anótalo en el informe: «Mercado del <fecha> cuenta para el tope de <mes>».
+- **El arriendo pagado por adelantado también (Dayana, 4/12).** El pago del arriendo a Varela (R002) hecho entre el **día 1 y el día 5** es el arriendo del mes que empieza: ponle `fecha_tope` = **día 6** de ese mes (por ejemplo, el pago del 1/12 → `fecha_tope` 2026-12-06). El tope del arriendo es $450 desde diciembre de 2026 (antes eran $300).
