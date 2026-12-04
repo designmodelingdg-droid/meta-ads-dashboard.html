@@ -33,6 +33,24 @@ Por cada video: `<id>-9x16.mp4` (y `<id>-1x1.mp4` si es pauta), una hoja de cont
 6. **Render**: `npx remotion render src/index.ts selfie-<id> out.mp4 --concurrency=4`, y la pasada final `-vf "scale=in_range=full:out_range=tv,format=yuv420p" -af loudnorm=I=-14:TP=-1.5 -c:v libx264 -crf 18`.
 7. **Revisar antes de entregar**: hoja de contacto de cada video (un cuadro cada 2,5 s). Que nada tape la cara, que los subtítulos no choquen con la banda ni con los logos, y que la portada (fotograma 0) quepa en el recorte 3:4 de la cuadrícula si es orgánico.
 
+## Estilo «Santiago» adaptado a DMA (pedido de Dayana del 4-dic-2026: se aplica a TODAS las ediciones nuevas)
+Referencia: intro del video de @sanmunoz.ia «Convertí a Claude en mi editor de video» (analizada cuadro por cuadro, 0:00-1:40). Se copia la gramática visual, no su marca: se cambian sus colores (negro cálido + salmón) por los de Design Modeling (azul marino #0D1E3A / #071425, naranja #E8893A, blanco y crema).
+1. **Look**: imagen de Gabriel algo más oscura y contrastada, viñeta suave y grano fino. Encuadre que alterna plano medio y primer plano (punch-in) y a veces se corre a un lado para dejar aire al texto.
+2. **Texto en el espacio vacío junto a la cara, no subtítulo centrado**: una frase chica de entrada (serif en cursiva o sans fina, «de hecho, en este video vas a…») que se arma palabra por palabra, y la palabra clave GRANDE en Bebas mayúsculas («MÉTODO», «20 MINUTOS»); la segunda palabra o la clave va en naranja. Nunca encima de la cara.
+3. **Palabra con brillo (glow)** en naranja para los golpes: «TRATO.», «LIBERAR TIEMPO», cifras.
+4. **Tarjetas a pantalla completa** para los golpes cortos: fondo liso (azul marino o crema) con una palabra enorme («¿POR QUÉ?», «+500 ALUMNOS», «MI AGENTE» con la palabra resaltada en un recuadro naranja).
+5. **Lista tachada**: «no necesitas saber PROGRAMAR / EDITAR / GRABARTE», cada palabra se tacha cuando la dice.
+6. **Representar lo que dice con interfaces reales**: botón de suscribirse/me gusta con cursor que hace clic, tarjeta de perfil de Instagram, comentario con la palabra clave, botón de WhatsApp.
+7. **Rótulo de nombre** abajo a la izquierda (NOMBRE en Bebas + cargo chico) y dato de credibilidad a la derecha que se arma por partes («3+ AÑOS / implementando…»).
+8. **Fotos inclinadas tipo tarjeta** (2-3, rotadas) sobre fondo oscuro con un título abajo («CAPACITACIÓN PERSONAL», «A CIENTOS DE INGENIEROS»).
+9. **Contador animado** de cifras (0 → 583,900 SEGUIDORES) al lado de un celular con el perfil.
+10. **Antes / Ahora** en dos paneles con etiqueta chica arriba y frase abajo («de cómo pasé de… así… a así»).
+11. **Logos grandes con brillo cuando los nombra** (Claude, ChatGPT; para DMA: Revit, Robot, Autodesk, Advance Steel), unidos por una línea curva animada.
+12. **Panel tipo terminal/checklist** que se va llenando con ✓ (pasos del método).
+13. **Diagramas de línea** en naranja sobre fondo oscuro para explicar un flujo («tu modelo → Robot → planos»).
+14. **Transiciones**: desenfoque rápido entre planos, corte seco con flash suave; ritmo de un cambio visual cada 1-2 s en la intro.
+Cuándo: siempre en YouTube (intro de 60-90 s), reels de valor y pauta del Máster/Acero. En promos de temporada (Navidad) se mantiene la capa de temporada y se suman los puntos 2, 3, 4 y 11.
+
 ## Dónde va cada video aprobado
 - **Pauta**: carpeta de Ester del producto en Drive (ADS › 70% NAVIDAD / MASTER BIM+IA / ESP ACERO), dentro de su formato (Formato 9:16, Formato 1:1). Después se le avisa a Ester para que se lo mande a Fabián.
 - **Orgánico**: Contenido RRSS › INSTAGRAM+FACEBOOK › Reels › carpeta de su fecha.
