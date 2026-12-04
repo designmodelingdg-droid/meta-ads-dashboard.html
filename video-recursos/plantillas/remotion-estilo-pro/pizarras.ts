@@ -115,6 +115,55 @@ export const PIZARRAS: Record<string, { fin: string; lams: Lamina[] }> = {
       ] },
     ],
   },
+  acero: {
+    fin: "^TOCA$",
+    lams: [
+      { desde: "^MUCHOS$", titulo: "MODELAR ≠ DISEÑAR", els: [
+        { k: "path", pts: [[540, 250], [540, 640]], w: 3, color: GRIS, dl: 0.05 },
+        { k: "img", src: "pro/revit-ico.png", x: 150, y: 240, w: 190, h: 190, label: "REVIT", at: "^REVIT$" },
+        { k: "txt", x: 245, y: 500, w: 420, align: "center", t: "MUCHOS\nMODELAN", size: 76, color: NAVY, at: "^MODELAN$" },
+        { k: "img", src: "pro/robot-ico.png", x: 585, y: 240, w: 170, h: 170, label: "ROBOT", at: "^ROBOT" },
+        { k: "img", src: "pro/c-advance.jpg", x: 820, y: 240, w: 170, h: 170, label: "ADVANCE STEEL", at: "^STEEL$" },
+        { k: "txt", x: 790, y: 500, w: 420, align: "center", t: "POCOS\nDISEÑAN", size: 76, color: CU, at: "^POCOS$" },
+        { k: "loop", cx: 790, cy: 545, rx: 200, ry: 120, at: "^DISEÑAR$" },
+        { k: "txt", x: 540, y: 730, w: 960, align: "center", t: "Modelar en Revit no es calcular la estructura.", size: 36, font: "m", color: GRIS, at: "^ESTRUCTURAS$" },
+      ] },
+      { desde: "^LIBERTAD$", titulo: "LIBERTAD PROFESIONAL", els: [
+        { k: "path", pts: circ(260, 360, 55), w: 7, color: CU, dl: 0.05 },
+        { k: "path", pts: [[260, 415], [260, 590]], w: 7, dl: 0.15 },
+        { k: "path", pts: [[180, 480], [340, 480]], w: 7, dl: 0.2 },
+        { k: "path", pts: [[260, 590], [200, 710], [260, 590], [320, 710]], w: 7, dl: 0.25 },
+        { k: "txt", x: 260, y: 735, w: 240, align: "center", t: "TÚ", size: 80, color: CU, dl: 0.35 },
+        { k: "arrow", a: [380, 470], b: [620, 470], color: GRIS, w: 7, at: "^DEPENDER$" },
+        { k: "rect", x: 640, y: 380, w: 360, h: 180, color: GRIS, fill: "#FFFFFF", at: "^DEPENDER$" },
+        { k: "txt", x: 820, y: 420, w: 360, align: "center", t: "OTRO\nCALCULISTA", size: 52, color: GRIS, at: "^DEPENDER$" },
+        { k: "path", pts: [[660, 395], [985, 545]], w: 10, color: RED, at: "^OTROS$" },
+        { k: "path", pts: [[985, 395], [660, 545]], w: 10, color: RED, at: "^OTROS$", dl: 0.12 },
+        { k: "txt", x: 820, y: 620, w: 420, align: "center", t: "TU CÁLCULO", size: 64, color: NAVY, at: "^PROFESIONALES$" },
+      ] },
+      { desde: "^CALCULAR$", titulo: "LO QUE VAS A CALCULAR TÚ", els: [
+        { k: "path", pts: [[520, 640], [1020, 640]], w: 4, color: GRIS, dl: 0.05 },
+        { k: "path", pts: [[570, 640], [570, 430], [780, 300], [990, 430], [990, 640]], w: 8, d: 0.6, at: "^NAVES?$" },
+        { k: "check", x: 70, y: 250, t: "NAVES INDUSTRIALES", ok: true, size: 50, at: "^NAVES?$" },
+        { k: "check", x: 70, y: 370, t: "VIVIENDAS", ok: true, size: 50, at: "^VIVIENDAS$" },
+        { k: "check", x: 70, y: 490, t: "EDIFICACIONES", ok: true, size: 50, at: "^EDIFICACIONES$" },
+        { k: "check", x: 70, y: 610, t: "UNIONES", ok: true, size: 50, at: "^UNIONES$" },
+        { k: "rect", x: 548, y: 408, w: 44, h: 44, color: CU, fill: "#F0C79A", at: "^UNIONES$" },
+        { k: "loop", cx: 570, cy: 430, rx: 70, ry: 60, at: "^UNIONES$", dl: 0.2 },
+        { k: "txt", x: 780, y: 690, w: 520, align: "center", t: "+ MUCHO MÁS", size: 64, color: CU, at: "^MÁS$" },
+      ] },
+      { desde: "^CERTIFICACIÓN$", titulo: "CERTIFICACIÓN INTERNACIONAL", els: [
+        { k: "img", src: "pro/cert-autodesk.jpg", x: 70, y: 250, w: 420, h: 300, label: "CERTIFICACIÓN AUTODESK", at: "^CERTIFICACIÓN$" },
+        { k: "txt", x: 790, y: 245, w: 440, align: "center", t: "TODO EL SECTOR AEC", size: 54, color: NAVY, at: "^AEC$" },
+        { k: "rect", x: 580, y: 320, w: 420, h: 100, color: CU, fill: "#FBE7D2", at: "^REVIT$" },
+        { k: "txt", x: 790, y: 348, w: 420, align: "center", t: "REVIT", size: 56, at: "^REVIT$" },
+        { k: "rect", x: 580, y: 450, w: 420, h: 100, color: CU, fill: "#FBE7D2", at: "^ROBOT" },
+        { k: "txt", x: 790, y: 478, w: 420, align: "center", t: "ROBOT STRUCTURAL", size: 56, at: "^ROBOT" },
+        { k: "rect", x: 580, y: 580, w: 420, h: 100, color: CU, fill: "#FBE7D2", at: "^STEEL$" },
+        { k: "txt", x: 790, y: 608, w: 420, align: "center", t: "ADVANCE STEEL", size: 56, at: "^STEEL$" },
+      ] },
+    ],
+  },
   ene: {
     fin: "^ASÍ$",
     lams: [
@@ -153,4 +202,4 @@ export const PIZARRAS: Record<string, { fin: string; lams: Lamina[] }> = {
     ],
   },
 };
-export const pizarraDe = (id: string) => id.startsWith("robot") ? PIZARRAS.robot : id.startsWith("revit") ? PIZARRAS.revit : id.startsWith("ene") ? PIZARRAS.ene : undefined;
+export const pizarraDe = (id: string) => id.startsWith("acero") && id.endsWith("-org") ? PIZARRAS.acero : id.startsWith("robot") ? PIZARRAS.robot : id.startsWith("revit") ? PIZARRAS.revit : id.startsWith("ene") ? PIZARRAS.ene : undefined;
