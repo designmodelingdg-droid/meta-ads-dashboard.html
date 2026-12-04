@@ -1,0 +1,3017 @@
+WEBVTT
+
+1
+00:00:02.840 --> 00:00:06.050
+Dando continuidad al análisis y diseño de conexiones según
+
+2
+00:00:06.100 --> 00:00:09.440
+la especificación, hay s cinco dieciseis.
+
+3
+00:00:10.800 --> 00:00:14.560
+Vimos en el video anterior las generalidades
+
+4
+00:00:15.500 --> 00:00:18.840
+correspondientes a la conexión al momento precalificada
+
+5
+00:00:19.110 --> 00:00:20.920
+tipo placa estreno.
+
+6
+00:00:22.010 --> 00:00:26.210
+Ahora veremos lo que me orienta la misma especificación
+
+7
+00:00:27.070 --> 00:00:31.410
+en cuanto al abordaje del proceso de diseño
+
+8
+00:00:32.360 --> 00:00:35.140
+de la mencionada conexión,
+
+9
+00:00:37.610 --> 00:00:41.910
+el diseño de este tipo de conexión está dividido en dos
+
+10
+00:00:41.910 --> 00:00:43.230
+partes bien diferenciadas,
+
+11
+00:00:43.370 --> 00:00:46.630
+la primera en lo que corresponde al diseño de la placa
+
+12
+00:00:46.630 --> 00:00:50.510
+extrema y al diseño de los tornillos y la segunda,
+
+13
+00:00:51.170 --> 00:00:53.390
+lo que corresponde a las verificaciones
+
+14
+00:00:54.790 --> 00:00:58.870
+y requerimientos de diseño adicionales para con la columna
+
+15
+00:00:59.890 --> 00:01:04.310
+que recibe la placa y la placa que a la vez recibe la pi.
+
+16
+00:01:05.450 --> 00:01:07.390
+En este video, veremos
+
+17
+00:01:08.860 --> 00:01:12.560
+el procedimiento que orienta la especificación tres cinco
+
+18
+00:01:12.670 --> 00:01:16.200
+ocho en el apartado de diseño de placa y tornillos.
+
+19
+00:01:16.320 --> 00:01:19.480
+Y luego en vídeo posterior, veremos
+
+20
+00:01:20.180 --> 00:01:23.600
+la abordaje es del diseño ya para la columna y los
+
+21
+00:01:23.600 --> 00:01:26.800
+requerimientos que corresponden para el
+
+22
+00:01:26.850 --> 00:01:28.400
+mencionado el elemento.
+
+23
+00:01:30.070 --> 00:01:32.270
+Entonces, el procedimiento que me orienta
+
+24
+00:01:35.800 --> 00:01:39.850
+para este tipo de conexión puede presentar variables,
+
+25
+00:01:40.910 --> 00:01:45.670
+ya que algunos pasos adicionales
+
+26
+00:01:45.830 --> 00:01:48.110
+o específicos pueden estar en función
+
+27
+00:01:48.730 --> 00:01:52.350
+de la variable de la tipología de esta conexión, entiéndase,
+
+28
+00:01:53.050 --> 00:01:57.070
+si es la e, la e s o la ocho es
+
+29
+00:01:57.820 --> 00:01:58.870
+como el primer paso.
+
+30
+00:01:59.840 --> 00:02:03.460
+La especificación tres me dice que
+
+31
+00:02:04.160 --> 00:02:08.220
+ya debo con conocer lo que son las dimensiones de la columna
+
+32
+00:02:10.270 --> 00:02:13.590
+y las dimensiones de la viga que van a
+
+33
+00:02:13.590 --> 00:02:15.670
+conformar la conexión.
+
+34
+00:02:16.590 --> 00:02:19.590
+Entonces, el primer paso me dice determinen el tamaño de los
+
+35
+00:02:19.590 --> 00:02:22.990
+miembros conectados que eso lo hicimos con eltax,
+
+36
+00:02:22.990 --> 00:02:24.350
+cuánto necesito de columna?
+
+37
+00:02:24.420 --> 00:02:26.070
+Cuánto necesito de diga?
+
+38
+00:02:26.790 --> 00:02:28.510
+Y luego de que eso se ha conocido,
+
+39
+00:02:29.330 --> 00:02:32.390
+nos piden determinar lo que es el memento
+
+40
+00:02:33.930 --> 00:02:35.550
+en la cara de la columna.
+
+41
+00:02:36.530 --> 00:02:38.830
+Ese memento en la cara de la columna
+
+42
+00:02:39.770 --> 00:02:42.710
+se calcula según la ecuación que tenemos acá, la ecuación
+
+43
+00:02:46.190 --> 00:02:49.310
+y la ecuación tiene dos componentes bien diferencial.
+
+44
+00:02:49.840 --> 00:02:54.820
+El memento probable máximo que recordemos es la variable
+
+45
+00:02:56.080 --> 00:03:00.100
+CPR que multiplica el factor de sober existencia
+
+46
+00:03:00.660 --> 00:03:05.360
+que multiplica la herencia del acero, que constituye
+
+47
+00:03:07.110 --> 00:03:10.970
+el elemento en este caso para la dga por el módulo
+
+48
+00:03:13.240 --> 00:03:15.410
+plástico de la sección.
+
+49
+00:03:15.790 --> 00:03:18.650
+Ese sería mi memento máximo probable.
+
+50
+00:03:18.840 --> 00:03:22.730
+Pero a ese memento se le suma para obtener el memento en la
+
+51
+00:03:22.730 --> 00:03:26.000
+cara de la columna el m sub f,
+
+52
+00:03:26.860 --> 00:03:29.560
+el memento que produce el cortante último
+
+53
+00:03:30.280 --> 00:03:33.360
+multiplicado por esta distancia que ya la conocemos de la
+
+54
+00:03:33.360 --> 00:03:37.640
+conexión RGB, ese su h, que es la distancia de largó, tula
+
+55
+00:03:38.360 --> 00:03:41.160
+a la cara de la columna, la distancia
+
+56
+00:03:41.740 --> 00:03:46.360
+de la posible ubicación de rótula a la cara de la columna
+
+57
+00:03:47.810 --> 00:03:52.520
+acá el mismo paso uno me da detalle a que corresponde
+
+58
+00:03:52.520 --> 00:03:53.680
+cada una de las variables.
+
+59
+00:03:53.680 --> 00:03:57.040
+Él es h. La distancia entre las rótulas plásticas es un
+
+60
+00:03:57.040 --> 00:03:59.400
+cálculo análogo, como lo hicimos con
+
+61
+00:04:02.320 --> 00:04:05.340
+la conexión rs l.
+
+62
+00:04:05.720 --> 00:04:09.340
+St. Lo vimos en video anterior, corresponder a longitud del
+
+63
+00:04:10.450 --> 00:04:14.260
+como se muestren las figuras que ya hemos
+
+64
+00:04:15.190 --> 00:04:17.820
+visto en video anterior.
+
+65
+00:04:18.110 --> 00:04:20.220
+Luego acá, tal cual, como se le mencioné,
+
+66
+00:04:20.220 --> 00:04:23.890
+el memento máximo probable preferido
+
+67
+00:04:24.730 --> 00:04:26.010
+a largo tula plástica.
+
+68
+00:04:26.230 --> 00:04:30.010
+Eso por la ecuación todos gu uno la vimos en el
+
+69
+00:04:32.240 --> 00:04:34.910
+video correspondiente a la conexión
+
+70
+00:04:35.530 --> 00:04:39.950
+rgs y tengo acá la distancia de rótula plástica de la
+
+71
+00:04:39.950 --> 00:04:43.590
+posible o estimada ubicación de largo tula plástica a la
+
+72
+00:04:43.590 --> 00:04:46.110
+cara de la columna, ese sub h,
+
+73
+00:04:47.030 --> 00:04:48.410
+tal cual como lo aparece aquí.
+
+74
+00:04:48.410 --> 00:04:51.330
+Distancia de la cara de la columna a la rótula plástica.
+
+75
+00:04:51.880 --> 00:04:54.690
+Pero voy a tener, eh, dos variables,
+
+76
+00:04:55.390 --> 00:04:58.890
+en qué consiste cómo la voy a calcular cuando la conexión
+
+77
+00:04:58.910 --> 00:05:02.370
+sea cuatro e o cómo la voy a calcular
+
+78
+00:05:03.030 --> 00:05:07.270
+cuando la conexión sea cuatro
+
+79
+00:05:08.310 --> 00:05:10.270
+s o la ocho s,
+
+80
+00:05:11.270 --> 00:05:14.930
+la primera en la conexión o la variable de la placa extrema
+
+81
+00:05:14.930 --> 00:05:18.890
+cuatro, e me dice que debe ser el menor resultado
+
+82
+00:05:19.550 --> 00:05:21.410
+de d sobre dos, que sería
+
+83
+00:05:22.660 --> 00:05:24.640
+la altura de la viga o
+
+84
+00:05:25.730 --> 00:05:30.010
+comparando ese resultado con tres veces el
+
+85
+00:05:30.540 --> 00:05:33.970
+ancho del patín de la viga que se
+
+86
+00:05:33.970 --> 00:05:35.730
+vaya a conecta.
+
+87
+00:05:36.410 --> 00:05:38.210
+Y en el caso de la conexión
+
+88
+00:05:39.050 --> 00:05:42.130
+o la variable de la placa extrema sea la cuatro es
+
+89
+00:05:43.330 --> 00:05:47.130
+o la ocho es me dicen que esa distancia
+
+90
+00:05:47.790 --> 00:05:52.420
+se tome cómo l es, es subt, que es la longitud del
+
+91
+00:05:53.570 --> 00:05:57.560
+más el espesor de la placa extrema o esta distancia.
+
+92
+00:05:57.820 --> 00:06:01.860
+Te supe acá, me sigue
+
+93
+00:06:03.270 --> 00:06:06.380
+orientando la especificación las variables correspondientes
+
+94
+00:06:07.210 --> 00:06:10.310
+me dice que el corte solamente asociado a la zona
+
+95
+00:06:10.310 --> 00:06:12.750
+habitacional se determina de forma similar
+
+96
+00:06:13.620 --> 00:06:18.310
+como lo hicimos con la rgbs, el corte último, qué sería
+
+97
+00:06:19.950 --> 00:06:23.210
+la fuerza cortante actuando en los extremos de la viga que
+
+98
+00:06:23.210 --> 00:06:27.090
+va a ser igual a dos veces el memento máximo probable
+
+99
+00:06:27.130 --> 00:06:30.170
+dividido entre que la distancia que existe entre las roto,
+
+100
+00:06:30.170 --> 00:06:31.570
+las prácticas en el ramo de viga,
+
+101
+00:06:32.000 --> 00:06:36.520
+más la acción gravitacional que estaría en función
+
+102
+00:06:36.940 --> 00:06:40.760
+tal cual como lo abordamos con la conexión b.
+
+103
+00:06:41.200 --> 00:06:44.320
+Y acá variables ya conocidas el ancho del patín de viga,
+
+104
+00:06:44.460 --> 00:06:48.320
+la altura de la viga y el espesor de la
+
+105
+00:06:49.210 --> 00:06:53.510
+placa este como paso número dos,
+
+106
+00:06:54.130 --> 00:06:57.750
+la especificación me orienta lo siguiente, debo seleccionar
+
+107
+00:06:58.650 --> 00:07:02.950
+una de las tres configuraciones a es
+
+108
+00:07:03.590 --> 00:07:05.550
+o ocho es okey.
+
+109
+00:07:06.110 --> 00:07:07.270
+Y con base a eso,
+
+110
+00:07:08.130 --> 00:07:11.300
+definir las variables que me permiten establecer la
+
+111
+00:07:11.300 --> 00:07:13.660
+obturación de la conexión.
+
+112
+00:07:13.720 --> 00:07:15.580
+Por ejemplo, tengo acá el Gage,
+
+113
+00:07:15.680 --> 00:07:19.820
+la distancia horizontal entre los ejes donde van a estar
+
+114
+00:07:19.820 --> 00:07:23.300
+ubicados los tornillos, los pis
+
+115
+00:07:23.840 --> 00:07:27.700
+sea por encima por debajo, los interiores, los exteriores
+
+116
+00:07:28.210 --> 00:07:32.180
+acá, eh, la variable b, que es en el caso de la conexión
+
+117
+00:07:34.990 --> 00:07:36.340
+entre otras variables.
+
+118
+00:07:36.700 --> 00:07:40.420
+Y además también me piden que debo tener ya a la mano
+
+119
+00:07:41.510 --> 00:07:43.830
+definido lo que son las resistencias
+
+120
+00:07:44.340 --> 00:07:45.990
+asociadas a los tornillos
+
+121
+00:07:46.810 --> 00:07:50.790
+que yo voy a implementar para con mi conexión,
+
+122
+00:07:51.270 --> 00:07:52.670
+teniendo esas variables definidas.
+
+123
+00:07:52.670 --> 00:07:55.990
+Luego, en otros vídeos, veremos el cálculo asociado.
+
+124
+00:07:55.990 --> 00:07:58.190
+Estamos ahorita, es explicando el procedimiento
+
+125
+00:07:59.250 --> 00:08:00.790
+en el paso número tres,
+
+126
+00:08:01.530 --> 00:08:05.190
+me piden que termine el diámetro ri referido para los
+
+127
+00:08:05.190 --> 00:08:08.950
+tornillos usando una de las siguientes expresiones.
+
+128
+00:08:09.610 --> 00:08:12.070
+Me dicen que en el caso de que yo dese implementar
+
+129
+00:08:12.770 --> 00:08:15.590
+una conexión tipo cuatro e cuatro s,
+
+130
+00:08:15.650 --> 00:08:18.510
+la de cuatro tomillos con y sinr.
+
+131
+00:08:19.210 --> 00:08:23.310
+La ecuación que me permite determinar del diámetro del
+
+132
+00:08:23.340 --> 00:08:25.150
+tomillo es esta que tenemos acá.
+
+133
+00:08:25.780 --> 00:08:27.390
+Cuáles son los elementos que
+
+134
+00:08:27.390 --> 00:08:28.870
+componen la mencionada ecuación?
+
+135
+00:08:29.330 --> 00:08:33.150
+El diámetro del tonillo va directamente asociado a la
+
+136
+00:08:33.310 --> 00:08:36.030
+cantidad del memento que actúa en la cara de la columna que
+
+137
+00:08:36.030 --> 00:08:40.030
+lo hemos calculado en los pasos anteriores.
+
+138
+00:08:40.400 --> 00:08:43.790
+Luego a esto se le suma el factor de reduc reducción.
+
+139
+00:08:44.290 --> 00:08:48.030
+Se le suma la resistencia que hemos definido previamente
+
+140
+00:08:48.030 --> 00:08:49.830
+para los tomillos que vamos implementar.
+
+141
+00:08:49.950 --> 00:08:52.390
+Y luego se le van a sumar este par de distancias.
+
+142
+00:08:52.600 --> 00:08:54.980
+Vamos a anotarlas acá, h,
+
+143
+00:08:55.190 --> 00:08:57.830
+sub hku.
+
+144
+00:09:00.580 --> 00:09:04.720
+En el caso de qué, el cálculo de los tomillos está asociado
+
+145
+00:09:04.800 --> 00:09:08.830
+a una conexión de tipo la variable
+
+146
+00:09:10.010 --> 00:09:11.430
+de la placa extrema.
+
+147
+00:09:12.050 --> 00:09:14.750
+La ecuación es similar si vemos acá,
+
+148
+00:09:15.180 --> 00:09:19.190
+pero ya se encuentra de forma extendida lo que es esa
+
+149
+00:09:19.190 --> 00:09:20.270
+distancia, eh,
+
+150
+00:09:21.070 --> 00:09:25.230
+asociada a la obturación propia de la placa extrema,
+
+151
+00:09:25.380 --> 00:09:29.990
+pero ya con los requerimientos que corresponden acá,
+
+152
+00:09:30.090 --> 00:09:33.350
+me hace la preferencia de que trata cada variable.
+
+153
+00:09:33.770 --> 00:09:38.230
+Ese sub me dice que es la resistencia, eh, a la atracción
+
+154
+00:09:40.380 --> 00:09:45.240
+del tomillo según especificación se ha expresado en kci,
+
+155
+00:09:45.480 --> 00:09:50.120
+o sea, ha expresado en mega pascales y acá la distancias
+
+156
+00:09:50.720 --> 00:09:54.920
+h y h o ok tal cual como las deimos
+
+157
+00:09:56.110 --> 00:10:00.320
+acá, en qué consiste,
+
+158
+00:10:01.010 --> 00:10:03.270
+por ejemplo, en el caso de esta distancia,
+
+159
+00:10:03.610 --> 00:10:08.190
+me dicen que es la distancia de el la línea centro hidal
+
+160
+00:10:09.250 --> 00:10:12.970
+del patín de la viga que se comprime
+
+161
+00:10:13.900 --> 00:10:17.930
+hasta, eh, el acomodo de tornillos
+
+162
+00:10:18.670 --> 00:10:20.730
+en tensión interiores.
+
+163
+00:10:21.690 --> 00:10:25.650
+Y luego me habla de la distancia h sub x h supo como lo
+
+164
+00:10:25.690 --> 00:10:27.410
+deseamos, eh, leer
+
+165
+00:10:28.110 --> 00:10:32.090
+que es una distancia que se mide igual desde el pa desde la
+
+166
+00:10:32.390 --> 00:10:35.050
+línea centro hidal del patín
+
+167
+00:10:37.230 --> 00:10:41.570
+en compresión de la viga hasta, eh,
+
+168
+00:10:42.070 --> 00:10:44.570
+la línea de tornillos exterior,
+
+169
+00:10:45.800 --> 00:10:48.890
+digamos que del otro lado de la sesión transversal de la
+
+170
+00:10:48.890 --> 00:10:51.570
+viga acá, este factor de reducción
+
+171
+00:10:52.110 --> 00:10:56.930
+me dicen que lo trate con una magnitud de cero coma, eh?
+
+172
+00:10:58.380 --> 00:11:01.490
+Luego, antes de continuar con el procedimiento para el
+
+173
+00:11:01.490 --> 00:11:04.890
+diseño tanto de las placas como de los tornillos, veamos
+
+174
+00:11:07.160 --> 00:11:12.140
+Un método que se incluye como parte del procedimiento
+
+175
+00:11:13.980 --> 00:11:17.280
+a la hora de hacer el diseño
+
+176
+00:11:18.200 --> 00:11:21.740
+de las placas y de los tornillos
+
+177
+00:11:22.410 --> 00:11:24.830
+que se conoce como el método
+
+178
+00:11:27.010 --> 00:11:31.870
+de análisis por líneas de gerencia tal cual,
+
+179
+00:11:31.870 --> 00:11:35.190
+como les aparece un extracto de una investigación
+
+180
+00:11:36.100 --> 00:11:39.310
+patrón de línea de gerencia tal cual como les mencion acá
+
+181
+00:11:40.070 --> 00:11:42.910
+tenemos una vista en alzado de lo que es
+
+182
+00:11:43.450 --> 00:11:46.910
+la placa y la ubicación de los tonillos en este caso para
+
+183
+00:11:47.010 --> 00:11:51.230
+una conexión tipo cuatro e y tenemos una vista,
+
+184
+00:11:54.410 --> 00:11:58.020
+digamos dimensional, por así decirlo,
+
+185
+00:11:58.230 --> 00:12:02.500
+desde una visual oblicua de la placa, eh,
+
+186
+00:12:02.890 --> 00:12:07.460
+deformándose bajo por el efecto.
+
+187
+00:12:07.530 --> 00:12:12.340
+Qué resulta de las cargas que solicitan para el esquema
+
+188
+00:12:12.340 --> 00:12:16.740
+para el ejemplo, la sección de viga?
+
+189
+00:12:17.340 --> 00:12:20.820
+Entonces sea acá una vista en alzado, o sea,
+
+190
+00:12:20.820 --> 00:12:25.540
+cada una vista tridimensional, cuando la viga
+
+191
+00:12:26.320 --> 00:12:30.500
+es solicitada por el escenario de carga definido para con el
+
+192
+00:12:30.500 --> 00:12:33.300
+diseño, okey, la placa va a sufrir
+
+193
+00:12:35.800 --> 00:12:37.860
+un proceso de deformación.
+
+194
+00:12:39.380 --> 00:12:43.720
+Ese proceso de deformación va a estar en función claro
+
+195
+00:12:44.260 --> 00:12:45.480
+de la sección de viga.
+
+196
+00:12:46.230 --> 00:12:49.210
+Va a estar en función de la magnitud de las cargas, pero
+
+197
+00:12:49.750 --> 00:12:51.930
+tal cual como se puede mostrar en la imagen,
+
+198
+00:12:51.930 --> 00:12:54.810
+también está en función de la distribución de tornillos,
+
+199
+00:12:54.950 --> 00:12:58.010
+que son los que unen la placa a
+
+200
+00:13:01.400 --> 00:13:04.740
+El patín o el ala de la
+
+201
+00:13:05.450 --> 00:13:07.690
+sección de columnas.
+
+202
+00:13:08.780 --> 00:13:10.670
+Este método llamado
+
+203
+00:13:12.150 --> 00:13:15.650
+el método de análisis por línea de excelencia
+
+204
+00:13:16.670 --> 00:13:21.450
+es un método que tiene como objetivo determinar la
+
+205
+00:13:23.720 --> 00:13:27.680
+capacidad de colapso plástico
+
+206
+00:13:28.940 --> 00:13:33.720
+en este caso aplicado a una placa de acero.
+
+207
+00:13:34.640 --> 00:13:38.800
+También es un método que aplica para losas de concreto losas
+
+208
+00:13:38.830 --> 00:13:41.960
+macizas de concreto losas reforzadas macizas de concreto.
+
+209
+00:13:42.430 --> 00:13:44.800
+Pero en este caso del método está haciendo aplicado
+
+210
+00:13:45.390 --> 00:13:49.040
+para placas de ac acero y en este caso, placas
+
+211
+00:13:49.630 --> 00:13:52.840
+cuyo comportamiento y el objetivo del comportamiento de la
+
+212
+00:13:52.850 --> 00:13:55.280
+placa es que sea un comportamiento dupi.
+
+213
+00:13:56.200 --> 00:13:57.840
+Entonces, si pueden montar acá en la imagen,
+
+214
+00:13:58.180 --> 00:14:00.840
+la marea en que se deforma la placa, como lo mencioné,
+
+215
+00:14:00.840 --> 00:14:03.000
+depende de la viga, depende de las cargas actuantes,
+
+216
+00:14:03.000 --> 00:14:05.200
+pero también depende de las distribuciones de tomillas de
+
+217
+00:14:05.200 --> 00:14:06.920
+que los tomillo primero son las zonas donde
+
+218
+00:14:07.740 --> 00:14:10.240
+el desplazamiento o la deformación de la placa queda
+
+219
+00:14:10.310 --> 00:14:13.280
+restringido a la unión del tornillo con el patín de la
+
+220
+00:14:13.280 --> 00:14:15.480
+columna y el resto de la placa.
+
+221
+00:14:17.110 --> 00:14:19.730
+Si tiene una libertad de deformación
+
+222
+00:14:20.340 --> 00:14:22.290
+mucho mayor a la zona donde la placa
+
+223
+00:14:22.800 --> 00:14:25.370
+hace interacción física con el tornillo y a la vez el
+
+224
+00:14:25.370 --> 00:14:28.970
+tornillo se une a lo que es el patín de las columnas,
+
+225
+00:14:29.410 --> 00:14:33.290
+entonces el método método de la línea de excelencia o el
+
+226
+00:14:33.290 --> 00:14:35.890
+patrón de línea de seed tal cual como les aparece acá,
+
+227
+00:14:36.270 --> 00:14:39.650
+es un método que permite o tiene como objetivo estudiar la
+
+228
+00:14:39.650 --> 00:14:43.250
+capacidad es colapso plástico tanto de placas acero como de
+
+229
+00:14:43.250 --> 00:14:45.810
+placas reforzadas de eh
+
+230
+00:14:47.270 --> 00:14:51.010
+de contrato y el mecanismo de colapso plástico, el
+
+231
+00:14:51.640 --> 00:14:53.800
+o el parámetro del mecanismo asociado a
+
+232
+00:14:53.800 --> 00:14:54.880
+las líneas de excelencia.
+
+233
+00:14:55.580 --> 00:14:57.920
+Lo que consiste es en determinar
+
+234
+00:14:58.620 --> 00:15:01.360
+la manera en que se deforma la placa y la manera en que se
+
+235
+00:15:01.360 --> 00:15:06.040
+deforma la placa va a resultar en una n cantidad de
+
+236
+00:15:06.040 --> 00:15:09.720
+superficies deformadas, sea esta que tenemos acá, o sea,
+
+237
+00:15:09.720 --> 00:15:11.760
+este pedacito que tenemos acá, o sea,
+
+238
+00:15:11.760 --> 00:15:15.280
+este pedacito que tenemos acá, cada una de esas
+
+239
+00:15:16.030 --> 00:15:19.140
+zonas de deformación van a tener un punto en común
+
+240
+00:15:19.720 --> 00:15:22.100
+que son estas líneas que quedan representadas acá,
+
+241
+00:15:22.490 --> 00:15:24.300
+esta línea que queda representada por acá,
+
+242
+00:15:24.500 --> 00:15:27.100
+o si lo hemos en alzado, esta línea, esta línea
+
+243
+00:15:27.900 --> 00:15:31.660
+y esta línea y esa línea según el método se les define como
+
+244
+00:15:31.760 --> 00:15:33.860
+las líneas de herencia, okey.
+
+245
+00:15:36.010 --> 00:15:39.610
+Y en ese punto, las líneas de herencia
+
+246
+00:15:41.230 --> 00:15:44.610
+es donde la placa y el método de diseño correspondiente
+
+247
+00:15:44.710 --> 00:15:49.530
+define las zonas donde, eh, se alcanza el límite sedente.
+
+248
+00:15:49.530 --> 00:15:51.730
+Por eso se le llama las líneas de excelencia.
+
+249
+00:15:51.890 --> 00:15:55.450
+Y ocurre el proceso de, eh,
+
+250
+00:15:55.780 --> 00:16:00.250
+formación de mecanismos o formación delas.
+
+251
+00:16:02.070 --> 00:16:03.460
+Ahora, este es el método,
+
+252
+00:16:03.480 --> 00:16:07.020
+la va ser método en que consiste por qué estamos aplicando
+
+253
+00:16:07.020 --> 00:16:09.980
+el método, ya que estamos involucrando placas de acero en
+
+254
+00:16:10.920 --> 00:16:12.780
+en esta tipología de conexión.
+
+255
+00:16:13.620 --> 00:16:17.500
+Y cuál es el criterio de aceptación sin caer en tanta
+
+256
+00:16:17.690 --> 00:16:20.740
+profundidad, ya que esto es un tema bastante extenso que
+
+257
+00:16:20.740 --> 00:16:22.740
+tratamos de hacer una síntesis a efectos de
+
+258
+00:16:23.280 --> 00:16:27.830
+que se le vea como complemento de este proceso de diseño.
+
+259
+00:16:29.050 --> 00:16:32.270
+El criterio de aceptación de la deformación de la placa
+
+260
+00:16:32.990 --> 00:16:35.710
+consiste en que primero esas superficies
+
+261
+00:16:36.090 --> 00:16:37.230
+se mantengan planas.
+
+262
+00:16:37.500 --> 00:16:39.830
+Cada pedacito se mantenga plano.
+
+263
+00:16:40.630 --> 00:16:44.710
+Y además en las líneas de excelencia, no ocurra fractura
+
+264
+00:16:45.370 --> 00:16:47.310
+ni FIS curación de lo que es
+
+265
+00:16:48.960 --> 00:16:51.890
+cada una de esas zonas de placa y en los puntos donde una
+
+266
+00:16:51.890 --> 00:16:56.710
+superficie plana, eh, hace frontera con la otra superficie,
+
+267
+00:16:57.380 --> 00:17:00.560
+el método del mecanismo de la in excelencia está basado en
+
+268
+00:17:00.560 --> 00:17:01.960
+el concepto de trabajo
+
+269
+00:17:02.790 --> 00:17:06.200
+entiéndase o para recordar una fuerza.
+
+270
+00:17:06.270 --> 00:17:09.600
+Realiza un trabajo cuando ocurre un desplazamiento
+
+271
+00:17:10.540 --> 00:17:14.800
+en el centro de masas del cuerpo sobre el cual está cuando
+
+272
+00:17:14.870 --> 00:17:16.280
+esas fuerzas, qué quiere decir?
+
+273
+00:17:16.550 --> 00:17:19.280
+Estamos hablando de un escenario de deformación de la placa
+
+274
+00:17:21.070 --> 00:17:25.390
+y la energía necesaria para deformar
+
+275
+00:17:26.110 --> 00:17:29.630
+o generar desplazamiento en la placa va a ser igual
+
+276
+00:17:30.210 --> 00:17:34.390
+al trabajo de la fuerza actuante sobre el cuerpo en cuestión
+
+277
+00:17:34.450 --> 00:17:37.870
+que en este caso sería la placa.
+
+278
+00:17:38.160 --> 00:17:41.630
+Tengo aquí nuevamente la imagen de una vista frontal
+
+279
+00:17:42.170 --> 00:17:45.470
+de la placa extrema bajo la configuración que estamos
+
+280
+00:17:45.950 --> 00:17:50.120
+abordando para la en play la e para hacer exacto.
+
+281
+00:17:50.920 --> 00:17:55.520
+Y tengo acá, digamos una vista lateral donde yo puedo ver de
+
+282
+00:17:55.520 --> 00:17:58.960
+forma esquemática la deformación de la placa,
+
+283
+00:17:58.990 --> 00:18:02.360
+tomando en cuenta las restricciones de desplazamiento
+
+284
+00:18:03.150 --> 00:18:05.050
+que me hacen los tornillo.
+
+285
+00:18:05.330 --> 00:18:07.970
+Entonces sea acá, voy a tener un desplazamiento a ya tener
+
+286
+00:18:07.990 --> 00:18:12.450
+un nivel de magnitud desplazamiento b y las distancias
+
+287
+00:18:13.110 --> 00:18:18.050
+del patín que se contee al par de tomillos interiores
+
+288
+00:18:19.020 --> 00:18:21.660
+y al par de tomillos exteriores
+
+289
+00:18:23.680 --> 00:18:27.060
+me van a definir la magnitud de ese desplazamiento.
+
+290
+00:18:27.330 --> 00:18:31.020
+Qué va a ser igual al producto de la distancia del patín en
+
+291
+00:18:31.020 --> 00:18:35.090
+compresión por el ángulo
+
+292
+00:18:36.270 --> 00:18:40.650
+de de formación de la placa con respecto a la
+
+293
+00:18:40.800 --> 00:18:45.730
+pertica conocer la
+
+294
+00:18:45.730 --> 00:18:50.530
+magnitud de los ángulos de deformación va a ser necesario,
+
+295
+00:18:51.310 --> 00:18:56.230
+ya que con base a la definición o el concepto de trabajo
+
+296
+00:18:57.090 --> 00:18:59.590
+es lo que me va a permitir
+
+297
+00:19:00.340 --> 00:19:04.550
+definir ese parámetro del mecanismo de la
+
+298
+00:19:04.690 --> 00:19:07.390
+línea de excedencia.
+
+299
+00:19:08.100 --> 00:19:10.690
+Vamos a partir de que yo voy a tener un tra,
+
+300
+00:19:10.830 --> 00:19:15.610
+una magnitud de trabajo interno que vamos a igualar
+
+301
+00:19:16.420 --> 00:19:20.520
+a una magnitud de trabajo externo y
+
+302
+00:19:21.270 --> 00:19:26.160
+esta magnitud de trabajo interno para ser igual a
+
+303
+00:19:27.030 --> 00:19:29.130
+la capacidad memento plástico
+
+304
+00:19:30.030 --> 00:19:34.330
+en este caso de las placa extremas, eh,
+
+305
+00:19:35.210 --> 00:19:39.850
+multiplicado por la sumatoria de los ángulos
+
+306
+00:19:40.990 --> 00:19:45.940
+de votación plástica tomando como referencia LG x y el
+
+307
+00:19:47.220 --> 00:19:49.420
+y según la configuración por propia de la placa.
+
+308
+00:19:49.420 --> 00:19:52.620
+Digamos que la ecuación aquí es una ecuación generalizada.
+
+309
+00:19:54.200 --> 00:19:59.080
+Entonces, para cada una de las caras que se generan
+
+310
+00:19:59.080 --> 00:20:03.550
+en la deformación, okey para la configuración, según
+
+311
+00:20:04.070 --> 00:20:07.030
+vimos en la diapositiva anterior,
+
+312
+00:20:07.650 --> 00:20:11.870
+yo voy a tener con respecto al eje de referencia x y al eje
+
+313
+00:20:11.870 --> 00:20:15.430
+de referencia y un ángulo de rotación plástica.
+
+314
+00:20:15.580 --> 00:20:17.390
+Esos ángulos de rotación plástica
+
+315
+00:20:18.210 --> 00:20:21.710
+van a estar en función de primero los desplazamiento
+
+316
+00:20:22.250 --> 00:20:26.430
+que mencioné hace un memento y las
+
+317
+00:20:27.550 --> 00:20:30.710
+variables o magnitudes genéticas propias de la configuración
+
+318
+00:20:30.850 --> 00:20:35.470
+en este caso de la placa extrema y la variable cuatro
+
+319
+00:20:36.270 --> 00:20:40.380
+e y para cada una de las líneas
+
+320
+00:20:41.230 --> 00:20:43.130
+de descendencia que definen
+
+321
+00:20:43.770 --> 00:20:47.920
+para esa configuración de flaca extrem a en este caso,
+
+322
+00:20:49.160 --> 00:20:51.700
+sin yo voy a tener
+
+323
+00:20:53.480 --> 00:20:55.180
+la magnitud de trabajo interno.
+
+324
+00:20:55.940 --> 00:21:00.190
+Esta tabla por forma parte de una investigación donde yo
+
+325
+00:21:00.190 --> 00:21:04.110
+tengo la magnitud de trabajo interno y una simplificación
+
+326
+00:21:04.730 --> 00:21:08.130
+de ese mismo resultado sea entonces
+
+327
+00:21:09.710 --> 00:21:13.380
+aquí, cada línea de descendencia según la n cantidad de
+
+328
+00:21:13.380 --> 00:21:16.540
+superficies planas que se van a generar cuando la placa se
+
+329
+00:21:16.540 --> 00:21:18.420
+deforme para que se entienda.
+
+330
+00:21:18.880 --> 00:21:22.420
+Por ejemplo, dos cuatro significa la línea de excedencia que
+
+331
+00:21:22.420 --> 00:21:26.770
+se forma o la frontera de la zona
+
+332
+00:21:28.080 --> 00:21:30.100
+o la superficie.
+
+333
+00:21:30.130 --> 00:21:33.260
+Plan dos con la superficie plana tié.
+
+334
+00:21:33.260 --> 00:21:34.380
+Vamos a regresar un poco
+
+335
+00:21:35.010 --> 00:21:37.980
+cada una de las superficies que se generan en la deformación
+
+336
+00:21:37.980 --> 00:21:42.790
+segunda denotación y los números que ven acá en la entonces,
+
+337
+00:21:42.820 --> 00:21:45.230
+para cada una de esas tiez, yo voy a tener
+
+338
+00:21:45.890 --> 00:21:49.110
+una magnitud de trabajo o el resultado asociado al trabajo
+
+339
+00:21:50.710 --> 00:21:52.950
+o energía necesaria para deformar esa zona.
+
+340
+00:21:52.970 --> 00:21:54.830
+En este caso, en la frontera de la línea
+
+341
+00:21:55.830 --> 00:21:57.750
+descendencia dada sea la
+
+342
+00:21:58.330 --> 00:22:01.310
+que intercepta la superficie plana uno con la dos o por
+
+343
+00:22:01.310 --> 00:22:04.030
+ejemplo, sea la que intercepta la superficie
+
+344
+00:22:04.200 --> 00:22:05.510
+plana cuatro con la uno.
+
+345
+00:22:06.180 --> 00:22:08.510
+Acá operación matemática,
+
+346
+00:22:09.010 --> 00:22:12.350
+voy a tener una simplificación de la resultado de la
+
+347
+00:22:12.470 --> 00:22:15.470
+cantidad de trabajo necesario o la energía necesaria para
+
+348
+00:22:15.470 --> 00:22:16.510
+gener de formación.
+
+349
+00:22:17.430 --> 00:22:21.130
+Y luego lo que se hace es
+
+350
+00:22:22.060 --> 00:22:24.270
+como esto debe estar totalizado.
+
+351
+00:22:25.100 --> 00:22:28.750
+Esto se suma matemáticamente, se simplifica, o sea,
+
+352
+00:22:28.750 --> 00:22:30.430
+as sumo la cantidad de trabajo acá,
+
+353
+00:22:30.430 --> 00:22:32.790
+la cantidad de trabajo acá más la cantidad de trabajo acá.
+
+354
+00:22:33.830 --> 00:22:38.490
+Y tengo como resultado el
+
+355
+00:22:40.420 --> 00:22:44.270
+trabajo interno
+
+356
+00:22:46.810 --> 00:22:49.180
+para la placa en función
+
+357
+00:22:50.280 --> 00:22:53.660
+del cálculo asociado para cada línea de excelencia.
+
+358
+00:22:53.790 --> 00:22:57.610
+Luego el trabajo externo, tenemos la ecuación acá.
+
+359
+00:22:58.310 --> 00:23:02.370
+Va a estar en función de la resistencia a memento de la
+
+360
+00:23:02.380 --> 00:23:04.370
+placa estabilidad la que tenemos acá.
+
+361
+00:23:04.950 --> 00:23:08.090
+Eso está asociado con el mecanismo de la línea de excelencia
+
+362
+00:23:08.650 --> 00:23:10.450
+multiplicado por el ángulo
+
+363
+00:23:11.910 --> 00:23:16.090
+de rotación plástica con relacionar soporte en este
+
+364
+00:23:16.090 --> 00:23:17.170
+caso de la planta.
+
+365
+00:23:17.330 --> 00:23:19.730
+Entonces igualamos el trabajo externo
+
+366
+00:23:21.350 --> 00:23:22.690
+al trabajo interno.
+
+367
+00:23:24.080 --> 00:23:29.020
+Me queda aquí la resistencia
+
+368
+00:23:29.560 --> 00:23:32.340
+al memento de la placa va a ser igual a cuatro veces
+
+369
+00:23:33.510 --> 00:23:36.490
+la capacidad al memento plástico por
+
+370
+00:23:37.240 --> 00:23:41.610
+este componente que tenemos acá, que representa
+
+371
+00:23:42.390 --> 00:23:45.840
+el parámetro del mecanismo de la línea
+
+372
+00:23:47.140 --> 00:23:48.320
+de excelencia.
+
+373
+00:23:48.810 --> 00:23:53.240
+Ahora, la capacidad de memento plástico o es esa variable m
+
+374
+00:23:53.900 --> 00:23:56.770
+es igual a un cuarto de
+
+375
+00:23:59.150 --> 00:24:03.090
+la resistencia sedente de la placa por el cuadrado de
+
+376
+00:24:03.160 --> 00:24:05.690
+espesor de la placa.
+
+377
+00:24:07.140 --> 00:24:10.460
+Entonces, si hacemos sustitución de esta ecuación,
+
+378
+00:24:11.160 --> 00:24:15.500
+la variable acá que define el resultado, la magnitud,
+
+379
+00:24:16.280 --> 00:24:19.740
+la resistencia a memento de la placa,
+
+380
+00:24:21.170 --> 00:24:24.470
+me quedaría que la resistencia al memento de la placa
+
+381
+00:24:25.460 --> 00:24:30.300
+va a ser función de la herencia del acero que
+
+382
+00:24:30.460 --> 00:24:33.740
+constituye la placa por el cuadrado del espesor por la
+
+383
+00:24:33.900 --> 00:24:37.060
+variable allí que tal cual como les misioné y forma la
+
+384
+00:24:37.340 --> 00:24:38.900
+orientación general de
+
+385
+00:24:40.170 --> 00:24:42.910
+la especificación de para la placa extrema.
+
+386
+00:24:42.910 --> 00:24:45.430
+Claro, entiéndase que este mecanismo va a estar en fusión,
+
+387
+00:24:45.570 --> 00:24:48.070
+sí, usamos o no usamos.
+
+388
+00:24:48.950 --> 00:24:53.230
+Y si es una placa o es una placa ocho, en este caso,
+
+389
+00:24:54.130 --> 00:24:58.430
+les estoy presentando la deducción para la
+
+390
+00:25:03.270 --> 00:25:07.910
+edición tal cual, como lo muestro en el extracto,
+
+391
+00:25:07.930 --> 00:25:11.990
+tal investigación que hemos usado para darles un aborde
+
+392
+00:25:13.190 --> 00:25:17.450
+de este tipo de análisis por línea de se venencia
+
+393
+00:25:18.360 --> 00:25:23.320
+acá lo que me dicen o de poco viene, eh,
+
+394
+00:25:23.660 --> 00:25:26.960
+la separación, ese o esa distancia.
+
+395
+00:25:27.220 --> 00:25:30.880
+Ese si nos regresamos a la imagen, recordemos que
+
+396
+00:25:32.130 --> 00:25:35.820
+representa la distancia en la zona donde yo
+
+397
+00:25:36.370 --> 00:25:40.420
+acciono el patín de la piga, esa distancia,
+
+398
+00:25:40.960 --> 00:25:42.900
+ese es la que separa
+
+399
+00:25:45.350 --> 00:25:47.170
+el acomodo interior de tornillos
+
+400
+00:25:47.830 --> 00:25:50.930
+en la zona del patín que se reacciona
+
+401
+00:25:51.850 --> 00:25:55.250
+y los límites asociados a
+
+402
+00:25:56.260 --> 00:25:58.450
+estas zonas de formación.
+
+403
+00:25:58.810 --> 00:26:01.090
+Entonces, qué me dice acá para esa magnitud?
+
+404
+00:26:01.570 --> 00:26:06.500
+S me dicen que primero se toma o se parte
+
+405
+00:26:07.200 --> 00:26:11.880
+de la ecuación que hemos abordado o que hemos visto la
+
+406
+00:26:11.880 --> 00:26:14.040
+deducción de la mencionada ecuación.
+
+407
+00:26:15.420 --> 00:26:20.380
+Esa ecuación se define la función derivada
+
+408
+00:26:20.680 --> 00:26:24.420
+de dicha ecuación con respecto a la variable s.
+
+409
+00:26:24.470 --> 00:26:28.400
+Recordemos que si esta ecuación tiene el parámetro
+
+410
+00:26:29.390 --> 00:26:32.210
+de la línea de excelencia y este parámetro entre otras
+
+411
+00:26:32.410 --> 00:26:34.410
+variables también está en función de la variable s.
+
+412
+00:26:34.790 --> 00:26:37.730
+Lo que hacemos es derivar la función con respecto a esa
+
+413
+00:26:37.890 --> 00:26:40.250
+variables, lo igualamos hacer y
+
+414
+00:26:40.960 --> 00:26:42.970
+hacemos el despeje obteniendo
+
+415
+00:26:44.220 --> 00:26:47.840
+la ecuación que nos permite determinar esa distancia.
+
+416
+00:26:50.710 --> 00:26:53.260
+Luego la especificación tres cinco
+
+417
+00:26:54.000 --> 00:26:58.620
+se da que ustedes hagan uso de la, la es por la
+
+418
+00:26:59.240 --> 00:27:04.210
+es, va a
+
+419
+00:27:04.210 --> 00:27:06.050
+informar cómo calcular
+
+420
+00:27:06.670 --> 00:27:10.370
+ese par parámetro mecanismo de la línea antecedencia en
+
+421
+00:27:10.370 --> 00:27:14.920
+función de la configuración que ustedes estén implementando
+
+422
+00:27:15.030 --> 00:27:19.640
+para con la conexión
+
+423
+00:27:20.100 --> 00:27:23.220
+en este caso, para que es objeto
+
+424
+00:27:24.330 --> 00:27:27.470
+de esta parte del módulo, que es la placa extrema,
+
+425
+00:27:28.290 --> 00:27:31.830
+por ejemplo, en la tabla c, les va aparecer
+
+426
+00:27:33.180 --> 00:27:36.880
+el la manera en que ustedes van a calcular ese parámetro del
+
+427
+00:27:36.880 --> 00:27:40.000
+mecanismo de line de excelencia para la a
+
+428
+00:27:40.260 --> 00:27:41.280
+que sería esta tabla.
+
+429
+00:27:44.090 --> 00:27:48.030
+Y acá tiene la definición de
+
+430
+00:27:48.690 --> 00:27:51.270
+el parámetro del mecanismo de ladin excelencia.
+
+431
+00:27:51.550 --> 00:27:53.790
+Y la manera en que se va a determinar
+
+432
+00:27:54.940 --> 00:27:58.870
+esa magnitud o esa distancia es
+
+433
+00:28:00.700 --> 00:28:03.920
+En el caso de que ustedes hagan uso o implementen la
+
+434
+00:28:04.000 --> 00:28:05.560
+cuatro s.
+
+435
+00:28:05.860 --> 00:28:09.160
+En este caso, la placa es extrema con los
+
+436
+00:28:11.850 --> 00:28:14.600
+aquí, voy a hacer un poco de zoom para que
+
+437
+00:28:14.600 --> 00:28:15.640
+se ve mejor la imagen.
+
+438
+00:28:16.580 --> 00:28:20.090
+Vamos a tener, eh, dos escenarios bien diferenciados.
+
+439
+00:28:21.240 --> 00:28:22.940
+Yo tengo esta distancia
+
+440
+00:28:23.800 --> 00:28:27.260
+de e que les aparece acá en el caso uno, y en el caso dos,
+
+441
+00:28:27.440 --> 00:28:30.660
+que es la distancia que separa el eje de tornillos,
+
+442
+00:28:32.160 --> 00:28:36.770
+la fila de tornillos exterior en la zona donde se
+
+443
+00:28:36.920 --> 00:28:41.610
+acciona el patín de la viga con respecto al
+
+444
+00:28:41.700 --> 00:28:42.850
+borde de la placa.
+
+445
+00:28:43.330 --> 00:28:46.450
+Y acá me dicen que haga el tratamiento de un caso uno donde
+
+446
+00:28:46.630 --> 00:28:49.290
+de e sea menor igual a ese.
+
+447
+00:28:49.290 --> 00:28:53.650
+Recordemos esta distancia y un caso dos donde
+
+448
+00:28:55.360 --> 00:28:59.830
+de e sea mayor a ese sea uno, o sea el otro,
+
+449
+00:28:59.970 --> 00:29:02.990
+ya el cálculo les dirá o la propuesta que hagan de
+
+450
+00:29:03.170 --> 00:29:04.190
+dichas distancias.
+
+451
+00:29:04.910 --> 00:29:08.010
+Voy a tener el parámetro del mecanismo de la línea de
+
+452
+00:29:08.010 --> 00:29:12.050
+excelencia para el caso uno de menor igual a ese y el
+
+453
+00:29:12.050 --> 00:29:15.210
+parámetro del mecanismo de la línea de excelencia para el
+
+454
+00:29:15.210 --> 00:29:18.960
+caso dos, donde de es mayor a ese.
+
+455
+00:29:19.440 --> 00:29:23.200
+Y acá nuevamente, como calculamos esa distancia
+
+456
+00:29:26.530 --> 00:29:31.090
+luego de definir En función de la
+
+457
+00:29:31.210 --> 00:29:33.330
+configuración que estén implementando, o sea la cuatro,
+
+458
+00:29:33.670 --> 00:29:37.930
+la cuatro, ese o la ocho en el paso número cuatro,
+
+459
+00:29:39.080 --> 00:29:39.570
+debemos
+
+460
+00:29:44.500 --> 00:29:47.100
+o establecer el diámetro de
+
+461
+00:29:48.280 --> 00:29:51.340
+los tornillos en este caso que sea mayor o igual
+
+462
+00:29:51.920 --> 00:29:56.500
+al diámetro que se requiere según el cálculo ha abordado en
+
+463
+00:29:56.500 --> 00:29:57.900
+el paso número tres.
+
+464
+00:29:58.580 --> 00:29:59.860
+Y luego en el paso cinco,
+
+465
+00:30:00.360 --> 00:30:03.580
+me dicen que termine el espesor de la placa.
+
+466
+00:30:04.030 --> 00:30:06.660
+Cómo se determina el espesor de la placa o el espesor
+
+467
+00:30:06.660 --> 00:30:08.940
+requerido de la placa es según la ecuación
+
+468
+00:30:10.660 --> 00:30:12.020
+y ese espesor de la placa,
+
+469
+00:30:12.240 --> 00:30:15.660
+el espesor requerido para la placa va a estar en función
+
+470
+00:30:16.170 --> 00:30:19.380
+directa del memento en la cara de la columna
+
+471
+00:30:20.180 --> 00:30:22.980
+dividido entre la creencia de la placa por
+
+472
+00:30:25.000 --> 00:30:27.940
+el mecan, el parámetro de mecanismos de la línea
+
+473
+00:30:28.120 --> 00:30:30.340
+de se venza.
+
+474
+00:30:30.600 --> 00:30:34.500
+Si puede notar esta ecuación que tiene aquí que tienen allí
+
+475
+00:30:36.030 --> 00:30:40.230
+parte, eh, de que esa capacidad,
+
+476
+00:30:43.410 --> 00:30:48.230
+la resistencia asociada a la placa por
+
+477
+00:30:48.260 --> 00:30:51.590
+memento, recordemos que según la deducción que vimos en
+
+478
+00:30:51.660 --> 00:30:55.550
+diapositiva anterior y va a ser función directa
+
+479
+00:30:56.400 --> 00:30:59.820
+de la herencia de acero constituyente de la placa por el
+
+480
+00:30:59.820 --> 00:31:04.570
+cuadrado del espesor de la placa por el parámetro del
+
+481
+00:31:04.570 --> 00:31:06.210
+mecanismo de la línea de residencia.
+
+482
+00:31:06.530 --> 00:31:08.930
+Entonces acá lo que se hace es número de especie del espesor
+
+483
+00:31:08.930 --> 00:31:12.770
+de placa y la ecuación que define acá cuánto espesor se
+
+484
+00:31:12.770 --> 00:31:14.610
+requiere en función del memento actuante
+
+485
+00:31:15.460 --> 00:31:19.050
+está asociada a esa ción que vimos en dia positiva anterior,
+
+486
+00:31:19.630 --> 00:31:22.490
+tal cual como se los acabo de mencionar, esto corresponde
+
+487
+00:31:23.010 --> 00:31:26.170
+f sub GP corresponde a la herencia de la cero constituyente
+
+488
+00:31:26.210 --> 00:31:28.210
+o que hay que vayan a implementar toda la placa,
+
+489
+00:31:28.910 --> 00:31:31.850
+sea aún a 30, seis, sea aún a dos, según
+
+490
+00:31:33.390 --> 00:31:37.280
+el mecanismo asociado al parámetro de la de
+
+491
+00:31:37.280 --> 00:31:38.520
+descendencia está variable.
+
+492
+00:31:39.760 --> 00:31:44.540
+Y aquí la la magnitud correspondiente al factor
+
+493
+00:31:45.750 --> 00:31:49.350
+deducción, teniendo acá cuánto es lo mínimo que yo le
+
+494
+00:31:49.350 --> 00:31:50.510
+debo colocar a la placa.
+
+495
+00:31:50.730 --> 00:31:54.390
+El paso seis me dice seleccionemos un espesor de placa,
+
+496
+00:31:54.420 --> 00:31:56.510
+pero que no debe ser menor a lo que
+
+497
+00:31:56.580 --> 00:31:57.870
+resulta en el paso cinco.
+
+498
+00:31:57.980 --> 00:31:59.030
+Qué quiere decir aquí?
+
+499
+00:31:59.030 --> 00:32:03.670
+Por ejemplo, le vas a dar un resultado, no sé 10 como tres.
+
+500
+00:32:03.920 --> 00:32:08.310
+Miren, por ejemplo, okey, yo luego
+
+501
+00:32:08.850 --> 00:32:11.670
+los espesores que se consiguen comercialmente establecer un
+
+502
+00:32:11.670 --> 00:32:14.790
+espesor que supere en magnitud a este
+
+503
+00:32:15.320 --> 00:32:17.710
+valor de espesor requeridos en este caso, por ejemplo,
+
+504
+00:32:17.730 --> 00:32:19.270
+si lo dije como tres, yo sé, bueno,
+
+505
+00:32:19.340 --> 00:32:22.150
+espesor sería de media privada unos 12
+
+506
+00:32:22.920 --> 00:32:25.300
+como siete millin.
+
+507
+00:32:25.600 --> 00:32:27.580
+Eso sería con respecto al paso seis.
+
+508
+00:32:28.230 --> 00:32:32.650
+Luego, en el paso siete, vamos a determinar
+
+509
+00:32:33.230 --> 00:32:35.650
+las fuerzas que actúan
+
+510
+00:32:37.130 --> 00:32:40.160
+en el patín de la viga.
+
+511
+00:32:40.710 --> 00:32:45.380
+Entiéndase que yo tengo acá, la placa que tengo acá,
+
+512
+00:32:45.380 --> 00:32:49.480
+la viga que está conectada a la placa
+
+513
+00:32:50.200 --> 00:32:52.600
+mediante soldadura.
+
+514
+00:32:53.640 --> 00:32:57.920
+Y tengo acá la placa que se conecta al patín
+
+515
+00:32:58.660 --> 00:33:02.660
+que la columna mediante
+
+516
+00:33:03.710 --> 00:33:05.560
+los tomillo.
+
+517
+00:33:06.550 --> 00:33:10.000
+Esta fuerza que tenemos acá no es más que
+
+518
+00:33:10.700 --> 00:33:13.690
+las fuerzas actuando en los patines
+
+519
+00:33:15.860 --> 00:33:17.400
+de la viga.
+
+520
+00:33:17.920 --> 00:33:21.880
+Y cómo se calcula con la ecuación por segundo,
+
+521
+00:33:21.910 --> 00:33:26.680
+queriendo la ecuación va a ser igual
+
+522
+00:33:27.300 --> 00:33:31.840
+al memento en la cara de la columna dividido entre el Pirate
+
+523
+00:33:32.680 --> 00:33:34.680
+o el espesor de viga menos
+
+524
+00:33:36.930 --> 00:33:41.440
+el espesor de los patines de la vida
+
+525
+00:33:43.400 --> 00:33:48.000
+a partir del paso ocho ya inicia
+
+526
+00:33:48.740 --> 00:33:52.000
+el proceso de verificación o los
+
+527
+00:33:53.330 --> 00:33:56.040
+escenarios o digamos qué, que
+
+528
+00:33:57.020 --> 00:33:59.760
+los criterios de aceptación para
+
+529
+00:34:01.040 --> 00:34:05.990
+las dimensiones propuestas sea para
+
+530
+00:34:07.060 --> 00:34:09.920
+la placa extrema y sea para la
+
+531
+00:34:11.550 --> 00:34:15.350
+configuración de tornella, por ejemplo, en este paso ocho
+
+532
+00:34:16.360 --> 00:34:20.810
+me dicen que debo hacer el chequeo, hacer la revisión de
+
+533
+00:34:21.430 --> 00:34:24.520
+la sentencia
+
+534
+00:34:27.410 --> 00:34:30.550
+por corte en este caso de
+
+535
+00:34:31.550 --> 00:34:35.330
+o está orientado, digamos que en un mínimo a la
+
+536
+00:34:35.490 --> 00:34:39.520
+configuración de placa extrema cuatro
+
+537
+00:34:41.580 --> 00:34:45.660
+e y acá lo que me piden es cumplir que
+
+538
+00:34:46.320 --> 00:34:50.140
+la fuerza actuando en el patir de la viga divididos.
+
+539
+00:34:50.640 --> 00:34:55.130
+Lo que hemos hecho en el paso anterior
+
+540
+00:34:56.200 --> 00:35:00.410
+debe ser menor igual a una resistencia nominal.
+
+541
+00:35:00.690 --> 00:35:02.210
+Y es esa resistencia nominal.
+
+542
+00:35:02.310 --> 00:35:05.050
+Va a estar en función de cero 60 veces
+
+543
+00:35:06.950 --> 00:35:10.010
+la herencia de la cero constituyente de la placa
+
+544
+00:35:10.050 --> 00:35:13.970
+multiplicado por el ancho de la placa y multiplicado por el
+
+545
+00:35:14.000 --> 00:35:18.370
+espesor de la placa acá, eh,
+
+546
+00:35:19.050 --> 00:35:20.530
+menciona nuevamente y tap cual,
+
+547
+00:35:20.530 --> 00:35:25.170
+como lo vimos en video anterior, que
+
+548
+00:35:26.230 --> 00:35:28.730
+de su p es el ancho de la placa extrema,
+
+549
+00:35:29.450 --> 00:35:34.330
+y me dicen que no lo tome mayor que el ancho del
+
+550
+00:35:34.330 --> 00:35:39.200
+patín de la viga con adicional de 25 milímetros.
+
+551
+00:35:39.910 --> 00:35:41.720
+Qué me dice acá? Si yo no lo do,
+
+552
+00:35:43.170 --> 00:35:46.790
+que la oferta de resistencia procedencia corte de la placa
+
+553
+00:35:48.190 --> 00:35:51.110
+sea mayor al
+
+554
+00:35:53.490 --> 00:35:57.210
+o a esas fuerzas actuando en los patines de la vía divididos
+
+555
+00:35:57.210 --> 00:36:01.010
+dos me dicen que si no cumplo con la condición
+
+556
+00:36:01.880 --> 00:36:05.720
+para la ecuación seis ocho siete me
+
+557
+00:36:06.560 --> 00:36:09.320
+orientan que proceda por dos vías, una
+
+558
+00:36:10.470 --> 00:36:14.770
+que aumente el espesor de la placa o dos que
+
+559
+00:36:15.760 --> 00:36:18.650
+tome un cero cuya resistencia sedente
+
+560
+00:36:21.070 --> 00:36:25.490
+se mayor a la propuesta de resistencia sedente antes de
+
+561
+00:36:25.490 --> 00:36:29.010
+llegar a esta verificación, según corresponde
+
+562
+00:36:30.270 --> 00:36:34.530
+al paso ocho para la verificación de excedencia
+
+563
+00:36:37.440 --> 00:36:41.820
+por corte en este caso para la placa este,
+
+564
+00:36:42.860 --> 00:36:45.140
+seguidamente, en el paso nueve, hacemos
+
+565
+00:36:46.260 --> 00:36:48.960
+la verificación de la ruptura por cortante de la porción
+
+566
+00:36:48.960 --> 00:36:51.480
+extendida en este caso de una placa extrema para la
+
+567
+00:36:51.640 --> 00:36:55.200
+configuración cuatro e, y me dicen que
+
+568
+00:36:58.190 --> 00:37:00.650
+La fuerza actuando en los
+
+569
+00:37:01.560 --> 00:37:03.410
+patines de la viga debe
+
+570
+00:37:03.950 --> 00:37:06.810
+ser o se de cumplir que sea menor igual
+
+571
+00:37:08.050 --> 00:37:12.450
+a la oferta de resistencia de la placa para esta condición
+
+572
+00:37:13.210 --> 00:37:17.890
+o aspecto de aceptación que en este caso es la ruptura
+
+573
+00:37:18.230 --> 00:37:21.930
+por corte de la porción extendida de la placa en este caso
+
+574
+00:37:21.930 --> 00:37:23.210
+para la cuatro e.
+
+575
+00:37:24.530 --> 00:37:28.250
+Y esa oferta de resistencia a ruptura por cortante
+
+576
+00:37:29.570 --> 00:37:33.710
+de la porción extendida de la placa va a depender de cero 60
+
+577
+00:37:33.720 --> 00:37:38.430
+veces, lo que es la resistencia a la atracción del acero
+
+578
+00:37:38.630 --> 00:37:42.990
+definido para la placa multiplicado por el área neta de
+
+579
+00:37:43.050 --> 00:37:44.070
+esa placa extrema.
+
+580
+00:37:44.920 --> 00:37:48.250
+Qué en función se hacemos el cálculo en pulgadas cuadrados?
+
+581
+00:37:48.250 --> 00:37:49.450
+Son milímetros cuadrados,
+
+582
+00:37:49.940 --> 00:37:52.970
+tiene acá las ecuaciones correspondientes para
+
+583
+00:37:53.110 --> 00:37:54.490
+una y para la otra.
+
+584
+00:37:58.770 --> 00:38:01.360
+Luego, para este paso número nueve,
+
+585
+00:38:02.330 --> 00:38:06.830
+si yo no cumplo esta condición de la actuación gu,
+
+586
+00:38:07.730 --> 00:38:09.150
+me dicen que por un lado,
+
+587
+00:38:09.150 --> 00:38:12.390
+puedo atender a resolver el problema haciendo un incremento
+
+588
+00:38:12.390 --> 00:38:16.030
+del espeso de la placa o haciendo un incremento de
+
+589
+00:38:16.610 --> 00:38:20.190
+la resistencia sedente del acero que hemos seleccionado
+
+590
+00:38:20.300 --> 00:38:21.350
+para la placa.
+
+591
+00:38:21.430 --> 00:38:23.750
+Y por ende, el efecto que tiene el aumento
+
+592
+00:38:24.630 --> 00:38:27.410
+de la resist de un acero con una resistencia sedente mayor
+
+593
+00:38:27.940 --> 00:38:32.210
+sobre la resistencia a la reacción de la plata.
+
+594
+00:38:33.650 --> 00:38:36.580
+Luego, en el paso 10, me
+
+595
+00:38:37.390 --> 00:38:42.220
+hacen una extensión del procedimiento y me menciona
+
+596
+00:38:42.900 --> 00:38:46.000
+que se estoy haciendo el abordaje del diseño con
+
+597
+00:38:46.180 --> 00:38:48.680
+una placa extrema.
+
+598
+00:38:48.980 --> 00:38:53.320
+La configuración cuatro es, y la ocho es sea la a y la
+
+599
+00:38:54.700 --> 00:38:58.160
+con la implementación de realizadores.
+
+600
+00:38:58.460 --> 00:39:01.640
+Me dicen que en este paso 10, hacer la selección
+
+601
+00:39:02.260 --> 00:39:04.640
+del espesor del registrador,
+
+602
+00:39:04.940 --> 00:39:06.840
+esa placa arriba arriba allá abajo
+
+603
+00:39:07.980 --> 00:39:12.920
+en los patines de la viga y enlazando el patir de la viga a
+
+604
+00:39:12.980 --> 00:39:14.160
+la placa extrema.
+
+605
+00:39:15.120 --> 00:39:19.640
+Y me dicen que sea mayor, igual a tantas veces
+
+606
+00:39:20.180 --> 00:39:24.900
+el espesor del alma de la viga
+
+607
+00:39:25.620 --> 00:39:29.140
+multiplicado por la proporción del ac herencia del acero que
+
+608
+00:39:29.340 --> 00:39:33.380
+constituye de la viga sobre la creencia del acero que hemos
+
+609
+00:39:33.380 --> 00:39:37.680
+seleccionado para el ridiculizado acá,
+
+610
+00:39:37.780 --> 00:39:39.600
+tal cual lo como lo acabo de mencionar,
+
+611
+00:39:40.180 --> 00:39:41.480
+la creencia de la viga,
+
+612
+00:39:41.540 --> 00:39:43.640
+la creencia del cero queda vamos a usar para
+
+613
+00:39:44.220 --> 00:39:46.000
+elr el espesor del alma
+
+614
+00:39:46.920 --> 00:39:51.340
+de la viga y el espesor del rij,
+
+615
+00:39:51.640 --> 00:39:55.890
+que es el cálculo que estamos mencionando acá.
+
+616
+00:39:55.910 --> 00:39:59.010
+Me dicen que la geometría del rij debe estar conforme en los
+
+617
+00:39:59.010 --> 00:40:00.890
+requerimientos de la sección seis cuatro.
+
+618
+00:40:01.610 --> 00:40:06.100
+Y me dicen que para prevenir pande local tal cual,
+
+619
+00:40:06.100 --> 00:40:08.460
+como parece acá del ri,
+
+620
+00:40:09.720 --> 00:40:12.380
+me dicen que debo cumplir una relación
+
+621
+00:40:13.390 --> 00:40:18.260
+ancho espesor según lo que se les orienta en la ecuación gu.
+
+622
+00:40:18.490 --> 00:40:22.900
+Qué quiere decir altura izado ht h. St.
+
+623
+00:40:23.050 --> 00:40:26.900
+Corrijo sobre el espesor visualizado tiene que ser menor
+
+624
+00:40:26.900 --> 00:40:30.620
+igual cero 56 veces lo que es la elasticidad del acero,
+
+625
+00:40:30.620 --> 00:40:33.540
+que es constante indistintamente de la herencia tímido entre
+
+626
+00:40:33.540 --> 00:40:37.580
+la excelencia del acero que hemos seleccionado para
+
+627
+00:40:38.470 --> 00:40:40.180
+hacer la implementación de
+
+628
+00:40:40.440 --> 00:40:43.520
+los acá.
+
+629
+00:40:43.780 --> 00:40:45.280
+Me recuerdan también que h,
+
+630
+00:40:45.620 --> 00:40:48.080
+su st es la altura del visualizador
+
+631
+00:40:48.760 --> 00:40:52.400
+y es igual a la distancia que separa la cara externa del
+
+632
+00:40:52.400 --> 00:40:54.960
+patín de la viga del borde de la placa.
+
+633
+00:40:55.310 --> 00:41:00.000
+Estrena acá me hacen la orientación también con
+
+634
+00:41:00.040 --> 00:41:04.640
+respecto a la manera en que vamos a unir físicamente el
+
+635
+00:41:05.200 --> 00:41:06.840
+a las zonas de contacto entre elementos,
+
+636
+00:41:06.840 --> 00:41:10.600
+sea la placa extrema, sea el patín de la
+
+637
+00:41:11.790 --> 00:41:13.310
+sección, eh,
+
+638
+00:41:13.490 --> 00:41:18.100
+de viga acá lo que me dicen que las soldaduras, cual,
+
+639
+00:41:18.100 --> 00:41:22.460
+como les aparece aquí del civilizador con respecto al patín
+
+640
+00:41:22.460 --> 00:41:25.740
+de la viga y elr con respecto a la flaca extrema,
+
+641
+00:41:25.780 --> 00:41:30.260
+deberán ser diseñadas de tal forma que el registrador pueda
+
+642
+00:41:30.370 --> 00:41:33.430
+desarrollar su resistencia
+
+643
+00:41:36.170 --> 00:41:39.770
+a corte con respecto al patín de la viga, ir resistencia,
+
+644
+00:41:39.770 --> 00:41:42.930
+atención con respecto a la placa extrema después como les
+
+645
+00:41:42.930 --> 00:41:44.650
+aparece, como les aparece
+
+646
+00:41:46.680 --> 00:41:49.890
+Acá acá me dicen que indistintamente que yo use una
+
+647
+00:41:49.890 --> 00:41:52.490
+soldadura degan de penetración completa
+
+648
+00:41:54.420 --> 00:41:57.140
+o una soldadura de filete,
+
+649
+00:41:58.280 --> 00:42:01.110
+las puedo usar para unir
+
+650
+00:42:01.810 --> 00:42:05.270
+el registrador a lo que es el patin de la
+
+651
+00:42:05.350 --> 00:42:09.780
+sección de viga.
+
+652
+00:42:09.930 --> 00:42:14.420
+Pero si me hacen aclaratoria que una soldadura degan
+
+653
+00:42:14.840 --> 00:42:16.260
+de penetración completa,
+
+654
+00:42:16.360 --> 00:42:20.420
+un tipo junta de penetración completa es la que deberá ser
+
+655
+00:42:20.500 --> 00:42:25.340
+implementada para unir el registrado
+
+656
+00:42:26.540 --> 00:42:30.190
+a lo que es la placa extrema.
+
+657
+00:42:30.650 --> 00:42:34.470
+Me dicen aquí, además que sí, la placa extrema
+
+658
+00:42:35.370 --> 00:42:40.120
+tiene un espesor menor
+
+659
+00:42:41.750 --> 00:42:45.750
+a milímetros o también hacen la equivalencia con respecto a
+
+660
+00:42:45.780 --> 00:42:48.030
+tres octavos de pulgada.
+
+661
+00:42:49.210 --> 00:42:52.550
+Me dicen que yo puede usar una soldadura
+
+662
+00:42:54.560 --> 00:42:59.350
+doble de filete a efectos de hacer la unión entre elr
+
+663
+00:43:00.350 --> 00:43:04.070
+y la placa extrema.
+
+664
+00:43:04.400 --> 00:43:05.670
+Luego, en el paso 11,
+
+665
+00:43:06.950 --> 00:43:09.090
+me piden que haga la verificación otro,
+
+666
+00:43:09.090 --> 00:43:13.450
+este período de actución de lo que es la ruptura
+
+667
+00:43:13.990 --> 00:43:17.040
+por corte de los tornillos.
+
+668
+00:43:18.520 --> 00:43:20.280
+Y eso va a estar en función
+
+669
+00:43:21.260 --> 00:43:25.210
+de la resistencia de los tornillos en este caso,
+
+670
+00:43:28.690 --> 00:43:30.570
+A ruptura por corte.
+
+671
+00:43:31.730 --> 00:43:34.750
+Me dicen que b, que sería mi carga factor actualizada debe
+
+672
+00:43:34.850 --> 00:43:38.390
+ser menor igual a FIS n por rnn, donde RN
+
+673
+00:43:39.330 --> 00:43:40.590
+es esto que tenemos acá.
+
+674
+00:43:41.000 --> 00:43:44.550
+Ahora veamos a qué corresponde cada una de la variable
+
+675
+00:43:45.270 --> 00:43:46.470
+a su a sub b.
+
+676
+00:43:46.570 --> 00:43:50.950
+Me dicen que es el área de GSA nominal del tornillo.
+
+677
+00:43:51.950 --> 00:43:55.450
+Me dicen que fn sub b es la resistencia,
+
+678
+00:43:55.450 --> 00:43:57.330
+nominar la corte de los tomillos.
+
+679
+00:43:57.400 --> 00:44:01.970
+Esto con base a las especi a las especificaciones a SSC me
+
+680
+00:44:01.970 --> 00:44:04.490
+dicen que bs b es igual a la fuerza constante factor
+
+681
+00:44:04.490 --> 00:44:07.570
+actualizada en lo que es el extremo de la viga
+
+682
+00:44:08.080 --> 00:44:10.250
+dado por la ecuación.
+
+683
+00:44:11.710 --> 00:44:13.970
+Ya la vimos en vídeo anterior.
+
+684
+00:44:14.930 --> 00:44:19.650
+Y en eso, b, el número de tornillos en la zona
+
+685
+00:44:21.700 --> 00:44:23.880
+del patín de la viga,
+
+686
+00:44:23.940 --> 00:44:28.000
+que bajo un escenario de deformación entra en compresión,
+
+687
+00:44:28.460 --> 00:44:31.800
+me dice que eso va a ser igual a cuatro para la conexión y
+
+688
+00:44:32.600 --> 00:44:34.800
+y va a ser igual a ocho para la conexión
+
+689
+00:44:35.700 --> 00:44:38.800
+por la variedad de la placa extrema ocho es
+
+690
+00:44:40.250 --> 00:44:41.600
+luego en el paso 12,
+
+691
+00:44:41.980 --> 00:44:45.800
+me piden que haga la verificación nuevamente a nivel de
+
+692
+00:44:45.800 --> 00:44:50.280
+tornillos de lo que es aspectos asociados a descargue y lo
+
+693
+00:44:50.280 --> 00:44:53.840
+que es aspectos asociados a aplastamiento.
+
+694
+00:44:54.160 --> 00:44:56.480
+Entonces, las fallas por descargue y por aplastamiento,
+
+695
+00:44:58.340 --> 00:45:00.990
+revisando cuál domina, claro está para los tonillos
+
+696
+00:45:03.230 --> 00:45:05.450
+en función de el estudio que se le haga
+
+697
+00:45:05.450 --> 00:45:06.490
+para la placa extrema.
+
+698
+00:45:06.650 --> 00:45:09.290
+Y por otro lado, el estudio que se haga con respecto al
+
+699
+00:45:09.310 --> 00:45:10.850
+patín de la columna.
+
+700
+00:45:11.410 --> 00:45:15.480
+Entonces acá nuevamente, traigo a a consideración
+
+701
+00:45:16.140 --> 00:45:17.360
+el cortante factor,
+
+702
+00:45:17.900 --> 00:45:22.080
+la fuerza cortante actuante me dicen que para cumplir este
+
+703
+00:45:22.080 --> 00:45:24.240
+criterio de aceptación en el paso número 12,
+
+704
+00:45:24.310 --> 00:45:27.080
+debe ser menor igual, aunque su n multiplicado por la
+
+705
+00:45:27.080 --> 00:45:30.360
+resistencia nominal, donde esa resistencia nominal
+
+706
+00:45:31.270 --> 00:45:35.110
+bastante definida por la ecuación o parte de la ecuación.
+
+707
+00:45:38.720 --> 00:45:42.510
+Ahora las variables involucradas me dicen que es su uff,
+
+708
+00:45:42.770 --> 00:45:45.470
+es la resistencia mínima,
+
+709
+00:45:45.470 --> 00:45:48.150
+la atracción de la placa extrema o del patín de la columna.
+
+710
+00:45:48.730 --> 00:45:50.510
+Si se está revisando, qué se entiende esto,
+
+711
+00:45:50.510 --> 00:45:53.390
+que debemos hacer esta revisión para la placa extrema,
+
+712
+00:45:53.830 --> 00:45:57.370
+y debemos hacer esta revisión para
+
+713
+00:45:58.270 --> 00:46:00.650
+el patín de la columna.
+
+714
+00:46:01.300 --> 00:46:02.650
+Luego él es subs.
+
+715
+00:46:02.940 --> 00:46:05.490
+Entendemos en la dispositiva siguiente a que
+
+716
+00:46:05.730 --> 00:46:07.490
+corresponden cada una de las variables.
+
+717
+00:46:07.490 --> 00:46:09.370
+Me dicen que es la distancia libre en la dirección de la
+
+718
+00:46:09.370 --> 00:46:13.090
+fuerza entre el borde de un agujero y el borde de un agujero
+
+719
+00:46:13.120 --> 00:46:16.250
+adyacente o con respecto a borde de material.
+
+720
+00:46:16.550 --> 00:46:18.530
+Es un b, es una variable que ya conocemos,
+
+721
+00:46:18.530 --> 00:46:20.170
+es igual al diámetro de los tomillos.
+
+722
+00:46:21.700 --> 00:46:24.380
+Y acá tengo ya impresión de la ecuación
+
+723
+00:46:25.950 --> 00:46:29.410
+que define la resistencia nominal,
+
+724
+00:46:29.880 --> 00:46:32.610
+okey o la oferta de resistencia nominal
+
+725
+00:46:33.320 --> 00:46:35.530
+para la condición de descargue
+
+726
+00:46:36.250 --> 00:46:38.650
+o para la condición de aplastamiento.
+
+727
+00:46:40.830 --> 00:46:42.330
+Me dicen que ns,
+
+728
+00:46:42.450 --> 00:46:46.770
+y es el número de tomillos interiores dos para la a y la
+
+729
+00:46:47.290 --> 00:46:51.290
+s cuatro para la en su o número de tomillos exteriores.
+
+730
+00:46:51.290 --> 00:46:53.890
+Me dicen que es dos para las cuatro s y la cuatro es
+
+731
+00:46:54.810 --> 00:46:56.090
+y cuatro para la ocho.
+
+732
+00:46:57.370 --> 00:47:01.370
+Y luego ya tenemos lo que es
+
+733
+00:47:02.380 --> 00:47:05.800
+las magnitudes asociadas a descargue
+
+734
+00:47:06.380 --> 00:47:11.120
+que sería este componente y aplastamiento que sería
+
+735
+00:47:11.750 --> 00:47:15.560
+este componente sea para los tornillos interiores y sea para
+
+736
+00:47:15.620 --> 00:47:20.000
+los tornillos exteriores, la condición de descargue
+
+737
+00:47:20.520 --> 00:47:23.560
+o el estudio de descargue va a estar en función directa
+
+738
+00:47:24.140 --> 00:47:27.840
+de el espesor de la placa extrema si la están estudiando o
+
+739
+00:47:27.840 --> 00:47:30.760
+el espesor del patín de la columna.
+
+740
+00:47:32.360 --> 00:47:35.640
+Y el aspecto asociado a aplastamiento
+
+741
+00:47:37.500 --> 00:47:40.560
+va a estar en función de los diámetros propuesto para los
+
+742
+00:47:40.560 --> 00:47:44.800
+tornillos, el espesor de la placa y la
+
+743
+00:47:45.430 --> 00:47:48.280
+resistencia atracción en este caso,
+
+744
+00:47:48.380 --> 00:47:50.320
+sea que estemos estudiando la placa,
+
+745
+00:47:50.320 --> 00:47:52.720
+la resistencia de la acción del acero constituyente de la
+
+746
+00:47:52.720 --> 00:47:55.600
+placa o larga resistencia de la atracción del acero que
+
+747
+00:47:55.800 --> 00:47:59.960
+constituye en el caso que estemos estudiando el patín
+
+748
+00:48:00.620 --> 00:48:02.000
+de la columna.
+
+749
+00:48:03.050 --> 00:48:04.640
+Luego, en el paso 13,
+
+750
+00:48:06.560 --> 00:48:09.810
+hacemos el diseño de soldaduras según
+
+751
+00:48:10.550 --> 00:48:14.450
+las especificaciones de sea para
+
+752
+00:48:15.190 --> 00:48:17.970
+la soldadura que define la unión física
+
+753
+00:48:20.020 --> 00:48:25.000
+del patín a la placa extrema y la unión física
+
+754
+00:48:26.350 --> 00:48:29.850
+del alma de la viga a la placa extremo.

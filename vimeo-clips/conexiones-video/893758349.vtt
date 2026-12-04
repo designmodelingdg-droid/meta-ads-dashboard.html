@@ -1,0 +1,2681 @@
+WEBVTT
+
+1
+00:00:06.970 --> 00:00:10.570
+En este video con base al abordado en el par de videos
+
+2
+00:00:10.730 --> 00:00:13.690
+anteriores, vamos a apoyarnos en una hoja de
+
+3
+00:00:15.310 --> 00:00:19.760
+cálculo en Excel para abordar,
+
+4
+00:00:20.870 --> 00:00:23.990
+digamos que el grueso
+
+5
+00:00:24.810 --> 00:00:28.110
+del diseño de una conexión en play
+
+6
+00:00:29.180 --> 00:00:31.990
+tipo cuatro e la verificación
+
+7
+00:00:33.240 --> 00:00:36.540
+de que si podemos implementar o no la conexión,
+
+8
+00:00:37.000 --> 00:00:40.380
+nos salimos un poco de los límites dado a las
+
+9
+00:00:42.520 --> 00:00:43.210
+dimensiones
+
+10
+00:00:47.400 --> 00:00:49.580
+De las secciones, okey?
+
+11
+00:00:49.690 --> 00:00:53.820
+Pero hacemos el ejemplo a efectos de que quede como parte de
+
+12
+00:00:53.820 --> 00:00:55.380
+este proceso formativo.
+
+13
+00:00:56.330 --> 00:00:59.580
+Esta hoja de cálculo está dividida con base a los pasos que
+
+14
+00:00:59.740 --> 00:01:03.260
+abordamos en los videos anteriores en el
+
+15
+00:01:03.260 --> 00:01:04.340
+par de vídeos anteriores.
+
+16
+00:01:04.500 --> 00:01:07.700
+Y está divid tal cual en dos zonas, la primera,
+
+17
+00:01:08.160 --> 00:01:12.820
+el diseño de los tornillos y la placa extrema y la segunda
+
+18
+00:01:13.650 --> 00:01:17.580
+referente al diseño de la columna.
+
+19
+00:01:19.180 --> 00:01:20.700
+Entonces empezamos por la data de entrar.
+
+20
+00:01:21.720 --> 00:01:24.500
+Voy a tener la información asociada al elemento columna y
+
+21
+00:01:24.500 --> 00:01:28.870
+voy a tener mi información asociada al elemento liga.
+
+22
+00:01:30.550 --> 00:01:34.020
+Y para el elemento columna que data, necesitamos
+
+23
+00:01:35.520 --> 00:01:38.260
+el per de la sección de columna,
+
+24
+00:01:38.800 --> 00:01:40.500
+el ancho de los patines de la columna,
+
+25
+00:01:41.510 --> 00:01:44.230
+el espesor de los patines de la columna,
+
+26
+00:01:45.170 --> 00:01:48.030
+la resistencia sedente del acero constituyente de la
+
+27
+00:01:48.030 --> 00:01:50.670
+columna, la resistencia de la atracción del acero
+
+28
+00:01:50.830 --> 00:01:52.510
+constituyente de la resistencia de la columna
+
+29
+00:01:53.480 --> 00:01:58.040
+y el espesor asociado a el alma de la columna.
+
+30
+00:01:58.310 --> 00:02:02.360
+Acá también se le suma este valor, que es el radio o la
+
+31
+00:02:03.250 --> 00:02:05.630
+el radio de giro de la transición cuando yo,
+
+32
+00:02:05.680 --> 00:02:10.030
+salvo de el alma de la columna y paso hacia el patín
+
+33
+00:02:11.380 --> 00:02:14.920
+de la columna, ese radio de giro que tenemos acá
+
+34
+00:02:15.810 --> 00:02:20.410
+corresponde a este valor que ya está precargado a efectos de
+
+35
+00:02:22.250 --> 00:02:24.910
+el el uso del video sea op.
+
+36
+00:02:27.010 --> 00:02:30.360
+Luego, en el caso de la viga que data, necesito
+
+37
+00:02:31.510 --> 00:02:34.800
+esperarte de la viga, el ancho de los patines de la viga,
+
+38
+00:02:35.740 --> 00:02:40.090
+el espesor de los patines de la viga para esa sección,
+
+39
+00:02:40.270 --> 00:02:42.330
+el módulo plástico de la sección de viga,
+
+40
+00:02:43.000 --> 00:02:46.970
+este factor de sober resistencia ya lo conocen de clases
+
+41
+00:02:47.170 --> 00:02:51.410
+anteriores, la resistencia sedente de la sección de viga
+
+42
+00:02:52.050 --> 00:02:55.530
+y la resistencia atracción del acero que constituye
+
+43
+00:02:55.590 --> 00:02:56.770
+la sección de viga.
+
+44
+00:02:56.770 --> 00:02:58.610
+Luego aquí volvemos calcular esta variable,
+
+45
+00:02:58.750 --> 00:03:03.160
+ese per ya la vimos en los vídeos de la conexión
+
+46
+00:03:04.240 --> 00:03:06.480
+y reves, pero igual acá les de la referencia
+
+47
+00:03:06.480 --> 00:03:07.560
+que corresponde a la ecuación.
+
+48
+00:03:10.130 --> 00:03:12.920
+Luego definir la data de entrada.
+
+49
+00:03:13.670 --> 00:03:17.160
+Pasamos a la primera parte del diseño que corresponde al
+
+50
+00:03:17.160 --> 00:03:20.520
+diseño de los tomillos y la placare pasó uno.
+
+51
+00:03:20.730 --> 00:03:24.960
+Calculamos el memento en la cara de la columna
+
+52
+00:03:25.490 --> 00:03:28.120
+aquí tenemos par de
+
+53
+00:03:28.850 --> 00:03:33.610
+distancias o la distancia propuesta para la rótula
+
+54
+00:03:35.320 --> 00:03:38.490
+plástica, la ubicación de la cara de la columna a
+
+55
+00:03:38.490 --> 00:03:39.530
+largo, tú la plástica.
+
+56
+00:03:39.540 --> 00:03:41.610
+Recordemos que según vimos en
+
+57
+00:03:43.980 --> 00:03:46.380
+vídeos anteriores, tengo una primera propuesta,
+
+58
+00:03:46.770 --> 00:03:49.260
+este valor de 156, parte b
+
+59
+00:03:49.770 --> 00:03:52.140
+dividir el peralte de la viga entre dos.
+
+60
+00:03:52.580 --> 00:03:55.500
+Y tengo un resultado también de cuatro com 28,
+
+61
+00:03:55.560 --> 00:03:59.740
+que está en función de establecer tres veces el ancho del
+
+62
+00:03:59.740 --> 00:04:03.370
+patín de la vida y la distancia.
+
+63
+00:04:03.990 --> 00:04:07.290
+Ese es h, que es la distancia de la
+
+64
+00:04:07.820 --> 00:04:10.130
+entre la posible ubicación de la rótula plástica.
+
+65
+00:04:10.210 --> 00:04:14.090
+Y la cara de la columna sería el resultado menor
+
+66
+00:04:14.780 --> 00:04:16.450
+entre ambos valores.
+
+67
+00:04:16.930 --> 00:04:21.200
+Luego yo acá de sumu expresado en youtube, el cortante,
+
+68
+00:04:21.200 --> 00:04:23.800
+tomando en cuenta la acción gravit habitacional aquí
+
+69
+00:04:23.890 --> 00:04:25.400
+procedemos de manera
+
+70
+00:04:26.690 --> 00:04:29.840
+igual como hicimos con la conexión rgbs.
+
+71
+00:04:30.480 --> 00:04:34.600
+Y luego hacemos el cálculo del memento,
+
+72
+00:04:35.570 --> 00:04:39.870
+el desarrollo de resistencia a memento máxima,
+
+73
+00:04:40.370 --> 00:04:44.910
+eh probable que recordando acá la
+
+74
+00:04:45.710 --> 00:04:47.030
+configuración de la ecuación.
+
+75
+00:04:47.390 --> 00:04:52.350
+Y pueden ver en video anterior, la ecuación correspondiente
+
+76
+00:04:52.960 --> 00:04:56.030
+Pablo ideal es como se les va a facilitar esta hoja.
+
+77
+00:04:56.330 --> 00:05:01.130
+Pueden luego tomar como base,
+
+78
+00:05:01.220 --> 00:05:04.010
+hacer sus propias hoja de cálculo o hacerle mejoras a la
+
+79
+00:05:04.060 --> 00:05:05.290
+mencionada hoja.
+
+80
+00:05:05.360 --> 00:05:08.650
+Pero de qué va a depender el desarrollo de resistencia
+
+81
+00:05:08.650 --> 00:05:10.090
+memento máxima probable?
+
+82
+00:05:10.220 --> 00:05:13.250
+Recordemos, tengo acá cuatro variables.
+
+83
+00:05:14.030 --> 00:05:18.210
+Va a depender del módulo plástico de la sección.
+
+84
+00:05:18.790 --> 00:05:22.410
+Va a depender de la creencia de la acero que constituye la
+
+85
+00:05:22.410 --> 00:05:26.690
+viga, va a depender del factor de sobre resistencia y va a
+
+86
+00:05:26.690 --> 00:05:30.850
+depender esta variable c teniendo
+
+87
+00:05:32.910 --> 00:05:36.100
+el memento,
+
+88
+00:05:36.120 --> 00:05:38.060
+la resistencia del memento que se
+
+89
+00:05:38.060 --> 00:05:39.980
+desarrolle máxima probable.
+
+90
+00:05:40.710 --> 00:05:45.140
+Luego yo ingreso acá, lo que es la longitud del elemento,
+
+91
+00:05:45.170 --> 00:05:47.780
+diga y calculo esta distancia,
+
+92
+00:05:47.920 --> 00:05:50.460
+el a que sería la distancia rótulas.
+
+93
+00:05:50.580 --> 00:05:52.780
+Entonces esa distancia entre rótulas que tenemos acá de
+
+94
+00:05:53.880 --> 00:05:57.920
+de donde sale, si revisamos es igual a
+
+95
+00:05:58.690 --> 00:06:02.280
+largo del elemento viga menos dos veces la distancia
+
+96
+00:06:02.280 --> 00:06:06.840
+propuesta para la ubicación de largo, tu la plástica.
+
+97
+00:06:07.250 --> 00:06:10.000
+Luego calculamos este cortante factor
+
+98
+00:06:10.620 --> 00:06:12.680
+que recordemos va a tener dos componentes.
+
+99
+00:06:12.700 --> 00:06:15.080
+Si revisamos acá de qué depende ese cortante,
+
+100
+00:06:15.670 --> 00:06:17.170
+va a depender de dos veces
+
+101
+00:06:19.840 --> 00:06:22.580
+el desarrollo de resistencia
+
+102
+00:06:23.140 --> 00:06:24.980
+a flexión máxima probable
+
+103
+00:06:25.860 --> 00:06:28.820
+dividido entre la separación que existe entre las rótulas
+
+104
+00:06:28.820 --> 00:06:30.020
+del elemento viga.
+
+105
+00:06:30.210 --> 00:06:34.460
+Okey, más el cortante que proviene de la combinación
+
+106
+00:06:35.400 --> 00:06:39.540
+de casos de carga factor, pero solamente tomando en cuenta
+
+107
+00:06:40.160 --> 00:06:43.740
+los casos de carga de naturaleza gravitacional.
+
+108
+00:06:44.580 --> 00:06:47.420
+Y luego el memento en la cara de la columna,
+
+109
+00:06:48.330 --> 00:06:52.370
+que es este resultado que tenemos acá, te que depende,
+
+110
+00:06:53.080 --> 00:06:57.240
+va a ser igual al memento
+
+111
+00:06:57.710 --> 00:07:02.280
+máximo probable la resistencia, afección máxima probable
+
+112
+00:07:02.950 --> 00:07:07.040
+más el cortante que lo acabamos de calcular.
+
+113
+00:07:07.040 --> 00:07:10.200
+Bueno, verificar el cálculo multiplicado por la distancia
+
+114
+00:07:10.300 --> 00:07:13.200
+que separa la posible ubicación de la tla
+
+115
+00:07:15.380 --> 00:07:16.960
+de la cara de la cola.
+
+116
+00:07:17.320 --> 00:07:20.400
+Y eso me daría en este primer paso el valor
+
+117
+00:07:21.630 --> 00:07:23.170
+de memento.
+
+118
+00:07:23.580 --> 00:07:28.470
+Luego aquí yo hago una síntesis de los pasos
+
+119
+00:07:29.050 --> 00:07:33.240
+dos, tres y cuatro, que sería
+
+120
+00:07:33.890 --> 00:07:37.270
+establecer la geometría de la conexión
+
+121
+00:07:38.390 --> 00:07:42.910
+y calcular el diámetro que se requiere
+
+122
+00:07:43.810 --> 00:07:47.830
+para los tornillos
+
+123
+00:07:49.100 --> 00:07:52.710
+acá primero partimos de función de la propuesta de conexión,
+
+124
+00:07:53.250 --> 00:07:57.600
+sea la e sea la cuatro, o sea,
+
+125
+00:07:57.740 --> 00:08:02.720
+la ocho es eh, lo que me permite
+
+126
+00:08:03.280 --> 00:08:05.960
+plantear la estructuración
+
+127
+00:08:08.280 --> 00:08:12.940
+de la conexión en base a, por ejemplo, bueno,
+
+128
+00:08:12.950 --> 00:08:14.860
+aquí tal cual, como lo mencioné,
+
+129
+00:08:15.200 --> 00:08:18.700
+no estamos cumpliendo del todo poder implementar
+
+130
+00:08:19.640 --> 00:08:21.340
+una conexión de placa extrema,
+
+131
+00:08:21.410 --> 00:08:24.260
+pero estamos tomando el ejemplo igual para que quede
+
+132
+00:08:24.780 --> 00:08:27.450
+desarrollado a nivel de
+
+133
+00:08:27.960 --> 00:08:30.610
+este proceso formativo.
+
+134
+00:08:32.060 --> 00:08:33.700
+Entonces siempre estar mucha atención
+
+135
+00:08:34.340 --> 00:08:37.040
+al espesor de los patines al ancho
+
+136
+00:08:38.450 --> 00:08:42.990
+que los patines de la viga y al peralte algunos casos
+
+137
+00:08:42.990 --> 00:08:44.070
+cumplimos en otros, no,
+
+138
+00:08:44.070 --> 00:08:46.270
+pero vamos a asumir que tenemos cumplimiento
+
+139
+00:08:47.080 --> 00:08:48.550
+donde vamos a prestar atención,
+
+140
+00:08:48.550 --> 00:08:50.750
+es acá vamos hacer un poco de zoom
+
+141
+00:08:52.340 --> 00:08:54.910
+para que veamos el espesor de la placa,
+
+142
+00:08:56.030 --> 00:08:59.650
+el ancho de la placa, el Gage,
+
+143
+00:08:59.870 --> 00:09:04.210
+que es la distancia horizontal entre el par de tomillos que
+
+144
+00:09:04.210 --> 00:09:07.570
+quedan a lateral y a la otra de la placa es extrema, eh?
+
+145
+00:09:07.990 --> 00:09:10.850
+Los pitch sea el interior y sea el exterior.
+
+146
+00:09:11.770 --> 00:09:15.530
+Y esta variable ya aplicaría pero efectos de la conexión
+
+147
+00:09:15.720 --> 00:09:17.890
+ocho es entonces con base a eso,
+
+148
+00:09:18.510 --> 00:09:20.930
+con base a la geometría de la sección que ya lo vimos en
+
+149
+00:09:21.050 --> 00:09:25.060
+vídeo anterior de la sección de la conexión,
+
+150
+00:09:25.440 --> 00:09:29.810
+la geometría de la conexión, hagamos el planteamiento de
+
+151
+00:09:31.230 --> 00:09:35.210
+las dimensiones degan que para Medicine y con base eso eso
+
+152
+00:09:35.790 --> 00:09:39.490
+la ojal les permite calcular en esto en esta
+
+153
+00:09:40.160 --> 00:09:43.730
+síntesis de los pasos dos, tres y cuatro, la geometría,
+
+154
+00:09:43.730 --> 00:09:46.010
+establecer la geometría de la conexión y
+
+155
+00:09:46.530 --> 00:09:49.850
+calcular el diámetro requerido y establecer el diámetro
+
+156
+00:09:50.240 --> 00:09:51.970
+requerido para los tomillo.
+
+157
+00:09:53.130 --> 00:09:57.970
+Entonces partimos de lo siguiente, yo tengo una viga
+
+158
+00:10:00.200 --> 00:10:04.570
+cuyo ancho de patín es de 166 milímetros.
+
+159
+00:10:04.680 --> 00:10:08.090
+Bien, y yo acá debo establecer
+
+160
+00:10:11.910 --> 00:10:15.050
+un ancho asociado a la placa.
+
+161
+00:10:15.280 --> 00:10:19.410
+Estrena la norma, me orienta que el ancho de esa
+
+162
+00:10:20.900 --> 00:10:25.020
+placa debe ser
+
+163
+00:10:25.600 --> 00:10:30.460
+por lo menos El ancho
+
+164
+00:10:30.520 --> 00:10:35.340
+del patín de la viga y el ancho efectivo como
+
+165
+00:10:35.360 --> 00:10:39.340
+tal, implementar que sea el ancho de la sección de viga
+
+166
+00:10:39.490 --> 00:10:42.260
+más milme.
+
+167
+00:10:43.220 --> 00:10:45.140
+Entonces esa distancia quedamos a colocar aquí,
+
+168
+00:10:45.340 --> 00:10:46.780
+tendría esa correspondencia.
+
+169
+00:10:46.780 --> 00:10:50.540
+Por ejemplo, si yo coloco acá 166 más 25,
+
+170
+00:10:51.520 --> 00:10:53.700
+eso me daría un ancho
+
+171
+00:10:55.340 --> 00:10:57.180
+estimado de 191.
+
+172
+00:10:57.180 --> 00:10:58.380
+Pero también hay que trabajar,
+
+173
+00:10:58.380 --> 00:11:00.020
+digamos que con medidas constructivas,
+
+174
+00:11:00.020 --> 00:11:04.820
+podíamos establecer ese valor en 190
+
+175
+00:11:05.640 --> 00:11:06.700
+cuando ya yo tenga,
+
+176
+00:11:07.050 --> 00:11:10.380
+pues establezca el ancho de la placa extrema y okey,
+
+177
+00:11:10.420 --> 00:11:14.060
+y tomando como base el ancho de la placa extrema para la
+
+178
+00:11:14.060 --> 00:11:18.220
+conexión cuatro, e me dicen que debe estar
+
+179
+00:11:19.000 --> 00:11:23.380
+un mínimo de 178 y
+
+180
+00:11:24.040 --> 00:11:25.900
+un máximo de 273.
+
+181
+00:11:26.180 --> 00:11:28.860
+Entonces yo estoy colocando 190 190,
+
+182
+00:11:28.880 --> 00:11:33.200
+se encuentra entre 273 y 178.
+
+183
+00:11:33.500 --> 00:11:36.640
+Quiere decir que estamos cumpliendo sin ninguna novedad.
+
+184
+00:11:37.370 --> 00:11:41.310
+Luego, cuando ya yo tenga el ancho de la placa,
+
+185
+00:11:41.770 --> 00:11:43.910
+yo puedo establecer el gte,
+
+186
+00:11:43.970 --> 00:11:46.790
+que es la distancia entre el par de tomillos a un lado y el
+
+187
+00:11:46.790 --> 00:11:49.710
+otro de la placa, eh, eh estre,
+
+188
+00:11:50.100 --> 00:11:54.920
+qué me dice para la conexión cuatro e que el gace debe tener
+
+189
+00:11:54.940 --> 00:11:58.040
+un mínimo de 102 y un máximo de
+
+190
+00:11:58.060 --> 00:12:01.480
+152 acá juega mucho.
+
+191
+00:12:01.480 --> 00:12:05.240
+Primero las distancias mínimas que yo debo cumplir entre los
+
+192
+00:12:05.240 --> 00:12:06.600
+agujeros de tornillos.
+
+193
+00:12:07.480 --> 00:12:10.200
+Y en este caso, como esos agujeros, ellos se van a separar,
+
+194
+00:12:10.420 --> 00:12:14.120
+se van a separar tanto de los patines de viga como
+
+195
+00:12:14.180 --> 00:12:15.240
+del alma de la vi.
+
+196
+00:12:15.400 --> 00:12:18.520
+Entonces hay unas distancias mínimas recomendadas, eh,
+
+197
+00:12:18.730 --> 00:12:23.680
+entre el borde como tal del alma de la viga
+
+198
+00:12:24.460 --> 00:12:26.120
+al agujero donde va el tornillo.
+
+199
+00:12:26.840 --> 00:12:29.440
+Entonces son temas que deben tener presentes
+
+200
+00:12:30.040 --> 00:12:32.960
+a la hora de establecer las
+
+201
+00:12:34.420 --> 00:12:37.660
+mencionadas Distancias.
+
+202
+00:12:37.900 --> 00:12:42.270
+Entonces, con base a eso, establecemos el valor del Gage
+
+203
+00:12:42.270 --> 00:12:44.790
+correspondiente en este caso mínimo de un máximo
+
+204
+00:12:45.600 --> 00:12:47.670
+aquí pone colocar 102.
+
+205
+00:12:49.900 --> 00:12:54.720
+Los acá vamos a definir la propuesta de
+
+206
+00:12:54.750 --> 00:12:56.760
+resistencia, atracción de los tomillos que
+
+207
+00:12:56.760 --> 00:12:57.840
+se vayan a usar aquí.
+
+208
+00:12:57.840 --> 00:13:02.360
+Yo tengo precargado 780 mega pascales.
+
+209
+00:13:02.720 --> 00:13:05.680
+Y aquí el factor de reducción correspondiente con base a lo
+
+210
+00:13:05.680 --> 00:13:09.560
+que orienta, eh, el procedimiento en este paso.
+
+211
+00:13:10.850 --> 00:13:14.560
+Luego acá ustedes van a definir lo que es
+
+212
+00:13:16.680 --> 00:13:20.780
+Los pitch, sea el interno y sea el externo,
+
+213
+00:13:20.940 --> 00:13:23.180
+y también tomando como base,
+
+214
+00:13:24.960 --> 00:13:27.420
+lo que corresponde a los límites,
+
+215
+00:13:27.720 --> 00:13:32.180
+me dice que para para los pis, ok sea el interior,
+
+216
+00:13:32.420 --> 00:13:36.540
+o sea del exterior, un mínimo de 38 y un máximo de
+
+217
+00:13:36.920 --> 00:13:40.660
+114 yo acá con base a las dimensiones tentativas,
+
+218
+00:13:40.660 --> 00:13:45.590
+estoy estableciendo los valores de eh, de los
+
+219
+00:13:46.170 --> 00:13:47.670
+pis igual a
+
+220
+00:13:49.560 --> 00:13:51.510
+igual para uno igual para el otro.
+
+221
+00:13:51.510 --> 00:13:54.550
+Pero qué pasa acá también entre al lugar, esta distancia,
+
+222
+00:13:54.770 --> 00:13:56.870
+ese recuerden la de vídeos anteriores.
+
+223
+00:13:57.060 --> 00:13:59.890
+Okey que vemos aquí la ecuación, eh?
+
+224
+00:14:01.320 --> 00:14:03.490
+Toma como base, eh?
+
+225
+00:14:04.030 --> 00:14:08.490
+La mitad de larga del producto
+
+226
+00:14:12.700 --> 00:14:15.400
+Del ancho que le den a la placa por el Gage que
+
+227
+00:14:15.450 --> 00:14:17.280
+hayan establecido.
+
+228
+00:14:17.670 --> 00:14:22.560
+Okey, tal cual. Y acá hay una referencia que para el
+
+229
+00:14:23.170 --> 00:14:26.740
+fifth interior, okey, me dicen que
+
+230
+00:14:27.850 --> 00:14:31.310
+tomé como base esa distancia, ese
+
+231
+00:14:32.250 --> 00:14:37.150
+la propuesta que yo haga para esa ese pitch
+
+232
+00:14:37.730 --> 00:14:39.190
+en este caso, el interior.
+
+233
+00:14:40.070 --> 00:14:44.920
+Y me dicen que si el que yo
+
+234
+00:14:45.030 --> 00:14:48.640
+planteo que es de 45, okey,
+
+235
+00:14:49.990 --> 00:14:52.920
+supera a la distancia.
+
+236
+00:14:53.220 --> 00:14:55.760
+Ese tomé como referencia para ese pit
+
+237
+00:14:56.000 --> 00:14:58.000
+interior, la distancia, ese.
+
+238
+00:14:58.000 --> 00:15:00.560
+Pero si no tomo la distancia de 45,
+
+239
+00:15:00.720 --> 00:15:04.320
+y ese es ese resultado que él les aparece acá.
+
+240
+00:15:05.400 --> 00:15:08.960
+Y luego aquí la distancia, eh
+
+241
+00:15:11.700 --> 00:15:13.420
+h o, y así es uno
+
+242
+00:15:14.200 --> 00:15:17.860
+del cómo se les explicó en el procedimiento en videos
+
+243
+00:15:18.100 --> 00:15:21.620
+anteriores aquí automáticamente la hoja les
+
+244
+00:15:23.010 --> 00:15:25.440
+determina esa distancia.
+
+245
+00:15:25.690 --> 00:15:30.080
+Luego, según la ecuación, yo tengo aquí
+
+246
+00:15:30.660 --> 00:15:33.770
+con la ecuación, según la especificación,
+
+247
+00:15:35.000 --> 00:15:37.940
+el diámetro que se requiere para los tornillos,
+
+248
+00:15:38.000 --> 00:15:40.700
+en este caso, me dice que el tomillo como mínimo debería
+
+249
+00:15:40.700 --> 00:15:45.140
+cumplir una propuesta donde se supere, o sea igual a 21,
+
+250
+00:15:45.210 --> 00:15:46.820
+coma 94 milímetros.
+
+251
+00:15:47.380 --> 00:15:51.950
+Y luego ustedes acá en el diámetro para los tornillos de
+
+252
+00:15:51.950 --> 00:15:54.070
+cálculo, lo que hacen es desplegar esto,
+
+253
+00:15:54.070 --> 00:15:56.990
+lo pueden personalizar que diámetro les permite
+
+254
+00:15:56.990 --> 00:15:58.190
+cumplir esa condición.
+
+255
+00:15:58.210 --> 00:16:02.870
+En este caso, sería un tornillo de siete octavos
+
+256
+00:16:03.510 --> 00:16:05.260
+b pulgada.
+
+257
+00:16:05.750 --> 00:16:10.630
+Luego vamos al paso cinco y paso seis,
+
+258
+00:16:10.890 --> 00:16:14.790
+que es calcular y definir el espesor que le vamos a
+
+259
+00:16:14.790 --> 00:16:15.870
+dar a la placa.
+
+260
+00:16:17.130 --> 00:16:20.630
+Si nos vamos a las condiciones de precalificación,
+
+261
+00:16:21.010 --> 00:16:23.710
+me dice que es espesor para las cuatro b,
+
+262
+00:16:24.060 --> 00:16:28.230
+debe tener un mínimo de 13 y un máximo de c.
+
+263
+00:16:29.070 --> 00:16:30.750
+Entonces, bueno, en el paso y seis
+
+264
+00:16:32.460 --> 00:16:35.690
+aquí automáticamente con base la tra con base a la tabla,
+
+265
+00:16:36.670 --> 00:16:40.210
+el programa, la hoja de ser corrijo determina
+
+266
+00:16:40.970 --> 00:16:43.830
+el parámetro del mecanismo para la línea de excelencia.
+
+267
+00:16:44.140 --> 00:16:45.710
+Ustedes ingresan acá
+
+268
+00:16:46.960 --> 00:16:50.020
+la excelencia del acero que va a constituir la
+
+269
+00:16:50.020 --> 00:16:51.060
+compuesta de la placa.
+
+270
+00:16:51.170 --> 00:16:52.900
+Colocamos aquí, es pacto de reducción,
+
+271
+00:16:52.960 --> 00:16:54.980
+lo deja en uno tal cual como lo indica.
+
+272
+00:16:55.580 --> 00:16:56.860
+Y luego aquí esta celda,
+
+273
+00:16:56.860 --> 00:16:58.780
+como hace la ecuación que vimos en video anterior,
+
+274
+00:16:59.400 --> 00:17:04.060
+la cuestión le determina el espesor que requiere la placa
+
+275
+00:17:04.650 --> 00:17:06.060
+acá el resultado de 25.
+
+276
+00:17:06.680 --> 00:17:09.180
+Yo hago un planteamiento de que sea una placa de una pulgada
+
+277
+00:17:09.200 --> 00:17:11.090
+de espesor.
+
+278
+00:17:11.280 --> 00:17:15.930
+Okey, eh, numéricamente es un poco mayor,
+
+279
+00:17:16.240 --> 00:17:18.730
+pero tampoco es algo que me obligue a
+
+280
+00:17:19.380 --> 00:17:23.530
+establecer un espesor de placa que, digamos comercialmente
+
+281
+00:17:25.300 --> 00:17:28.770
+puede encourir el uso de diseño de la mencionada placa.
+
+282
+00:17:28.980 --> 00:17:33.880
+Luego, en el paso siete, calculamos la fuerza actuando
+
+283
+00:17:34.940 --> 00:17:39.670
+en el patín de la
+
+284
+00:17:40.270 --> 00:17:43.830
+sección de dga, tal cual, como lo vimos en video anterior,
+
+285
+00:17:43.930 --> 00:17:48.910
+la ecuación tengo acá que en Newton, eso queda
+
+286
+00:17:51.070 --> 00:17:53.890
+expresado en un
+
+287
+00:17:53.890 --> 00:17:56.690
+mill Newton.
+
+288
+00:17:56.690 --> 00:17:59.570
+Luego como para algunas verificaciones, uso es
+
+289
+00:18:00.110 --> 00:18:01.330
+la mitad de esa fuerza.
+
+290
+00:18:01.590 --> 00:18:04.290
+Por eso que les aparece acá en Newton y en ke Newton,
+
+291
+00:18:05.070 --> 00:18:06.610
+el mencionado calcul.
+
+292
+00:18:07.100 --> 00:18:08.450
+Recordemos que esta fuerza
+
+293
+00:18:09.360 --> 00:18:11.420
+es igual tal cual, como lo ven acá.
+
+294
+00:18:11.490 --> 00:18:14.700
+Pues hi arriba al memento en la cara de la columna
+
+295
+00:18:15.620 --> 00:18:19.780
+dividido entre la altura de la sección de viga,
+
+296
+00:18:19.780 --> 00:18:22.300
+menos el espesor de los patines de la viga.
+
+297
+00:18:24.900 --> 00:18:28.130
+Luego, en el paso ocho, ya empezamos a hacer las
+
+298
+00:18:29.240 --> 00:18:33.460
+verificaciones, en este caso, las herencia por corte
+
+299
+00:18:34.240 --> 00:18:38.900
+de la porción extendida de la placa acá,
+
+300
+00:18:38.900 --> 00:18:41.260
+según la ecuación gu,
+
+301
+00:18:42.310 --> 00:18:45.780
+tengo la resistencia que ofrece tal cual, como vimos
+
+302
+00:18:46.640 --> 00:18:47.740
+en video anterior,
+
+303
+00:18:47.870 --> 00:18:51.740
+luego aquí la misma resistencia expresado en kiloton.
+
+304
+00:18:52.220 --> 00:18:55.460
+Y acá este cuadro siempre les va a informar si estamos
+
+305
+00:18:55.460 --> 00:18:58.100
+cumpliendo o no estamos cumpliendo.
+
+306
+00:18:58.560 --> 00:19:02.820
+En este caso, si colocan pincha la celda aquí,
+
+307
+00:19:02.820 --> 00:19:05.940
+me hace la televisión con base a
+
+308
+00:19:07.450 --> 00:19:11.470
+lo que resiste versus la carga que le estoy colocando.
+
+309
+00:19:12.310 --> 00:19:16.030
+Y la verificación quien es mayor con respecto al otro.
+
+310
+00:19:16.230 --> 00:19:19.590
+Y en caso de que aplique que no se cumpla acá,
+
+311
+00:19:19.590 --> 00:19:21.710
+les va a mostrar el mensaje que no estamos cumpliendo,
+
+312
+00:19:22.380 --> 00:19:24.190
+pero adicional la que no está cumpliendo
+
+313
+00:19:24.420 --> 00:19:25.750
+esta celda que tiene acá.
+
+314
+00:19:25.930 --> 00:19:28.990
+Si la pinchamos, aunque no está activada aquí,
+
+315
+00:19:28.990 --> 00:19:32.990
+les va a recordar que hemos hacer en caso de que no se tenga
+
+316
+00:19:32.990 --> 00:19:36.550
+cumplimiento de esta resistencia con respecto a la carga.
+
+317
+00:19:36.550 --> 00:19:39.390
+Actualmente me dice en qué
+
+318
+00:19:39.960 --> 00:19:43.390
+incremente el espesor de la placa o incrementar la
+
+319
+00:19:43.390 --> 00:19:46.350
+resistencia sedente del material constituyente de la placa.
+
+320
+00:19:46.350 --> 00:19:47.430
+En este caso, estaríamos complet.
+
+321
+00:19:48.120 --> 00:19:49.350
+Luego, en el paso nueve,
+
+322
+00:19:50.220 --> 00:19:52.870
+verificamos la ruptura por portante de la porción
+
+323
+00:19:52.870 --> 00:19:54.030
+extendida de la placa.
+
+324
+00:19:54.750 --> 00:19:59.340
+Aquí calculamos el área neta tal cual con la configuración
+
+325
+00:19:59.340 --> 00:20:02.100
+de tomillas que ya establecemos aquí,
+
+326
+00:20:02.180 --> 00:20:06.740
+colocamos la resistencia atracción del acero, que constituye
+
+327
+00:20:08.590 --> 00:20:12.870
+la propuesta de placa extrema.
+
+328
+00:20:13.320 --> 00:20:18.070
+Luego acá calculamos la resistencia que ofrece la placa
+
+329
+00:20:18.590 --> 00:20:20.590
+a ruptura por fuerza cortante.
+
+330
+00:20:20.750 --> 00:20:23.110
+Y luego acá nuevamente, hacemos el chequeo.
+
+331
+00:20:23.900 --> 00:20:28.230
+Verificamos que esto supera el cortante actuante la fuerza
+
+332
+00:20:28.830 --> 00:20:31.390
+actuante en este caso, verificación de cortante.
+
+333
+00:20:31.930 --> 00:20:33.430
+En este caso, estaríamos cumpliendo.
+
+334
+00:20:33.950 --> 00:20:37.030
+Y en caso de que no aquí les va a aparecer el mensaje que no
+
+335
+00:20:37.030 --> 00:20:40.110
+estamos cumpliendo y adicional aquí les va a decir
+
+336
+00:20:40.110 --> 00:20:43.390
+nuevamente, mira, no estás cumpliendo, tienes dos opciones,
+
+337
+00:20:43.920 --> 00:20:46.350
+incremente el espeso de la placa o aumenta
+
+338
+00:20:46.890 --> 00:20:50.160
+la sentencia del acero que constituye la propuesta de
+
+339
+00:20:50.220 --> 00:20:51.360
+la placa extrem.
+
+340
+00:20:52.450 --> 00:20:56.760
+Luego acá en el paso 11,
+
+341
+00:21:00.430 --> 00:21:03.600
+verificamos la ruptura por corte de los tornillos.
+
+342
+00:21:04.000 --> 00:21:07.440
+Tenemos aquí el coeficiente de reducción de la resistencia.
+
+343
+00:21:07.990 --> 00:21:10.200
+Acá colocamos la resistencia
+
+344
+00:21:11.040 --> 00:21:13.560
+a fuerza cortante de la propuesta de tornillos.
+
+345
+00:21:13.560 --> 00:21:16.320
+En este caso, la tengo que cargada entre 72,
+
+346
+00:21:16.860 --> 00:21:19.320
+eh, mega pascales.
+
+347
+00:21:19.450 --> 00:21:22.840
+Luego aquí calculamos el área correspondiente en función del
+
+348
+00:21:22.840 --> 00:21:26.720
+diámetro que hayan definido para, eh,
+
+349
+00:21:29.790 --> 00:21:31.660
+Los tornillos, okey,
+
+350
+00:21:32.560 --> 00:21:35.100
+si revisamos acá la configuración toma como base
+
+351
+00:21:36.080 --> 00:21:38.780
+el diámetro de la compuesta de de tomillos que haya,
+
+352
+00:21:39.720 --> 00:21:41.100
+eh ejecutado.
+
+353
+00:21:41.470 --> 00:21:44.900
+Luego acá seleccionamos el número de tornillos.
+
+354
+00:21:44.950 --> 00:21:47.620
+Aquí les dejo el mensaje que deben ser cuatro para la
+
+355
+00:21:48.180 --> 00:21:52.020
+y la cuatro es y ocho para la ocho es aquí,
+
+356
+00:21:52.070 --> 00:21:53.980
+selecciona cuál de los dos necesita.
+
+357
+00:21:54.630 --> 00:21:58.180
+Luego se calcula la oferta de resistencia a
+
+358
+00:21:58.180 --> 00:22:01.560
+cortante, eh?
+
+359
+00:22:02.180 --> 00:22:04.160
+Por ruptura de los tornillos, okey?
+
+360
+00:22:04.520 --> 00:22:08.430
+Y se compara con el cortante actuante.
+
+361
+00:22:08.580 --> 00:22:10.470
+Esto lo hicimos en los pasos anteriores.
+
+362
+00:22:11.030 --> 00:22:16.020
+Y acá hacemos la verificación. Cuánto tengo de resistencia?
+
+363
+00:22:16.290 --> 00:22:19.340
+Cuánto tengo de fuerza factor a cortante?
+
+364
+00:22:19.400 --> 00:22:23.220
+En este caso, estaríamos cumpliendo si ninguna novedad.
+
+365
+00:22:23.950 --> 00:22:26.340
+Luego pasamos al paso
+
+366
+00:22:29.040 --> 00:22:32.730
+12 en lo que es el diseño de la placa y
+
+367
+00:22:33.070 --> 00:22:34.530
+los tomillo.
+
+368
+00:22:35.410 --> 00:22:38.730
+Y en este caso, tomando como preferencia la revisión de
+
+369
+00:22:38.730 --> 00:22:41.810
+descarguen y la revisión de aplastamiento,
+
+370
+00:22:43.510 --> 00:22:47.290
+Eh, tomarme consideracion los tornillos,
+
+371
+00:22:47.640 --> 00:22:49.890
+pero esta revisión se hace en dos zonas,
+
+372
+00:22:49.890 --> 00:22:53.210
+se hace en la placa extrema y se hace en el patín
+
+373
+00:22:53.870 --> 00:22:54.970
+de la columna.
+
+374
+00:22:55.530 --> 00:22:58.970
+Entonces acá les aparece la revisión de la placa extrema.
+
+375
+00:22:59.620 --> 00:23:03.400
+Les desaparece la revisión del patín de la
+
+376
+00:23:03.950 --> 00:23:08.680
+columna y los mencionados seque, por ejemplo, o sea columna,
+
+377
+00:23:09.000 --> 00:23:12.160
+o sea con el otro, colocamos aquí, eh,
+
+378
+00:23:12.380 --> 00:23:15.480
+la cantidad de tornillos dos para la cuatro
+
+379
+00:23:17.010 --> 00:23:19.810
+e y la cuatros y cuatro para la
+
+380
+00:23:20.320 --> 00:23:24.730
+conexión o la variable de la play ocho es luego,
+
+381
+00:23:25.590 --> 00:23:28.050
+eh, acá un cálculo similar
+
+382
+00:23:28.960 --> 00:23:30.850
+para los tomillos exteriores,
+
+383
+00:23:31.360 --> 00:23:34.810
+ustedes luego aquí definen la resistencia a la atracción del
+
+384
+00:23:34.860 --> 00:23:38.650
+acero que constituye la placa extrema acá.
+
+385
+00:23:38.650 --> 00:23:41.370
+La voz automáticamente toma el diámetro que hemos definido
+
+386
+00:23:41.400 --> 00:23:46.150
+para los tomillos y luego hace la
+
+387
+00:23:47.890 --> 00:23:52.300
+verificación de qué condición domina si es la condición de
+
+388
+00:23:52.300 --> 00:23:54.820
+descarga o es la condición de aplastamiento tal cual,
+
+389
+00:23:54.820 --> 00:23:58.060
+como lo vimos en el procedimiento en videos
+
+390
+00:23:59.780 --> 00:24:02.700
+anteriores, en este caso,
+
+391
+00:24:02.810 --> 00:24:05.980
+hacemos el cálculo de descargue tal cual la ecuación que
+
+392
+00:24:06.140 --> 00:24:08.900
+vimos En ví anterior.
+
+393
+00:24:09.300 --> 00:24:13.820
+Y luego el cálculo corresponderá al mínimo que existe entre
+
+394
+00:24:13.840 --> 00:24:17.500
+la verificación de descargue okey y la verificación de
+
+395
+00:24:17.500 --> 00:24:21.900
+aplastamiento, o sea, hace un comparativo y dependiendo, eh,
+
+396
+00:24:22.170 --> 00:24:25.620
+qué resultado representa el mínimo de ambas magnitudes toma
+
+397
+00:24:25.650 --> 00:24:29.620
+como referencia, sea para la zona interna y sea para la
+
+398
+00:24:29.620 --> 00:24:30.780
+zona experta.
+
+399
+00:24:31.350 --> 00:24:34.580
+Luego aquí calculamos o está cda les va a calcular,
+
+400
+00:24:34.860 --> 00:24:38.060
+y les dejo aquí la referencia a la ecuación
+
+401
+00:24:40.350 --> 00:24:45.120
+guion 12, la resistencia en este caso, eh,
+
+402
+00:24:45.270 --> 00:24:48.240
+revisando la condición de descargue y la condición
+
+403
+00:24:48.300 --> 00:24:50.830
+de aplastamiento.
+
+404
+00:24:51.600 --> 00:24:54.990
+Luego aquí esto se compara con el cortante factor
+
+405
+00:24:56.030 --> 00:25:00.550
+y aquí les dejase la redición que se verifica acá
+
+406
+00:25:01.090 --> 00:25:03.870
+que la resistencia supere la carga actuante.
+
+407
+00:25:03.890 --> 00:25:05.590
+En este caso, estaríamos cumpliendo
+
+408
+00:25:06.110 --> 00:25:09.670
+y si nos estamos cumpliendo ya los ajustes que corresponden
+
+409
+00:25:10.030 --> 00:25:11.590
+y luego se hace algo similar.
+
+410
+00:25:12.940 --> 00:25:17.530
+Pero con respecto al
+
+411
+00:25:18.310 --> 00:25:22.570
+patín de la columna, hay una variable que
+
+412
+00:25:24.480 --> 00:25:28.790
+entra adicional en consideración y es lo que corresponde al
+
+413
+00:25:28.860 --> 00:25:30.390
+espesor de los patines de la columna.
+
+414
+00:25:30.540 --> 00:25:32.030
+Pero si ven aquí,
+
+415
+00:25:32.030 --> 00:25:34.470
+lo está tomando de la data de entrada que tenemos al
+
+416
+00:25:34.470 --> 00:25:36.270
+principio de la hoja de carta.
+
+417
+00:25:37.430 --> 00:25:39.630
+Entonces sea para la placa extrema,
+
+418
+00:25:40.310 --> 00:25:42.310
+o sea para el patín de la columna,
+
+419
+00:25:43.020 --> 00:25:45.070
+estamos cumpliendo, tenemos novedad.
+
+420
+00:25:45.630 --> 00:25:50.050
+Y ya a partir de acá empieza la verificación
+
+421
+00:25:51.110 --> 00:25:55.770
+de lo que es El diseño de la conexión, pero ya
+
+422
+00:25:56.280 --> 00:26:00.510
+revisando el lado de la columna o las consideraciones
+
+423
+00:26:00.690 --> 00:26:04.150
+correspondientes a la columna.
+
+424
+00:26:04.910 --> 00:26:09.120
+Entonces, qué resulta acá que hemos establecido
+
+425
+00:26:15.080 --> 00:26:18.700
+un diámetro de tornillo que luego en el idea vamos a hacer
+
+426
+00:26:18.700 --> 00:26:23.340
+la mencionada previsión de siete octavos
+
+427
+00:26:25.320 --> 00:26:26.860
+De pulgada, okey,
+
+428
+00:26:27.240 --> 00:26:30.300
+con esto con base a una resistencia a la tracción de se
+
+429
+00:26:31.090 --> 00:26:33.980
+mega pascales, y hemos establecido
+
+430
+00:26:34.680 --> 00:26:39.580
+una placa extrema con un espesor de 25 milímetros
+
+431
+00:26:40.200 --> 00:26:43.340
+con una creencia de 248.
+
+432
+00:26:43.410 --> 00:26:45.500
+Esto aproximadamente es el acero a
+
+433
+00:26:46.010 --> 00:26:50.100
+36 para que se entienda la correlación de resistencia a
+
+434
+00:26:51.670 --> 00:26:53.020
+luego que hemos diseñado,
+
+435
+00:26:53.020 --> 00:26:55.020
+hemos establecido nuestra propuesta de tomillo.
+
+436
+00:26:55.020 --> 00:26:56.780
+Si nuestra propuesta de placa
+
+437
+00:26:57.490 --> 00:27:00.980
+extrema lo siguiente sería hacer la revisión de la columna,
+
+438
+00:27:01.380 --> 00:27:03.380
+y es el apartado que desaparece acá,
+
+439
+00:27:04.910 --> 00:27:08.480
+como el diseño de columna, lo primero, el paso uno,
+
+440
+00:27:08.780 --> 00:27:12.200
+lo que es la excelencia por flexión del patín de columna
+
+441
+00:27:13.910 --> 00:27:17.880
+acá, eh, la hoja de manera automática,
+
+442
+00:27:19.030 --> 00:27:21.880
+toma la y para que se tenga la
+
+443
+00:27:23.200 --> 00:27:25.060
+la información y no se tenga que
+
+444
+00:27:25.140 --> 00:27:26.820
+regresar a una zona anterior.
+
+445
+00:27:27.530 --> 00:27:28.540
+Toma como base,
+
+446
+00:27:30.200 --> 00:27:34.220
+lo que es el ancho de los patines de columna, la distancia
+
+447
+00:27:35.620 --> 00:27:38.660
+h uno y así sub cero tal cual, como las vimos en vídeos,
+
+448
+00:27:39.120 --> 00:27:42.940
+eh anteriores, el g que estamos planteando,
+
+449
+00:27:44.320 --> 00:27:48.340
+eh, los piss correspondientes sean los interiores y los
+
+450
+00:27:49.520 --> 00:27:51.820
+eh exteriores igual.
+
+451
+00:27:51.820 --> 00:27:55.740
+Acá les dejo la referencia que las tablas o la donde
+
+452
+00:27:55.850 --> 00:27:57.260
+aparece la base de cálculo.
+
+453
+00:27:58.020 --> 00:28:02.300
+Y luego acá el programa les va la hoja de Excel cor guijo
+
+454
+00:28:02.840 --> 00:28:07.700
+les establece los parámetros del mecanismo de la línea
+
+455
+00:28:07.700 --> 00:28:11.790
+de excelencia, sea una condición sin tranquilizador
+
+456
+00:28:12.390 --> 00:28:16.590
+o en una condición conr y en función de que
+
+457
+00:28:17.740 --> 00:28:22.490
+estoy implementando una condición o la otra.
+
+458
+00:28:23.080 --> 00:28:26.050
+Ustedes acá en el parámetro de cálculo,
+
+459
+00:28:26.120 --> 00:28:27.970
+ustedes seleccionan cuál de los dos
+
+460
+00:28:29.060 --> 00:28:30.850
+resultados aplica en nuestro caso,
+
+461
+00:28:30.960 --> 00:28:34.730
+estamos haciendo una planeamiento inicial de la conexión sin
+
+462
+00:28:35.110 --> 00:28:39.210
+el digitalizado, por lo cual daríamos seleccionando
+
+463
+00:28:40.480 --> 00:28:42.710
+este parámetro acá.
+
+464
+00:28:42.980 --> 00:28:46.950
+Bien, luego acá ella toma de los cálculos anteriores
+
+465
+00:28:47.610 --> 00:28:50.830
+argiva lo que es el memento en la cara de la columna
+
+466
+00:28:51.700 --> 00:28:54.750
+acá toma como base la resistencia sedente del acero que
+
+467
+00:28:54.950 --> 00:28:57.030
+constituye la columna.
+
+468
+00:28:57.710 --> 00:29:01.270
+Y luego aquí les hace la verificación
+
+469
+00:29:03.850 --> 00:29:07.630
+del espesor mínimo que debería tener el patín de columna,
+
+470
+00:29:08.130 --> 00:29:10.630
+ese cálculo tal cual, como lo vimos en video anterior,
+
+471
+00:29:10.770 --> 00:29:15.630
+la ecuación 13 me dice que
+
+472
+00:29:15.630 --> 00:29:17.950
+como mínimo, debería tener 19,
+
+473
+00:29:17.950 --> 00:29:22.830
+como nuestra columna tiene una propuesta de 20 con más 96 a
+
+474
+00:29:22.830 --> 00:29:24.230
+esa sesión de columna, el espesor de
+
+475
+00:29:24.230 --> 00:29:25.430
+patines de 20 como seis.
+
+476
+00:29:26.110 --> 00:29:28.710
+Y acá esto les indica que estamos hacien,
+
+477
+00:29:28.990 --> 00:29:32.670
+tenemos cumplimiento, okey, mínimo 19 21.
+
+478
+00:29:32.670 --> 00:29:36.590
+Nuestra columna tiene un espesor de patín de 20 como seis,
+
+479
+00:29:36.730 --> 00:29:38.510
+en caso de que no cumplamos aquí,
+
+480
+00:29:38.510 --> 00:29:40.030
+les va a parecer el mensaje.
+
+481
+00:29:42.250 --> 00:29:45.990
+Si no estamos cumpliendo la nomás específica,
+
+482
+00:29:46.380 --> 00:29:50.150
+aumenta la sección de columna para que tengas un espesor que
+
+483
+00:29:50.290 --> 00:29:53.630
+supere el mínimo el mínimo según el resultado de la ecuación
+
+484
+00:29:56.910 --> 00:30:01.370
+o añadir o el requerimiento de placas de continua.
+
+485
+00:30:02.300 --> 00:30:06.530
+Luego yo divido el paso dos en dos zonas bien diferenciadas,
+
+486
+00:30:07.070 --> 00:30:10.810
+lo que es la resistencia de diseño por flexión
+
+487
+00:30:11.230 --> 00:30:12.410
+del patín de la columna.
+
+488
+00:30:12.560 --> 00:30:15.250
+Como vimos en vídeo anterior, eso con base la ecuación
+
+489
+00:30:17.330 --> 00:30:19.700
+6.8 14 aquí, claro,
+
+490
+00:30:19.890 --> 00:30:22.700
+tomarme cuenta que no estoy haciendo la implementación de
+
+491
+00:30:22.700 --> 00:30:24.380
+los visualizadores, okey.
+
+492
+00:30:24.400 --> 00:30:28.660
+Por lo tanto, sería un parámetro al mecanismo de la línea de
+
+493
+00:30:28.660 --> 00:30:32.020
+excelencia sin como a parece claro, tenía la
+
+494
+00:30:32.640 --> 00:30:35.620
+la libertad de tomar esta compuesta de hoja de cálculo que
+
+495
+00:30:35.890 --> 00:30:38.060
+realmente una repuesta y hacerlas
+
+496
+00:30:38.100 --> 00:30:39.260
+mencionadas verificaciones.
+
+497
+00:30:39.420 --> 00:30:42.700
+Y luego aquí calculamos la resistencia requerida.
+
+498
+00:30:42.700 --> 00:30:45.060
+Es lo que llamo yo acá el paso dos b,
+
+499
+00:30:45.610 --> 00:30:48.650
+qué sería la fuerza de diseño en este caso?
+
+500
+00:30:48.650 --> 00:30:52.690
+Fuerza de diseño equivalente asociada o con base
+
+501
+00:30:52.710 --> 00:30:53.810
+al patín de la columna.
+
+502
+00:30:54.250 --> 00:30:56.650
+Y tal cual, como las mencioné en ví anterior,
+
+503
+00:30:57.420 --> 00:30:58.560
+según la ecuación.
+
+504
+00:31:00.160 --> 00:31:04.400
+Y luego en el paso tres en el paso
+
+505
+00:31:05.240 --> 00:31:09.440
+y en el paso cinco, hacemos los estados límites
+
+506
+00:31:10.350 --> 00:31:14.280
+para la actuación de nuestra propuesta de conexión.
+
+507
+00:31:14.360 --> 00:31:16.200
+Y en este caso, haciendo las verificaciones
+
+508
+00:31:17.300 --> 00:31:19.800
+del lado de la columna o tomando consideración a columna.
+
+509
+00:31:19.990 --> 00:31:23.400
+Paso tres para el alma de columna.
+
+510
+00:31:23.780 --> 00:31:28.600
+Sí, visualizadores la resistencia procedencia tomando
+
+511
+00:31:28.630 --> 00:31:30.680
+como base los patines
+
+512
+00:31:32.020 --> 00:31:34.240
+de la sección de dega.
+
+513
+00:31:34.630 --> 00:31:36.640
+Acá seleccionamos el valor.
+
+514
+00:31:37.250 --> 00:31:39.400
+Recordemos, como vimos en video anteriores,
+
+515
+00:31:39.900 --> 00:31:42.720
+que debo considerar para usar cero cinco o que debo
+
+516
+00:31:42.880 --> 00:31:43.880
+considerar para usar uno.
+
+517
+00:31:45.040 --> 00:31:48.960
+Y luego con base a la ecuación
+
+518
+00:31:51.470 --> 00:31:53.800
+Seis, calcular,
+
+519
+00:31:53.800 --> 00:31:56.640
+calculamos la oferta de resistencia y esa oferta de
+
+520
+00:31:56.640 --> 00:31:59.960
+resistencia luego se compara con la carga actuante.
+
+521
+00:32:00.680 --> 00:32:03.440
+Y hacemos la mencionada de verificación aquí tendríamos el
+
+522
+00:32:03.440 --> 00:32:06.600
+espesor ela de la columna, el factor de reducción,
+
+523
+00:32:06.740 --> 00:32:09.880
+el valor de resistencia sedente del acero que constituye la
+
+524
+00:32:09.880 --> 00:32:13.920
+columna, eh, el espesor
+
+525
+00:32:17.440 --> 00:32:19.620
+De los patines de la viga,
+
+526
+00:32:19.760 --> 00:32:23.860
+el espesor que hemos compuesto para la placa extrema aquí.
+
+527
+00:32:23.860 --> 00:32:25.380
+Luego el check que indica,
+
+528
+00:32:25.970 --> 00:32:29.100
+verificamos que la oferta de resistencia última
+
+529
+00:32:29.440 --> 00:32:30.820
+supere la carga actuante.
+
+530
+00:32:30.880 --> 00:32:32.940
+En este caso, estaríamos cumpliendo.
+
+531
+00:32:33.140 --> 00:32:34.580
+Y acá esta cerda les va
+
+532
+00:32:35.340 --> 00:32:37.620
+a la indicación en caso de que no se cumpla,
+
+533
+00:32:38.120 --> 00:32:40.960
+que debemos hacer modificaciones a nuestra propuesta o
+
+534
+00:32:42.840 --> 00:32:46.370
+añadir placas de continuidad ubicadas en el alma
+
+535
+00:32:47.150 --> 00:32:48.530
+de la sección de columna.
+
+536
+00:32:48.850 --> 00:32:50.850
+Entonces, paso tres, hacemos la revisión
+
+537
+00:32:51.470 --> 00:32:54.450
+de la resistencia sedente en el alma de la columna.
+
+538
+00:32:54.880 --> 00:32:59.290
+Paso cuatro, hacemos la revisión para un alma no rigid
+
+539
+00:33:00.110 --> 00:33:01.650
+por pande del alma de la columna,
+
+540
+00:33:02.190 --> 00:33:04.370
+la redundancia en este caso, tomando como base
+
+541
+00:33:05.150 --> 00:33:07.170
+el efecto que tiene el patín
+
+542
+00:33:07.950 --> 00:33:11.170
+de la viga que se está comprimiendo y hace
+
+543
+00:33:12.510 --> 00:33:17.170
+es lo que genera ese escenario de pande.
+
+544
+00:33:18.490 --> 00:33:22.330
+Entonces acá nuevamente, lo voy a establecer la
+
+545
+00:33:22.960 --> 00:33:27.840
+resistencia por pande del alma de columna no
+
+546
+00:33:28.090 --> 00:33:32.340
+rigid aquí la data de entrada sería, eh,
+
+547
+00:33:32.880 --> 00:33:36.750
+el acero, la elasticidad del acero,
+
+548
+00:33:36.750 --> 00:33:38.590
+que es constante indistintamente de los
+
+549
+00:33:39.380 --> 00:33:41.390
+valores de resistencia sedente.
+
+550
+00:33:41.520 --> 00:33:43.790
+Tengo acá la resistencia sedente del acero
+
+551
+00:33:43.790 --> 00:33:44.830
+que constituye la columna.
+
+552
+00:33:45.480 --> 00:33:48.270
+Tengo el espesor del alma. Tengo el espesor de los patines.
+
+553
+00:33:48.270 --> 00:33:49.510
+Tengo este gall tampoco,
+
+554
+00:33:49.510 --> 00:33:53.390
+como se les mencioné en este mismo video hace un rato,
+
+555
+00:33:54.400 --> 00:33:56.550
+tengo el espesor de la columna,
+
+556
+00:33:57.170 --> 00:33:59.590
+eso lo tomo automáticamente de la data de entrada que
+
+557
+00:33:59.790 --> 00:34:00.990
+tenemos allá argiva.
+
+558
+00:34:01.280 --> 00:34:03.110
+Calculamos la distancia h tal cual,
+
+559
+00:34:03.110 --> 00:34:04.230
+como vimos en vídeo anterior,
+
+560
+00:34:04.690 --> 00:34:07.790
+el factor de reducción de cero 75.
+
+561
+00:34:08.470 --> 00:34:12.070
+Y luego en función de donde se ubica la fuerza con respecto
+
+562
+00:34:12.070 --> 00:34:14.430
+al extremo de columna, si está más allá
+
+563
+00:34:15.010 --> 00:34:17.270
+del espesor de columna video o
+
+564
+00:34:18.030 --> 00:34:20.710
+a una distancia menor al espesor de columna de divididos,
+
+565
+00:34:20.900 --> 00:34:25.790
+ustedes lo que hacen es con base la ecuación seis, 19 y seis
+
+566
+00:34:27.250 --> 00:34:32.190
+20 hacer la selección de la condición correspondiente acá.
+
+567
+00:34:32.290 --> 00:34:35.070
+Por eso es que les aparece esta listo desplegarle ustedes
+
+568
+00:34:35.180 --> 00:34:37.790
+este par de resultados y en función de la condición que
+
+569
+00:34:37.790 --> 00:34:40.430
+establezcan para el diseño por la condición que priva del
+
+570
+00:34:40.430 --> 00:34:42.910
+diseño que domina el diseño corrijo,
+
+571
+00:34:43.260 --> 00:34:46.430
+ustedes hacen la selección de la
+
+572
+00:34:47.040 --> 00:34:48.590
+mencionada capacidad.
+
+573
+00:34:48.730 --> 00:34:51.950
+En este caso, vamos a asumir que es una conexión de piso
+
+574
+00:34:52.070 --> 00:34:54.150
+interior tal cual como lo hicimos con la rgs,
+
+575
+00:34:54.250 --> 00:34:58.550
+por lo cual aplicaría la ecuación junto.
+
+576
+00:34:59.880 --> 00:35:01.670
+Luego esta celda que dice check,
+
+577
+00:35:01.770 --> 00:35:04.110
+lo que hace es comparar cuánta resistencia es fresco
+
+578
+00:35:04.250 --> 00:35:05.430
+con base la carga actual.
+
+579
+00:35:06.150 --> 00:35:10.030
+Y acá me dicen si la oferta de resistencia supera la
+
+580
+00:35:10.470 --> 00:35:11.870
+actuante, estaríamos bien.
+
+581
+00:35:12.110 --> 00:35:14.470
+Y si no, no, esperemos bien, y acá está, hacerla,
+
+582
+00:35:14.470 --> 00:35:16.230
+les va a decir que cuando no estemos bien,
+
+583
+00:35:16.810 --> 00:35:19.750
+no recuerda que la norma me dice que, eh,
+
+584
+00:35:21.930 --> 00:35:24.870
+el requerimiento de placas de continuidad ya estaría más que
+
+585
+00:35:24.870 --> 00:35:26.150
+confirmado en este caso,
+
+586
+00:35:26.670 --> 00:35:28.750
+haciendo la revisión del pano del alma de la culpa.
+
+587
+00:35:29.550 --> 00:35:31.350
+Y luego en el paso cinco,
+
+588
+00:35:35.800 --> 00:35:39.930
+hacemos la redición
+
+589
+00:35:42.700 --> 00:35:47.570
+de lo que corresponde
+
+590
+00:35:49.760 --> 00:35:54.690
+a esa deformación tipo arruga, digamos así tipo acordeón,
+
+591
+00:35:54.690 --> 00:35:58.650
+por así decirlo, de alma de la columna.
+
+592
+00:35:59.040 --> 00:36:03.050
+Pero el arma de columna noa y tomando como base
+
+593
+00:36:03.950 --> 00:36:07.170
+lo que es el patín
+
+594
+00:36:07.870 --> 00:36:09.930
+que se comprime de la liga,
+
+595
+00:36:10.110 --> 00:36:15.010
+que es lo que genera el mencionado efecto aquí, por ejemplo,
+
+596
+00:36:15.240 --> 00:36:18.650
+toma de la data de entrada, lo que es
+
+597
+00:36:20.670 --> 00:36:23.370
+el espesor de los
+
+598
+00:36:29.160 --> 00:36:31.230
+Patines de la viga.
+
+599
+00:36:31.600 --> 00:36:34.110
+Tengo acá el espesor de la columna.
+
+600
+00:36:34.680 --> 00:36:37.110
+Tengo el espesor propuesto de la plaque extrema.
+
+601
+00:36:37.520 --> 00:36:40.630
+Tengo acá la variable w tal cual como les esp
+
+602
+00:36:42.010 --> 00:36:44.630
+en la en vídeo anterior,
+
+603
+00:36:44.630 --> 00:36:46.670
+donde hicimos el estudio del procedimiento.
+
+604
+00:36:47.320 --> 00:36:50.230
+Luego tengo aquí lo que es el espesor del alma de la
+
+605
+00:36:50.230 --> 00:36:53.110
+columna, el espesor de los patines de la columna.
+
+606
+00:36:53.400 --> 00:36:57.310
+Tengo acá esa distancia n, tal cual, como vimos
+
+607
+00:36:58.570 --> 00:36:59.750
+en vídeo antes anterior,
+
+608
+00:36:59.750 --> 00:37:01.990
+donde hicimos el estudio del procedimiento
+
+609
+00:37:02.740 --> 00:37:05.070
+para la revisión de la columna para una
+
+610
+00:37:05.300 --> 00:37:06.870
+conexión al tipo plaque estrema.
+
+611
+00:37:07.200 --> 00:37:09.510
+Tengo aquí el factor de reducción.
+
+612
+00:37:09.560 --> 00:37:11.590
+Tengo nuevamente la elasticidad del acero.
+
+613
+00:37:11.590 --> 00:37:13.830
+Tengo la excelencia de acero que constituye la columna
+
+614
+00:37:14.400 --> 00:37:16.870
+tengo la proporción n sobre DC.
+
+615
+00:37:16.880 --> 00:37:21.270
+Recordemos, el video anterior es igual a cero, coma tres.
+
+616
+00:37:21.750 --> 00:37:25.550
+Y luego tengo aquí las tres ofertas de resistencia.
+
+617
+00:37:25.800 --> 00:37:30.750
+Tengo la condición a, según la ecuación sea, hay 22.
+
+618
+00:37:31.180 --> 00:37:35.190
+Esto es cuando tengamos el caso, por ejemplo, de un piso,
+
+619
+00:37:35.490 --> 00:37:40.180
+eh, interior, O tengamos una
+
+620
+00:37:40.210 --> 00:37:43.140
+viga de cubierta, pero les de columna se extiende lo
+
+621
+00:37:43.140 --> 00:37:44.740
+suficiente más allá
+
+622
+00:37:45.480 --> 00:37:48.620
+de de ese medio y tomarme en cuenta la accionar de la
+
+623
+00:37:48.620 --> 00:37:50.180
+mencionada fuerza correspondiente.
+
+624
+00:37:51.140 --> 00:37:55.260
+Y en función de eso, ese caso, o sean los otros dos casos,
+
+625
+00:37:55.260 --> 00:37:57.420
+sea la variable b sea la condición uno,
+
+626
+00:37:57.460 --> 00:38:00.300
+y sea la condición dos donde yo tengo que verificar la
+
+627
+00:38:00.300 --> 00:38:01.860
+proporción n sobre BBC,
+
+628
+00:38:02.000 --> 00:38:04.140
+que por eso aquí la hoja de Excel les hace cálculo.
+
+629
+00:38:05.010 --> 00:38:08.140
+Ustedes proceden a seleccionar cuál de las condiciones de
+
+630
+00:38:08.140 --> 00:38:09.380
+persistencia corresponde.
+
+631
+00:38:09.430 --> 00:38:11.140
+Luego aquí tengo la carga actuante.
+
+632
+00:38:11.140 --> 00:38:13.700
+Ustedes seleccionan aquí cuál corresponden este caso?
+
+633
+00:38:13.700 --> 00:38:17.420
+Vamos con la ecuación 22.
+
+634
+00:38:17.860 --> 00:38:20.540
+Y luego aquí hacemos el mencionado chequeo.
+
+635
+00:38:20.890 --> 00:38:24.490
+Cuánta resistencia ofrece la columna
+
+636
+00:38:25.030 --> 00:38:29.370
+en este caso para esa ese estado de falla,
+
+637
+00:38:30.610 --> 00:38:32.620
+cuánta carga está solicitando ya cal?
+
+638
+00:38:32.620 --> 00:38:35.330
+El che les va a decir que si la resistencia que que se
+
+639
+00:38:35.330 --> 00:38:39.370
+ofrece para ese estado límite supera la carga actuante,
+
+640
+00:38:39.390 --> 00:38:40.410
+no tendríamos novedad.
+
+641
+00:38:40.410 --> 00:38:42.970
+Y en caso de que la tengamos, esta celda acá les va a decir,
+
+642
+00:38:43.360 --> 00:38:44.530
+mira, no estás cumpliendo,
+
+643
+00:38:45.030 --> 00:38:47.890
+es necesario que añadas placas b con continua.
+
+644
+00:38:48.570 --> 00:38:53.470
+Y luego ya en el paso seis de laqui, visión del diseño
+
+645
+00:38:58.380 --> 00:39:02.790
+de la columna aquí
+
+646
+00:39:03.520 --> 00:39:07.310
+calculamos cuántas fuerzas se necesita o la fuerza de diseño
+
+647
+00:39:07.500 --> 00:39:10.810
+para en caso de que aplique la
+
+648
+00:39:12.070 --> 00:39:15.610
+implementación de las placas de continuidad
+
+649
+00:39:16.360 --> 00:39:19.010
+acá la hoja en estas cuatro
+
+650
+00:39:19.730 --> 00:39:21.370
+celdas de hace un resumen
+
+651
+00:39:21.910 --> 00:39:24.410
+de las ofertas de resistencia para los estados
+
+652
+00:39:24.410 --> 00:39:28.490
+correspondientes, flexión del patín de la columna se ven el
+
+653
+00:39:28.600 --> 00:39:30.650
+pano del alma y esa
+
+654
+00:39:31.790 --> 00:39:34.010
+esa deformación tipo acordeón o arrugamiento
+
+655
+00:39:34.670 --> 00:39:38.050
+del alma de la columna ya acá
+
+656
+00:39:38.590 --> 00:39:41.050
+les va a calcular cuál es el mínimo de resistencia
+
+657
+00:39:41.620 --> 00:39:44.930
+entre este, este, este y este.
+
+658
+00:39:46.210 --> 00:39:49.730
+Y luego calcula lo que es la fuerza
+
+659
+00:39:50.730 --> 00:39:54.390
+para el diseño de las placas de continuidad.
+
+660
+00:39:54.410 --> 00:39:56.390
+En este caso, da un valor negativo,
+
+661
+00:39:56.660 --> 00:40:00.580
+dado que tenemos cumplimiento en los estados
+
+662
+00:40:01.180 --> 00:40:05.140
+límites que hemos revisado.
+
+663
+00:40:05.900 --> 00:40:07.460
+Entonces, con esto, ya tenemos
+
+664
+00:40:08.080 --> 00:40:11.860
+un abordaje de la respuesta de la conexión
+
+665
+00:40:12.850 --> 00:40:14.660
+tipo placa extrema.
+
+666
+00:40:14.980 --> 00:40:17.540
+Y con esta propuesta de tomillos
+
+667
+00:40:18.150 --> 00:40:20.700
+distancias espesores de placa, etcétera,
+
+668
+00:40:20.930 --> 00:40:24.280
+iniciamos el proceso de modelado
+
+669
+00:40:26.580 --> 00:40:30.400
+en o apoyándonos con el idea
+
+670
+00:40:31.950 --> 00:40:32.560
+estática.
