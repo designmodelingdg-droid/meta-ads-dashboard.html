@@ -1,0 +1,1277 @@
+WEBVTT
+
+1
+00:00:03.230 --> 00:00:05.910
+Como paso siguiente al estudio del procedimiento
+
+2
+00:00:06.650 --> 00:00:11.280
+de el abordaje estructuración análisis diseño de una
+
+3
+00:00:11.280 --> 00:00:13.040
+conexión tipo placa extremo.
+
+4
+00:00:13.810 --> 00:00:16.120
+Ahora pasemos a la segunda parte del procedimiento
+
+5
+00:00:16.980 --> 00:00:19.240
+que tal cual como lo llama la especificación,
+
+6
+00:00:19.750 --> 00:00:20.960
+corresponde al diseño.
+
+7
+00:00:21.650 --> 00:00:23.110
+Con respecto a la columna.
+
+8
+00:00:24.330 --> 00:00:28.070
+En un primer paso, se me solicita que verifique
+
+9
+00:00:28.890 --> 00:00:33.310
+que el espesor de los patines de la columna de su cf
+
+10
+00:00:34.300 --> 00:00:39.120
+sean mayores o iguales aún este so mínimo.
+
+11
+00:00:39.660 --> 00:00:43.640
+Ese espesor mínimo es función directa del memento en la cara
+
+12
+00:00:43.700 --> 00:00:47.400
+de la columna, y se le suma la incidencia
+
+13
+00:00:48.060 --> 00:00:50.240
+de la resistencia sedente del aero,
+
+14
+00:00:50.240 --> 00:00:53.280
+que constituye la columna y
+
+15
+00:00:55.370 --> 00:00:59.710
+el parámetro correspondiente al mecanismo de la
+
+16
+00:00:59.710 --> 00:01:01.070
+línea de excedencia.
+
+17
+00:01:01.710 --> 00:01:03.450
+La columna ya la tenemos diseñada,
+
+18
+00:01:03.910 --> 00:01:07.330
+ya tiene unos espesores de patines y de alma.
+
+19
+00:01:08.130 --> 00:01:11.890
+Y esta verificación es el paso de larga visión
+
+20
+00:01:12.470 --> 00:01:15.490
+de la conexión de análisis y se de la conexión.
+
+21
+00:01:16.200 --> 00:01:20.970
+Pero ya con respecto a la columna tal cual,
+
+22
+00:01:20.970 --> 00:01:24.930
+como la acabo de mencionar, este su, que es la resistencia
+
+23
+00:01:26.120 --> 00:01:30.410
+sedente del material que constituye la columna y
+
+24
+00:01:30.430 --> 00:01:32.170
+específicamente los patines.
+
+25
+00:01:32.660 --> 00:01:35.650
+Luego tengo acá je el
+
+26
+00:01:36.500 --> 00:01:41.050
+parámetro del mecanismo de la línea de descendencia en este
+
+27
+00:01:41.050 --> 00:01:44.090
+caso correspondiente a un patín de columna
+
+28
+00:01:44.910 --> 00:01:49.210
+sin visualización y te su cf,
+
+29
+00:01:49.870 --> 00:01:53.150
+el espesor del patín de la columna.
+
+30
+00:01:53.580 --> 00:01:56.710
+Qué me dice acá? Si la ecuación seis ocho y un
+
+31
+00:01:56.730 --> 00:01:58.110
+tre no se cumple?
+
+32
+00:01:58.390 --> 00:02:02.560
+O sea, quiere decir que el espesor del patín de la columna
+
+33
+00:02:02.560 --> 00:02:04.760
+propuesta es menor a este espesor.
+
+34
+00:02:05.970 --> 00:02:07.200
+Tengo dos escenarios.
+
+35
+00:02:07.420 --> 00:02:10.640
+Uno, incrementar el tamaño de la columna que sería
+
+36
+00:02:11.030 --> 00:02:16.000
+regresarnos a todo el proceso de análisis y diseño.
+
+37
+00:02:16.000 --> 00:02:20.720
+Quisimos en el módulo uno o también me dicen que en caso de
+
+38
+00:02:20.720 --> 00:02:23.280
+que la primera opción no sea viable,
+
+39
+00:02:23.580 --> 00:02:26.560
+que es la mayoría de los proyectos,
+
+40
+00:02:26.640 --> 00:02:29.580
+o digamos que el cotidiano podría ser, eh,
+
+41
+00:02:32.010 --> 00:02:36.550
+estudiemos la implementación
+
+42
+00:02:37.770 --> 00:02:40.390
+de placas de con continuidad.
+
+43
+00:02:41.640 --> 00:02:44.570
+Acá me dicen si las placas son añadidas
+
+44
+00:02:45.490 --> 00:02:48.130
+a la estructuración de la conexión,
+
+45
+00:02:49.150 --> 00:02:51.290
+me dicen que luego haga la
+
+46
+00:02:51.440 --> 00:02:54.330
+verificación del espesor.
+
+47
+00:02:54.560 --> 00:02:56.210
+Pero tomando en consideración
+
+48
+00:02:57.030 --> 00:03:01.080
+un parámetro de mecanismo de la línea de descendencia
+
+49
+00:03:01.660 --> 00:03:05.200
+en este caso, haciendo la consideración de un patín de
+
+50
+00:03:05.200 --> 00:03:09.760
+columna visualizado y acen la referencia de la tabla seis
+
+51
+00:03:10.080 --> 00:03:11.360
+y la tabla seis junto
+
+52
+00:03:11.390 --> 00:03:15.910
+seis en el paso dos.
+
+53
+00:03:16.210 --> 00:03:18.350
+En el caso de que en el paso uno,
+
+54
+00:03:18.580 --> 00:03:21.200
+tomemos la decisión de añadir las
+
+55
+00:03:22.300 --> 00:03:25.800
+placas de continuidad en este caso para la
+
+56
+00:03:26.730 --> 00:03:29.980
+verificación de la resistencia
+
+57
+00:03:31.740 --> 00:03:33.790
+ascendencia por flexión del patín de columna.
+
+58
+00:03:34.090 --> 00:03:39.030
+Lo que hicimos en el paso, eh anterior, me dicen que termine
+
+59
+00:03:40.170 --> 00:03:45.050
+la fuerza de diseño o
+
+60
+00:03:45.180 --> 00:03:47.330
+larga resistencia re querida,
+
+61
+00:03:48.940 --> 00:03:53.380
+para esos elementos adicionales de visualización
+
+62
+00:03:55.460 --> 00:03:59.180
+a cambio, orientan en la ecuación guion.
+
+63
+00:04:00.650 --> 00:04:04.470
+La resistencia de diseño a flexión del patín de la columna
+
+64
+00:04:05.560 --> 00:04:10.310
+tiene una un arreglo de parámetro similar a como vimos en el
+
+65
+00:04:10.310 --> 00:04:14.230
+video anterior, cuando estábamos abordando al tema asociado
+
+66
+00:04:15.710 --> 00:04:20.050
+al diseño por el método diseño de análisis y diseño por
+
+67
+00:04:20.050 --> 00:04:24.960
+líneas de excelencia donde yo tengo acá la creencia
+
+68
+00:04:25.540 --> 00:04:28.620
+del acero que constituye la columna, el
+
+69
+00:04:29.470 --> 00:04:32.460
+parámetro al mecanismo de la línea de excelencia y el
+
+70
+00:04:32.490 --> 00:04:36.640
+espesor asociado al patín de la columna.
+
+71
+00:04:39.730 --> 00:04:44.530
+Y la fuerza de diseño equivalente para el
+
+72
+00:04:44.530 --> 00:04:46.490
+patín de la columna no es más que tomar
+
+73
+00:04:48.030 --> 00:04:52.520
+este valor de memento y dividirlo entre el peral de la viga
+
+74
+00:04:52.570 --> 00:04:56.080
+menos el espesor de los patines de la viga.
+
+75
+00:04:56.970 --> 00:04:59.640
+Luego me dicen que usando esta resistencia
+
+76
+00:05:00.860 --> 00:05:03.400
+pe queida o la fuerza de diseño para la placa de
+
+77
+00:05:03.400 --> 00:05:06.960
+continuidad, lo ejecute con base a la sección
+
+78
+00:05:08.840 --> 00:05:10.400
+y específicamente en el paso,
+
+79
+00:05:11.020 --> 00:05:14.800
+eso lo veremos más adelante como paso tres.
+
+80
+00:05:15.540 --> 00:05:20.470
+Ya empiezan los pasos correspondiente a los chequeos o
+
+81
+00:05:20.470 --> 00:05:23.950
+los aspectos de aceptación y modificaciones del
+
+82
+00:05:23.950 --> 00:05:27.390
+planteamiento inicial de los elementos que conforman la
+
+83
+00:05:27.390 --> 00:05:30.790
+conexión específicamente en este caso, para
+
+84
+00:05:32.820 --> 00:05:36.440
+la lo que corresponde a la columna paso tres,
+
+85
+00:05:36.990 --> 00:05:41.020
+debo hacer larga visión de larga resistencia
+
+86
+00:05:42.120 --> 00:05:45.870
+local sedente del alma de la columna en este caso,
+
+87
+00:05:46.290 --> 00:05:49.150
+con base a una columna que no tengo elementos de
+
+88
+00:05:49.150 --> 00:05:53.710
+visualización y en consideración con respecto a los
+
+89
+00:05:54.380 --> 00:05:56.190
+patines de la vida,
+
+90
+00:05:57.260 --> 00:06:00.480
+el requisito de resistencia tal cual, como lo dicta acá,
+
+91
+00:06:00.910 --> 00:06:05.080
+dice que este su pfe a fuerza que te vimos
+
+92
+00:06:06.100 --> 00:06:07.400
+en el video anterior,
+
+93
+00:06:07.590 --> 00:06:11.360
+debe ser menor igual a este valor de resistencia última
+
+94
+00:06:11.530 --> 00:06:14.920
+donde la resistencia nominal okey,
+
+95
+00:06:15.770 --> 00:06:18.730
+está definida por la ecuación.
+
+96
+00:06:21.060 --> 00:06:25.070
+Qué tenemos acá o los componentes que definen la mencionada
+
+97
+00:06:25.460 --> 00:06:30.170
+resistencia nominal procedencia local del
+
+98
+00:06:30.240 --> 00:06:34.370
+alma de la colonia está en función directa del acero y la
+
+99
+00:06:34.370 --> 00:06:36.850
+resistencia sedente correspondiente que constituyó la
+
+100
+00:06:36.850 --> 00:06:38.610
+columna, el espesor
+
+101
+00:06:40.430 --> 00:06:43.850
+del alma de la columna, el espesor
+
+102
+00:06:44.990 --> 00:06:49.290
+que sus p de la placa extrema, el espesor
+
+103
+00:06:49.870 --> 00:06:51.410
+de los patines de la viga.
+
+104
+00:06:51.530 --> 00:06:54.090
+Y a esta ecuación se le suma par de variables.
+
+105
+00:06:54.670 --> 00:06:57.640
+Se es usté y case
+
+106
+00:06:59.820 --> 00:07:01.200
+se es usted cómo se define?
+
+107
+00:07:01.220 --> 00:07:04.160
+Me dice que puede tomar, valoro este cero 50 y de uno,
+
+108
+00:07:04.960 --> 00:07:08.640
+y eso va a depender si el extremo final de la columna
+
+109
+00:07:09.180 --> 00:07:13.550
+se separa de el patín superior de la viga
+
+110
+00:07:15.960 --> 00:07:18.220
+en una distancia menor
+
+111
+00:07:19.220 --> 00:07:21.780
+a la mitad de la profundidad de la columna.
+
+112
+00:07:22.280 --> 00:07:25.340
+Si eso es así, uso celos cinco. Si no es así, uso uno.
+
+113
+00:07:25.410 --> 00:07:28.460
+Esto más que todo aplica en el caso de que yo tengo acá una
+
+114
+00:07:28.460 --> 00:07:28.660
+columna,
+
+115
+00:07:34.330 --> 00:07:36.200
+Tengo acá la viga.
+
+116
+00:07:37.970 --> 00:07:39.730
+Y por ejemplo, en el caso de un piso interior,
+
+117
+00:07:40.350 --> 00:07:42.610
+automáticamente sabemos que esa variable, eso,
+
+118
+00:07:42.610 --> 00:07:43.690
+usted va a ser igual a uno,
+
+119
+00:07:44.160 --> 00:07:47.970
+pero cuando ya llegamos a la zona de cubierta al nivel
+
+120
+00:07:48.170 --> 00:07:49.250
+cubierta, por así decirlo,
+
+121
+00:07:49.840 --> 00:07:51.930
+debo medir cuántas distancia se extiende
+
+122
+00:07:52.470 --> 00:07:55.410
+la columna por encima de la elevación final de vigas.
+
+123
+00:07:55.890 --> 00:08:00.290
+Y con base a eso, hacer un comparativo con respecto
+
+124
+00:08:01.590 --> 00:08:05.480
+al al peralte o el espesor de la columna.
+
+125
+00:08:05.800 --> 00:08:07.280
+Y con base de eso hacer la verificación,
+
+126
+00:08:07.340 --> 00:08:09.360
+si es necesario usar hacer los cinco o por el contrario,
+
+127
+00:08:10.060 --> 00:08:12.160
+de manera análoga a los pisos interiores,
+
+128
+00:08:12.390 --> 00:08:16.660
+podemos usar una variable, se subte
+
+129
+00:08:17.880 --> 00:08:21.910
+igual a, aún me dicen acá que si la resistencia,
+
+130
+00:08:23.290 --> 00:08:26.230
+el requerimiento de resistencia según la ecuación
+
+131
+00:08:30.170 --> 00:08:33.270
+no se cumple, me dicen qué debo
+
+132
+00:08:34.870 --> 00:08:39.100
+a nivel de el alma de la columna
+
+133
+00:08:40.440 --> 00:08:43.090
+añadir placas b con continuidad.
+
+134
+00:08:43.610 --> 00:08:46.490
+Entonces, paso tres, hacemos la verificación
+
+135
+00:08:47.830 --> 00:08:49.370
+de la resistencia sedente
+
+136
+00:08:51.070 --> 00:08:54.780
+local en cuanto al alma de la columna y tomando como base
+
+137
+00:08:56.630 --> 00:09:00.170
+los patines de la sección de vida
+
+138
+00:09:01.190 --> 00:09:02.530
+en el paso número cuatro,
+
+139
+00:09:03.910 --> 00:09:07.330
+me piden que haga la revisión para un alma de columna,
+
+140
+00:09:08.070 --> 00:09:12.240
+no rada un alma de columna, no argu
+
+141
+00:09:13.700 --> 00:09:16.160
+la resistencia por pano del alma.
+
+142
+00:09:16.520 --> 00:09:20.540
+Y en este caso, tomando como base el patín a compresión
+
+143
+00:09:21.160 --> 00:09:23.980
+de la viga o el patín, o sea la condición de esfuerzo,
+
+144
+00:09:24.000 --> 00:09:25.980
+la condición de carga eh,
+
+145
+00:09:26.390 --> 00:09:29.940
+donde yo voy a tener un patín de columna que se pensa,
+
+146
+00:09:30.080 --> 00:09:32.780
+se traa que un patín de columna que se cumplen.
+
+147
+00:09:33.300 --> 00:09:36.220
+Entonces, qué me dicen? El requerimiento de resistencia
+
+148
+00:09:36.760 --> 00:09:41.460
+se revisará con base a la ecuación gu
+
+149
+00:09:42.030 --> 00:09:43.380
+donde me dicen que esta fuerza
+
+150
+00:09:44.770 --> 00:09:47.020
+sabemos de donde salemos en el vídeo anterior.
+
+151
+00:09:47.550 --> 00:09:50.540
+Tiene que ser menor igual a una resistencia última que es
+
+152
+00:09:50.540 --> 00:09:53.180
+igual un film multiplicado por una resistencia,
+
+153
+00:09:55.000 --> 00:09:56.900
+eh, nominal.
+
+154
+00:09:57.820 --> 00:10:00.300
+Entonces me dicen que fi a la hora de hacer la revisión
+
+155
+00:10:01.240 --> 00:10:05.380
+del pande, la resistencia por pande del alma de la columna
+
+156
+00:10:05.850 --> 00:10:09.100
+resistencia por pande de alma de columna, no izada.
+
+157
+00:10:09.880 --> 00:10:12.700
+Yo voy a tener una serie de condicionantes para calcular
+
+158
+00:10:13.330 --> 00:10:16.390
+el componente asociado a la resistencia nominal.
+
+159
+00:10:16.410 --> 00:10:18.030
+Sea, calculamos la resistencia nominal,
+
+160
+00:10:18.280 --> 00:10:21.390
+luego lo multiplicamos por la reducción de cero 75.
+
+161
+00:10:21.590 --> 00:10:25.350
+Y es es con que comparamos la carga actuante
+
+162
+00:10:25.870 --> 00:10:29.950
+o la carga de diseño según pimiento de la conexión que está.
+
+163
+00:10:30.710 --> 00:10:32.310
+Entonces va acá una variable edad
+
+164
+00:10:33.440 --> 00:10:37.430
+donde me dicen que esa resistencia nominal va a estar en
+
+165
+00:10:37.430 --> 00:10:39.550
+función de esta ecuación sería la ecuación.
+
+166
+00:10:48.870 --> 00:10:53.780
+Y si vemos las variables
+
+167
+00:10:54.280 --> 00:10:57.260
+que involucren la ecuación, tengo la elasticidad de cero,
+
+168
+00:10:57.400 --> 00:10:59.580
+la creencia del acero que constituye la columna,
+
+169
+00:10:59.850 --> 00:11:02.820
+esta distancia h que llegaremos de que trata y el espesor
+
+170
+00:11:03.360 --> 00:11:05.140
+del arma de la columna, pero que me dice
+
+171
+00:11:05.680 --> 00:11:09.660
+voy a usar la ecuación bio cuando la fuerza aplicada
+
+172
+00:11:11.200 --> 00:11:15.730
+este a una distancia eh, mayor o igual,
+
+173
+00:11:16.990 --> 00:11:21.490
+ah, de ese medio del extremo de la columna es algo similar
+
+174
+00:11:23.010 --> 00:11:26.250
+a como a abordamos, eh,
+
+175
+00:11:27.070 --> 00:11:29.090
+la determinación o la selección de esta variable.
+
+176
+00:11:29.960 --> 00:11:33.850
+Pero acá la diferencia radica es que la distancia ya no se
+
+177
+00:11:33.850 --> 00:11:36.030
+toma como el espesor de columnas,
+
+178
+00:11:36.030 --> 00:11:40.230
+sino como la mitad del espesor de eh columna.
+
+179
+00:11:40.750 --> 00:11:43.350
+Entonces, si es el caso donde lo tengo, una distancia
+
+180
+00:11:45.040 --> 00:11:47.390
+mayor o igual, a veces medio, por ejemplo,
+
+181
+00:11:47.520 --> 00:11:51.150
+aplicaría fijamente para una ah
+
+182
+00:11:53.630 --> 00:11:55.240
+columna de un tisso interior.
+
+183
+00:11:56.190 --> 00:11:59.960
+Este sería la ecuación que debemos usar para calcular esta
+
+184
+00:12:00.110 --> 00:12:02.120
+resistencia nomina.
+
+185
+00:12:02.950 --> 00:12:06.770
+Por otro lado, el caso b sería que donde la fuerza se aplica
+
+186
+00:12:06.810 --> 00:12:10.250
+a una distancia menor a ese medio del extremo de la columna.
+
+187
+00:12:10.790 --> 00:12:13.290
+Es como si hiciéramos la revisión a nivel de cubierta.
+
+188
+00:12:13.530 --> 00:12:15.770
+Y me dicen que en ese caso, la resistencia
+
+189
+00:12:16.800 --> 00:12:21.010
+nominal para pande del arma de la columna sería con base de
+
+190
+00:12:21.010 --> 00:12:22.850
+la ecuación seis guion 20.
+
+191
+00:12:22.900 --> 00:12:24.810
+Cuál es la diferencia entre una y la otra
+
+192
+00:12:24.950 --> 00:12:26.090
+que este multiplicador?
+
+193
+00:12:26.330 --> 00:12:29.330
+Vemos que cuando yo tengo una conexión que se acerca a los
+
+194
+00:12:29.330 --> 00:12:33.370
+extremos de la columna, la resistencia disminuye,
+
+195
+00:12:33.400 --> 00:12:35.610
+pero ya para pisos interiores,
+
+196
+00:12:36.070 --> 00:12:40.650
+la resistencia sería el doble de la condición b.
+
+197
+00:12:41.640 --> 00:12:43.370
+Acá me dicen que esa variable h
+
+198
+00:12:43.950 --> 00:12:47.290
+es igual a la distancia libre que existe entre los
+
+199
+00:12:51.020 --> 00:12:53.910
+Para Patines menos
+
+200
+00:12:54.570 --> 00:12:58.550
+lo que es el espesor de la solda de filete o el radio de
+
+201
+00:12:58.550 --> 00:13:01.600
+esquina, por así decirlo, en este caso de, eh,
+
+202
+00:13:02.200 --> 00:13:05.580
+perfiles laminados.
+
+203
+00:13:05.730 --> 00:13:08.380
+Okey, ya veremos cuando hagamos el cálculo,
+
+204
+00:13:08.640 --> 00:13:11.020
+la definición de dicha magnitud,
+
+205
+00:13:11.370 --> 00:13:14.180
+qué me dicen acá si la resistencia requerida por
+
+206
+00:13:14.180 --> 00:13:17.060
+requerimiento de resistencia según con base la ecuación,
+
+207
+00:13:20.210 --> 00:13:23.540
+esta ecuación que tenemos acá, no la cumplimos.
+
+208
+00:13:23.880 --> 00:13:27.980
+Me dicen que las placas de continuidad
+
+209
+00:13:28.920 --> 00:13:32.880
+ubicadas en el alma de la columna van a ser necesarias.
+
+210
+00:13:34.490 --> 00:13:36.560
+Luego tenemos el paso cinco.
+
+211
+00:13:37.060 --> 00:13:38.800
+El paso cinco no es más que
+
+212
+00:13:39.430 --> 00:13:43.720
+revisar para el caso de un alma de columna no digitalizada.
+
+213
+00:13:44.580 --> 00:13:46.680
+Lo que es esto llevado el español,
+
+214
+00:13:46.780 --> 00:13:50.200
+es como que si el el alma de la columna tiende a jugarse,
+
+215
+00:13:50.740 --> 00:13:53.080
+vea de formarse y presentar unas a serie,
+
+216
+00:13:53.180 --> 00:13:54.880
+una serie de arrugas, por así decirlo.
+
+217
+00:13:55.360 --> 00:13:58.800
+Entonces, esa resistencia a que eso ocurra de forma crítica
+
+218
+00:13:59.970 --> 00:14:04.910
+es lo que define la verificación correspondiente a este paso
+
+219
+00:14:06.060 --> 00:14:08.660
+número, eh, cinco.
+
+220
+00:14:08.940 --> 00:14:13.800
+Y tomando como base, nuevamente, el patín de la viga,
+
+221
+00:14:13.900 --> 00:14:16.960
+que bajo un escenario de cargas bajo un escenario de
+
+222
+00:14:16.960 --> 00:14:20.520
+formación, va a atender a comprimirse, y es lo que hace que
+
+223
+00:14:21.420 --> 00:14:23.040
+sea para la verificación de pande,
+
+224
+00:14:23.200 --> 00:14:25.720
+o sea para la verificación de arrugamiento,
+
+225
+00:14:25.780 --> 00:14:29.400
+por así decir una deformación donde vemos el el alma de la
+
+226
+00:14:29.400 --> 00:14:32.200
+columna arrugándose sería la mencionada
+
+227
+00:14:33.470 --> 00:14:37.760
+verificación acá, el factor de traducción
+
+228
+00:14:38.540 --> 00:14:40.690
+sigue siendo cero, coma
+
+229
+00:14:42.870 --> 00:14:44.830
+y me establecen varias condiciones.
+
+230
+00:14:45.690 --> 00:14:49.910
+Son similares a la verificación de pande del alma,
+
+231
+00:14:50.100 --> 00:14:52.400
+pero ya la ecuación tiene unos
+
+232
+00:14:52.430 --> 00:14:55.200
+componentes adicionales.
+
+233
+00:14:55.560 --> 00:14:58.560
+Entonces, en la condición a donde la fuerza
+
+234
+00:15:00.560 --> 00:15:04.160
+aplicada, este es una distancia mayor o igual,
+
+235
+00:15:05.230 --> 00:15:08.440
+alterarte de la columna divididos desde el extremo de la
+
+236
+00:15:08.440 --> 00:15:12.880
+columna, me dicen que la resistencia nominal hacer igual
+
+237
+00:15:13.720 --> 00:15:14.960
+o debemos usar la ecuación.
+
+238
+00:15:17.310 --> 00:15:19.600
+Esta ecuación tiene varios componentes desconocidos.
+
+239
+00:15:19.690 --> 00:15:22.600
+Tengo el espesor del de la columna, tengo
+
+240
+00:15:23.140 --> 00:15:24.320
+el per arte de la columna.
+
+241
+00:15:25.130 --> 00:15:27.040
+Tengo el espesor
+
+242
+00:15:29.290 --> 00:15:30.630
+de del patín de la columna.
+
+243
+00:15:30.800 --> 00:15:32.670
+Tengo espesor del arma de la columna.
+
+244
+00:15:33.080 --> 00:15:35.030
+Tengo acá la elasticidad del acero,
+
+245
+00:15:35.130 --> 00:15:37.750
+la herencia del acero que constituye la columna tengo,
+
+246
+00:15:37.750 --> 00:15:40.590
+es el espesor de los patines de la columna.
+
+247
+00:15:40.870 --> 00:15:42.550
+Y tengo el espesor del arma de la columna.
+
+248
+00:15:42.770 --> 00:15:46.150
+Hay una variada nueva, la ecuación con base a las que usamos
+
+249
+00:15:46.150 --> 00:15:49.510
+para hacer la verificación de pande del arma de la columna,
+
+250
+00:15:49.690 --> 00:15:54.660
+que es esta variable en Luego la condición
+
+251
+00:15:54.780 --> 00:15:58.690
+b, que sería cuando la fuerza aplique a menos de una
+
+252
+00:15:58.690 --> 00:16:00.090
+distancia iguala de ese medio.
+
+253
+00:16:00.400 --> 00:16:03.330
+Okey, voy a tener para esa variable b, dos ecuaciones.
+
+254
+00:16:03.790 --> 00:16:07.450
+Esa ecuación sería la seis veintis y la,
+
+255
+00:16:09.950 --> 00:16:13.370
+eh, las ecuaciones tienen algunas similitudes, por ejemplo,
+
+256
+00:16:13.440 --> 00:16:15.370
+este componente, este componente,
+
+257
+00:16:15.370 --> 00:16:18.610
+pero si presentan variaciones, es acá acá
+
+258
+00:16:19.650 --> 00:16:22.210
+y acá tengo parámetros similares.
+
+259
+00:16:22.510 --> 00:16:27.370
+El parámetro nuevo sigue siendo esta variable n y acá
+
+260
+00:16:28.050 --> 00:16:32.650
+n o la proporción de nsc, si es menor, igual a cero,
+
+261
+00:16:33.310 --> 00:16:36.250
+usamos esta ecuación y si es mayor a cero,
+
+262
+00:16:37.670 --> 00:16:40.870
+usamos este ecuación, pero quién es n?
+
+263
+00:16:41.150 --> 00:16:45.880
+N lo van a calcular con base a la orientación, eh,
+
+264
+00:16:46.580 --> 00:16:50.440
+que tengo marcada con la notación correspondiente.
+
+265
+00:16:50.860 --> 00:16:54.400
+Me dicen que es igual al ancho
+
+266
+00:16:57.390 --> 00:16:58.890
+Del patín de la viga.
+
+267
+00:16:58.960 --> 00:17:02.610
+Más no más dos veces una distancia do más dos veces
+
+268
+00:17:03.390 --> 00:17:07.210
+el espesor de la placa extrema, tal cual,
+
+269
+00:17:07.210 --> 00:17:09.090
+como les aparece aquí de c.
+
+270
+00:17:09.100 --> 00:17:11.530
+Bueno, se los había mencionado el espesor de la columna
+
+271
+00:17:12.070 --> 00:17:16.890
+de suspect, el espesor de la placa estrema.
+
+272
+00:17:17.090 --> 00:17:18.890
+Y esta variable w w.
+
+273
+00:17:19.520 --> 00:17:22.770
+Corrijo es el, digamos, el espesor
+
+274
+00:17:23.650 --> 00:17:27.230
+de la soldadura de filete o soldadura,
+
+275
+00:17:27.670 --> 00:17:30.510
+o el esfuerzo de la so de la soldadura de hergan
+
+276
+00:17:31.460 --> 00:17:32.800
+en caso de que sea necesario.
+
+277
+00:17:32.820 --> 00:17:33.920
+Ya cuando vemos el cálculo,
+
+278
+00:17:34.040 --> 00:17:35.920
+vemos la definición de la distancia correspondiente.
+
+279
+00:17:36.960 --> 00:17:40.620
+Me dicen qué? Si requisitos de resistencia con base la
+
+280
+00:17:40.660 --> 00:17:45.320
+ecuación no presenta cumplimiento
+
+281
+00:17:45.860 --> 00:17:50.400
+de añadir placas de continuidad en la zona donde se ubica
+
+282
+00:17:51.160 --> 00:17:53.950
+el alma de la col
+
+283
+00:17:55.030 --> 00:17:59.990
+y ya para ir finalizando en el paso seis, me comenta
+
+284
+00:18:01.310 --> 00:18:04.290
+si las placas de
+
+285
+00:18:05.810 --> 00:18:08.010
+utilización son requerías
+
+286
+00:18:10.510 --> 00:18:11.960
+para cualquiera de los
+
+287
+00:18:12.670 --> 00:18:15.800
+estados límites correspondiente a la revisión de la columna.
+
+288
+00:18:17.340 --> 00:18:20.840
+La resistencia pre querida va a ser igual
+
+289
+00:18:21.640 --> 00:18:22.800
+f, ese supo.
+
+290
+00:18:25.580 --> 00:18:28.420
+Y esto corresponde a la fuerza diseño a la fuerza factor
+
+291
+00:18:28.460 --> 00:18:30.020
+actualizada, menos
+
+292
+00:18:33.820 --> 00:18:36.660
+el mínimo de las
+
+293
+00:18:39.250 --> 00:18:42.530
+resistencias o las ofertas de resistencia
+
+294
+00:18:44.710 --> 00:18:47.730
+según los estados que hemos revisado en los
+
+295
+00:18:47.730 --> 00:18:50.090
+pasos anteriores.
+
+296
+00:18:50.190 --> 00:18:53.450
+Por ejemplo, me dice vas seleccionar el mínimo
+
+297
+00:18:55.000 --> 00:18:59.540
+De el resultado del paso dos que era,
+
+298
+00:19:00.680 --> 00:19:05.430
+eh, la revisión por
+
+299
+00:19:05.550 --> 00:19:09.950
+flexión del patín de la columna, el paso tres, la herencia
+
+300
+00:19:10.930 --> 00:19:12.670
+del alma de la columna,
+
+301
+00:19:13.010 --> 00:19:16.390
+el paso cuatro del pande del arma de la columna y el paso
+
+302
+00:19:16.440 --> 00:19:19.830
+cinco correspondiente, eh,
+
+303
+00:19:20.190 --> 00:19:23.830
+a esa deformación tipo arruga del alma de
+
+304
+00:19:24.370 --> 00:19:26.220
+la columna.
+
+305
+00:19:26.860 --> 00:19:31.070
+Entonces vamos a tener uno, dos,
+
+306
+00:19:31.700 --> 00:19:34.250
+tres y cuatro valores
+
+307
+00:19:34.310 --> 00:19:37.060
+de resistencia.
+
+308
+00:19:37.060 --> 00:19:40.420
+Última sí, por la resistencia nominal, el menor de ellos,
+
+309
+00:19:40.960 --> 00:19:42.820
+con diferencia a la fuerza actuante
+
+310
+00:19:43.400 --> 00:19:46.900
+me va a determinar la fuerza que voy de usar para el diseño
+
+311
+00:19:46.900 --> 00:19:51.870
+de esos elementos de digitalización.
+
+312
+00:19:54.560 --> 00:19:56.460
+Me dice que el diseño de esas placas
+
+313
+00:19:57.050 --> 00:19:59.980
+deberá además seguir las orientaciones que
+
+314
+00:20:00.560 --> 00:20:05.260
+me orienta la prohibición sísmica de el capítulo e y las
+
+315
+00:20:05.870 --> 00:20:09.660
+soldaduras con base a lo que orienta la sección
+
+316
+00:20:11.580 --> 00:20:15.650
+y ya como paso final de la revisión de la conexión.
+
+317
+00:20:15.650 --> 00:20:17.450
+Pero tomando como referencia a la columna,
+
+318
+00:20:18.460 --> 00:20:22.130
+hacer la revisión de la zona de panes en función de lo que
+
+319
+00:20:22.130 --> 00:20:26.250
+orienta la sección entre paréntesis uno.
