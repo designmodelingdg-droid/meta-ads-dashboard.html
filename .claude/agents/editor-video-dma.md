@@ -51,6 +51,12 @@ Referencia: intro del video de @sanmunoz.ia «Convertí a Claude en mi editor de
 14. **Transiciones**: desenfoque rápido entre planos, corte seco con flash suave; ritmo de un cambio visual cada 1-2 s en la intro.
 Cuándo: siempre en YouTube (intro de 60-90 s), reels de valor y pauta del Máster/Acero. En promos de temporada (Navidad) se mantiene la capa de temporada y se suman los puntos 2, 3, 4 y 11.
 
+## Música: TODOS los videos la llevan (Dayana, 4-dic-2026: «eso le da más dinamismo»)
+- Pauta y orgánico por igual. Se mezcla bajita debajo de la voz con `video-recursos/scripts/mezclar_musica.sh <video> <navidad|energica|original> <salida>` (−14 LUFS final; la música queda ~20 dB por debajo de la voz).
+- Promos de Navidad: `musica_navidad.py` (campanitas, cascabeles, original y sin derechos). Máster, Acero y reels de valor: `musica_energica.py`. Historias y piezas tranquilas: `musica_original.py`.
+- Antes de entregar: `ffmpeg -af volumedetect` en el cierre (sin voz) tiene que dar ≈ −30 a −40 dB, nunca −91 dB (mudo).
+- Portada: los primeros 0,45 s son la portada (gancho grande + etiqueta del programa, dentro del recorte 3:4, y 240–1680). Los efectos que se disparan por palabra solo cuentan después del gancho.
+
 ## Dónde va cada video aprobado
 - **Pauta**: carpeta de Ester del producto en Drive (ADS › 70% NAVIDAD / MASTER BIM+IA / ESP ACERO), dentro de su formato (Formato 9:16, Formato 1:1). Después se le avisa a Ester para que se lo mande a Fabián.
 - **Orgánico**: Contenido RRSS › INSTAGRAM+FACEBOOK › Reels › carpeta de su fecha.
