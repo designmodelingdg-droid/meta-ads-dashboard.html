@@ -6,7 +6,7 @@ import React from "react";
 import { AbsoluteFill, Img, OffthreadVideo, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
 import { BEBAS, MONT, OR, FPS, F, clamp, Logos } from "./brand";
 import { SELFIES, SelfieData } from "./selfies";
-import { PRO, ProFx } from "./pro-data";
+import { PORTADA_FEED, PRO, ProFx } from "./pro-data";
 import { END } from "./Selfie";
 
 export const SERIF = "SerifLocal";
@@ -18,7 +18,7 @@ if (typeof document !== "undefined") {
 
 const NIGHT = "#071425";
 const GLOW = `0 0 18px rgba(232,137,58,.75), 0 0 46px rgba(232,137,58,.45)`;
-export const proDuration = (id: string) => Math.round((SELFIES[id].dur + END) * FPS);
+export const proDuration = (id: string) => Math.round((SELFIES[id].dur + (PRO[id]?.historia ? 0.4 : END)) * FPS);
 
 type W = { w: string; s: number; e: number };
 const keyOf = (w: string) => w.replace(/^[¿¡"(]+|[?!.,;:…")]+$/g, "").toUpperCase();
@@ -287,6 +287,53 @@ const EndPro: React.FC<{ d: SelfieData; sq: boolean }> = ({ d, sq }) => {
   );
 };
 
+// Portada de reel orgánico al estilo del feed: azul marino con cuadrícula, logo, pastilla, título grande en 3 líneas
+// (la última en naranja) y Gabriel abajo, todo dentro de la franja 3:4 del perfil (y 240–1680).
+export const FeedCover: React.FC<{ id: string; tag?: string; still?: boolean }> = ({ id, tag, still = false }) => {
+  const f = useCurrentFrame(); const p = PORTADA_FEED[id]; const d = SELFIES[id];
+  if (!p) return null;
+  const DUR = 0.5; const t = f / FPS;
+  if (!still && t > DUR + 0.2) return null;
+  const o = still ? 1 : interpolate(t, [DUR, DUR + 0.2], [1, 0], clamp);
+  const size = Math.min(160, 1000 / (Math.max(...p.lineas.map((l) => l.length)) * 0.43));
+  const yT = 450, yP = yT + size * 0.92 * p.lineas.length + 30;
+  return (
+    <AbsoluteFill style={{ opacity: o, background: NIGHT }}>
+      <div style={{ position: "absolute", left: 0, right: 0, top: yP - 120, bottom: 0, overflow: "hidden" }}>
+        <Img src={staticFile(`pro/cover-${id}.jpg`)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 30%" }} />
+        <AbsoluteFill style={{ background: `linear-gradient(180deg, ${NIGHT} 0%, rgba(7,20,37,0) 26%, rgba(7,20,37,0) 70%, rgba(7,20,37,.85) 100%)` }} />
+      </div>
+      <AbsoluteFill style={{ opacity: 0.14, backgroundImage: "linear-gradient(rgba(255,255,255,.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.5) 1px, transparent 1px)", backgroundSize: "54px 54px", height: yP - 60 }} />
+      <Logos y={262} h={62} />
+      {tag && <div style={{ position: "absolute", left: 0, right: 0, top: 372, textAlign: "center" }}>
+        <span style={{ display: "inline-block", fontFamily: MONT, fontWeight: 800, fontSize: 30, letterSpacing: ".06em", color: "#0D1E3A", background: OR, borderRadius: 999, padding: "9px 26px" }}>{tag}</span>
+      </div>}
+      <div style={{ position: "absolute", left: 50, right: 50, top: yT, textAlign: "center" }}>
+        {p.lineas.map((l, i) => (
+          <div key={i} style={{ fontFamily: BEBAS, fontSize: size, lineHeight: 0.92, color: i === p.lineas.length - 1 ? OR : "#fff", textShadow: i === p.lineas.length - 1 ? GLOW : "0 6px 24px rgba(0,0,0,.5)" }}>{l}</div>
+        ))}
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, top: 1560, textAlign: "center" }}>
+        <span style={{ display: "inline-block", fontFamily: MONT, fontWeight: 800, fontSize: 30, letterSpacing: ".08em", color: "#fff", background: "rgba(7,20,37,.85)", border: `2px solid ${OR}`, borderRadius: 999, padding: "9px 28px" }}>{p.pie}</span>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Título fijo de historia: caja azul marino con borde naranja arriba (método de historias del 3-dic), entra con resorte.
+const StoryTitle: React.FC<{ lines: string[]; tag?: string }> = ({ lines, tag }) => {
+  const f = useCurrentFrame(); const k = spring({ frame: f - 3, fps: FPS, config: { damping: 15, stiffness: 160 } });
+  const size = Math.min(92, 920 / (Math.max(...lines.map((l) => l.length)) * 0.44));
+  return (
+    <div style={{ position: "absolute", left: 60, right: 60, top: 250, display: "flex", flexDirection: "column", alignItems: "center", opacity: Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * -30}px) scale(${0.94 + 0.06 * k})` }}>
+      {tag && <div style={{ fontFamily: MONT, fontWeight: 800, fontSize: 26, letterSpacing: ".06em", color: "#0D1E3A", background: OR, borderRadius: 999, padding: "7px 20px", marginBottom: -16, zIndex: 2 }}>{tag}</div>}
+      <div style={{ background: "rgba(7,20,37,.9)", border: `3px solid ${OR}`, borderRadius: 24, padding: "30px 34px 22px", boxShadow: "0 20px 50px rgba(0,0,0,.45), 0 0 30px rgba(232,137,58,.25)", textAlign: "center" }}>
+        {lines.map((l, i) => <div key={i} style={{ fontFamily: BEBAS, fontSize: size, lineHeight: 0.98, color: i === lines.length - 1 ? OR : "#fff", textShadow: i === lines.length - 1 ? GLOW : "none" }}>{l}</div>)}
+      </div>
+    </div>
+  );
+};
+
 export const Pro: React.FC<{ id: string; sq?: boolean }> = ({ id, sq = false }) => {
   const d = SELFIES[id]; const cfg = PRO[id] ?? { fx: [] };
   const f = useCurrentFrame(); const t = f / FPS;
@@ -308,16 +355,16 @@ export const Pro: React.FC<{ id: string; sq?: boolean }> = ({ id, sq = false }) 
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 140% 95% at 50% 40%, rgba(7,20,37,0) 62%, rgba(7,20,37,.35) 100%)" }} />
       <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(7,20,37,0) 50%, rgba(7,20,37,.55) 100%)` }} />
       <Grain />
-      <HookPro d={d} top={sq ? 745 : 1080} sq={sq} />
-      <Kinetic words={ws} keys={new RegExp(d.keys ?? "\\d")} top={sq ? 755 : 1090} sq={sq} from={(d.hookHasta ?? 3) + 0.25} mute={busy} />
+      {cfg.historia ? <StoryTitle lines={cfg.historia} tag={cfg.tag} /> : <HookPro d={d} top={sq ? 745 : 1080} sq={sq} />}
+      <Kinetic words={ws} keys={new RegExp(d.keys ?? "\\d")} top={sq ? 755 : 1090} sq={sq} from={cfg.historia ? 0.1 : (d.hookHasta ?? 3) + 0.25} mute={cfg.historia ? () => false : busy} />
       {fxs.map(({ x, s0 }, i) => x.kind === "glow" ? <GlowName key={i} fx={x} s0={s0} top={sq ? 700 : 420} sq={sq} /> : null)}
       {fxs.map(({ x, s0 }, i) => x.kind === "check" ? <Check key={i} fx={x} s0={s0} ws={body} top={sq ? 470 : 1000} sq={sq} /> : null)}
-      <Glass d={d} bottom={sq ? 24 : 150} />
+      {!cfg.historia && <Glass d={d} bottom={sq ? 24 : 150} />}
       {fxs.map(({ x, s0 }, i) => x.kind === "logos" ? <LogoBurst key={i} fx={x} s0={s0} ws={body} top={sq ? 18 : 110} sq={sq} /> : null)}
       {fxs.map(({ x, s0 }, i) => x.kind === "card" ? <Card key={i} fx={x} s0={s0} sq={sq} /> : null)}
       {fxs.map(({ x, s0 }, i) => x.kind === "photos" ? <Photos key={i} fx={x} s0={s0} sq={sq} /> : null)}
-      <Cover lines={cfg.portada ?? d.hook} tag={cfg.tag} sq={sq} />
-      <EndPro d={d} sq={sq} />
+      {cfg.historia ? null : !sq && PORTADA_FEED[id] ? <FeedCover id={id} tag={cfg.tag} /> : <Cover lines={cfg.portada ?? d.hook} tag={cfg.tag} sq={sq} />}
+      {!cfg.historia && <EndPro d={d} sq={sq} />}
       {H < 0 && null}
     </AbsoluteFill>
   );
