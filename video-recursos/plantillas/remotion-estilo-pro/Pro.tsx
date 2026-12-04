@@ -64,11 +64,11 @@ const Kinetic: React.FC<{ words: W[]; keys: RegExp; top: number; sq: boolean; fr
   const lead = ki >= 0 ? ph.slice(0, ki) : ph;
   const tailW = ki >= 0 ? ph.slice(ki + 1) : [];
   const kk = key ? spring({ frame: f - F(key.s), fps: FPS, config: { damping: 13, stiffness: 190 } }) : 0;
-  const big0 = sq ? 118 : 158;
+  const big0 = sq ? 100 : 158;
   const big = key ? Math.min(big0, (sq ? 900 : 980) / (keyOf(key.w).length * 0.46)) : big0;
   return (
     <div style={{ position: "absolute", left: 50, right: 50, top, display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center" }}>
-      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: sq ? 40 : 50, color: "rgba(255,255,255,.92)", lineHeight: 1.15, textShadow: "0 3px 14px rgba(0,0,0,.7)", minHeight: sq ? 46 : 58 }}>
+      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: sq ? 36 : 50, color: "rgba(255,255,255,.92)", lineHeight: 1.15, textShadow: "0 3px 14px rgba(0,0,0,.7)", minHeight: sq ? 40 : 58 }}>
         {lead.map((x, i) => <span key={i} style={{ opacity: interpolate(t, [x.s - 0.04, x.s + 0.08], [0, 1], clamp) }}>{x.w.replace(/[.,;:]$/, "")} </span>)}
       </div>
       {key && t >= key.s - 0.02 && (
@@ -78,7 +78,7 @@ const Kinetic: React.FC<{ words: W[]; keys: RegExp; top: number; sq: boolean; fr
         </div>
       )}
       {tailW.length > 0 && (
-        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: sq ? 40 : 50, color: "rgba(255,255,255,.92)", lineHeight: 1.15, textShadow: "0 3px 14px rgba(0,0,0,.7)", marginTop: 6 }}>
+        <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: sq ? 36 : 50, color: "rgba(255,255,255,.92)", lineHeight: 1.15, textShadow: "0 3px 14px rgba(0,0,0,.7)", marginTop: 6 }}>
           {tailW.map((x, i) => <span key={i} style={{ opacity: interpolate(t, [x.s - 0.04, x.s + 0.08], [0, 1], clamp) }}>{x.w.replace(/[.,;:]$/, "")} </span>)}
         </div>
       )}
@@ -94,8 +94,8 @@ const HookPro: React.FC<{ d: SelfieData; top: number; sq: boolean }> = ({ d, top
   const o = interpolate(t, [out, out + 0.25], [1, 0], clamp);
   return (
     <div style={{ position: "absolute", left: 40, right: 40, top, textAlign: "center", opacity: o }}>
-      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: sq ? 46 : 60, color: "#fff", opacity: a, transform: `translateY(${(1 - a) * 24}px)`, textShadow: "0 3px 16px rgba(0,0,0,.75)" }}>{d.hook[0].toLowerCase()}</div>
-      <div style={{ fontFamily: BEBAS, fontSize: Math.min(sq ? 104 : 140, (sq ? 900 : 980) / (d.hook[1].length * 0.46)), lineHeight: 0.95, color: OR, textShadow: `${GLOW}, 0 6px 24px rgba(0,0,0,.6)`, transform: `scale(${0.85 + 0.15 * b})`, filter: `blur(${(1 - Math.min(1, b)) * 8}px)`, opacity: Math.min(1, b * 1.5) }}>{d.hook[1]}</div>
+      <div style={{ fontFamily: SERIF, fontStyle: "italic", fontSize: sq ? 38 : 60, color: "#fff", opacity: a, transform: `translateY(${(1 - a) * 24}px)`, textShadow: "0 3px 16px rgba(0,0,0,.75)" }}>{d.hook[0].toLowerCase()}</div>
+      <div style={{ fontFamily: BEBAS, fontSize: Math.min(sq ? 88 : 140, (sq ? 900 : 980) / (d.hook[1].length * 0.46)), lineHeight: 0.95, color: OR, textShadow: `${GLOW}, 0 6px 24px rgba(0,0,0,.6)`, transform: `scale(${0.85 + 0.15 * b})`, filter: `blur(${(1 - Math.min(1, b)) * 8}px)`, opacity: Math.min(1, b * 1.5) }}>{d.hook[1]}</div>
     </div>
   );
 };
@@ -139,7 +139,7 @@ const Check: React.FC<{ fx: Extract<ProFx, { kind: "check" }>; s0: number; ws: W
   const k = spring({ frame: f - a, fps: FPS, config: { damping: 16, stiffness: 160 } });
   const o = interpolate(f, [a + z - 6, a + z], [1, 0], clamp);
   return (
-    <div style={{ position: "absolute", left: 60, right: 60, top, opacity: o * Math.min(1, k * 1.4), transform: `translateY(${(1 - k) * 40}px)` }}>
+    <div style={{ position: "absolute", ...(sq ? { left: 24, width: 390 } : { left: 60, right: 60 }), top, opacity: o * Math.min(1, k * 1.4), transform: `translate${sq ? "X" : "Y"}(${(1 - k) * (sq ? -60 : 40)}px)` }}>
       <div style={{ background: "rgba(7,20,37,.86)", border: "1px solid rgba(255,255,255,.18)", borderRadius: 22, padding: sq ? "18px 26px" : "24px 32px", boxShadow: "0 24px 60px rgba(0,0,0,.5)" }}>
         <div style={{ fontFamily: MONT, fontWeight: 700, fontSize: sq ? 24 : 28, color: "#9FB0C8", letterSpacing: ".04em", marginBottom: 10 }}>{fx.title}</div>
         {fx.items.map((it, i) => {
@@ -149,7 +149,7 @@ const Check: React.FC<{ fx: Extract<ProFx, { kind: "check" }>; s0: number; ws: W
             <div key={i} style={{ display: "flex", alignItems: "center", gap: 16, padding: "6px 0", opacity: on ? 1 : 0.35 }}>
               <div style={{ width: sq ? 34 : 42, height: sq ? 34 : 42, borderRadius: 10, border: `2px solid ${on ? OR : "rgba(255,255,255,.35)"}`, background: on ? OR : "transparent", color: "#0D1E3A",
                 display: "flex", alignItems: "center", justifyContent: "center", fontFamily: MONT, fontWeight: 900, fontSize: sq ? 22 : 28 }}>{on ? "✓" : ""}</div>
-              <div style={{ fontFamily: BEBAS, fontSize: sq ? 50 : 62, color: "#fff", lineHeight: 1 }}>{it.t}</div>
+              <div style={{ fontFamily: BEBAS, fontSize: sq ? 40 : 62, color: "#fff", lineHeight: 1 }}>{it.t}</div>
             </div>
           );
         })}
@@ -163,27 +163,42 @@ const LogoBurst: React.FC<{ fx: Extract<ProFx, { kind: "logos" }>; s0: number; w
   const f = useCurrentFrame(); const t = f / FPS; const a = F(s0); const z = F(fx.dur);
   if (f < a || f > a + z) return null;
   const o = interpolate(f, [a + z - 6, a + z], [1, 0], clamp);
-  const n = fx.items.length; const size = Math.min(sq ? 150 : 190, (sq ? 980 : 1000) / n - 18);
+  const n = fx.items.length; const size = sq ? 132 : Math.min(190, 1000 / n - 18);
+  const tile = (it: typeof fx.items[number], i: number) => {
+    const ti = it.word ? at(ws, it.word, it.nth ?? 1) : s0 + 0.18 * i;
+    const st = F(ti >= 0 ? ti : s0 + 0.18 * i);
+    if (f < st) return <div key={i} style={{ width: size, height: size }} />;
+    const k = spring({ frame: f - st, fps: FPS, config: { damping: 11, stiffness: 170 } });
+    const fl = Math.sin((f + i * 17) / 14) * 6;
+    const dx = sq ? (i % 2 ? 1 : -1) * (1 - k) * 160 : 0;
+    return (
+      <div key={i} style={{ width: size, display: "flex", flexDirection: "column", alignItems: "center", gap: 6, transform: `translate(${dx}px, ${(sq ? 0 : (1 - k) * 120) + fl}px) scale(${0.4 + 0.6 * k}) rotate(${(1 - k) * (i % 2 ? 18 : -18)}deg)`, opacity: Math.min(1, k * 1.6) }}>
+        <div style={{ width: size, height: size, borderRadius: size * 0.22, background: it.bg ?? "rgba(255,255,255,.95)", border: "2px solid rgba(232,137,58,.85)", boxShadow: `0 0 34px rgba(232,137,58,.5), 0 12px 30px rgba(0,0,0,.45)`, display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
+          {it.img ? <Img src={staticFile(it.img)} style={{ width: it.full ? "100%" : "78%", height: it.full ? "100%" : "78%", objectFit: it.full ? "cover" : "contain" }} />
+            : <div style={{ fontFamily: BEBAS, fontSize: size * 0.3, color: "#0D1E3A", textAlign: "center", lineHeight: 0.95, padding: 8 }}>{it.label}</div>}
+        </div>
+        {it.img && it.label && <div style={{ fontFamily: BEBAS, fontSize: sq ? 28 : 36, color: "#fff", textShadow: "0 2px 10px rgba(0,0,0,.8)", textAlign: "center", lineHeight: 1 }}>{it.label}</div>}
+      </div>
+    );
+  };
+  if (sq) {
+    const col = (side: 0 | 1) => (
+      <div style={{ position: "absolute", top: 150, [side ? "right" : "left"]: 34, display: "flex", flexDirection: "column", gap: 18 }}>
+        {fx.items.map((it, i) => (i % 2 === side ? tile(it, i) : null))}
+      </div>
+    );
+    return (
+      <AbsoluteFill style={{ opacity: o }}>
+        {fx.title && <div style={{ position: "absolute", left: 0, right: 0, top, textAlign: "center", fontFamily: BEBAS, fontSize: 40, color: "#fff", textShadow: `${GLOW}, 0 3px 12px rgba(0,0,0,.7)`, opacity: interpolate(f - a, [0, 6], [0, 1], clamp) }}>{fx.title}</div>}
+        {col(0)}{col(1)}
+      </AbsoluteFill>
+    );
+  }
   return (
     <div style={{ position: "absolute", left: 30, right: 30, top, opacity: o, display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
       {fx.title && <div style={{ fontFamily: BEBAS, fontSize: sq ? 44 : 54, color: "#fff", textShadow: `${GLOW}, 0 3px 12px rgba(0,0,0,.7)`, opacity: interpolate(f - a, [0, 6], [0, 1], clamp) }}>{fx.title}</div>}
       <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "nowrap" }}>
-        {fx.items.map((it, i) => {
-          const ti = it.word ? at(ws, it.word, it.nth ?? 1) : s0 + 0.18 * i;
-          const st = F(ti >= 0 ? ti : s0 + 0.18 * i);
-          if (f < st) return <div key={i} style={{ width: size }} />;
-          const k = spring({ frame: f - st, fps: FPS, config: { damping: 11, stiffness: 170 } });
-          const fl = Math.sin((f + i * 17) / 14) * 6;
-          return (
-            <div key={i} style={{ width: size, display: "flex", flexDirection: "column", alignItems: "center", gap: 6, transform: `translateY(${(1 - k) * 120 + fl}px) scale(${0.4 + 0.6 * k}) rotate(${(1 - k) * (i % 2 ? 18 : -18)}deg)`, opacity: Math.min(1, k * 1.6) }}>
-              <div style={{ width: size, height: size, borderRadius: size * 0.22, background: it.bg ?? "rgba(255,255,255,.95)", border: "2px solid rgba(232,137,58,.85)", boxShadow: `0 0 34px rgba(232,137,58,.5), 0 12px 30px rgba(0,0,0,.45)`, display: "flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
-                {it.img ? <Img src={staticFile(it.img)} style={{ width: it.full ? "100%" : "78%", height: it.full ? "100%" : "78%", objectFit: it.full ? "cover" : "contain" }} />
-                  : <div style={{ fontFamily: BEBAS, fontSize: size * 0.3, color: "#0D1E3A", textAlign: "center", lineHeight: 0.95, padding: 8 }}>{it.label}</div>}
-              </div>
-              {it.img && it.label && <div style={{ fontFamily: BEBAS, fontSize: sq ? 30 : 36, color: "#fff", textShadow: "0 2px 10px rgba(0,0,0,.8)", textAlign: "center", lineHeight: 1 }}>{it.label}</div>}
-            </div>
-          );
-        })}
+        {fx.items.map((it, i) => tile(it, i))}
       </div>
     </div>
   );
@@ -288,17 +303,17 @@ export const Pro: React.FC<{ id: string; sq?: boolean }> = ({ id, sq = false }) 
   return (
     <AbsoluteFill style={{ background: NIGHT, overflow: "hidden" }}>
       <AbsoluteFill style={{ transform: `scale(${base + push + 0.01 * (t - Math.max(0, last))})`, transformOrigin: `50% ${d.cara ?? 38}%`, filter: `contrast(1.08) brightness(.9) saturate(.95)` }}>
-        <OffthreadVideo src={staticFile(`selfie/${d.src}`)} style={sq ? { position: "absolute", width: 1080, height: 1920, left: 0, top: d.sqTop ?? -40 } : { width: "100%", height: "100%", objectFit: "cover" }} />
+        <OffthreadVideo src={staticFile(`selfie/${d.src}`)} style={sq ? { position: "absolute", width: 1080, height: 1920, left: 0, top: -300 } : { width: "100%", height: "100%", objectFit: "cover" }} />
       </AbsoluteFill>
       <AbsoluteFill style={{ background: "radial-gradient(ellipse 140% 95% at 50% 40%, rgba(7,20,37,0) 62%, rgba(7,20,37,.35) 100%)" }} />
       <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(7,20,37,0) 50%, rgba(7,20,37,.55) 100%)` }} />
       <Grain />
-      <HookPro d={d} top={sq ? 600 : 1080} sq={sq} />
-      <Kinetic words={ws} keys={new RegExp(d.keys ?? "\\d")} top={sq ? 610 : 1090} sq={sq} from={(d.hookHasta ?? 3) + 0.25} mute={busy} />
-      {fxs.map(({ x, s0 }, i) => x.kind === "glow" ? <GlowName key={i} fx={x} s0={s0} top={sq ? 200 : 420} sq={sq} /> : null)}
-      {fxs.map(({ x, s0 }, i) => x.kind === "check" ? <Check key={i} fx={x} s0={s0} ws={body} top={sq ? 560 : 1000} sq={sq} /> : null)}
+      <HookPro d={d} top={sq ? 745 : 1080} sq={sq} />
+      <Kinetic words={ws} keys={new RegExp(d.keys ?? "\\d")} top={sq ? 755 : 1090} sq={sq} from={(d.hookHasta ?? 3) + 0.25} mute={busy} />
+      {fxs.map(({ x, s0 }, i) => x.kind === "glow" ? <GlowName key={i} fx={x} s0={s0} top={sq ? 700 : 420} sq={sq} /> : null)}
+      {fxs.map(({ x, s0 }, i) => x.kind === "check" ? <Check key={i} fx={x} s0={s0} ws={body} top={sq ? 470 : 1000} sq={sq} /> : null)}
       <Glass d={d} bottom={sq ? 24 : 150} />
-      {fxs.map(({ x, s0 }, i) => x.kind === "logos" ? <LogoBurst key={i} fx={x} s0={s0} ws={body} top={sq ? 30 : 110} sq={sq} /> : null)}
+      {fxs.map(({ x, s0 }, i) => x.kind === "logos" ? <LogoBurst key={i} fx={x} s0={s0} ws={body} top={sq ? 18 : 110} sq={sq} /> : null)}
       {fxs.map(({ x, s0 }, i) => x.kind === "card" ? <Card key={i} fx={x} s0={s0} sq={sq} /> : null)}
       {fxs.map(({ x, s0 }, i) => x.kind === "photos" ? <Photos key={i} fx={x} s0={s0} sq={sq} /> : null)}
       <Cover lines={cfg.portada ?? d.hook} tag={cfg.tag} sq={sq} />
