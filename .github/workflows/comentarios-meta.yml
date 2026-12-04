@@ -61,6 +61,14 @@ jobs:
           else:
               modo, dias = os.environ.get("IN_MODO") or "listar", os.environ.get("IN_DIAS") or "7"
               resp = json.loads(os.environ.get("IN_RESP") or "[]")
+          # Solo valores conocidos: nada raro llega a GITHUB_ENV (un salto de línea inyectaría variables).
+          if modo not in ("listar", "responder"):
+              raise SystemExit(f"modo inválido: {modo!r} (solo listar o responder)")
+          if not str(dias).isdigit() or not 1 <= int(dias) <= 90:
+              raise SystemExit(f"días inválidos: {dias!r} (número entero de 1 a 90)")
+          dias = str(int(dias))
+          if not isinstance(resp, list):
+              raise SystemExit("respuestas debe ser una lista")
           print("MODO:", modo, "| DÍAS:", dias, "| respuestas:", len(resp))
           with open(os.environ["GITHUB_ENV"], "a") as f:
               f.write(f"MODO={modo}\nDIAS={dias}\n")
