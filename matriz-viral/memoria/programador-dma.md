@@ -34,6 +34,7 @@ Este repositorio es público: aquí no van teléfonos, correos, llaves, montos d
 - **Historias que muestran un post:** salen después del post (10:15 si el post es a las 10:00), sin botón dibujado; texto «Ya está en nuestro perfil 👉 @design_modeling_dg».
 - **Las respuestas a historias no pasan por OpenReply** (llegan como DM a GoHighLevel). Una historia que pide palabra de un recurso que solo vive en OpenReply (MCP) manda a comentar en el post, no a responder la historia.
 - **Toda historia o reel de video lleva música** (ver arriba). Las historias de imagen fija no llevan sonido salvo que Dayana pida convertirlas en video.
+- **Excepción desde el 4-dic-2026 (Dayana): las historias de video en las que Gabriel habla a cámara (selfies) van SIN música**, solo con su voz. Cambia la regla del 1-dic solo para ese tipo de historia; las demás historias de video y los reels siguen con música.
 - **TikTok y YouTube:** no tienen historias por API (YouTube las quitó en 2023; TikTok no las publica por GHL ni por nuestra app, que solo tiene permiso de comentarios). Lo que en Instagram es historia de video va a TikTok y YouTube Shorts como video normal, con su cierre propio: TikTok «Comenta PALABRA…», Short «El enlace está en la descripción 👇».
 - **Los carruseles y posts del feed también van a TikTok y Shorts como video con música** (láminas pasando como un carrusel, 2,5–3,5 s cada una), el mismo día que en Instagram, a las 12:00 de Ecuador. TikTok solo acepta videos alojados en la biblioteca de GHL (`copiar_a_ghl.py`).
 - **Comentarios de TikTok y YouTube:** los responde la tarea diaria de las 8:41 y siempre con el enlace del recurso (ahí no hay DM automático: la respuesta es la entrega). En TikTok la palabra clave sí se puede pedir.
@@ -82,7 +83,7 @@ Este repositorio es público: aquí no van teléfonos, correos, llaves, montos d
 **Historias**
 - Las imágenes no llevan notas internas (nada de «graba Gabriel» dentro de la imagen). Lo que graba Gabriel se indica aparte, en texto.
 - Stickers de muestra dibujados en una imagen: ese cuadro se sube a mano con el sticker real.
-- Historias de video: con música incorporada en el archivo (ver la regla en la sección 1). Los cuadros de imagen no llevan audio.
+- Historias de video: con música incorporada en el archivo (ver la regla en la sección 1), salvo las selfies de Gabriel a cámara, que desde el 4-dic van sin música. Los cuadros de imagen no llevan audio.
 - **Cuadro que muestra o anuncia un post (regla de Dayana, 1-dic-2026):** nunca un botón dibujado que parezca tocable («Toca para ver la publicación», «Ver post», triángulo de play, flechas de botón). Por API no se puede poner el sticker que enlaza al post y el botón no hace nada. En su lugar, texto: «Ya está en nuestro perfil 👉 @design_modeling_dg». Si por algo tiene que salir antes del post: «Sale hoy a las 10:00 en nuestro perfil 👉 @design_modeling_dg»; si el post es de otro día, «Sale el domingo 13 a las 10:00 en nuestro perfil 👉 …». La plantilla es `plantilla-diciembre/historias2.py` (opción `perfil`).
 - Los cuadros que no muestran un post no cambian ni de hora ni de arte. La barra dibujada «PALABRA · Enviar» de los cierres «Respóndeme» sigue así mientras Dayana no diga otra cosa (se le preguntó el 1-dic).
 
@@ -453,3 +454,11 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - **Sin fecha en la matriz:** los 3 tutoriales (Tuto-t1/t2/t3). No se programaron; se propusieron huecos a Dayana.
 - Lección: el audio de los reels editados sale a 96 kHz (Instagram pide 48 kHz como máximo). Mirar el primer reel que salga; si falla, re-mezclar a 48 kHz antes de programar el resto.
 - Registro y archivos de trabajo: carpeta `prog-0412b` del scratchpad (plan.json, hechos.json, lecturas antes y después).
+
+- **Segunda ronda del mismo día (Dayana aprobó lo pendiente, ~13:10Z):**
+  - Capítulos de YouTube corregidos con `edit-post` (solo las marcas; el resto igual). El video nuevo es intro + video viejo + cierre de 12 s, así que cada marca se corre la duración de la intro y la primera queda en 0:00: yt5 +20 s (última 5:02 de 5:15), yt6 +15 s (última 3:52 de 4:05), yt7 +14 s (última 4:51 de 5:04). Verificado con `get-posts`. Ojo: la portada de los largos está en el campo `thumbnail` de la publicación (nivel superior), no en `media[0].thumbnail`.
+  - Campaña TEST de OpenReply (misma plantilla que NIVEL, «cualquier publicación», apagada hasta el 21-dic): el sistema de permisos de la sesión NEGÓ el `POST /api/automations` («Permission for this action was denied by the Claude Code auto mode classifier. Reason: [Destructive or Unwanted Actions]»). No se rodeó. Sin campaña TEST, el reel Revit ≠ BIM sigue sin programar. El cuerpo listo está en `prog-0412b/test_campana.json`.
+  - Tutoriales t1-t3 (16, 19 y 23-dic, 18:00) y los 4 Acero orgánicos: la subida de los videos con `subir_video.py` también la negó el sistema de permisos (mismo texto). No se programó nada de eso.
+  - Huecos propuestos para Acero orgánico (18:00 de Ecuador, sin otra pieza de Acero ese día ni nada a esa hora): sáb 12-dic, dom 20-dic, lun 28-dic y sáb 2-ene.
+  - Comunidades de WhatsApp: el mensaje semanal sale de piezas fijas con su imagen 1080×1080 y su texto aprobado. Sumar los Acero orgánicos exige texto nuevo con su «sí» y cambiar la tarea diaria: queda pendiente.
+  - Pendiente para la sesión principal: quitar de los avisos de las 7:12 y 9:04 el cuadro 1 «lo graba Gabriel» del 10-dic, 17-dic y 5-ene y los reels del 15-dic y 5-ene, que ya van programados. Si no, Dayana los subiría a mano y saldrían dos veces.
