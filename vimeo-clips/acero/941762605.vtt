@@ -1,0 +1,9777 @@
+WEBVTT
+
+1
+00:00:02.660 --> 00:00:04.440
+Buenas noches estimados como están,
+
+2
+00:00:04.680 --> 00:00:06.760
+espero se encuentren muy bien el día de hoy.
+
+3
+00:00:07.800 --> 00:00:09.540
+Hoy estamos en 24 de noviembre,
+
+4
+00:00:09.550 --> 00:00:12.260
+22 para nuestra clase número tres,
+
+5
+00:00:13.000 --> 00:00:16.020
+le hace número tres que va a estar enfocada en lo que es el
+
+6
+00:00:16.020 --> 00:00:17.460
+modelado, nuestra fase una,
+
+7
+00:00:17.460 --> 00:00:20.140
+el modelado matemático en robo de estructura de análisis
+
+8
+00:00:21.090 --> 00:00:24.540
+ante la imposición de cargas gravitatorias
+
+9
+00:00:26.830 --> 00:00:29.740
+antes de comenzar, por favor, me confirman
+
+10
+00:00:30.280 --> 00:00:32.020
+si se está escuchando, eh,
+
+11
+00:00:32.360 --> 00:00:36.780
+si me está escuchando y se se está visualizando la pantalla,
+
+12
+00:00:36.780 --> 00:00:39.100
+por favor le arrancamos con la clase del día de hoy.
+
+13
+00:00:40.570 --> 00:00:41.630
+Me indican, por favor,
+
+14
+00:00:45.540 --> 00:00:47.480
+si me están escuchando, si todo esto,
+
+15
+00:00:47.480 --> 00:00:49.040
+okey y arrancamos con la clase,
+
+16
+00:00:57.080 --> 00:00:58.240
+entiendo que sí.
+
+17
+00:00:59.120 --> 00:01:03.520
+Perfecto, perfecto. Listo. Buenas noches, playa. Perfecto.
+
+18
+00:01:03.520 --> 00:01:06.640
+Buenas noches, Sergio. Buenas noches a todos.
+
+19
+00:01:07.440 --> 00:01:10.440
+Entonces vamos a arrancar, por favor.
+
+20
+00:01:10.940 --> 00:01:12.920
+Yo les compartí en el grupo de whatsapp
+
+21
+00:01:13.700 --> 00:01:15.520
+en mi grupo de whatsapp de la formación.
+
+22
+00:01:16.250 --> 00:01:19.880
+Igual forma. Yo lo voy a a compartir en
+
+23
+00:01:21.600 --> 00:01:24.470
+en de la Dola virtual virtual.
+
+24
+00:01:25.090 --> 00:01:29.870
+Sí. Y le compartí este modelo de autocar perfecto,
+
+25
+00:01:29.900 --> 00:01:31.230
+Juan, muchas gracias.
+
+26
+00:01:31.700 --> 00:01:33.470
+Este modelo de autocat se los
+
+27
+00:01:33.470 --> 00:01:34.670
+compartí en el grupo de whatsapp.
+
+28
+00:01:36.450 --> 00:01:38.030
+Oh, lo voy a subir en la doble virtual,
+
+29
+00:01:38.300 --> 00:01:40.830
+pero lo compartí en grupo de whatsapp para los participantes
+
+30
+00:01:40.850 --> 00:01:44.110
+que lo eh, eh que gustaría
+
+31
+00:01:44.830 --> 00:01:48.630
+o lo que les gustaría, eh, visualizar ahorita puedo tocar
+
+32
+00:01:49.390 --> 00:01:52.310
+o sin embargo, mi recomendación es que lo visualize en una
+
+33
+00:01:52.310 --> 00:01:53.870
+vez finalizada para que puedan
+
+34
+00:01:54.430 --> 00:01:55.990
+entender lo que hemos a hacer el día de hoy.
+
+35
+00:01:56.540 --> 00:01:58.950
+Okey, este es un me anina de tres niveles,
+
+36
+00:01:58.980 --> 00:02:03.070
+algo muy entre comida simple sencillo en su geometría largo
+
+37
+00:02:03.070 --> 00:02:04.630
+por ancho, una forma rectangular,
+
+38
+00:02:05.440 --> 00:02:06.930
+pero que nos va a dar la idea.
+
+39
+00:02:07.630 --> 00:02:09.610
+Nos va a dar la idea de cómo desarrollar
+
+40
+00:02:10.400 --> 00:02:12.620
+en un principio las estructuras de acero.
+
+41
+00:02:12.950 --> 00:02:14.380
+Luego de culminar esto,
+
+42
+00:02:14.380 --> 00:02:16.660
+vamos a realizar ya una edificación irregular
+
+43
+00:02:16.760 --> 00:02:17.780
+de cinco niveles.
+
+44
+00:02:18.590 --> 00:02:19.640
+Este tipo de modelo,
+
+45
+00:02:19.640 --> 00:02:22.960
+lo vamos a desarrollar a través de la imposición de cargas
+
+46
+00:02:23.950 --> 00:02:26.960
+gravitatorias solo gravitatorias porque quiero que vean el
+
+47
+00:02:26.960 --> 00:02:30.680
+proceso en la fase analítica a travé del meta de cargas
+
+48
+00:02:30.680 --> 00:02:32.760
+mientras la estructura irregular la vamos
+
+49
+00:02:32.760 --> 00:02:34.040
+hacer cargas gravitatorias.
+
+50
+00:02:34.440 --> 00:02:39.130
+Y también lo vamos a hacer en fase dinámica aquí.
+
+51
+00:02:39.130 --> 00:02:40.130
+No voy a indic, eh?
+
+52
+00:02:40.390 --> 00:02:43.890
+Voy a a imponer lo que es la una escalera,
+
+53
+00:02:45.040 --> 00:02:47.810
+sino netamente este modelo sencillo.
+
+54
+00:02:48.650 --> 00:02:51.090
+Y obviamente cuando estemos en la edificación,
+
+55
+00:02:51.110 --> 00:02:53.690
+si vamos a trabajar la edificación de cinco niveles
+
+56
+00:02:53.690 --> 00:02:55.650
+irregular, si vamos a trabajar con una escalera,
+
+57
+00:02:56.140 --> 00:02:58.130
+vamos a trabajar con un mlo de ascensor.
+
+58
+00:02:58.320 --> 00:03:01.320
+Okey? Entonces este es el primer modelo que nosotros
+
+59
+00:03:01.320 --> 00:03:02.760
+vamos a desarrollar.
+
+60
+00:03:03.120 --> 00:03:05.480
+Entonces, lo que trata la clase del día de hoy es,
+
+61
+00:03:06.300 --> 00:03:08.120
+voy a aprovechar, inclusive lo voy a
+
+62
+00:03:08.120 --> 00:03:09.400
+compartir aquí por el chat.
+
+63
+00:03:10.750 --> 00:03:13.250
+Voy compartirlo acá por el chat para que ustedes lo puedan
+
+64
+00:03:14.160 --> 00:03:18.110
+tenerme un segundo acá tu, tu, tu,
+
+65
+00:03:18.280 --> 00:03:20.670
+vamos a buscarlo por aquí.
+
+66
+00:03:23.010 --> 00:03:25.620
+Este modelo autocat
+
+67
+00:03:26.750 --> 00:03:28.010
+ya ahí lo envía el chat.
+
+68
+00:03:28.150 --> 00:03:32.070
+Ok, entonces este es el modelo que compartí por el
+
+69
+00:03:32.070 --> 00:03:33.270
+chat de de zoom.
+
+70
+00:03:33.270 --> 00:03:35.070
+También lo compartí por el chato de whatsapp igual.
+
+71
+00:03:35.070 --> 00:03:36.110
+No se preocupe en este lugar,
+
+72
+00:03:36.110 --> 00:03:38.430
+compartir en el lado la virtual, de modo lo que da,
+
+73
+00:03:38.430 --> 00:03:40.590
+voy a desarrollar el día de hoy en la próxima clase
+
+74
+00:03:41.170 --> 00:03:45.900
+que va a ser un un punto de partida
+
+75
+00:03:46.450 --> 00:03:48.980
+para que nosotros podemos desarrollar lo que es una
+
+76
+00:03:49.220 --> 00:03:51.460
+edificación, una edificación,
+
+77
+00:03:57.880 --> 00:03:59.890
+okey, una edificación irregular,
+
+78
+00:04:00.160 --> 00:04:02.770
+pero esta vamos a arrancar con esta.
+
+79
+00:04:02.870 --> 00:04:05.490
+Si, lo que vamos a ver en la clase de hoy, clase,
+
+80
+00:04:05.800 --> 00:04:07.890
+esto vendría a ser la clase número tres que
+
+81
+00:04:07.890 --> 00:04:08.930
+estamos desarrollando.
+
+82
+00:04:09.600 --> 00:04:12.530
+Estamos trabajando el día de hoy, colocarlo aquí
+
+83
+00:04:16.540 --> 00:04:20.830
+un segundo mientras los participantes listo.
+
+84
+00:04:21.230 --> 00:04:23.870
+Entonces la clase número tres, clase número tres,
+
+85
+00:04:24.580 --> 00:04:28.110
+nuestra formación, vamos a desarrollar
+
+86
+00:04:29.140 --> 00:04:31.780
+y vamos a estar tomando como punto de partida
+
+87
+00:04:32.440 --> 00:04:34.700
+hoy 24 11 de
+
+88
+00:04:36.600 --> 00:04:39.500
+vamos a continuar con la fase
+
+89
+00:04:40.280 --> 00:04:42.260
+de fase uno.
+
+90
+00:04:45.630 --> 00:04:48.850
+El desarrollo de nuestro modelo matemáticos es lo que vamos
+
+91
+00:04:48.850 --> 00:04:50.410
+hacer desarrollo
+
+92
+00:04:54.340 --> 00:04:55.720
+de modelo
+
+93
+00:04:59.340 --> 00:05:01.990
+acá, modelo matemático.
+
+94
+00:05:03.310 --> 00:05:08.190
+Y lo vamos a utilizar este primer entre tú millas.
+
+95
+00:05:08.550 --> 00:05:10.270
+Proyecto que vamos a desarrollar,
+
+96
+00:05:10.930 --> 00:05:13.990
+lo vamos a emplear de este autocar.
+
+97
+00:05:15.690 --> 00:05:17.870
+Es decir, no lo que da auto total.
+
+98
+00:05:18.040 --> 00:05:22.030
+Vamos a trabajar una imper per
+
+99
+00:05:26.210 --> 00:05:29.710
+okey, lo que vamos a hacer nuestro primer proyecto,
+
+100
+00:05:30.490 --> 00:05:34.860
+todo el proyecto que vamos a desarrollar lo aquí.
+
+101
+00:05:35.320 --> 00:05:38.190
+El proyecto en cuestión
+
+102
+00:05:40.220 --> 00:05:44.630
+va a ser un mesa, niña
+
+103
+00:05:46.390 --> 00:05:50.570
+sí, de tres niveles, algo sencillo para arrancar
+
+104
+00:05:51.390 --> 00:05:52.570
+con esta especialización.
+
+105
+00:05:52.810 --> 00:05:56.930
+Y luego lo vamos a desarrollar con una edificación
+
+106
+00:05:56.980 --> 00:06:01.480
+irregular, un análisis completo tanto de cargos habit.
+
+107
+00:06:01.880 --> 00:06:05.290
+Entonces el me sanine este proyecto ante
+
+108
+00:06:06.150 --> 00:06:08.130
+solicitaciones gravit gravitatorias.
+
+109
+00:06:08.130 --> 00:06:10.130
+Mientras que la edificación va a ser solicitaciones
+
+110
+00:06:10.130 --> 00:06:13.970
+gravitatorias y diseños es resistentes, solicitaciones
+
+111
+00:06:16.510 --> 00:06:20.140
+es okey.
+
+112
+00:06:20.940 --> 00:06:22.900
+Entonces, qué es lo primero que vamos a hacer?
+
+113
+00:06:22.920 --> 00:06:25.900
+Lo primero que nosotros vamos a a desarrollar
+
+114
+00:06:26.850 --> 00:06:29.750
+en nuestro primer paso es la interoperabilidad.
+
+115
+00:06:30.130 --> 00:06:34.390
+Existe interoperabilidad,
+
+116
+00:06:35.410 --> 00:06:38.770
+existe entre autocat
+
+117
+00:06:39.930 --> 00:06:42.930
+y robot de estructura, el análisis autocat
+
+118
+00:06:44.280 --> 00:06:47.270
+aquí y robot estructural análisis.
+
+119
+00:06:47.570 --> 00:06:51.430
+Ok, recuerden que, como vimos en la clase pasada,
+
+120
+00:06:51.930 --> 00:06:54.150
+el primer paso que nosotros debemos
+
+121
+00:06:55.590 --> 00:06:57.460
+tomar en cuenta en esta fase uno,
+
+122
+00:06:58.030 --> 00:07:01.820
+recordando un poquito la fase y que mira la clase pasada,
+
+123
+00:07:01.820 --> 00:07:04.580
+perdón en que les compartí era la configuración
+
+124
+00:07:04.660 --> 00:07:05.740
+y parámetros del proyecto.
+
+125
+00:07:05.940 --> 00:07:08.580
+Y habíamos el tema de estructuración y consideración ade,
+
+126
+00:07:08.580 --> 00:07:11.100
+cuál del diseño, los conceptos de pred,
+
+127
+00:07:11.100 --> 00:07:13.860
+dimensionado o los conceptos de selección de perfiles y
+
+128
+00:07:13.860 --> 00:07:17.420
+demás que lo voy a desarrollar para la edificación irregular
+
+129
+00:07:17.910 --> 00:07:20.380
+aquí voy a ir directo a lo que es la definición de
+
+130
+00:07:20.410 --> 00:07:22.020
+ejes y niveles.
+
+131
+00:07:22.020 --> 00:07:26.060
+Vamos a ir a este apartado a continuación, no, pero
+
+132
+00:07:26.810 --> 00:07:28.020
+para ir a este apartado,
+
+133
+00:07:29.090 --> 00:07:31.510
+voy a cumplir con este concepto el
+
+134
+00:07:31.510 --> 00:07:32.950
+interoperabilidad de programas.
+
+135
+00:07:33.010 --> 00:07:36.150
+En nuestro caso, vamos a trabajar primero como tocar ya
+
+136
+00:07:36.770 --> 00:07:40.790
+de autocat o nos vamos a traer nuestro modelo desde AutoCAD
+
+137
+00:07:41.500 --> 00:07:44.620
+y desde autocat como tal, vamos a
+
+138
+00:07:45.670 --> 00:07:48.710
+a trabajar en función de ese modelo espacial.
+
+139
+00:07:49.330 --> 00:07:52.350
+Si ese modelo espacial como tal en robo,
+
+140
+00:07:52.350 --> 00:07:55.910
+estructura de análisis, entonces ese modelo que está acá,
+
+141
+00:07:56.430 --> 00:07:58.990
+fíjense que es un modelo que tiene una condición
+
+142
+00:07:59.670 --> 00:08:01.710
+y les voy a dar la descripción rápida.
+
+143
+00:08:02.490 --> 00:08:05.960
+Tiene un área por nivel, colocar aquí un área
+
+144
+00:08:07.070 --> 00:08:10.370
+por nivel de 336 pro
+
+145
+00:08:10.440 --> 00:08:12.850
+336 metros cuadrados.
+
+146
+00:08:13.480 --> 00:08:17.650
+Okay, tenemos una altura entre piso, altura
+
+147
+00:08:18.940 --> 00:08:22.970
+entre piso aquí, el piso de 0.5
+
+148
+00:08:27.530 --> 00:08:31.230
+metros, la distancia o separación
+
+149
+00:08:32.790 --> 00:08:35.290
+que le voy a llamar a los módulos y ya van a entender el
+
+150
+00:08:35.290 --> 00:08:38.490
+porque la separación del módulo
+
+151
+00:08:39.320 --> 00:08:42.640
+ven a hacer una separación de,
+
+152
+00:08:43.300 --> 00:08:46.240
+eh cinco como a seis metros, okay,
+
+153
+00:08:47.940 --> 00:08:52.650
+la carga que va a soportar cada entrepiso del
+
+154
+00:08:52.820 --> 00:08:56.400
+meino o la carga, vamos a máxima.
+
+155
+00:08:57.060 --> 00:08:59.160
+Va a tener una condición de valor de
+
+156
+00:09:00.290 --> 00:09:03.480
+500 kilogramos por metro cuadrado.
+
+157
+00:09:05.620 --> 00:09:10.130
+Okey? Y vamos a trabajar un tipo de material
+
+158
+00:09:10.530 --> 00:09:14.850
+a tm a 36 y perfiles.
+
+159
+00:09:14.850 --> 00:09:17.210
+Vamos arrancar con los perfiles europeos.
+
+160
+00:09:17.330 --> 00:09:19.610
+Mientras que para la edificación irregular,
+
+161
+00:09:20.100 --> 00:09:23.810
+vamos a trabajar con los perfiles americanos
+
+162
+00:09:25.010 --> 00:09:29.310
+perfiles europeos,
+
+163
+00:09:31.650 --> 00:09:36.140
+okey, esa es la disposición con la que vamos a a trabajar y
+
+164
+00:09:36.140 --> 00:09:38.180
+que tengo to que voy a tomar
+
+165
+00:09:38.800 --> 00:09:42.580
+en cuenta cinco como a seis metros en la separación del
+
+166
+00:09:42.580 --> 00:09:43.700
+módulo Manuel.
+
+167
+00:09:43.940 --> 00:09:45.140
+Y en el otro sentido,
+
+168
+00:09:45.510 --> 00:09:48.540
+vamos a dibujárselo en planta de que lo puedan entender.
+
+169
+00:09:49.320 --> 00:09:52.270
+Voy a dibujar acá. Esa es la separación de los
+
+170
+00:09:52.270 --> 00:09:53.920
+módulos, verdad?
+
+171
+00:09:54.450 --> 00:09:55.720
+Aquí vuelvo y repito,
+
+172
+00:09:55.720 --> 00:09:57.680
+para los participantes que van ingresando,
+
+173
+00:09:57.740 --> 00:09:59.080
+vuelvo a enviar al archivo,
+
+174
+00:09:59.730 --> 00:10:01.760
+estoy compartiendo el archivo acá igual,
+
+175
+00:10:01.760 --> 00:10:03.680
+yo lo voy a compartir en el Dola virtual.
+
+176
+00:10:05.090 --> 00:10:07.400
+Estoy compartiendo este archivo
+
+177
+00:10:08.120 --> 00:10:10.760
+a ver a ver modelo este.
+
+178
+00:10:11.910 --> 00:10:14.720
+Este archivo que le estoy compartiendo es el archivo que se
+
+179
+00:10:14.760 --> 00:10:15.960
+está visualizando acá vue.
+
+180
+00:10:16.000 --> 00:10:19.160
+Y repito, este primer proyecto va a ser algo sencillo,
+
+181
+00:10:19.180 --> 00:10:21.680
+un requisito por un proceso industrial y solo lo vamos a
+
+182
+00:10:21.680 --> 00:10:22.880
+realizar por cada gravitatoria.
+
+183
+00:10:22.940 --> 00:10:25.720
+No voy a tener condición de escalera porque todo lo que se
+
+184
+00:10:25.720 --> 00:10:27.640
+irregularidad de diseño es muy resistente.
+
+185
+00:10:27.640 --> 00:10:29.400
+Condición de escaleras, se lo voy a dejar para la
+
+186
+00:10:29.400 --> 00:10:31.520
+edificación de de cinco niveles,
+
+187
+00:10:31.520 --> 00:10:34.480
+pero quiero que vayan trabajando ya con este tipo de
+
+188
+00:10:34.480 --> 00:10:37.080
+estructura de de de acero.
+
+189
+00:10:37.310 --> 00:10:38.680
+Okey, eh?
+
+190
+00:10:39.700 --> 00:10:41.680
+Sí, lo acaba de comentar Juan en
+
+191
+00:10:43.910 --> 00:10:47.770
+en la edificación de cinco niveles,
+
+192
+00:10:47.820 --> 00:10:50.530
+vamos a trabajar perfiles americanos, eh?
+
+193
+00:10:50.530 --> 00:10:54.040
+La edificación de de los cinco niveles irregular.
+
+194
+00:10:54.040 --> 00:10:55.600
+Si trabajamos perfil americanos, okey,
+
+195
+00:11:01.380 --> 00:11:03.280
+eh, buenas noches.
+
+196
+00:11:03.280 --> 00:11:05.000
+Mi caso tenía trata tocat.
+
+197
+00:11:05.040 --> 00:11:07.600
+Y pero ahora que iniciación auto después el Robert robot,
+
+198
+00:11:07.660 --> 00:11:10.240
+no puedo abrir el archivo en autocat José.
+
+199
+00:11:11.460 --> 00:11:15.440
+Mmm. Ahí tendrías que ya le comentó al soporte de técnico,
+
+200
+00:11:15.440 --> 00:11:17.080
+pero es ahí en ese caso,
+
+201
+00:11:17.080 --> 00:11:20.560
+José por temas de licencia que puede entrar por conflict por
+
+202
+00:11:20.800 --> 00:11:23.120
+conflicto por temas de licencia al trabajar con
+
+203
+00:11:23.120 --> 00:11:24.200
+una licencia pirata.
+
+204
+00:11:24.630 --> 00:11:29.270
+Okey. Y entonces este caso por fue
+
+205
+00:11:29.270 --> 00:11:32.790
+coment Melo después al terminar la clase para ver cómo,
+
+206
+00:11:32.960 --> 00:11:36.390
+cómo podemos hacer y si sigue así, tendrías que trabajar.
+
+207
+00:11:36.590 --> 00:11:39.310
+Entonces, si no quieres perder la licencia craqueada
+
+208
+00:11:39.790 --> 00:11:42.590
+trabajar con robo, estructura, análisis, entonces craqueado
+
+209
+00:11:43.180 --> 00:11:47.180
+okey, listo, listo, José,
+
+210
+00:11:47.670 --> 00:11:48.820
+listo, José, buenas noche.
+
+211
+00:11:48.820 --> 00:11:51.140
+Ese modelo, lo podemos dibujar en robot también.
+
+212
+00:11:51.560 --> 00:11:53.920
+Si lo que vamos a hacer los siguiente es que lo vamos a
+
+213
+00:11:53.920 --> 00:11:58.040
+llevar al robot a través de la interoperabilidad autocar
+
+214
+00:11:58.140 --> 00:12:00.840
+robots, este mismo modelo que está aquí, autocar,
+
+215
+00:12:00.900 --> 00:12:01.960
+lo vamos a llevar al robot.
+
+216
+00:12:02.360 --> 00:12:04.560
+Y luego en la edificación irregular,
+
+217
+00:12:04.940 --> 00:12:06.280
+no vamos a trabajar con autocar.
+
+218
+00:12:06.390 --> 00:12:10.000
+Todo lo vamos a trabajar desde el robot del modelo para que
+
+219
+00:12:10.080 --> 00:12:11.080
+vean los dos casos.
+
+220
+00:12:11.100 --> 00:12:14.080
+Mí me interesan que vean los los dos casos. Okey?
+
+221
+00:12:14.840 --> 00:12:18.040
+Entonces básicamente lo va a hacer un dibujo rápido acá de
+
+222
+00:12:18.040 --> 00:12:19.160
+cómo está la distribución.
+
+223
+00:12:19.780 --> 00:12:22.120
+Si en planta y se van a tener
+
+224
+00:12:22.700 --> 00:12:27.000
+en planta las siguientes dimensiones nolo aquí,
+
+225
+00:12:33.070 --> 00:12:34.840
+okey, vamos a tener acá.
+
+226
+00:12:38.640 --> 00:12:41.160
+Y es esto no sería en 10 metros,
+
+227
+00:12:41.160 --> 00:12:44.280
+sería 33 como a seis metros aproximado.
+
+228
+00:12:44.340 --> 00:12:48.620
+Lo voy a dejar enlo aquí los
+
+229
+00:12:49.290 --> 00:12:53.840
+seis por seis, 33, como a seis metros
+
+230
+00:12:54.640 --> 00:12:56.240
+cerrados, okey?
+
+231
+00:12:57.280 --> 00:13:00.440
+Y acá vamos a tener un ancho
+
+232
+00:13:02.640 --> 00:13:06.380
+de, ya lo van a poder viendo porque vamos a generar todas
+
+233
+00:13:06.380 --> 00:13:08.900
+estas cotas, okey, 10 metros.
+
+234
+00:13:09.210 --> 00:13:10.500
+Esta es una vista en planta.
+
+235
+00:13:10.720 --> 00:13:14.420
+La altura entre piso son y son tres niveles. Sí.
+
+236
+00:13:14.900 --> 00:13:19.690
+Y adicionalmente, vamos a tener acá una separación
+
+237
+00:13:22.220 --> 00:13:26.570
+tutu tú aquí, no, dos, tres,
+
+238
+00:13:26.630 --> 00:13:29.560
+cuatro, claro.
+
+239
+00:13:29.620 --> 00:13:31.080
+Por acá. Cinco, seis.
+
+240
+00:13:34.010 --> 00:13:37.200
+Vamos a tener una separación de cinco como a seis
+
+241
+00:13:37.380 --> 00:13:39.760
+metros, okey?
+
+242
+00:13:40.480 --> 00:13:41.800
+Y ellos van a ver mucho más claro.
+
+243
+00:13:41.970 --> 00:13:45.520
+Cinco como seis metros por seis d, los no.
+
+244
+00:13:45.640 --> 00:13:48.640
+Y 10 por da el área de 300
+
+245
+00:13:49.300 --> 00:13:50.800
+metros cuadrados por nivel.
+
+246
+00:13:51.140 --> 00:13:54.760
+Si multiplico por, voy a tener un área total de
+
+247
+00:13:56.450 --> 00:13:57.720
+metro cuadrados,
+
+248
+00:13:58.930 --> 00:14:00.670
+metros cuadrados de lo que hemos a desarrollar.
+
+249
+00:14:02.280 --> 00:14:04.400
+Entonces, cuál es la característica?
+
+250
+00:14:06.390 --> 00:14:11.290
+Muchas veces no necesariamente ustedes van a trabajar
+
+251
+00:14:11.360 --> 00:14:13.730
+todo desde ser un robot.
+
+252
+00:14:14.980 --> 00:14:18.140
+No necesariamente es más
+
+253
+00:14:18.720 --> 00:14:23.540
+en el podemos estar en un 51 50 que muchas veces puede venir
+
+254
+00:14:23.540 --> 00:14:26.620
+en modelo de autocar y otras veces se modela
+
+255
+00:14:26.750 --> 00:14:28.340
+desde cero robo.
+
+256
+00:14:29.010 --> 00:14:32.840
+Sí, yo en este primer caso,
+
+257
+00:14:33.340 --> 00:14:38.310
+lo vamos a modelar con la
+
+258
+00:14:38.310 --> 00:14:40.510
+interoperabilidad desde autocar a robot.
+
+259
+00:14:41.150 --> 00:14:44.870
+Y en el segundo caso de la edificación irregular desde cero
+
+260
+00:14:44.910 --> 00:14:48.430
+completamente de c, un robo, decir, modelar columnas, vigas,
+
+261
+00:14:48.430 --> 00:14:50.590
+todo el modelo, levantar todo el modelo en robo.
+
+262
+00:14:51.330 --> 00:14:53.670
+Si ustedes se dan cuenta para yo poder
+
+263
+00:14:54.670 --> 00:14:58.430
+trabajar con una interoperabilidad de autocar a robo de
+
+264
+00:14:58.430 --> 00:14:59.430
+estructura de análisis,
+
+265
+00:14:59.810 --> 00:15:04.310
+es importante entendamos que entendamos que vamos a trabajar
+
+266
+00:15:04.410 --> 00:15:09.240
+con la definición de ejes analíticos.
+
+267
+00:15:11.470 --> 00:15:16.270
+Los ejes analíticos es la representación
+
+268
+00:15:19.950 --> 00:15:23.890
+de los elementos barra, representación
+
+269
+00:15:24.750 --> 00:15:29.150
+de elementos, barra, elementos
+
+270
+00:15:31.200 --> 00:15:33.140
+barra, por ejemplo.
+
+271
+00:15:34.380 --> 00:15:37.570
+Fíjense lo siguiente, si yo tengo acá,
+
+272
+00:15:38.320 --> 00:15:40.250
+imagínense esta columna.
+
+273
+00:15:41.660 --> 00:15:43.900
+Y aquí tengo esta rica.
+
+274
+00:15:45.880 --> 00:15:48.900
+Sí, tengo una unión de una columna, una viga,
+
+275
+00:15:48.980 --> 00:15:49.940
+y aquí tengo una unión
+
+276
+00:15:51.860 --> 00:15:56.500
+aquí de la columna.
+
+277
+00:15:58.540 --> 00:16:02.450
+Estos elementos van a estar conectados a través de nodos,
+
+278
+00:16:04.090 --> 00:16:07.960
+nodos analíticos que ya voy a explicar un poco más adelante,
+
+279
+00:16:08.150 --> 00:16:10.480
+pero los tengo conectados a través de nodos,
+
+280
+00:16:10.940 --> 00:16:13.080
+un nodo aquí y un nodo.
+
+281
+00:16:13.620 --> 00:16:18.250
+Ah, no. Entonces los elementos
+
+282
+00:16:18.380 --> 00:16:21.050
+baras los conectó través de nodos.
+
+283
+00:16:21.950 --> 00:16:25.050
+Por qué tiene la definición de ejes
+
+284
+00:16:25.610 --> 00:16:28.890
+o por qué yo lo trabajo como una definición de ejes?
+
+285
+00:16:29.110 --> 00:16:32.370
+Porque vol métricamente nosotros le vamos a dar una sección.
+
+286
+00:16:32.590 --> 00:16:37.010
+Sí, por ejemplo, acá un perfil, digamos tubular
+
+287
+00:16:37.750 --> 00:16:42.700
+de 200 milímetros por 100 milímetros
+
+288
+00:16:43.000 --> 00:16:44.060
+por tres de espesor.
+
+289
+00:16:44.360 --> 00:16:48.920
+Un un ejemplo ahorita no, esa va a ser la sección,
+
+290
+00:16:49.230 --> 00:16:53.040
+pero realmente para el modelado en robo de estructura,
+
+291
+00:16:53.110 --> 00:16:55.600
+análisis, lo vamos a ver como un eje,
+
+292
+00:16:56.140 --> 00:16:59.480
+un eje que va a estar en todo el centro y de la sección.
+
+293
+00:17:01.030 --> 00:17:03.710
+Entonces, en este eje analítico,
+
+294
+00:17:04.090 --> 00:17:06.470
+yo representa los elementos para
+
+295
+00:17:07.190 --> 00:17:11.510
+y permite el análisis de sus deformaciones,
+
+296
+00:17:14.020 --> 00:17:15.720
+su deformación del pórtico,
+
+297
+00:17:16.800 --> 00:17:21.200
+y permite la representación de los diagramas de esfuerzos.
+
+298
+00:17:21.460 --> 00:17:26.110
+Es decir, yo puedo visualizar a poner acá con otro color,
+
+299
+00:17:27.090 --> 00:17:29.350
+los diagramas de esfuerzos aquí,
+
+300
+00:17:29.350 --> 00:17:30.830
+un diagrama de momentos así.
+
+301
+00:17:35.560 --> 00:17:37.030
+Bueno, está simple,
+
+302
+00:17:37.170 --> 00:17:40.230
+lo lo va a cambiar la condición simplemente apoyado
+
+303
+00:17:40.770 --> 00:17:42.750
+por un memento para que sea competente
+
+304
+00:17:45.140 --> 00:17:47.120
+el diagrama y no complicarme la vida.
+
+305
+00:17:48.040 --> 00:17:50.560
+Entonces imagínese que yo tengo esto, no?
+
+306
+00:17:51.740 --> 00:17:54.580
+Y yo puedo representar los diagramas,
+
+307
+00:17:57.110 --> 00:18:01.590
+esfuerzos, sean de momentos cortantes, etcétera, etcétera.
+
+308
+00:18:02.070 --> 00:18:04.430
+Entonces, básicamente los eje analíticos,
+
+309
+00:18:04.430 --> 00:18:07.710
+yo puedo analizar su comportamiento a través de formaciones,
+
+310
+00:18:08.670 --> 00:18:09.990
+esfuerzos y demás.
+
+311
+00:18:10.510 --> 00:18:13.950
+Y el programa lo trabaja por ejes.
+
+312
+00:18:15.010 --> 00:18:19.050
+Y en realidad nosotros modelamos es el eje como tal
+
+313
+00:18:19.910 --> 00:18:22.770
+sí, que volume métricamente vamos a ver la sección.
+
+314
+00:18:22.910 --> 00:18:24.970
+Sí, pero realmente lo que
+
+315
+00:18:25.660 --> 00:18:29.530
+está en el programa es el analítico del elemento barro.
+
+316
+00:18:29.990 --> 00:18:32.890
+Sí. Entonces, qué pasa
+
+317
+00:18:34.630 --> 00:18:37.130
+si yo sé que se trabaja por ejes?
+
+318
+00:18:37.760 --> 00:18:40.330
+Esto es la representación de una estructura
+
+319
+00:18:40.910 --> 00:18:44.490
+que tiene columnas, vigas vegetas
+
+320
+00:18:45.900 --> 00:18:50.400
+los entrepisos or ejes solo or ejes.
+
+321
+00:18:51.130 --> 00:18:55.300
+Es decir, por ejemplo, si yo tengo un pórtico,
+
+322
+00:18:56.150 --> 00:19:00.840
+okey, eh, estoy trabajando con
+
+323
+00:19:01.550 --> 00:19:04.880
+esta columna, está acá.
+
+324
+00:19:05.680 --> 00:19:09.070
+Y tengo esta distancia
+
+325
+00:19:11.810 --> 00:19:15.470
+de cara a cara de columna, digamos dos metros
+
+326
+00:19:17.000 --> 00:19:20.400
+a mí en realidad no me interesa esta distancia siempre me va
+
+327
+00:19:20.440 --> 00:19:24.000
+a interesar la distancia a ejes
+
+328
+00:19:25.880 --> 00:19:28.410
+a eje de columna está acá.
+
+329
+00:19:29.050 --> 00:19:30.770
+Y eje de columna, que, por ejemplo,
+
+330
+00:19:30.840 --> 00:19:34.050
+esto será dos punto 50 metro.
+
+331
+00:19:34.850 --> 00:19:36.890
+Entonces nosotros lo desarrollamos,
+
+332
+00:19:37.570 --> 00:19:40.290
+nosotros lo trabajamos como tal a ejes.
+
+333
+00:19:42.830 --> 00:19:47.450
+Sí. Entonces, en ese sentido, al desarrollarlo y
+
+334
+00:19:47.960 --> 00:19:51.760
+Arlo a ejes, lo que vamos a hacer
+
+335
+00:19:52.760 --> 00:19:57.360
+básicamente es en mi programa,
+
+336
+00:19:57.500 --> 00:20:01.280
+en este caso en autocat, todo está modelado a,
+
+337
+00:20:01.380 --> 00:20:03.560
+es en este sencillo entre piso, todo,
+
+338
+00:20:03.870 --> 00:20:08.690
+todo está modelado a ejes, okey,
+
+339
+00:20:10.870 --> 00:20:14.920
+este columna y ejes de viga que se van a unir
+
+340
+00:20:15.460 --> 00:20:17.390
+en un nodo.
+
+341
+00:20:20.510 --> 00:20:25.480
+Y ahí viene la representación a continuación
+
+342
+00:20:26.060 --> 00:20:27.880
+de lo que son los nodos
+
+343
+00:20:31.280 --> 00:20:36.150
+analíticos, que
+
+344
+00:20:36.190 --> 00:20:39.470
+básicamente en no analítico representa,
+
+345
+00:20:43.620 --> 00:20:47.940
+la es que
+
+346
+00:20:48.570 --> 00:20:49.260
+matización
+
+347
+00:20:54.710 --> 00:20:58.620
+de una unión para la
+
+348
+00:20:58.620 --> 00:21:00.180
+transferencia de fuerzas.
+
+349
+00:21:13.440 --> 00:21:15.410
+Okey? Entonces, qué pasa?
+
+350
+00:21:16.500 --> 00:21:21.340
+Por ejemplo, si yo realmente en una columna
+
+351
+00:21:23.270 --> 00:21:28.200
+así no una columna aquí cuadrada
+
+352
+00:21:28.790 --> 00:21:33.680
+tubular de 200 milímetros, y conecto pur una viga
+
+353
+00:21:37.210 --> 00:21:41.230
+tubular aquí tubular
+
+354
+00:21:41.770 --> 00:21:44.900
+que viene a hacer milímetros.
+
+355
+00:21:46.740 --> 00:21:51.180
+Perfecto. Esa es la la conexión unión que yo tengo en la la
+
+356
+00:21:51.380 --> 00:21:53.140
+realidad de la fase constructiva.
+
+357
+00:21:53.810 --> 00:21:57.020
+Pero para el programa, esto va a ser
+
+358
+00:21:57.720 --> 00:22:00.060
+por oreja analíticos y nodos
+
+359
+00:22:02.050 --> 00:22:06.570
+que va a estar el nodo y yo los voy a conectar a través de
+
+360
+00:22:06.570 --> 00:22:08.410
+los centros,
+
+361
+00:22:09.030 --> 00:22:12.290
+el eje que va a pasar analítico por el centro y
+
+362
+00:22:13.000 --> 00:22:16.590
+deje de columna eje de viga.
+
+363
+00:22:19.270 --> 00:22:23.820
+Sí. Entonces cuando yo quiero levantar un modelo
+
+364
+00:22:24.150 --> 00:22:27.660
+analítico como tal desde auto total,
+
+365
+00:22:28.010 --> 00:22:31.660
+debo ya tomar en cuenta que esto va a estar a él es
+
+366
+00:22:32.210 --> 00:22:35.940
+para las distancias y que la conexión va a ser a nodo.
+
+367
+00:22:36.440 --> 00:22:39.740
+Por lo tanto, no tiene ningún sentido que yo modele,
+
+368
+00:22:40.160 --> 00:22:43.620
+por ejemplo, acá una columna completa
+
+369
+00:22:44.850 --> 00:22:48.550
+de este punto a este punto, no, por qué?
+
+370
+00:22:48.650 --> 00:22:53.250
+Porque está conectada elementos,
+
+371
+00:22:53.470 --> 00:22:57.410
+vi y esos elementos viva le van a transmitir los esfuerzos
+
+372
+00:22:58.050 --> 00:23:00.170
+a través de la conexión representaciones
+
+373
+00:23:00.170 --> 00:23:01.450
+esquematizada del no doctor.
+
+374
+00:23:03.720 --> 00:23:07.050
+Okey. Entonces iendo esto.
+
+375
+00:23:07.390 --> 00:23:11.850
+La otra recomendación al momento de Arlo en AutoCAD.
+
+376
+00:23:12.330 --> 00:23:17.290
+Y esto es netamente una recomendación,
+
+377
+00:23:17.640 --> 00:23:21.410
+solo recomendación es Arlo
+
+378
+00:23:23.330 --> 00:23:23.730
+trabajar
+
+379
+00:23:28.220 --> 00:23:31.730
+el modelo de autocat
+
+380
+00:23:36.480 --> 00:23:40.800
+por capas o lo que son los
+
+381
+00:23:40.990 --> 00:23:42.520
+famosos lighters,
+
+382
+00:23:45.470 --> 00:23:48.610
+por ejemplo, a darle un ejemplo de esto.
+
+383
+00:23:50.960 --> 00:23:54.180
+Yo voy a tener una capa de columna.
+
+384
+00:23:56.090 --> 00:23:59.150
+Voy a tener una capa de viga principal.
+
+385
+00:24:00.500 --> 00:24:05.000
+Voy a tener una capa de viga secundaria
+
+386
+00:24:05.750 --> 00:24:08.070
+viga secundaria,
+
+387
+00:24:09.940 --> 00:24:11.460
+y voy a tener una capa
+
+388
+00:24:12.600 --> 00:24:16.010
+de viguetas en este caso.
+
+389
+00:24:17.720 --> 00:24:21.800
+Sí. Entonces a la columna le creó una capa,
+
+390
+00:24:21.800 --> 00:24:23.800
+la VICA principal de una capa, una liga secundaria,
+
+391
+00:24:23.800 --> 00:24:26.480
+una capa y una villeta, y a las viguetas otra capa.
+
+392
+00:24:27.520 --> 00:24:29.300
+En este caso, cuáles son las columnas?
+
+393
+00:24:29.400 --> 00:24:31.500
+Es sencillo, las columnas las vamos, vamos a tener,
+
+394
+00:24:31.620 --> 00:24:33.620
+y lo voy a marcar acá de color rojo.
+
+395
+00:24:38.010 --> 00:24:41.750
+Ok, la viga principal, yo lo voy a tener de mercado
+
+396
+00:24:42.810 --> 00:24:47.150
+en color verde porque viga principal, porque estoy
+
+397
+00:24:48.030 --> 00:24:51.710
+cargando y ahorita lo vamos a ver en el robot a través de mi
+
+398
+00:24:51.710 --> 00:24:53.070
+vigueta mi me tra de carga
+
+399
+00:24:54.170 --> 00:24:55.980
+esta viga principal de color verde.
+
+400
+00:24:58.140 --> 00:25:00.460
+Entonces, en mi modelo, otro total,
+
+401
+00:25:01.040 --> 00:25:03.740
+la viga principal o las vigas principales
+
+402
+00:25:04.270 --> 00:25:08.290
+hacer de color verde por de fau en el otro sentido.
+
+403
+00:25:09.030 --> 00:25:12.010
+Si ustedes dan cuenta acá y yo me acerco,
+
+404
+00:25:15.250 --> 00:25:19.370
+me pierde, deme un segundo equ
+
+405
+00:25:23.440 --> 00:25:27.770
+ay, no voy a cerrar un momento,
+
+406
+00:25:28.320 --> 00:25:32.110
+decirle que no abrirlo, no ya.
+
+407
+00:25:32.490 --> 00:25:33.870
+Por lo tanto, en el otro sentido,
+
+408
+00:25:34.610 --> 00:25:37.630
+las vigas de color amarillo, lo aquí amarillo
+
+409
+00:25:38.900 --> 00:25:41.100
+y las billettes son los elementos,
+
+410
+00:25:42.610 --> 00:25:46.120
+por lo más gente tenemos en el modelo.
+
+411
+00:25:47.700 --> 00:25:49.930
+Okey? Entonces,
+
+412
+00:25:50.000 --> 00:25:54.850
+cuáles son las disposiciones al memento de eh,
+
+413
+00:25:54.850 --> 00:25:56.290
+ya ya les voy a comentar Juan,
+
+414
+00:25:56.310 --> 00:25:58.170
+ya les voy a comentar cuáles son los
+
+415
+00:25:58.170 --> 00:25:59.530
+criterios que debemos respetar.
+
+416
+00:25:59.530 --> 00:26:02.580
+El memento de las big las vigas, eh,
+
+417
+00:26:03.660 --> 00:26:05.460
+viguetas viguetas.
+
+418
+00:26:05.460 --> 00:26:07.460
+Porque como en este análisis,
+
+419
+00:26:07.460 --> 00:26:09.900
+lo estamos haciendo ante cargas gravitatorias si es un
+
+420
+00:26:09.900 --> 00:26:13.060
+análisis solo por cargas gravitatorias tengo viga principal
+
+421
+00:26:13.860 --> 00:26:16.940
+y viga secundaria viga principal
+
+422
+00:26:19.030 --> 00:26:22.610
+ser el color verde vigas secundaria amarillo y bigas de
+
+423
+00:26:22.610 --> 00:26:24.530
+color magenta.
+
+424
+00:26:25.090 --> 00:26:28.450
+Mientras que si hago análisis resistente es es que vamos a
+
+425
+00:26:28.450 --> 00:26:31.570
+hacer verificación, ya no existe viga principal ni viga
+
+426
+00:26:32.380 --> 00:26:35.170
+secundaria ya todas son vigas principales o vigas.
+
+427
+00:26:36.230 --> 00:26:39.730
+Si eso lo vamos a aprender a el criterio.
+
+428
+00:26:39.810 --> 00:26:43.010
+Y ahí les comento cuando nos vemos mucho más claro en en Rob
+
+429
+00:26:43.040 --> 00:26:46.240
+robot, okey, y para que entiendan por qué está dispuesto de
+
+430
+00:26:46.240 --> 00:26:48.710
+esta manera ya ahora,
+
+431
+00:26:51.610 --> 00:26:54.810
+teniendo en cuenta todo esto en nuestra interoperabilidad
+
+432
+00:26:54.830 --> 00:26:59.490
+que vamos a manejar de interoperabilidad, auto estructura,
+
+433
+00:26:59.560 --> 00:27:01.210
+análisis con las condiciones
+
+434
+00:27:01.730 --> 00:27:05.090
+y el modelo que ya les compartí ya nosotros hicimos en la
+
+435
+00:27:05.090 --> 00:27:06.890
+clase pasada lo que es la configuración de
+
+436
+00:27:06.890 --> 00:27:07.930
+los parámetros del proyecto.
+
+437
+00:27:08.190 --> 00:27:11.410
+Ya podemos arrancar, ya podemos arrancar solo con esto.
+
+438
+00:27:11.800 --> 00:27:13.490
+Qué hacemos muy a robs?
+
+439
+00:27:14.470 --> 00:27:18.510
+Si me voy a Rob robot y en robots ojo,
+
+440
+00:27:18.510 --> 00:27:21.790
+recuerden que ya tienen que haber configurado en sus
+
+441
+00:27:21.790 --> 00:27:25.780
+preferencias para el proyecto, todo lo que es el tema de,
+
+442
+00:27:26.440 --> 00:27:29.490
+voy a poner la configuración,
+
+443
+00:27:32.580 --> 00:27:34.840
+voy a poner esto seme quien segundo lo voy a dejar.
+
+444
+00:27:34.870 --> 00:27:38.000
+Así que estábamos en otro curso de muros antes,
+
+445
+00:27:38.250 --> 00:27:39.800
+antes de entrar, lo voy a dejar así.
+
+446
+00:27:40.660 --> 00:27:43.960
+Em, tienen que tener ya configurado en funciono que hicimos
+
+447
+00:27:44.220 --> 00:27:48.560
+en la clase pasada que le colocamos el acero 36.
+
+448
+00:27:48.750 --> 00:27:50.400
+Definimos elo 36.
+
+449
+00:27:50.500 --> 00:27:53.920
+No vimos el tema de las dimensiones, la dimension en metros,
+
+450
+00:27:53.920 --> 00:27:57.160
+la dimensiones de la sección ya esto lo vimos el tema de los
+
+451
+00:27:57.160 --> 00:27:59.360
+catálogos que estamos con un perfil de
+
+452
+00:28:01.070 --> 00:28:04.410
+de acero y estamos trabajando con el catálogo y este voy a
+
+453
+00:28:04.410 --> 00:28:08.050
+corregir rápido, disculpen acá que yo tuve que cambiar de
+
+454
+00:28:09.750 --> 00:28:13.170
+de versión de robots que estábamos trabajando con el
+
+455
+00:28:13.360 --> 00:28:15.090
+catálogo euro.
+
+456
+00:28:15.750 --> 00:28:17.570
+Sí, esto lo hicimos en la clase pasada.
+
+457
+00:28:18.130 --> 00:28:19.930
+Configuramos lo que es el tema de
+
+458
+00:28:21.780 --> 00:28:24.280
+de catálogo y configuramos lo que es el tema
+
+459
+00:28:24.280 --> 00:28:25.360
+de la norma de diseño.
+
+460
+00:28:25.380 --> 00:28:30.080
+Lo vamos a trabajar por la de 360. Okey, perfecto.
+
+461
+00:28:30.080 --> 00:28:32.080
+Ya tengo la configuración. Claro. Okey.
+
+462
+00:28:33.120 --> 00:28:36.710
+Ahora, una vez que tenemos la configuración,
+
+463
+00:28:36.710 --> 00:28:38.910
+los parametros del proyecto que eso se lo dedicamos en la
+
+464
+00:28:38.910 --> 00:28:41.270
+clase pasada y ustedes están en robot,
+
+465
+00:28:42.460 --> 00:28:46.120
+lo que van a hacer es ir archivo y van a ir a la opción acá
+
+466
+00:28:47.340 --> 00:28:50.630
+guardando una vez el archivo que ya yo les compartí, no
+
+467
+00:28:51.290 --> 00:28:53.110
+una vez el archivo que yo les compartí
+
+468
+00:28:53.940 --> 00:28:56.590
+esta opción de archivo, abrir proyecto.
+
+469
+00:28:58.930 --> 00:29:02.650
+Y lo importante es que acá,
+
+470
+00:29:02.670 --> 00:29:05.250
+si ustedes van a trabajar de autocar a rue,
+
+471
+00:29:05.250 --> 00:29:06.490
+estructura de análisis,
+
+472
+00:29:06.970 --> 00:29:09.730
+y una vez que definió sus tanto en columnas,
+
+473
+00:29:10.100 --> 00:29:12.210
+vigas principales, ligas secundarias y big
+
+474
+00:29:13.440 --> 00:29:17.000
+trabajen con esta condición del formato de doble g,
+
+475
+00:29:17.630 --> 00:29:20.790
+este que está acá, okey,
+
+476
+00:29:21.300 --> 00:29:23.190
+cambian el tipo de formato.
+
+477
+00:29:23.660 --> 00:29:27.030
+Este, el tipo de formato es el archivo de AutoCAD.
+
+478
+00:29:27.270 --> 00:29:31.550
+Entonces que tienen que hacer, van a ir donde tienen el mo,
+
+479
+00:29:31.610 --> 00:29:34.830
+el el, el modelo que les compartí en este caso,
+
+480
+00:29:34.850 --> 00:29:36.310
+yo lo tengo en el escritorio.
+
+481
+00:29:36.490 --> 00:29:38.920
+Es este que está acá igual.
+
+482
+00:29:39.040 --> 00:29:41.660
+Y repito, y esto es fundamental,
+
+483
+00:29:42.040 --> 00:29:44.500
+lo voy a dejar acá a tomar un pain rápido
+
+484
+00:29:45.650 --> 00:29:47.380
+para que les quede consigo.
+
+485
+00:29:47.490 --> 00:29:50.770
+Esto es fundamental, abrir el archivo
+
+486
+00:29:51.580 --> 00:29:55.580
+y seleccionar de wbg y buscar el archivo como d
+
+487
+00:29:57.040 --> 00:30:01.990
+WG para que convierte el archivo de auto tact.
+
+488
+00:30:02.730 --> 00:30:04.430
+Repito, convierta el archivo
+
+489
+00:30:05.130 --> 00:30:09.670
+de auto tap en este caso a robot estructural, análisis,
+
+490
+00:30:09.670 --> 00:30:12.030
+por ejemplo, por colocar este nombre rápido, este pay,
+
+491
+00:30:12.030 --> 00:30:16.720
+porque lo voy a utilizar, eh, conversión, lo voy a colocar
+
+492
+00:30:18.560 --> 00:30:21.360
+y lo voy a pegar por acá,
+
+493
+00:30:22.660 --> 00:30:26.300
+importar aquí la imagen se las voy a pegar por acá para que
+
+494
+00:30:26.450 --> 00:30:29.090
+consigo en los en los
+
+495
+00:30:29.400 --> 00:30:34.400
+apuntes ahí.
+
+496
+00:30:35.940 --> 00:30:39.370
+Sí. Entonces aquí en la nota,
+
+497
+00:30:41.370 --> 00:30:46.040
+abrir archivo como
+
+498
+00:30:46.520 --> 00:30:48.080
+d WG, okey,
+
+499
+00:30:51.800 --> 00:30:54.640
+o como la ex exposición de w g.
+
+500
+00:30:59.530 --> 00:31:00.810
+Entonces, qué vamos a hacer?
+
+501
+00:31:03.130 --> 00:31:06.640
+Vamos a seleccionar y le vamos a dar en abri.
+
+502
+00:31:07.940 --> 00:31:09.910
+Seleccionemos archive en abril.
+
+503
+00:31:11.110 --> 00:31:12.770
+Una vez que le damos en abril,
+
+504
+00:31:13.430 --> 00:31:16.810
+les va a salir unos parámetros de lectura del archivo que la
+
+505
+00:31:16.810 --> 00:31:18.410
+verdad no los modifique.
+
+506
+00:31:19.400 --> 00:31:21.540
+Sí, no los modifique, okey.
+
+507
+00:31:22.480 --> 00:31:25.460
+Porque esto tiene que ver con parámetros de disc criticiz
+
+508
+00:31:25.600 --> 00:31:26.900
+que utiliza el programa,
+
+509
+00:31:27.200 --> 00:31:30.980
+si quieren discret lo que es en caso de que haga un elemento
+
+510
+00:31:31.170 --> 00:31:34.660
+arco o algo así por el estilo, en este caso, no,
+
+511
+00:31:35.360 --> 00:31:38.740
+no a nosotros que lo que nos interesa es que vamos a
+
+512
+00:31:38.740 --> 00:31:42.140
+utilizar una condición llamada elementos finitos y que lo
+
+513
+00:31:42.140 --> 00:31:44.620
+vamos a activar y que son elementos barras,
+
+514
+00:31:45.280 --> 00:31:47.220
+son elementos barras, okey?
+
+515
+00:31:47.580 --> 00:31:51.180
+Y lo que vamos a hacer es darle simplemente en ok
+
+516
+00:31:53.190 --> 00:31:55.350
+y el momento de darle en ok
+
+517
+00:31:56.530 --> 00:31:59.630
+le va a salir esta opción de insertar estructura.
+
+518
+00:32:01.510 --> 00:32:05.700
+Y aquí, por ejemplo, el punto de inserción,
+
+519
+00:32:05.700 --> 00:32:07.380
+ustedes lo pueden manejar en el cero
+
+520
+00:32:07.380 --> 00:32:08.620
+cero si ustedes lo desean.
+
+521
+00:32:08.730 --> 00:32:11.460
+Pero este punto de inserción va con los parámetros de
+
+522
+00:32:11.500 --> 00:32:15.150
+autocar con el punto de inserción de autocat.
+
+523
+00:32:16.340 --> 00:32:18.960
+Sí, y lo voy a dejar con el punto de inserción de
+
+524
+00:32:18.960 --> 00:32:20.000
+que viene de autocat.
+
+525
+00:32:20.720 --> 00:32:24.000
+Y adicionalmente, si quiero modificar algún parámetro de la
+
+526
+00:32:24.000 --> 00:32:25.900
+escala, es decir,
+
+527
+00:32:27.210 --> 00:32:29.980
+pasarlo de metros a milímetros de milímetros de centímetros,
+
+528
+00:32:29.980 --> 00:32:31.460
+cambia este factor de escala.
+
+529
+00:32:31.850 --> 00:32:35.900
+Pero en este caso, si yo no trabaje en metros en autocat
+
+530
+00:32:36.500 --> 00:32:39.060
+y lo quiero en metros en rod, estructura análisis,
+
+531
+00:32:39.260 --> 00:32:42.700
+el factor de escales igual a uno igual a uno.
+
+532
+00:32:43.420 --> 00:32:46.140
+Y adicionalmente insertar como objeto significa,
+
+533
+00:32:46.140 --> 00:32:48.700
+si yo no inserto como un bloque y no,
+
+534
+00:32:48.880 --> 00:32:51.500
+yo no lo quiero como un bloque, y por eso le digo que no.
+
+535
+00:32:52.600 --> 00:32:55.680
+Entonces acá lo que tengo que hacer es darle únicamente en
+
+536
+00:32:55.680 --> 00:32:59.280
+en ok y al momento de darle ok,
+
+537
+00:33:00.240 --> 00:33:05.180
+fíjense que aquí rápidamente que
+
+538
+00:33:05.700 --> 00:33:09.860
+rápidamente yo tengo definido lo que es el tema
+
+539
+00:33:11.080 --> 00:33:14.620
+de mi estructura de mi estructura.
+
+540
+00:33:15.520 --> 00:33:20.090
+Vuelvo y repito, en este caso,
+
+541
+00:33:20.510 --> 00:33:25.500
+no en este caso en en mi modelo tridimensional,
+
+542
+00:33:26.720 --> 00:33:30.870
+sí, en mi modelo entre comillas espacial, okey.
+
+543
+00:33:31.560 --> 00:33:35.550
+Ahora pues, súper importante, súper
+
+544
+00:33:36.070 --> 00:33:37.870
+súper importante.
+
+545
+00:33:39.780 --> 00:33:42.210
+Si ustedes se dan cuenta, acá
+
+546
+00:33:45.300 --> 00:33:49.210
+voy, este es mi estructura.
+
+547
+00:33:50.430 --> 00:33:52.390
+Y si yo me voy a la parte aquí superior,
+
+548
+00:33:53.350 --> 00:33:55.850
+yo no tengo las viñetas, eh?
+
+549
+00:33:55.950 --> 00:33:58.570
+No tengo las viñetas, las condiciones de las viñetas en
+
+550
+00:34:00.080 --> 00:34:01.900
+planta y espacial.
+
+551
+00:34:02.440 --> 00:34:06.300
+Ya les explico el porqué mientras ledo sus preguntas, okey.
+
+552
+00:34:07.460 --> 00:34:07.580
+Y
+
+553
+00:34:14.650 --> 00:34:16.590
+le dio la pregunta primero, o el comentarle Juan,
+
+554
+00:34:16.590 --> 00:34:18.790
+los catálogos play dicen estos tienen cada una de las
+
+555
+00:34:18.790 --> 00:34:20.430
+unidades que pide robot.
+
+556
+00:34:20.950 --> 00:34:23.870
+Pregunto esto porque en otros pide parámetros que
+
+557
+00:34:24.110 --> 00:34:26.670
+probablemente los catálogos del producto.
+
+558
+00:34:26.670 --> 00:34:28.310
+Bien, entiendo,
+
+559
+00:34:28.310 --> 00:34:31.800
+es la configuración del material one, eh?
+
+560
+00:34:31.860 --> 00:34:33.360
+En la configuración del material,
+
+561
+00:34:34.140 --> 00:34:38.800
+la única manera de poderlo o que tengas el el material que
+
+562
+00:34:38.800 --> 00:34:41.680
+lo puedas inducir como tal en el modelo,
+
+563
+00:34:41.700 --> 00:34:44.760
+fue como mos en la clase pasada que es en
+
+564
+00:34:45.610 --> 00:34:50.080
+aquí en el sentido, okey de em,
+
+565
+00:34:51.220 --> 00:34:52.880
+ta, ta, ta, ta materiales.
+
+566
+00:34:53.140 --> 00:34:56.360
+Le dábamos en materiales. Y aquí es modificar.
+
+567
+00:34:56.420 --> 00:34:58.560
+Es la única manera de ahí agregar el material.
+
+568
+00:34:58.620 --> 00:35:02.120
+Por ejemplo, estábamos desarrollando aquí un tema de
+
+569
+00:35:02.120 --> 00:35:03.200
+de mampostería demás.
+
+570
+00:35:03.280 --> 00:35:05.400
+Y por ejemplo, si yo quiero trabajar con un material de
+
+571
+00:35:05.400 --> 00:35:09.520
+mampostería que darle todos estos datos, sí, menos
+
+572
+00:35:10.100 --> 00:35:12.640
+el tema de coeficiente de amortiguamiento,
+
+573
+00:35:12.650 --> 00:35:15.320
+menos de la reducción para el cortante,
+
+574
+00:35:15.320 --> 00:35:17.760
+como en la clase pasada ya.
+
+575
+00:35:18.600 --> 00:35:23.040
+Y con la otra pregunta de Sergio, eh?
+
+576
+00:35:23.500 --> 00:35:26.080
+Sí, es similar, aunque todavía no solo vamos a ver,
+
+577
+00:35:26.540 --> 00:35:28.560
+en realidad es la parte final del curso.
+
+578
+00:35:29.100 --> 00:35:32.680
+Ok, y ahí, con gusto lo lo vamos a ver con calma, eh?
+
+579
+00:35:32.680 --> 00:35:36.280
+Bueno, las dos preguntas de los Sergio Sergio Díaz, pero no,
+
+580
+00:35:36.340 --> 00:35:38.240
+no se abre como un archivo y fc.
+
+581
+00:35:38.640 --> 00:35:42.480
+Básicamente me adelanto rápido, Sergio nada más.
+
+582
+00:35:42.540 --> 00:35:46.000
+Voy a mostrarte aquí complementos, integración.
+
+583
+00:35:46.080 --> 00:35:47.960
+Y existe una integración directa con rev.
+
+584
+00:35:48.420 --> 00:35:51.280
+No es necesario abrirlo como un archivo y fc.
+
+585
+00:35:52.070 --> 00:35:56.940
+Okey, no es necesario abrirlo con un archivo y fc.
+
+586
+00:35:58.530 --> 00:36:01.890
+Y con la pregunta de ser Andrés,
+
+587
+00:36:01.950 --> 00:36:05.050
+si no hay ningún inconveniente, el inconveniente de,
+
+588
+00:36:05.180 --> 00:36:09.520
+bueno acá ella pierdo lo que está haciendo acá.
+
+589
+00:36:10.010 --> 00:36:13.780
+Click, listo, listo? Crio.
+
+590
+00:36:14.160 --> 00:36:16.940
+Le damos aquí nuevamente en archivo,
+
+591
+00:36:18.780 --> 00:36:23.370
+abrir proyecto, me sanine
+
+592
+00:36:24.980 --> 00:36:25.330
+abrir,
+
+593
+00:36:31.690 --> 00:36:35.190
+eh, Juan, lo comenté al comienzo de la clase que lo vamos a
+
+594
+00:36:35.190 --> 00:36:37.110
+hacer en las edificaciones irregulares.
+
+595
+00:36:38.130 --> 00:36:40.310
+Sí, lo comenté. Comienzo en la clase que lo vamos a hacer en
+
+596
+00:36:40.310 --> 00:36:42.230
+las edificaciones irregular que eso lo vamos a hacer desde
+
+597
+00:36:42.260 --> 00:36:44.990
+cero en la edificación irregular luego de este
+
+598
+00:36:46.130 --> 00:36:49.990
+de este modelo ya para que lo lo lo tome en cuenta.
+
+599
+00:36:51.320 --> 00:36:52.560
+Y aquí le doy en okay
+
+600
+00:36:56.980 --> 00:36:57.780
+y perfecto.
+
+601
+00:36:57.820 --> 00:37:00.500
+Perfecto. Y si lo inserto como un objeto,
+
+602
+00:37:00.960 --> 00:37:02.900
+le doy a aplicar y okey.
+
+603
+00:37:04.480 --> 00:37:08.110
+Entonces acá lo voy a tener insertado como objeto.
+
+604
+00:37:08.110 --> 00:37:09.750
+El problema de insertarlo como un objeto
+
+605
+00:37:10.330 --> 00:37:14.700
+es que está como un bloque, como un bloque,
+
+606
+00:37:14.730 --> 00:37:15.740
+como les comenté,
+
+607
+00:37:16.400 --> 00:37:19.460
+no me sirve como un bloque y por eso no lo insertamos como
+
+608
+00:37:20.210 --> 00:37:24.550
+como un objeto en la pregunta de y
+
+609
+00:37:25.330 --> 00:37:29.570
+Sergio okey, para para que lo voy Sergio.
+
+610
+00:37:30.300 --> 00:37:32.060
+Entonces me voy a regresar rápidamente
+
+611
+00:37:32.800 --> 00:37:35.980
+el proyecto porque si no me sirve listo, listo,
+
+612
+00:37:35.980 --> 00:37:37.100
+Sergio, no te preocupes.
+
+613
+00:37:37.410 --> 00:37:40.820
+Contest este de Juan los dos, ya. Perfecto. Perfecto. Ya.
+
+614
+00:37:41.420 --> 00:37:43.340
+Entonces, qué hago nuevamente?
+
+615
+00:37:44.550 --> 00:37:48.720
+Guardamos el proyecto co, no, perdón, archivo,
+
+616
+00:37:50.210 --> 00:37:54.320
+abrir proyecto, me sanine y abri.
+
+617
+00:37:57.480 --> 00:38:02.210
+Okay. Y básicamente no cambiemos nada aplicar y okay, listo.
+
+618
+00:38:02.350 --> 00:38:04.330
+Ya esta mi modelo.
+
+619
+00:38:04.930 --> 00:38:07.610
+Entonces, antes de yo continuar, les comentaba
+
+620
+00:38:09.480 --> 00:38:13.700
+que cuando yo trabajo un modelo de de esta manera
+
+621
+00:38:14.220 --> 00:38:17.220
+o de esta magnitud que créame que lo vamos a desarrollar
+
+622
+00:38:17.220 --> 00:38:19.180
+rápido, vamos a desarrollar en esta clase
+
+623
+00:38:20.530 --> 00:38:23.950
+en el domingo y el martes estamos culminando y arrancamos
+
+624
+00:38:23.950 --> 00:38:26.230
+con la edificación desde cero en robots.
+
+625
+00:38:26.540 --> 00:38:29.350
+Creo que vean primero este modelo a pequeña escala como se
+
+626
+00:38:29.440 --> 00:38:31.910
+cómo a entender la solución de estos modelos ya.
+
+627
+00:38:33.480 --> 00:38:38.440
+Entonces, acá en este apartado, si ustedes se dan cuenta,
+
+628
+00:38:39.480 --> 00:38:44.060
+pierdo automáticamente que pierdo automáticamente
+
+629
+00:38:44.440 --> 00:38:48.250
+lo que es el tema de la vista tres d
+
+630
+00:38:50.440 --> 00:38:53.400
+y los ejes en dos dimensiones.
+
+631
+00:38:55.080 --> 00:38:58.970
+Sí, los pierdo entre comillas,
+
+632
+00:39:00.100 --> 00:39:05.090
+okey, los pierden entre comillas, porque entre comillas,
+
+633
+00:39:05.350 --> 00:39:07.730
+porque yo puedo hacer esto, fíjense ahorita,
+
+634
+00:39:07.910 --> 00:39:09.050
+yo puedo agarrar acá.
+
+635
+00:39:10.620 --> 00:39:13.120
+Mm, lo voy a hacer rápido y lo voy a volver a repetir,
+
+636
+00:39:13.380 --> 00:39:17.070
+yo puedo agarrar acá y darle acá y comenzar
+
+637
+00:39:17.110 --> 00:39:19.030
+a defini ejes.
+
+638
+00:39:19.090 --> 00:39:20.430
+No le voy a aplicar.
+
+639
+00:39:21.550 --> 00:39:26.390
+Y lo mismo aquí, puedo agarrar y comenzará a defini deje.
+
+640
+00:39:27.300 --> 00:39:30.960
+Sí. Y ahí tengo los ejes, pero aún así,
+
+641
+00:39:32.250 --> 00:39:34.950
+aun así, fíjense que
+
+642
+00:39:36.380 --> 00:39:37.840
+no voy a tener definido
+
+643
+00:39:41.450 --> 00:39:44.390
+las dos vistas y se recuerdan la d
+
+644
+00:39:45.820 --> 00:39:47.420
+y la viste en dos dimensiones.
+
+645
+00:39:49.890 --> 00:39:53.510
+Sí. Entonces cuando trabajamos
+
+646
+00:39:54.110 --> 00:39:57.830
+y y y realmente la que la termin es una vista espacial d
+
+647
+00:39:58.770 --> 00:40:01.990
+únicamente una vista espacial en
+
+648
+00:40:02.350 --> 00:40:04.580
+d únicamente.
+
+649
+00:40:06.200 --> 00:40:07.400
+Entonces, qué suceda acá?
+
+650
+00:40:07.400 --> 00:40:11.710
+Cuando nosotros trabajamos, voy a darle control z.
+
+651
+00:40:12.220 --> 00:40:14.150
+Este, este es el control z de robot.
+
+652
+00:40:14.250 --> 00:40:17.430
+Le dan cl aquí arriba y el desce
+
+653
+00:40:19.070 --> 00:40:22.090
+sí, el desce como un control z sea,
+
+654
+00:40:22.090 --> 00:40:25.890
+es importante que entienden que la interoperabilidad
+
+655
+00:40:27.320 --> 00:40:32.260
+en robots con autocat no siempre conviene del
+
+656
+00:40:32.260 --> 00:40:35.180
+todo la la interoperabilidad
+
+657
+00:40:36.360 --> 00:40:39.500
+de robo con autocat siempre funcional para estructura.
+
+658
+00:40:40.610 --> 00:40:44.180
+Digamos que no tenga gran nivel de complicidad
+
+659
+00:40:44.980 --> 00:40:47.180
+o que yo no vaya a aplicar un diseño
+
+660
+00:40:48.360 --> 00:40:52.680
+a fondo simo resistente, por ejemplo, por ejemplo.
+
+661
+00:40:54.730 --> 00:40:57.350
+Sí. Entonces acá
+
+662
+00:40:59.060 --> 00:41:00.680
+voy a dar esa nota.
+
+663
+00:41:00.680 --> 00:41:04.520
+Bien, bien grande e indicar nota
+
+664
+00:41:05.060 --> 00:41:07.320
+cuando el desarrollo de mi proyecto, yo,
+
+665
+00:41:07.320 --> 00:41:10.960
+cuando desarrolle mi proyecto desde autocat
+
+666
+00:41:13.230 --> 00:41:14.870
+a robo de estructura de análisis,
+
+667
+00:41:19.660 --> 00:41:24.220
+no, no voy a decir, no podré porque si se puede,
+
+668
+00:41:24.330 --> 00:41:26.620
+pero no lo voy a terminar aprovechando.
+
+669
+00:41:26.620 --> 00:41:28.940
+Por lo tanto, no defino
+
+670
+00:41:31.460 --> 00:41:33.940
+ejes y niveles,
+
+671
+00:41:38.160 --> 00:41:43.000
+lo cual no
+
+672
+00:41:43.020 --> 00:41:45.880
+es recomendable para un diseño si resistente.
+
+673
+00:41:53.410 --> 00:41:56.710
+Sí. Y cuando estemos en el tema de la de la edificación la
+
+674
+00:41:56.710 --> 00:41:59.490
+semana que viene, ya lo van a ver para
+
+675
+00:42:01.350 --> 00:42:06.150
+un diseño por si dejarlo así diseño por si completo, no?
+
+676
+00:42:09.660 --> 00:42:14.430
+Okey. Entonces, en este sentido, sí,
+
+677
+00:42:14.750 --> 00:42:18.670
+fíjense que cuando yo estoy trabajando con mi probabilidad,
+
+678
+00:42:19.620 --> 00:42:23.100
+que me lleva el modelo autocat y cuando
+
+679
+00:42:24.540 --> 00:42:26.560
+lo paso a estructura de análisis,
+
+680
+00:42:27.140 --> 00:42:30.160
+ya no estoy trabajando con los niveles y la definición que
+
+681
+00:42:30.280 --> 00:42:32.040
+vimos de niveles y ejes no?
+
+682
+00:42:32.560 --> 00:42:36.080
+Y eso me dificulta hacer un diseño ismo resistente a fondo
+
+683
+00:42:36.160 --> 00:42:39.640
+completo, por ejemplo, que yo tenga que verificar las
+
+684
+00:42:39.640 --> 00:42:41.320
+fuerzas del ismo por nivel.
+
+685
+00:42:41.620 --> 00:42:44.440
+Eso es lo que nosotros vamos a hacer en la edificación acá
+
+686
+00:42:45.020 --> 00:42:47.280
+al traerlo de autocat deja, no lo puedo hacer.
+
+687
+00:42:48.610 --> 00:42:50.430
+Sí. Si.
+
+688
+00:42:50.430 --> 00:42:51.590
+Como ya no lo puedo hacer,
+
+689
+00:42:52.020 --> 00:42:56.550
+siempre y cuando yo trabaje un modelo de autocat a robot
+
+690
+00:42:56.930 --> 00:43:01.720
+que sea solo anteposición de cargas la
+
+691
+00:43:05.120 --> 00:43:08.770
+vitorias okey.
+
+692
+00:43:13.100 --> 00:43:16.900
+Y si lo comenté, creo que ya la si,
+
+693
+00:43:16.900 --> 00:43:20.510
+la segunda vez que luego luego lo repito así lo comenté con
+
+694
+00:43:20.510 --> 00:43:23.070
+la pregunta de Sergio y lo hacemos al finalizar.
+
+695
+00:43:23.340 --> 00:43:27.190
+Okey, nos hacemos al al finalizar la formación, okey.
+
+696
+00:43:29.260 --> 00:43:33.550
+Y que la pregunta le si,
+
+697
+00:43:33.550 --> 00:43:34.870
+si usted se queda un poquito más arriba,
+
+698
+00:43:34.970 --> 00:43:36.190
+la pregunta le hizo Sergio,
+
+699
+00:43:36.470 --> 00:43:39.110
+y ahí fue que le conteste efectivamente,
+
+700
+00:43:39.360 --> 00:43:43.310
+vamos a hacer la interoperabilidad y robo rev ya para,
+
+701
+00:43:43.340 --> 00:43:45.470
+para que no se preocupe en ese sentido.
+
+702
+00:43:45.930 --> 00:43:47.400
+Sí, entonces,
+
+703
+00:43:49.980 --> 00:43:54.040
+si no puedo definir acá lo que es el tema
+
+704
+00:43:55.100 --> 00:43:59.360
+de ejes y niveles y solo lo puedo aplicar y por eso lo estoy
+
+705
+00:43:59.520 --> 00:44:01.760
+haciendo adrede, porque solo es porque es gravitatoria lo
+
+706
+00:44:01.760 --> 00:44:03.680
+que hacer cuesta pequeña estructura.
+
+707
+00:44:05.450 --> 00:44:09.070
+Si sólo lo puedo hacer el AutoCAD
+
+708
+00:44:10.710 --> 00:44:13.630
+a Rob ante cargas gravitatorias eso es un factor
+
+709
+00:44:14.940 --> 00:44:18.020
+que me va a a discret
+
+710
+00:44:18.760 --> 00:44:21.180
+cuando utilizar robot desde cero
+
+711
+00:44:21.740 --> 00:44:25.510
+y cuando utilizar autocat con robots.
+
+712
+00:44:26.310 --> 00:44:30.470
+Entonces esto directamente me indica que cuando
+
+713
+00:44:37.280 --> 00:44:42.190
+realice o cuando deba
+
+714
+00:44:44.190 --> 00:44:49.150
+realizar un diseño
+
+715
+00:44:50.910 --> 00:44:55.430
+sismos resistente, diseño
+
+716
+00:44:57.330 --> 00:45:00.000
+simo resistente,
+
+717
+00:45:03.590 --> 00:45:04.080
+modelar
+
+718
+00:45:09.230 --> 00:45:12.570
+en robo, estructura el análisis desde cero.
+
+719
+00:45:19.010 --> 00:45:20.870
+Eso es lo que vamos a hacer realmente.
+
+720
+00:45:21.550 --> 00:45:26.350
+Y eso es lo que vamos a realizar en el proyecto de la
+
+721
+00:45:27.110 --> 00:45:29.070
+edificación regular.
+
+722
+00:45:34.590 --> 00:45:37.410
+En estos caso, estamos partiendo de un mes sencillo.
+
+723
+00:45:39.690 --> 00:45:43.750
+Sí, sencillo, solo por cargas la gravitatorias okey,
+
+724
+00:45:47.220 --> 00:45:50.320
+sí, listo, listo, Juan, como les comenté,
+
+725
+00:45:50.930 --> 00:45:54.240
+vamos a ver al finalizar la la la la formación ya.
+
+726
+00:45:55.520 --> 00:45:56.640
+Entonces, eh,
+
+727
+00:46:00.620 --> 00:46:04.240
+si ya yo no puedo generar lo que es el tema de
+
+728
+00:46:04.960 --> 00:46:06.560
+perfecto loses y niveles,
+
+729
+00:46:07.350 --> 00:46:11.680
+pero para un análisis por carga gravitatoria la verdad
+
+730
+00:46:12.760 --> 00:46:16.910
+en este caso no necesito del todo sólo por análisis
+
+731
+00:46:16.910 --> 00:46:19.810
+gravitatorios generar es de niveles.
+
+732
+00:46:19.910 --> 00:46:24.050
+Por qué? Porque loses y niveles para que lo hacíamos para
+
+733
+00:46:24.140 --> 00:46:28.210
+referencia, si o ojos solo por carrera gravitatoria para
+
+734
+00:46:28.220 --> 00:46:32.090
+referencia a los elementos y yo poder modelar, modelarlos
+
+735
+00:46:32.910 --> 00:46:35.630
+y ya los tengo modelados so elementos ya están modelados.
+
+736
+00:46:35.630 --> 00:46:40.330
+Sólo sólo tengo que indicarle
+
+737
+00:46:40.590 --> 00:46:45.360
+el tipo de sección en, repito,
+
+738
+00:46:45.360 --> 00:46:47.480
+sólo tengo que indicarle el tipo de sección,
+
+739
+00:46:47.670 --> 00:46:51.400
+pero ya yo tengo referencia a aquí las columnas, la viga
+
+740
+00:46:52.680 --> 00:46:56.670
+principal, la viga secundaria y las viguetas.
+
+741
+00:46:58.120 --> 00:47:01.840
+Entonces, el siguiente paso que yo debo cumplir luego
+
+742
+00:47:02.960 --> 00:47:06.460
+que yo esté trabajando con la esquematizó,
+
+743
+00:47:06.640 --> 00:47:08.260
+el desarrollo de la matemático,
+
+744
+00:47:08.480 --> 00:47:11.380
+el primer paso sea la í interoperabilidad.
+
+745
+00:47:11.770 --> 00:47:13.700
+Realmente el segundo paso viene
+
+746
+00:47:13.750 --> 00:47:17.250
+hacer el latín.
+
+747
+00:47:19.590 --> 00:47:22.770
+El segundo paso viene hacer
+
+748
+00:47:25.350 --> 00:47:27.090
+la definición
+
+749
+00:47:32.110 --> 00:47:32.850
+de secciones.
+
+750
+00:47:36.560 --> 00:47:41.460
+Sí. Y en la definición de
+
+751
+00:47:41.460 --> 00:47:45.970
+secciones donde nosotros lo vamos a trabajar,
+
+752
+00:47:45.990 --> 00:47:48.330
+lo vamos a trabajar con el módulo de
+
+753
+00:47:48.860 --> 00:47:51.610
+usted se va a estructura, análisis, estructura,
+
+754
+00:47:53.790 --> 00:47:56.940
+vamos a ir a la opción de propiedades, sección,
+
+755
+00:47:58.240 --> 00:48:00.500
+eso es lo que debe desarrollarse,
+
+756
+00:48:00.600 --> 00:48:03.900
+si es que yo estoy trabajando desde auto captos estructura
+
+757
+00:48:04.570 --> 00:48:05.860
+propiedades, sección.
+
+758
+00:48:06.060 --> 00:48:09.460
+Entonces, lo que vamos a hacer ahorita es que vamos a ir a
+
+759
+00:48:09.460 --> 00:48:09.820
+estructura,
+
+760
+00:48:14.620 --> 00:48:19.580
+sí, propiedades y sección.
+
+761
+00:48:23.940 --> 00:48:27.220
+Ahora, obviamente, obviamente,
+
+762
+00:48:27.920 --> 00:48:31.810
+en el caso de estructuras, repito
+
+763
+00:48:34.220 --> 00:48:37.400
+que este tipo de estructura son entre comidas pequeñas,
+
+764
+00:48:37.460 --> 00:48:41.040
+son mezzanines sólo tengo estos tres niveles,
+
+765
+00:48:42.330 --> 00:48:45.170
+trabajar con conceptos de pre dimensionado
+
+766
+00:48:46.160 --> 00:48:50.170
+para yo tener una idea adecuada, la sección y un poquito,
+
+767
+00:48:50.300 --> 00:48:54.590
+echar punta al lapi y estar en la estructuración, digamos,
+
+768
+00:48:55.050 --> 00:48:57.150
+no es tan óptimo porque
+
+769
+00:48:57.850 --> 00:49:01.110
+pro estructura de análisis me va a permitir optimizar
+
+770
+00:49:01.110 --> 00:49:05.710
+secciones y como una estructura netamente regular
+
+771
+00:49:06.820 --> 00:49:10.700
+literalmente rectangular, básicamente
+
+772
+00:49:11.360 --> 00:49:13.740
+en estos casos y con este tipo de estructura,
+
+773
+00:49:14.440 --> 00:49:16.980
+nos podemos obviar el paso de el
+
+774
+00:49:17.650 --> 00:49:21.900
+predado o la idea de la sección adecuada en edificaciones,
+
+775
+00:49:22.240 --> 00:49:25.940
+no porque las edificaciones manejan otro tipo de concepto,
+
+776
+00:49:26.160 --> 00:49:29.340
+una edificación de unos cinco niveles de altura y que sea
+
+777
+00:49:29.340 --> 00:49:30.700
+regular ahí.
+
+778
+00:49:30.700 --> 00:49:32.180
+Si podemos manejarnos con
+
+779
+00:49:32.840 --> 00:49:35.900
+lo que es básicamente un pred,
+
+780
+00:49:35.900 --> 00:49:38.860
+dimensionado o concepto de sección inicial.
+
+781
+00:49:39.730 --> 00:49:43.560
+Sí, en estos casos podemos trabajar.
+
+782
+00:49:43.960 --> 00:49:48.640
+Y en este caso típico, mi sanine de tres niveles,
+
+783
+00:49:48.640 --> 00:49:53.450
+podemos trabajar como un perfil y
+
+784
+00:49:55.370 --> 00:49:56.900
+para aprovechar
+
+785
+00:50:01.140 --> 00:50:04.840
+momentos de inercia, qué significa
+
+786
+00:50:05.640 --> 00:50:07.920
+momentos de inercia?
+
+787
+00:50:10.340 --> 00:50:15.140
+Y explico un poco el porqué, dónde el perfil h b
+
+788
+00:50:16.000 --> 00:50:17.700
+va a ser para las columnas,
+
+789
+00:50:20.980 --> 00:50:25.480
+el perfil y p ser para las picas.
+
+790
+00:50:25.680 --> 00:50:29.980
+Y explico es esto de aprovechar el memento inercia?
+
+791
+00:50:30.500 --> 00:50:33.020
+Y por qué? A partir del memento de inercia,
+
+792
+00:50:33.080 --> 00:50:36.060
+por qué un perfil europeo b es columnas?
+
+793
+00:50:36.100 --> 00:50:39.300
+Y por qué un per phillipe espigas, esto es sencillo.
+
+794
+00:50:40.730 --> 00:50:45.390
+Nosotros vamos a tener acá un perfil, no de tipo de perfil.
+
+795
+00:50:48.540 --> 00:50:52.930
+Okey, que un principio acá
+
+796
+00:50:54.450 --> 00:50:58.110
+lo vamos a emplazar como una vida, como una viga,
+
+797
+00:50:58.250 --> 00:51:00.510
+no que lo vamos a emplazar como una viga.
+
+798
+00:51:01.740 --> 00:51:06.360
+Si nosotros nos damos cuenta, yo voy a tener un eje x x
+
+799
+00:51:07.520 --> 00:51:10.380
+iba a tener un eje y, y
+
+800
+00:51:12.490 --> 00:51:15.040
+ahora cuál es el concepto del memento in?
+
+801
+00:51:15.180 --> 00:51:18.120
+Ese momento de inercia es lo que se opone
+
+802
+00:51:18.800 --> 00:51:21.120
+o que se va a resistir a un movimiento.
+
+803
+00:51:22.630 --> 00:51:26.800
+Si es ese efecto que, por ejemplo,
+
+804
+00:51:27.260 --> 00:51:31.520
+si ustedes están, digamos ahorita parados viene alguien,
+
+805
+00:51:31.520 --> 00:51:33.760
+los quieren empujar, ustedes se van a o poner a eso,
+
+806
+00:51:34.860 --> 00:51:37.680
+se van a poner a ese efecto de empuje
+
+807
+00:51:38.920 --> 00:51:41.040
+y esa resistencia o esa
+
+808
+00:51:42.020 --> 00:51:44.170
+oposición es el momento de inercia.
+
+809
+00:51:46.100 --> 00:51:50.900
+Sí, básicamente ese es el el principio. Sí.
+
+810
+00:51:51.220 --> 00:51:53.740
+Entonces, qué sucede que las vigas se diseñan
+
+811
+00:51:54.160 --> 00:51:56.260
+principalmente aflicción?
+
+812
+00:51:58.170 --> 00:52:01.910
+Si yo tengo aquí un elemento viga a verlo así,
+
+813
+00:52:03.000 --> 00:52:04.210
+este es mi elemento viva.
+
+814
+00:52:09.210 --> 00:52:13.540
+Digamos que es una viga simplemente apoyada y la pico,
+
+815
+00:52:13.540 --> 00:52:17.750
+una carga, una carga x.
+
+816
+00:52:19.800 --> 00:52:24.590
+Y yo voy a tener tu tal una de flexión
+
+817
+00:52:25.430 --> 00:52:27.590
+y esa de flexión en en un memento
+
+818
+00:52:28.130 --> 00:52:32.910
+es w b cuadrado entre ocho, sí.
+
+819
+00:52:34.570 --> 00:52:37.820
+Y yo me opongo como tal a
+
+820
+00:52:38.460 --> 00:52:41.380
+a esa de flexión o a ese memento le ve le
+
+821
+00:52:41.380 --> 00:52:42.420
+cuadrado entre ocho.
+
+822
+00:52:45.720 --> 00:52:50.350
+Cuál el concepto de rigidez que es momento inercia
+
+823
+00:52:51.450 --> 00:52:53.590
+entre la longitud.
+
+824
+00:52:56.060 --> 00:52:59.650
+Entonces, en ese sentido, y
+
+825
+00:53:00.970 --> 00:53:02.710
+ya deme que un segundo, por favor
+
+826
+00:53:41.310 --> 00:53:42.430
+ya disculpe acá.
+
+827
+00:53:43.270 --> 00:53:47.290
+Entonces, con continuo, nosotros nos
+
+828
+00:53:47.850 --> 00:53:51.860
+oponemos o medimos la resistencia viga a travé de su
+
+829
+00:53:51.860 --> 00:53:53.500
+rigidez, que es inercia.
+
+830
+00:53:56.580 --> 00:53:59.640
+Entonces, como yo, puedo obtener
+
+831
+00:54:00.420 --> 00:54:05.280
+una mayor rigidez en mi una mayor rigidez
+
+832
+00:54:06.020 --> 00:54:10.060
+en mi viga, tanta la aplicación de un esfuerzo
+
+833
+00:54:11.010 --> 00:54:11.870
+en este sentido,
+
+834
+00:54:16.310 --> 00:54:20.850
+yo tengo una mayor rigidez a través de la inercia y a través
+
+835
+00:54:20.850 --> 00:54:23.390
+de inercia en este,
+
+836
+00:54:26.130 --> 00:54:29.590
+porque a medida que yo incrementé la altura mayor es el
+
+837
+00:54:29.620 --> 00:54:31.150
+momento de inercia mayor.
+
+838
+00:54:31.170 --> 00:54:33.430
+Va a ser la oposición a la flexión que
+
+839
+00:54:33.430 --> 00:54:34.630
+va a generar esta carga.
+
+840
+00:54:35.430 --> 00:54:38.030
+Entonces, cuando se aplican cargas en este sentido,
+
+841
+00:54:38.240 --> 00:54:42.070
+utilizamos el momento de inercia en su eje fuerte
+
+842
+00:54:42.630 --> 00:54:45.690
+o g x, sí.
+
+843
+00:54:46.650 --> 00:54:49.770
+Entonces, por qué en los perfiles europeos
+
+844
+00:54:51.960 --> 00:54:56.530
+seila o es usual utilizar una viga IPE?
+
+845
+00:54:57.440 --> 00:55:01.100
+Porque la viga IPE, por ejemplo, una i 200,
+
+846
+00:55:02.110 --> 00:55:06.700
+tiene la condición de que es 200 en altura
+
+847
+00:55:11.680 --> 00:55:13.070
+200 en altura,
+
+848
+00:55:17.070 --> 00:55:19.680
+pero en su ancho es la mitad.
+
+849
+00:55:25.580 --> 00:55:27.760
+Por qué? Porque yo necesito un mayor
+
+850
+00:55:28.030 --> 00:55:29.640
+momento, inercia en altura.
+
+851
+00:55:29.740 --> 00:55:31.800
+Por lo tanto, necesito un mayor altura,
+
+852
+00:55:33.110 --> 00:55:35.050
+la viga mayor altura en la viga,
+
+853
+00:55:35.140 --> 00:55:37.370
+incremento el memento de inercia en x,
+
+854
+00:55:38.420 --> 00:55:39.730
+incremento la rigidez.
+
+855
+00:55:39.990 --> 00:55:42.650
+Por lo tanto, esto atenuar los momentos que
+
+856
+00:55:42.650 --> 00:55:43.850
+genera la carga aplicada.
+
+857
+00:55:46.630 --> 00:55:49.890
+Eso es un principio, digamos básico que debemos manejar.
+
+858
+00:55:50.550 --> 00:55:54.330
+Por eso las vigas al momento de de yo
+
+859
+00:55:54.360 --> 00:55:55.850
+colocarla con un elemento.
+
+860
+00:55:55.870 --> 00:56:00.250
+Vi lo que sería contraproducente es que yo coloque la viga.
+
+861
+00:56:00.270 --> 00:56:00.490
+Sí.
+
+862
+00:56:07.340 --> 00:56:09.340
+Y aquí básicamente,
+
+863
+00:56:10.320 --> 00:56:13.860
+en vez de colocarla en el sentido donde tengo el mayor
+
+864
+00:56:14.700 --> 00:56:17.100
+aprovechamiento, yo varía esto.
+
+865
+00:56:17.300 --> 00:56:20.860
+Y esto sea ahora 100.
+
+866
+00:56:23.440 --> 00:56:27.580
+Y esto sea ahora y perdón al revés,
+
+867
+00:56:27.730 --> 00:56:31.200
+esto sea 200 y esto sea 100
+
+868
+00:56:33.270 --> 00:56:34.910
+y la carga esté en este sentido.
+
+869
+00:56:35.710 --> 00:56:37.990
+Entonces aquí sería con inercia en y
+
+870
+00:56:40.450 --> 00:56:44.490
+y si empleo el inercia en y no voy a aprovechar como tal
+
+871
+00:56:44.550 --> 00:56:45.650
+la rigidez de la viga.
+
+872
+00:56:47.600 --> 00:56:49.580
+Por lo tanto, va a importar
+
+873
+00:56:51.290 --> 00:56:54.630
+la ubicación del elemento.
+
+874
+00:56:58.650 --> 00:57:03.070
+Es decir, si yo empleo en mi sección así
+
+875
+00:57:04.070 --> 00:57:05.950
+o yo el empleo así.
+
+876
+00:57:09.630 --> 00:57:11.110
+Entonces, en el caso de las vigas,
+
+877
+00:57:11.110 --> 00:57:15.430
+siempre siempre para aprovechar su mayor rigidez,
+
+878
+00:57:16.490 --> 00:57:21.430
+en el caso uno, dos, por qué fíjense lo siguiente,
+
+879
+00:57:21.430 --> 00:57:23.270
+vamos a ver aquí en el catálogo,
+
+880
+00:57:23.290 --> 00:57:25.110
+los momentos de inercia y una viga.
+
+881
+00:57:25.750 --> 00:57:30.150
+Y eh, eh, una i p 200.
+
+882
+00:57:30.510 --> 00:57:34.230
+Entonces yo veo aquí la i p 200, vamos a verlo
+
+883
+00:57:37.530 --> 00:57:42.090
+y le ahí pe 200 tiene un momento de inercia en su es x
+
+884
+00:57:43.140 --> 00:57:46.040
+de 1900 centímetro a la cuatro.
+
+885
+00:57:46.490 --> 00:57:50.440
+Estoy bien, verdad? 1940 centímetros a las
+
+886
+00:57:50.440 --> 00:57:55.440
+4,940,
+
+887
+00:57:58.100 --> 00:58:01.170
+mientras que el inercia en y es
+
+888
+00:58:04.690 --> 00:58:07.230
+142 centímetros a la cuatro,
+
+889
+00:58:12.120 --> 00:58:17.080
+okey, listo, listo.
+
+890
+00:58:17.200 --> 00:58:20.200
+Y no te preocupes, pero se soluciones. No te preocupes.
+
+891
+00:58:20.840 --> 00:58:23.240
+Entonces, en el caso de la viga, que es lo más conveniente,
+
+892
+00:58:23.240 --> 00:58:26.560
+siempre aprovechar el emplazamiento de mi elemento así,
+
+893
+00:58:29.690 --> 00:58:34.470
+ok, ahora en el caso
+
+894
+00:58:34.730 --> 00:58:38.030
+de las columnas, es un poco distinto
+
+895
+00:58:38.650 --> 00:58:42.530
+porque va a depender vamos a tener nuestro elemento columna,
+
+896
+00:58:44.230 --> 00:58:47.800
+okey, este acá, mi elemento columna
+
+897
+00:58:53.330 --> 00:58:56.410
+at acá y aquí depende mucho
+
+898
+00:58:58.800 --> 00:59:03.620
+de los momentos porque los momentos van a ser momentos
+
+899
+00:59:04.360 --> 00:59:07.500
+que van a generar de flexión en ambos sentidos.
+
+900
+00:59:09.120 --> 00:59:13.240
+Entonces yo voy a tener nuevamente una inercia acá en x,
+
+901
+00:59:20.110 --> 00:59:22.200
+y yo voy a tener una inercia en
+
+902
+00:59:22.360 --> 00:59:25.470
+y, eh?
+
+903
+00:59:31.550 --> 00:59:34.190
+Entonces, qué sucede acá?
+
+904
+00:59:34.650 --> 00:59:38.270
+Yo puedo tener momentos aquí grandes momentos acá
+
+905
+00:59:38.990 --> 00:59:41.430
+y grandes momentos acá en ambos sentidos.
+
+906
+00:59:42.910 --> 00:59:47.620
+Okey, la inercia es menor,
+
+907
+00:59:47.930 --> 00:59:49.660
+dependiendo como, cómo lo coloques?
+
+908
+00:59:49.800 --> 00:59:51.440
+Wow. Sí.
+
+909
+00:59:52.180 --> 00:59:54.840
+Es decir, si yo lo coloco aquí
+
+910
+00:59:55.880 --> 01:00:00.660
+en el mayor per estoy aprovechando su momento, inercia acá,
+
+911
+01:00:01.200 --> 01:00:03.260
+por qué voy a atenuar esta de flexión?
+
+912
+01:00:04.330 --> 01:00:08.700
+Pero si lo volteo básicamente ahora que estoy haciendo
+
+913
+01:00:08.880 --> 01:00:11.060
+cambio los ejes, sí,
+
+914
+01:00:13.010 --> 01:00:14.110
+ya se rota el los ejes,
+
+915
+01:00:14.110 --> 01:00:17.990
+el x x ahora es vertical y el y y es horizontal.
+
+916
+01:00:19.940 --> 01:00:24.400
+Sí. Y la de flexión ahora coincide con este es horizontal,
+
+917
+01:00:24.500 --> 01:00:26.080
+que es el memento de menor inercia.
+
+918
+01:00:28.670 --> 01:00:32.570
+Es dependiendo cómo emple de la ubicación, no, eh,
+
+919
+01:00:32.710 --> 01:00:35.530
+es en el diseño eso vamos a ver element elementos
+
+920
+01:00:38.070 --> 01:00:42.170
+de de acero de los catálogos y elementos conformados,
+
+921
+01:00:42.170 --> 01:00:46.130
+pero conformados sí, elementos conformados, okey,
+
+922
+01:00:46.650 --> 01:00:48.930
+básicamente todos van a estar la en caliente,
+
+923
+01:00:48.930 --> 01:00:50.290
+pero conformado, por ejemplo,
+
+924
+01:00:50.830 --> 01:00:54.610
+que pasa con un canal c conformado con otro canal CEO con
+
+925
+01:00:54.610 --> 01:00:55.810
+elementos tubulares.
+
+926
+01:00:56.550 --> 01:00:58.370
+Eso si, si. Lo vamos a ver, por ejemplo,
+
+927
+01:00:58.370 --> 01:01:00.170
+tubulares rellenos de hormigón armado.
+
+928
+01:01:00.470 --> 01:01:01.890
+Eso sí, lo vamos a ver ya.
+
+929
+01:01:03.930 --> 01:01:05.130
+O sea, en este caso es la columna,
+
+930
+01:01:06.110 --> 01:01:10.040
+como yo voy a tener grandes momentos en un sentido en otro
+
+931
+01:01:10.040 --> 01:01:13.440
+sentido, dependiendo de la configuración de la estructura.
+
+932
+01:01:14.600 --> 01:01:18.460
+Eso depende de la configuración de la estructura.
+
+933
+01:01:21.190 --> 01:01:25.490
+Yo necesito a priori para aprovechar,
+
+934
+01:01:27.120 --> 01:01:32.070
+eh, esto o este requerimiento para mi
+
+935
+01:01:32.070 --> 01:01:34.750
+columna, que el inercia en x
+
+936
+01:01:37.960 --> 01:01:41.340
+no sea mucho mayor que el inercia en y
+
+937
+01:01:42.050 --> 01:01:43.300
+sino todo lo contrario.
+
+938
+01:01:44.150 --> 01:01:46.730
+El inercia en x sea mayor.
+
+939
+01:01:48.060 --> 01:01:52.000
+El inercia en y iner en x siempre o en mi eje
+
+940
+01:01:53.250 --> 01:01:57.670
+fuerte, siempre va a tener un eje fuerte que es en el ala de
+
+941
+01:01:57.890 --> 01:01:59.550
+de movimiento de mi perfil.
+
+942
+01:01:59.900 --> 01:02:02.630
+Siempre va a ser mayor que en la inmersión en y eso yo lo
+
+943
+01:02:02.630 --> 01:02:06.390
+sé, pero que a ambos momentos de inercia no sean tan
+
+944
+01:02:06.390 --> 01:02:07.750
+diferenciales entre sí.
+
+945
+01:02:08.470 --> 01:02:13.000
+Y por eso en los perfiles
+
+946
+01:02:13.160 --> 01:02:16.480
+europeos es muy usual utilizar perfiles h b,
+
+947
+01:02:16.940 --> 01:02:18.360
+por ejemplo, un perfil h b.
+
+948
+01:02:19.920 --> 01:02:23.040
+Veamos la inercia en x y veamos la inercia en y
+
+949
+01:02:24.670 --> 01:02:28.290
+voy a entrar el catálogo y vamos a ir a
+
+950
+01:02:28.290 --> 01:02:30.200
+la aquí.
+
+951
+01:02:30.420 --> 01:02:33.870
+Voy a ir a b tutu.
+
+952
+01:02:34.790 --> 01:02:39.640
+Y en los perfiles h b tiene uno, dos 40 exagerado, no.
+
+953
+01:02:40.040 --> 01:02:44.830
+Y un h b y 40 exagerado de un h, b, dos 40.
+
+954
+01:02:45.190 --> 01:02:48.590
+Fíjense que tengo una inercia de 11,260
+
+955
+01:02:49.560 --> 01:02:53.540
+y 320 o es más
+
+956
+01:02:54.450 --> 01:02:57.900
+para que lo sea tan grande esto y tenga la misma condición.
+
+957
+01:02:58.360 --> 01:03:02.780
+Un h b 200 de la inercia en x de la che b de 200
+
+958
+01:03:03.950 --> 01:03:07.090
+es 5,700 y
+
+959
+01:03:07.090 --> 01:03:11.820
+2005 1700 centímetros cuadrados
+
+960
+01:03:12.100 --> 01:03:13.380
+a los cuatro y 2000.
+
+961
+01:03:15.380 --> 01:03:18.070
+Cuáles son las características de un perfil ache v
+
+962
+01:03:21.530 --> 01:03:26.500
+200 que es 200 en el ala y 200 en altura,
+
+963
+01:03:28.560 --> 01:03:32.410
+okey, sí, sí, Juan el catálogo, yo lo voy a compartir.
+
+964
+01:03:32.410 --> 01:03:36.690
+Sí, sí, sí, sí, sí, totalmente. Okey, realmente ya.
+
+965
+01:03:38.030 --> 01:03:42.070
+Entonces, vean la diferencia acá con la viga en mi viga,
+
+966
+01:03:42.450 --> 01:03:47.030
+si vemos los momentos de inercia vivido entre,
+
+967
+01:03:48.080 --> 01:03:52.630
+tengo unas 14 veces un diferencial de 14 veces
+
+968
+01:03:53.210 --> 01:03:57.790
+de 13, como a 66 veces mientras hata, yo divido
+
+969
+01:03:59.360 --> 01:04:02.390
+5,700 entre 2000.
+
+970
+01:04:03.210 --> 01:04:05.230
+Eso me da dos como 85 veces
+
+971
+01:04:06.590 --> 01:04:09.240
+momento inercia en aquí siempre va a ser mayor memento,
+
+972
+01:04:09.240 --> 01:04:10.840
+inercia en y okey.
+
+973
+01:04:11.630 --> 01:04:13.240
+Pero en el caso de las columnas,
+
+974
+01:04:13.240 --> 01:04:16.840
+como tengo momentos o grandes momentos en ambos sentidos,
+
+975
+01:04:17.060 --> 01:04:19.680
+yo no necesito que esos momentos de inercia sean
+
+976
+01:04:20.220 --> 01:04:23.560
+tan diferenciales uno con el otro en el caso de las vigas.
+
+977
+01:04:23.580 --> 01:04:26.920
+Sí, porque las vigas solo voy a tener un memento que genera
+
+978
+01:04:26.920 --> 01:04:30.360
+la mayor reflexión que siempre va a coincidir en este
+
+979
+01:04:32.830 --> 01:04:35.090
+en las vigas, no en las columnas, no,
+
+980
+01:04:35.090 --> 01:04:38.010
+perdón en las columnas, yo puedo pande mi columna
+
+981
+01:04:38.770 --> 01:04:41.250
+o se puede de reflexionar o así
+
+982
+01:04:42.570 --> 01:04:44.290
+o se puede reflexionar así.
+
+983
+01:04:47.100 --> 01:04:50.680
+Por lo tanto, que es lo más adecuado que los momentos de
+
+984
+01:04:50.680 --> 01:04:54.400
+inercia tanto en x como en y no sean tan diferenciales.
+
+985
+01:04:54.440 --> 01:04:57.040
+Y para eso que su ancho y altura
+
+986
+01:04:57.830 --> 01:04:59.480
+sean proporcionales entre sí.
+
+987
+01:04:59.660 --> 01:05:03.800
+Es decir que el peralte del perfil de mi
+
+988
+01:05:04.740 --> 01:05:07.040
+el peralte de la sección transversal del perfil de mi
+
+989
+01:05:07.040 --> 01:05:10.280
+columna no sea tan diferencial
+
+990
+01:05:10.940 --> 01:05:15.640
+con el ancho que la relación ancho altura no sea tan abismal
+
+991
+01:05:15.640 --> 01:05:18.640
+como si sucede, por ejemplo, en elementos vigas.
+
+992
+01:05:20.200 --> 01:05:23.620
+Sí. Entonces estas características
+
+993
+01:05:25.230 --> 01:05:27.650
+ya la comenzamos a entender
+
+994
+01:05:28.470 --> 01:05:30.570
+una vez al me momento de seleccionar el perfil.
+
+995
+01:05:32.130 --> 01:05:34.770
+Y dependiendo de la condición que le vemos es columna,
+
+996
+01:05:36.060 --> 01:05:40.900
+pues viga en viga me
+
+997
+01:05:40.900 --> 01:05:43.300
+interesa mucho más el perante que el ancho
+
+998
+01:05:43.980 --> 01:05:46.100
+y en columnas me interesan ambos
+
+999
+01:05:48.420 --> 01:05:52.820
+peralte que es altura y ancho, okey?
+
+1000
+01:05:53.740 --> 01:05:56.900
+Y también en función de la configuración de la estructura.
+
+1001
+01:05:57.220 --> 01:06:01.300
+Y esto si lo vamos a a aprender al momento del diseño
+
+1002
+01:06:01.840 --> 01:06:06.140
+en la columna yo a priori a priori, y lo digo a priori,
+
+1003
+01:06:10.460 --> 01:06:14.600
+no voy a ser capaz del todo del todo poder
+
+1004
+01:06:15.470 --> 01:06:18.720
+indicar cuál es la posición, si es la uno
+
+1005
+01:06:19.920 --> 01:06:22.640
+o el perfilo trabajo como la posición dos,
+
+1006
+01:06:24.350 --> 01:06:27.730
+porque eso depende de qué
+
+1007
+01:06:28.350 --> 01:06:32.970
+de la configuración de la estructura, dependiendo que
+
+1008
+01:06:33.650 --> 01:06:37.050
+configuración tenga mi estructura o que tan irregular sea mi
+
+1009
+01:06:37.050 --> 01:06:38.050
+estructura, eso depende
+
+1010
+01:06:38.050 --> 01:06:39.090
+de la configuración de la estructura.
+
+1011
+01:06:41.960 --> 01:06:46.570
+Ok, entonces, qué vamos a hacer según este concepto?
+
+1012
+01:06:46.850 --> 01:06:50.910
+Fíjense, voy a trabajar las vigas vigas
+
+1013
+01:06:51.980 --> 01:06:53.550
+principales y secundarias.
+
+1014
+01:06:53.970 --> 01:06:55.710
+La voy a trabajar como y pedo cientos
+
+1015
+01:06:56.450 --> 01:06:58.430
+porque a priori y vuelvo y repito,
+
+1016
+01:06:58.810 --> 01:07:02.030
+si no se va a realizar un diseño simo resistente y no tengo
+
+1017
+01:07:02.050 --> 01:07:04.970
+una estructura irregular, roba,
+
+1018
+01:07:04.970 --> 01:07:08.090
+me va a permitir encontrar rápidamente la sección así,
+
+1019
+01:07:08.090 --> 01:07:12.690
+yo coloqué i p 500 400 600 800
+
+1020
+01:07:13.650 --> 01:07:16.630
+me va a indicar y optimizar la sección de una manera rápida.
+
+1021
+01:07:17.150 --> 01:07:20.790
+Y ya les voy a indicar en la siguiente clase,
+
+1022
+01:07:21.050 --> 01:07:22.510
+la clase del domingo, dependiendo como
+
+1023
+01:07:22.580 --> 01:07:23.630
+hacemos el día de hoy.
+
+1024
+01:07:24.320 --> 01:07:28.580
+Sí, entonces vamos a tragar como una IP de 200 para lo que
+
+1025
+01:07:28.580 --> 01:07:32.670
+viene a hacer colocar acá lo que viene a hacer
+
+1026
+01:07:33.640 --> 01:07:35.820
+el concepto de viga principal
+
+1027
+01:07:38.290 --> 01:07:41.290
+y viga secundaria que ya voy a explicar a partir del
+
+1028
+01:07:41.290 --> 01:07:42.330
+letrado de cargas.
+
+1029
+01:07:46.000 --> 01:07:50.640
+Okey, mientras que secundaria,
+
+1030
+01:07:50.640 --> 01:07:55.180
+mientras que para las columnas, si voy a desarrollar
+
+1031
+01:07:55.940 --> 01:08:00.840
+lo que es el tema de la columna como un b, o bien,
+
+1032
+01:08:06.540 --> 01:08:09.460
+entonces, como yo llevo estas secciones al robot,
+
+1033
+01:08:10.080 --> 01:08:13.260
+lo vamos a hacer ahorita antes de llevar a las secciones a
+
+1034
+01:08:13.260 --> 01:08:16.120
+road, por ejemplo, un h b y un IP 200.
+
+1035
+01:08:16.960 --> 01:08:19.080
+Y estamos claro hasta aquí, si se entiende
+
+1036
+01:08:19.950 --> 01:08:21.840
+este concepto y sus comentarios que han miedo
+
+1037
+01:08:21.840 --> 01:08:24.160
+complementando, si así estamos claros hasta acá,
+
+1038
+01:08:27.570 --> 01:08:30.270
+me ven si sí.
+
+1039
+01:08:30.970 --> 01:08:33.310
+Ok, di entonces
+
+1040
+01:08:35.330 --> 01:08:36.540
+regreso a aquí a roads.
+
+1041
+01:08:37.090 --> 01:08:40.070
+Como creo la sección me voy a estructura,
+
+1042
+01:08:41.770 --> 01:08:44.950
+me voy la opción de propiedades y sección
+
+1043
+01:08:49.150 --> 01:08:50.540
+luego que le vi sección,
+
+1044
+01:08:50.840 --> 01:08:54.870
+le vamos dar dar clic en este ícono.
+
+1045
+01:08:57.130 --> 01:08:59.200
+Luego que le damos click en este ícono,
+
+1046
+01:09:03.250 --> 01:09:05.440
+vamos a seleccionar el tipo de perfil.
+
+1047
+01:09:06.740 --> 01:09:10.000
+El tipo de perfil tiene que ser a cero a cero,
+
+1048
+01:09:10.000 --> 01:09:11.920
+porque si yo selecciona otro tipo de perfil,
+
+1049
+01:09:12.340 --> 01:09:14.160
+me voy a trabajar con estructura de acero.
+
+1050
+01:09:16.050 --> 01:09:20.050
+Y luego de esto, vamos a ir la opción de estándar.
+
+1051
+01:09:22.190 --> 01:09:25.410
+La opción de estándar es la opción de catálogo.
+
+1052
+01:09:25.570 --> 01:09:29.090
+Y vamos a arrancar con algo lo más sencillo posible
+
+1053
+01:09:30.520 --> 01:09:33.260
+que es los perfiles y que es este que está acá.
+
+1054
+01:09:34.370 --> 01:09:37.570
+Entonces, como yo sé que es un perfil, yo lo selecciono,
+
+1055
+01:09:38.270 --> 01:09:42.010
+están que es de catálogo perfil y el material
+
+1056
+01:09:42.890 --> 01:09:45.130
+y ya está definido como hacer 36.
+
+1057
+01:09:45.830 --> 01:09:49.010
+Si, si ya lo configuraron de esos parámetros de proyecto
+
+1058
+01:09:49.010 --> 01:09:53.560
+aquí le sale hacer 36, la base de datos,
+
+1059
+01:09:53.860 --> 01:09:58.140
+la base de datos va a ser la europea, el grupo,
+
+1060
+01:09:58.870 --> 01:10:01.740
+vamos a comenzar con la columna h e b.
+
+1061
+01:10:03.770 --> 01:10:05.210
+Y como son catálogos,
+
+1062
+01:10:06.530 --> 01:10:09.650
+es mucho más sencillo que es cuando es un catálogo que
+
+1063
+01:10:09.650 --> 01:10:11.770
+cuando es un perfil, conformado que vamos a volver en la
+
+1064
+01:10:11.770 --> 01:10:13.610
+edificación irregular.
+
+1065
+01:10:13.910 --> 01:10:15.850
+Eso mucho más sencillo, por qué?
+
+1066
+01:10:15.950 --> 01:10:17.930
+Porque el catálogo está estandarizado
+
+1067
+01:10:18.610 --> 01:10:20.730
+y solo selecciona el perfil h b,
+
+1068
+01:10:21.470 --> 01:10:25.890
+el perfil h b dos va a ser el mismo acá en ecuador que en
+
+1069
+01:10:25.980 --> 01:10:27.330
+Perú que en chile,
+
+1070
+01:10:27.330 --> 01:10:30.370
+siempre que sea un catálogo de perfil europeo
+
+1071
+01:10:32.280 --> 01:10:34.800
+y únicamente le toque de agregar, así es sencillo.
+
+1072
+01:10:36.050 --> 01:10:39.170
+Y la viga IPE 200,
+
+1073
+01:10:39.710 --> 01:10:41.450
+lo que tengo que hacer es cambiar el grupo.
+
+1074
+01:10:41.870 --> 01:10:44.700
+El grupo es IPE y pe,
+
+1075
+01:10:45.310 --> 01:10:48.190
+y la sección es i p 200, así es sencillo.
+
+1076
+01:10:49.130 --> 01:10:53.710
+Y le doy a agregar, le doy cerrar y fíjense que tengo ya
+
+1077
+01:10:54.550 --> 01:10:56.030
+rápidamente definió esos dos
+
+1078
+01:10:56.030 --> 01:11:00.590
+perfiles rápidamente.
+
+1079
+01:11:00.670 --> 01:11:03.030
+Definió esos dos perfiles. Ahora, qué sucede?
+
+1080
+01:11:03.700 --> 01:11:05.110
+Vale un momento encerrar.
+
+1081
+01:11:06.090 --> 01:11:10.590
+Si ustedes se dan cuenta acá en la parte izquierda,
+
+1082
+01:11:11.010 --> 01:11:12.470
+en el inspector de objetos,
+
+1083
+01:11:13.470 --> 01:11:15.330
+el inspector de objetos que está acá,
+
+1084
+01:11:17.500 --> 01:11:20.280
+yo puedo verificar cuántas barras hay,
+
+1085
+01:11:20.360 --> 01:11:22.840
+cuántos nudos hay et, etc.
+
+1086
+01:11:23.980 --> 01:11:28.910
+Pero a aquí grupos, okey.
+
+1087
+01:11:30.040 --> 01:11:34.920
+Y yo puedo ir definiendo, okey, por
+
+1088
+01:11:35.900 --> 01:11:40.610
+si yo deseo categorizar lo que sean columnas,
+
+1089
+01:11:41.110 --> 01:11:42.250
+lo que se vigas.
+
+1090
+01:11:43.030 --> 01:11:45.810
+Sí, al memento de hoy, repito,
+
+1091
+01:11:45.830 --> 01:11:49.530
+yo puedo creer aquí una carpeta y Fini grupos, pero
+
+1092
+01:11:50.040 --> 01:11:51.770
+para lo que vamos a hacer ahorita,
+
+1093
+01:11:53.060 --> 01:11:56.520
+no lo voy a desarrollar todavía porque necesito que confian
+
+1094
+01:11:56.520 --> 01:12:00.960
+algunos aspectos antes de osea que vean cómo se trabaja,
+
+1095
+01:12:00.990 --> 01:12:02.120
+etcétera, etcétera.
+
+1096
+01:12:02.250 --> 01:12:05.400
+Antes de enseñarles cómo trabajar por grupos.
+
+1097
+01:12:07.770 --> 01:12:11.210
+Entonces, en ese sentido, voy a agarrar esto acá.
+
+1098
+01:12:14.320 --> 01:12:18.420
+Voy a regresarme aquí en la parte inferior a la geometría.
+
+1099
+01:12:19.630 --> 01:12:22.590
+Entonces yo sé que todas las columnas son todos los
+
+1100
+01:12:22.590 --> 01:12:24.430
+elementos verticales.
+
+1101
+01:12:25.450 --> 01:12:27.260
+Así es sencillo las columnas,
+
+1102
+01:12:27.260 --> 01:12:29.300
+todos son los elementos verticales.
+
+1103
+01:12:29.300 --> 01:12:33.020
+Vamos a ir con lo más sencillo acá me veo una vista frontal.
+
+1104
+01:12:35.170 --> 01:12:38.590
+Me la seleccionó, la vista frontal se aleja ahí.
+
+1105
+01:12:38.970 --> 01:12:42.110
+Me voy de una vista frontal, eh, frontal.
+
+1106
+01:12:42.270 --> 01:12:44.110
+Fíjense que yo puedo ir a las distintas vistas
+
+1107
+01:12:45.040 --> 01:12:47.580
+cuando le dan a esta casita, se ve el d.
+
+1108
+01:12:47.580 --> 01:12:49.660
+Cuando yo le veía frontal, se ve así.
+
+1109
+01:12:50.880 --> 01:12:55.380
+Y yo selecciono o la manera de seleccionar en robot es
+
+1110
+01:12:56.160 --> 01:12:59.580
+si ustedes sólo topan de derecha, izquierda, fíjense,
+
+1111
+01:12:59.720 --> 01:13:02.780
+van tocando las columnas, te seleccionan,
+
+1112
+01:13:04.730 --> 01:13:08.080
+sí, dejando el clip impresionado de derecha, izquierda.
+
+1113
+01:13:08.360 --> 01:13:10.930
+Fíjense que sucede, eh?
+
+1114
+01:13:11.250 --> 01:13:14.330
+Entonces, para que se seleccionen todas las columnas,
+
+1115
+01:13:14.460 --> 01:13:17.850
+dejan la tecla control impresionada, la tecla control
+
+1116
+01:13:18.710 --> 01:13:23.660
+derecha, izquierda, derecha, izquierda, derecha, izquierda,
+
+1117
+01:13:24.470 --> 01:13:28.660
+listo porque de debo dejar la tecla contra control
+
+1118
+01:13:28.670 --> 01:13:32.520
+presionada porque le voy a dar escape para que se des,
+
+1119
+01:13:32.520 --> 01:13:35.060
+seleccione seleccionó derecha,
+
+1120
+01:13:35.060 --> 01:13:37.620
+izquierda y no presión a control.
+
+1121
+01:13:38.000 --> 01:13:39.500
+Vuelvo a seleccionar derecha, izquierda.
+
+1122
+01:13:39.990 --> 01:13:42.540
+Ahora solo me selecciona las columnas del segundo nivel.
+
+1123
+01:13:43.780 --> 01:13:45.040
+El primer nivel no lo hace.
+
+1124
+01:13:45.930 --> 01:13:49.640
+Ahora, si yo selecciono el tercer nivel, hace lo mismo.
+
+1125
+01:13:50.150 --> 01:13:53.800
+Pero si yo dejo la ecla control, voy a añadir una selección
+
+1126
+01:13:54.440 --> 01:13:58.700
+a lo que ya está anteriormente seleccionada a decir dan,
+
+1127
+01:13:58.700 --> 01:14:01.020
+como se ve con contro, impresionado.
+
+1128
+01:14:01.730 --> 01:14:05.270
+Ahí está. Sí.
+
+1129
+01:14:07.580 --> 01:14:09.700
+Entonces todos estos elementos acá,
+
+1130
+01:14:10.830 --> 01:14:12.760
+si ustedes se van en la parte izquierda,
+
+1131
+01:14:13.100 --> 01:14:16.680
+están definido como un objeto constructivo llamado barra
+
+1132
+01:14:19.680 --> 01:14:21.660
+en los objetos constructivo,
+
+1133
+01:14:25.410 --> 01:14:27.430
+van a tener tres tipos
+
+1134
+01:14:28.360 --> 01:14:31.260
+barra columna.
+
+1135
+01:14:32.490 --> 01:14:36.210
+En este caso es pilar pilares, columnas, viga
+
+1136
+01:14:39.290 --> 01:14:42.800
+barra tiene que ver con elementos básicamente
+
+1137
+01:14:43.610 --> 01:14:46.720
+diagonales o elementos barr que son elementos
+
+1138
+01:14:46.810 --> 01:14:48.520
+barra las diagonales.
+
+1139
+01:14:53.530 --> 01:14:56.410
+Por ejemplo, si yo coloco
+
+1140
+01:14:57.290 --> 01:15:00.770
+aquí un arrastramiento así, esto es un elemento barra.
+
+1141
+01:15:01.900 --> 01:15:05.950
+Si yo tengo una celosía y todo el entramado de la celosía
+
+1142
+01:15:06.880 --> 01:15:08.060
+es un elemento barra,
+
+1143
+01:15:10.510 --> 01:15:12.240
+esos son elementos barra.
+
+1144
+01:15:12.900 --> 01:15:16.940
+Si yo tengo una cubierta aquí y yo lo que lo que
+
+1145
+01:15:17.950 --> 01:15:22.290
+tensores elementos barra, okey,
+
+1146
+01:15:23.090 --> 01:15:26.810
+mientras que los pilares y viga son los que emplazamos
+
+1147
+01:15:27.360 --> 01:15:32.350
+para robot pilar es verticalmente, viga
+
+1148
+01:15:33.390 --> 01:15:37.230
+es horizontalmente todo lo que no sea
+
+1149
+01:15:38.320 --> 01:15:42.040
+elemento verticalmente que está definido en nuestro concepto
+
+1150
+01:15:42.070 --> 01:15:44.800
+como una columna o todo lo que está definido
+
+1151
+01:15:44.800 --> 01:15:48.040
+horizontalmente, que nuestro concepto esté como una viga,
+
+1152
+01:15:49.070 --> 01:15:52.720
+todo lo que no esté en ese grupo es elemento barra.
+
+1153
+01:15:53.910 --> 01:15:55.770
+Sí. Entonces, qué vamos a hacer?
+
+1154
+01:15:55.770 --> 01:15:58.010
+Todos estos elementos que acabo de seleccionar?
+
+1155
+01:15:58.770 --> 01:16:02.370
+Sí, no seguiría siendo
+
+1156
+01:16:03.330 --> 01:16:04.730
+y y y buena acotación.
+
+1157
+01:16:04.730 --> 01:16:07.720
+José, buena pregunta. Bien inclinada.
+
+1158
+01:16:07.720 --> 01:16:09.280
+Se considera elemento barr? No?
+
+1159
+01:16:09.580 --> 01:16:13.290
+Porque y hago la al vera,
+
+1160
+01:16:14.640 --> 01:16:16.980
+si esa viga está conecta así,
+
+1161
+01:16:18.210 --> 01:16:21.900
+así no inclinada y está conectada una columna y una columna
+
+1162
+01:16:22.840 --> 01:16:27.390
+es un elemento viga, es decir, todo elemento que yo diseño
+
+1163
+01:16:28.070 --> 01:16:32.630
+a flexión cuya condición es diseño.
+
+1164
+01:16:32.630 --> 01:16:37.520
+Flexión sigue siendo elemento viva. Okay?
+
+1165
+01:16:39.310 --> 01:16:43.720
+Pero por ejemplo, cuál es la premisa de los elementos?
+
+1166
+01:16:43.860 --> 01:16:46.480
+Barras diseño axial.
+
+1167
+01:16:47.100 --> 01:16:48.280
+Es decir, un diseño,
+
+1168
+01:16:48.280 --> 01:16:51.160
+si esta atracción o compresión en elemento,
+
+1169
+01:16:53.890 --> 01:16:57.060
+todo lo que se está diseñando atracción o compresión,
+
+1170
+01:16:58.040 --> 01:17:02.790
+eso son o se definen como elementos barros,
+
+1171
+01:17:08.580 --> 01:17:11.330
+okey, en cambio la diga,
+
+1172
+01:17:11.330 --> 01:17:14.170
+solo se diseño o lo diseñemos principalmente a flexión y
+
+1173
+01:17:14.170 --> 01:17:16.770
+corte y la columna la diseñamos a actualmente
+
+1174
+01:17:17.330 --> 01:17:19.290
+y a a flexo.
+
+1175
+01:17:19.290 --> 01:17:22.170
+Compresión. Realmente es, es lo que decíamos la columna,
+
+1176
+01:17:23.290 --> 01:17:26.110
+okey, perfecto.
+
+1177
+01:17:27.760 --> 01:17:30.340
+Ahora estas son columnas,
+
+1178
+01:17:31.160 --> 01:17:33.060
+por lo tanto objeto constructivo.
+
+1179
+01:17:33.320 --> 01:17:37.560
+Le damos acá pilar, son pilares.
+
+1180
+01:17:37.760 --> 01:17:42.340
+Fíjense como cambia como cambia, lo tengo 45 pilares.
+
+1181
+01:17:46.160 --> 01:17:47.950
+Ahora selecciono así
+
+1182
+01:17:49.400 --> 01:17:52.160
+fíes ya lo va a seleccionar de derecha izquierda, un contra
+
+1183
+01:17:53.840 --> 01:17:56.100
+un contra, un contra.
+
+1184
+01:17:57.580 --> 01:18:02.380
+Y a ti me sale que es seleccionado 204 barras, no
+
+1185
+01:18:03.650 --> 01:18:07.790
+204 barras son elementos
+
+1186
+01:18:08.490 --> 01:18:09.950
+que ahorita vienen por defa
+
+1187
+01:18:10.690 --> 01:18:12.990
+en el modelo en robot como barras,
+
+1188
+01:18:15.020 --> 01:18:18.680
+pero no son barras, son vigas.
+
+1189
+01:18:20.230 --> 01:18:22.820
+Ahora, estos son elementos vigas, eh?
+
+1190
+01:18:23.110 --> 01:18:24.940
+Todos los que seleccionan este sentido.
+
+1191
+01:18:25.700 --> 01:18:27.180
+Y si me voy a la otra vista,
+
+1192
+01:18:30.000 --> 01:18:31.140
+es la vista derecha.
+
+1193
+01:18:32.020 --> 01:18:33.340
+Y selecciono así.
+
+1194
+01:18:34.340 --> 01:18:37.070
+Siempre fíjense con control de derecha
+
+1195
+01:18:37.070 --> 01:18:41.040
+izquierda estos elementos.
+
+1196
+01:18:41.610 --> 01:18:42.640
+Vamos a ver acá.
+
+1197
+01:18:42.940 --> 01:18:45.630
+Me deja seleccionar bien en lo siguiente,
+
+1198
+01:18:45.660 --> 01:18:47.110
+esto es lo único que no voy a poder hacer.
+
+1199
+01:18:48.780 --> 01:18:50.480
+Si es selecciono de derecha, izquierda,
+
+1200
+01:18:51.140 --> 01:18:53.000
+me selecciona barras y nodos.
+
+1201
+01:18:55.610 --> 01:19:00.020
+Entonces los elementos barra que falta son estos
+
+1202
+01:19:01.150 --> 01:19:03.010
+un control que estoy seleccionando
+
+1203
+01:19:08.800 --> 01:19:12.770
+esto es que están acá que con control he ido seleccionando,
+
+1204
+01:19:26.010 --> 01:19:26.300
+okey?
+
+1205
+01:19:28.050 --> 01:19:30.410
+Y fíjese como los voy seleccionando todos estos
+
+1206
+01:19:30.410 --> 01:19:31.570
+elementos en el programa.
+
+1207
+01:19:31.570 --> 01:19:32.850
+Estos están como elementos barra.
+
+1208
+01:19:33.450 --> 01:19:37.360
+Ahora imagínese que yo tengo una estructura mucho más,
+
+1209
+01:19:38.190 --> 01:19:41.840
+más grande que tenga que ir seleccionando a los elementos.
+
+1210
+01:19:42.060 --> 01:19:43.480
+Se va a ser mucho más eterno.
+
+1211
+01:19:44.120 --> 01:19:47.000
+Entonces que hago, selecciono esto que es un elemento barra
+
+1212
+01:19:47.060 --> 01:19:49.200
+que sé que no le he cambiado la función.
+
+1213
+01:19:50.080 --> 01:19:53.280
+Y con el botón secundario, seleccionar semejantes
+
+1214
+01:19:53.860 --> 01:19:55.040
+por tipo de barra.
+
+1215
+01:19:56.320 --> 01:20:00.200
+Sí, ay, no, no, no, no me deja.
+
+1216
+01:20:00.980 --> 01:20:02.910
+Perdón esto.
+
+1217
+01:20:05.950 --> 01:20:08.480
+Y bueno, preste la oportunidad de una vez seleccionar
+
+1218
+01:20:08.480 --> 01:20:12.910
+semejantes por tipo de barra que pasa.
+
+1219
+01:20:13.860 --> 01:20:16.630
+Existen dos maneras ahorita.
+
+1220
+01:20:16.630 --> 01:20:18.510
+Estamos viendo el objeto constructivo.
+
+1221
+01:20:20.210 --> 01:20:24.550
+Hey, que es los tres, no viga, pilar y barr.
+
+1222
+01:20:25.940 --> 01:20:28.020
+Y hay un tipo de barra que toma
+
+1223
+01:20:28.570 --> 01:20:30.380
+prob estructura en análisis para el
+
+1224
+01:20:30.380 --> 01:20:31.780
+diseño que les voy a explicar.
+
+1225
+01:20:32.380 --> 01:20:36.700
+Entonces, acá lo que vamos a hacer es seguir el camino.
+
+1226
+01:20:37.110 --> 01:20:41.580
+Estábamos tomando de seleccionar cada uno de los elementos
+
+1227
+01:20:41.690 --> 01:20:43.180
+restantes que me faltaron.
+
+1228
+01:20:44.090 --> 01:20:47.630
+Sí, a acá que voy seleccionando,
+
+1229
+01:20:50.680 --> 01:20:53.660
+voy seleccionando con la tecla
+
+1230
+01:20:53.680 --> 01:20:56.290
+contro tecla contro.
+
+1231
+01:20:56.890 --> 01:20:59.570
+Y son elementos viga.
+
+1232
+01:21:02.080 --> 01:21:05.790
+Ahora voy con la tecla control tecla control
+
+1233
+01:21:06.700 --> 01:21:10.480
+seleccionando seleccionando
+
+1234
+01:21:16.190 --> 01:21:20.830
+ya me falta gestos que están acá y que son elementos,
+
+1235
+01:21:21.380 --> 01:21:24.550
+diga y ya me faltan los últimos días de la parte superior
+
+1236
+01:21:24.970 --> 01:21:28.990
+por la tecla control o la tecla control, tecla control,
+
+1237
+01:21:30.130 --> 01:21:33.200
+tecla control, y le doy click tecla control.
+
+1238
+01:21:33.200 --> 01:21:37.440
+Le doy click tecla control, le doy click tecla control,
+
+1239
+01:21:37.440 --> 01:21:41.690
+le doy click y ya pasan a ser
+
+1240
+01:21:41.840 --> 01:21:46.060
+elementos, diga ya.
+
+1241
+01:21:46.940 --> 01:21:48.420
+Entonces, si ustedes se dan cuenta
+
+1242
+01:21:54.350 --> 01:21:58.350
+y ya ya te respondo, José, ya ya ya teo ese apartado.
+
+1243
+01:22:00.340 --> 01:22:02.980
+Entonces, en este caso, han pedir uno de break.
+
+1244
+01:22:03.050 --> 01:22:04.700
+Dame un segun para terminar la idea.
+
+1245
+01:22:05.360 --> 01:22:10.060
+En este caso, nos acabamos de dar cuenta que el objeto
+
+1246
+01:22:11.760 --> 01:22:13.480
+constructivo y lo voy a notar acá,
+
+1247
+01:22:18.710 --> 01:22:21.050
+el objeto constructivo
+
+1248
+01:22:23.610 --> 01:22:27.430
+constructivo en
+
+1249
+01:22:28.340 --> 01:22:33.150
+robo, estructura, análisis es básicamente como lo agrupa,
+
+1250
+01:22:36.040 --> 01:22:37.470
+cómo lo agrupa?
+
+1251
+01:22:37.730 --> 01:22:41.710
+Si es diga si es pilar
+
+1252
+01:22:43.340 --> 01:22:47.980
+o si es barra, pero no es como lo diseña
+
+1253
+01:22:49.990 --> 01:22:51.120
+tipo de barra.
+
+1254
+01:22:51.580 --> 01:22:54.670
+Ya vamos a ver a regresar del break
+
+1255
+01:22:55.970 --> 01:22:57.020
+tipo de barra.
+
+1256
+01:22:57.320 --> 01:22:59.760
+Sí, tiene que ver, es cómo
+
+1257
+01:23:01.890 --> 01:23:05.580
+se diseña el elemento.
+
+1258
+01:23:11.970 --> 01:23:15.980
+Okey, te lo vemos luego de receso.
+
+1259
+01:23:16.250 --> 01:23:20.400
+Okey, ahora,
+
+1260
+01:23:21.380 --> 01:23:25.430
+eh, la pregunta de Juan aquí tu tu
+
+1261
+01:23:26.110 --> 01:23:29.170
+pregunta de Juan, eh, en este caso,
+
+1262
+01:23:29.260 --> 01:23:32.290
+haber separado con lighter de AutoCAD no sirve para
+
+1263
+01:23:32.290 --> 01:23:33.610
+filtrar la selección de ropa.
+
+1264
+01:23:33.610 --> 01:23:35.770
+Estructura, análisis, sí, sí, José.
+
+1265
+01:23:36.080 --> 01:23:40.770
+Pero hay que hacer una configuración antes que eh,
+
+1266
+01:23:40.960 --> 01:23:42.210
+para que lo tome en en cuenta.
+
+1267
+01:23:42.410 --> 01:23:45.770
+Y esa configuración lo tome con con capa.
+
+1268
+01:23:46.280 --> 01:23:49.050
+Debemos haber modelado ciertos aspectos que yo les voy
+
+1269
+01:23:49.050 --> 01:23:52.010
+mencionar, es decir que yo hemos avanzado en ciertos
+
+1270
+01:23:52.010 --> 01:23:53.890
+aspectos en el mes en el modelado
+
+1271
+01:23:54.430 --> 01:23:56.050
+que ya les voy a mencionar.
+
+1272
+01:23:56.200 --> 01:23:59.850
+Okey, y con la pregunta de, eh,
+
+1273
+01:23:59.850 --> 01:24:02.490
+yo creería que si la exportación es desde vanil error,
+
+1274
+01:24:02.490 --> 01:24:04.770
+reconocería todo a pie de la letra?
+
+1275
+01:24:05.110 --> 01:24:08.090
+Sí, igual si es de la van steel o Revit,
+
+1276
+01:24:08.390 --> 01:24:11.690
+porque ya viene con los elementos sección y materiales en
+
+1277
+01:24:11.690 --> 01:24:13.810
+autocar, no en autocat solo puedo
+
+1278
+01:24:15.780 --> 01:24:18.670
+modelar lo que son ejes en autocat.
+
+1279
+01:24:18.670 --> 01:24:20.510
+Solo puedo modelar ejes
+
+1280
+01:24:21.290 --> 01:24:25.390
+en rev y en el van steel ya viene con todo porque en rev me
+
+1281
+01:24:25.390 --> 01:24:28.110
+permite indicar materiales sección y van steel
+
+1282
+01:24:28.110 --> 01:24:29.150
+también lo mismo.
+
+1283
+01:24:29.860 --> 01:24:32.430
+Okey, y se la gran diferencia con los otros programas
+
+1284
+01:24:32.990 --> 01:24:34.990
+o la probabilidad de los otros programas.
+
+1285
+01:24:35.930 --> 01:24:37.870
+Sí, voy guardar esto un
+
+1286
+01:24:37.870 --> 01:24:42.300
+memento, voy a dejarlo acá.
+
+1287
+01:24:43.740 --> 01:24:47.260
+Y antes de diré receso, alguna otra pregunta adicional?
+
+1288
+01:24:47.360 --> 01:24:48.460
+Si estamos hasta aquí?
+
+1289
+01:24:48.790 --> 01:24:51.780
+Claro, si me han seguido con esta parte que vimos
+
+1290
+01:24:52.800 --> 01:24:56.220
+de los conceptos que se han ido manejando en el caso de la
+
+1291
+01:24:56.220 --> 01:24:57.740
+columna en el caso de la viga,
+
+1292
+01:24:57.740 --> 01:24:59.260
+en el caso de modelado en Rob robot,
+
+1293
+01:24:59.260 --> 01:25:02.260
+si estamos claros hasta casi está bien, alguna pregunta?
+
+1294
+01:25:03.120 --> 01:25:06.500
+Nos vamos el receso con 15 minutos,
+
+1295
+01:25:06.920 --> 01:25:09.620
+ver a ver aquí todo claro.
+
+1296
+01:25:10.210 --> 01:25:13.350
+Okay, esto.
+
+1297
+01:25:13.910 --> 01:25:18.570
+Entonces, si estamos claros, espero, eh,
+
+1298
+01:25:19.050 --> 01:25:22.170
+tenemos un receso, por favor de 15 minutos, una ocho y media
+
+1299
+01:25:23.180 --> 01:25:24.200
+las ocho y media perdón.
+
+1300
+01:25:25.290 --> 01:25:29.240
+Regresamos en 15 minutos. Ocho y 45 por ecuador.
+
+1301
+01:25:29.260 --> 01:25:31.600
+15 minutos, por favor, por favor.
+
+1302
+01:25:31.820 --> 01:25:34.120
+Nombre y apellido para la asistencia,
+
+1303
+01:25:34.120 --> 01:25:35.800
+como siempre en los recesos.
+
+1304
+01:25:35.800 --> 01:25:37.720
+Nombre, apellido para la asistencia.
+
+1305
+01:25:37.720 --> 01:25:39.760
+Regresamos por, fue en 15 minutos.
+
+1306
+01:25:44.440 --> 01:25:49.370
+Buenas noches estimados para esta segunda parte de la clase
+
+1307
+01:25:49.550 --> 01:25:52.730
+por forma, confirman si se está visualizando en pantalla,
+
+1308
+01:25:52.730 --> 01:25:55.170
+si me escuchan y está todo, ok,
+
+1309
+01:26:00.100 --> 01:26:04.510
+me indican, por favor, si está qué y cono
+
+1310
+01:26:08.270 --> 01:26:09.270
+Por acá.
+
+1311
+01:26:16.400 --> 01:26:17.820
+Sí, si me escuchan, se
+
+1312
+01:26:21.990 --> 01:26:23.400
+Vive el audio activado.
+
+1313
+01:26:23.640 --> 01:26:25.320
+Entiendo que sí, si se estoy escuchando,
+
+1314
+01:26:25.360 --> 01:26:28.090
+y si estoy deslizando la pantalla entonces
+
+1315
+01:26:28.690 --> 01:26:31.170
+y vamos a continuar, nos habíamos quedado
+
+1316
+01:26:32.710 --> 01:26:35.650
+que el tema de la definición de las secciones no como
+
+1317
+01:26:36.010 --> 01:26:39.900
+trabajar, habíamos visto una parte, digamos, y
+
+1318
+01:26:42.250 --> 01:26:45.970
+teórico conceptual o del principio que debemos entender
+
+1319
+01:26:46.160 --> 01:26:51.150
+para, eh, realizar el modelado de los elementos.
+
+1320
+01:26:51.610 --> 01:26:56.060
+Sí que entonces, en ese caso, fíjense que
+
+1321
+01:26:56.600 --> 01:26:59.870
+si ello tengo claro este punto de partida
+
+1322
+01:27:00.830 --> 01:27:04.270
+y ya definimos los elementos como tal acá
+
+1323
+01:27:05.850 --> 01:27:07.420
+como objeto constructivo.
+
+1324
+01:27:08.400 --> 01:27:11.390
+Ahora vamos a ir la disposición del tipo de barra.
+
+1325
+01:27:11.940 --> 01:27:14.200
+Pero para el tipo de barra, voy a
+
+1326
+01:27:14.710 --> 01:27:16.400
+asignar primero la sección.
+
+1327
+01:27:16.870 --> 01:27:18.480
+Okey. Entonces,
+
+1328
+01:27:18.590 --> 01:27:21.480
+como yo puedo ir realizando esto de una manera óptima?
+
+1329
+01:27:25.040 --> 01:27:27.180
+No, no, no, no, no, no hay problema.
+
+1330
+01:27:27.400 --> 01:27:32.210
+Eso eso no hay problema. Okey, no hay problema.
+
+1331
+01:27:32.210 --> 01:27:34.450
+En realidad esa es ahorita.
+
+1332
+01:27:34.450 --> 01:27:37.330
+No, no me viene el nombre de la traducción de ja cena.
+
+1333
+01:27:37.330 --> 01:27:38.890
+Pero eh, termina una viga.
+
+1334
+01:27:38.890 --> 01:27:41.930
+Brian termina siendo una una viga, okey?
+
+1335
+01:27:42.530 --> 01:27:46.150
+O sea, como eso, no, no hay problema. Ya, eh?
+
+1336
+01:27:49.290 --> 01:27:50.410
+Entonces, listo, listo.
+
+1337
+01:27:50.810 --> 01:27:53.010
+Entonces, en ese caso, vamos a asignar primero lo que
+
+1338
+01:27:53.090 --> 01:27:56.200
+son los pilares.
+
+1339
+01:27:57.020 --> 01:28:00.200
+Se fíjense como, ya tengo los objetos constructivos discrets
+
+1340
+01:28:00.660 --> 01:28:04.330
+yo voy a seleccionar todo, selecciono todo
+
+1341
+01:28:05.550 --> 01:28:07.030
+y al momento de seleccionar todo,
+
+1342
+01:28:07.400 --> 01:28:09.910
+ahora voy a ir a la opción de estructuras.
+
+1343
+01:28:11.360 --> 01:28:15.810
+Voy a ir a la opción de, en este caso,
+
+1344
+01:28:16.030 --> 01:28:20.550
+sería las propiedades y la sección.
+
+1345
+01:28:22.320 --> 01:28:26.330
+Y voy a seleccionar acá, buenas noches, Carlos, como estás,
+
+1346
+01:28:26.790 --> 01:28:31.730
+voy a seleccionar acá con laita el h b 200, ok,
+
+1347
+01:28:32.530 --> 01:28:34.970
+y en b 200, le doy a aplicar.
+
+1348
+01:28:37.020 --> 01:28:40.210
+Ahora, como ustedes saben, si realmente
+
+1349
+01:28:41.290 --> 01:28:44.670
+los elementos columnas están trabajando como un h v 200,
+
+1350
+01:28:45.490 --> 01:28:47.710
+lo van a saber por la siguiente disposición.
+
+1351
+01:28:48.170 --> 01:28:52.940
+Le van a dar acá a esta opción
+
+1352
+01:28:53.200 --> 01:28:56.140
+que me indica la forma de las secciones que forma tienen,
+
+1353
+01:28:56.240 --> 01:28:58.620
+si nosotros trabajamos con loses analíticos,
+
+1354
+01:28:58.930 --> 01:29:00.580
+pero para visualizar la forma,
+
+1355
+01:29:01.180 --> 01:29:05.920
+lo único que vamos a hacer es darle click aquí, okey?
+
+1356
+01:29:06.480 --> 01:29:10.400
+Y fíjense que sin querer sin querer, eh,
+
+1357
+01:29:11.550 --> 01:29:15.890
+había asignado este elemento está acá como un h,
+
+1358
+01:29:16.050 --> 01:29:18.680
+b 200 y no pasa nada.
+
+1359
+01:29:19.890 --> 01:29:24.800
+Selecciono, me regresó acá y le colocó no hay y listo.
+
+1360
+01:29:25.690 --> 01:29:30.310
+Sí. Entonces fíjense que aquí tengo mis elementos h, b, 200.
+
+1361
+01:29:31.210 --> 01:29:34.670
+Repito, le demos se Ben ejes, le doca.
+
+1362
+01:29:34.670 --> 01:29:36.950
+Voy a ver la forma de las secciones con los cuales
+
+1363
+01:29:38.020 --> 01:29:39.720
+se ha trabajado ya.
+
+1364
+01:29:40.910 --> 01:29:43.100
+Ahora, lo interesante de esto
+
+1365
+01:29:44.820 --> 01:29:46.280
+es que adicionalmente,
+
+1366
+01:29:46.300 --> 01:29:50.520
+yo puedo hacer una designación por colores de designación
+
+1367
+01:29:51.540 --> 01:29:55.720
+por colores para poderlo tener mucho más claro.
+
+1368
+01:29:56.640 --> 01:29:59.820
+Y básicamente va a ser una leyenda que se
+
+1369
+01:29:59.820 --> 01:30:00.900
+va a visualizar acá.
+
+1370
+01:30:01.510 --> 01:30:02.900
+Cómo funciona esto?
+
+1371
+01:30:03.240 --> 01:30:07.300
+Nos vamos a ver la parte superior atributos,
+
+1372
+01:30:08.750 --> 01:30:12.870
+y vamos a ir a la opción de designación por colores.
+
+1373
+01:30:14.340 --> 01:30:16.600
+Perfil leyéndose un colores lo activo.
+
+1374
+01:30:17.100 --> 01:30:20.850
+Le voy a aplicar, le de aceptar y fíjense que
+
+1375
+01:30:20.930 --> 01:30:22.050
+aquí mecen una leyenda.
+
+1376
+01:30:22.360 --> 01:30:24.570
+Todo lo que esté de color azul es h v 200.
+
+1377
+01:30:25.510 --> 01:30:27.060
+Ahora, personalmente,
+
+1378
+01:30:27.140 --> 01:30:30.060
+a mí no me gusta el color azul en Roo estructuro de análisis
+
+1379
+01:30:30.120 --> 01:30:32.260
+que no me gusta color azul, pero el robo e de análisis,
+
+1380
+01:30:32.520 --> 01:30:34.580
+porque cada vez que uno selecciona un elemento,
+
+1381
+01:30:34.720 --> 01:30:38.180
+se resalta de color azul, le dan tape y listo.
+
+1382
+01:30:38.820 --> 01:30:41.940
+Entonces a veces va a generar confusión si esto está
+
+1383
+01:30:41.940 --> 01:30:43.060
+seleccionado o no.
+
+1384
+01:30:43.860 --> 01:30:46.420
+Entonces, para cambiar el color, nos vamos a estructura.
+
+1385
+01:30:48.140 --> 01:30:50.770
+Vamos a ir a la opción de las propiedades se
+
+1386
+01:30:51.410 --> 01:30:53.490
+sección y el acheve.
+
+1387
+01:30:53.950 --> 01:30:56.950
+Le damos doble click y aquí la opción de color.
+
+1388
+01:30:57.360 --> 01:30:58.950
+Vamos a cambiarlo por verde.
+
+1389
+01:31:00.400 --> 01:31:01.500
+Le damos a agregar,
+
+1390
+01:31:02.200 --> 01:31:04.940
+le decimos que sí, y ahí cambia el color.
+
+1391
+01:31:05.260 --> 01:31:08.980
+Fíjense como cambia, okey,
+
+1392
+01:31:09.260 --> 01:31:13.560
+fíjense como cambia ahora
+
+1393
+01:31:15.380 --> 01:31:20.150
+aquí en estos elementos
+
+1394
+01:31:20.550 --> 01:31:24.990
+columnas luego que ya los tengo dispuesto en este instante.
+
+1395
+01:31:25.160 --> 01:31:28.920
+Ahora sí, tipo de barra, tipo de barra,
+
+1396
+01:31:29.240 --> 01:31:33.080
+básicamente es cómo se diseña el elemento.
+
+1397
+01:31:34.000 --> 01:31:38.490
+Si el elemento se va a diseñar como un pilar
+
+1398
+01:31:40.140 --> 01:31:44.020
+o si el elemento lo vamos a diseñar como una viga,
+
+1399
+01:31:44.040 --> 01:31:47.130
+principalmente en nuestro caso,
+
+1400
+01:31:47.600 --> 01:31:51.270
+este elemento se diseña como un pilar, es que hago
+
+1401
+01:31:54.390 --> 01:31:57.470
+yo acá, le doy click.
+
+1402
+01:31:58.130 --> 01:31:59.870
+Si fíjense que le di click a la columna,
+
+1403
+01:32:00.610 --> 01:32:04.150
+le doy el botón secundario y existe una opción que dices
+
+1404
+01:32:04.300 --> 01:32:07.940
+seleccionar semejantes por sección
+
+1405
+01:32:08.940 --> 01:32:09.660
+y le doy clic
+
+1406
+01:32:15.190 --> 01:32:16.330
+el tema de las mensula,
+
+1407
+01:32:16.330 --> 01:32:19.570
+la vamos a ver cuando corresponda Juan tema de voladizos y
+
+1408
+01:32:19.570 --> 01:32:23.370
+demás como ahorita, no tomas en tema de mensula para que
+
+1409
+01:32:24.560 --> 01:32:26.210
+lleguemos al caso de la mensula,
+
+1410
+01:32:26.210 --> 01:32:29.230
+pero un poco para que tengas una idea acá
+
+1411
+01:32:29.810 --> 01:32:32.110
+en temas de refuerzos, estructura,
+
+1412
+01:32:32.630 --> 01:32:35.110
+características adicionales, refuerzos ahí.
+
+1413
+01:32:35.110 --> 01:32:39.290
+Pues trabajar con el tema o agregar una mensula ya.
+
+1414
+01:32:42.300 --> 01:32:47.140
+Y entonces, en este caso como tal, perfecto en este caso,
+
+1415
+01:32:47.820 --> 01:32:50.930
+fíjense que ya selecciona los elementos okey,
+
+1416
+01:32:52.190 --> 01:32:56.240
+seleccionó acá botón secundario semejantes por sección.
+
+1417
+01:32:57.770 --> 01:33:02.210
+Y básicamente lo que vamos a hacer es
+
+1418
+01:33:03.410 --> 01:33:05.350
+ir a la opción de
+
+1419
+01:33:11.040 --> 01:33:15.180
+la sección y verificar que vean que si la sección es HB 200,
+
+1420
+01:33:15.900 --> 01:33:19.140
+y tengo mi material de hacer 36 aquí estoy.
+
+1421
+01:33:19.280 --> 01:33:22.020
+Ok, si aquí estoy.
+
+1422
+01:33:22.160 --> 01:33:26.870
+Ok, ahora yo le tengo que decir al modelo a
+
+1423
+01:33:27.090 --> 01:33:29.230
+de estructura análisis que voy a trabajar
+
+1424
+01:33:30.450 --> 01:33:34.100
+como tal vuelvo y repito que voy a trabajar como tal.
+
+1425
+01:33:35.280 --> 01:33:39.460
+El elemento tipo columna es para eso me voy a
+
+1426
+01:33:39.520 --> 01:33:44.280
+dimensionamiento y me voy a dimensionamiento opciones y los
+
+1427
+01:33:44.390 --> 01:33:48.350
+parámetros dimensionamiento, dimensionamiento,
+
+1428
+01:33:48.860 --> 01:33:50.920
+parámetros y le do click
+
+1429
+01:33:52.200 --> 01:33:55.160
+seleccionó columna y le di a aplicar.
+
+1430
+01:33:57.480 --> 01:33:59.920
+Y cuando ustedes se dan cuenta y seleccionó una columna,
+
+1431
+01:34:01.230 --> 01:34:03.840
+esta columna la va a diseñar como una columna en lo
+
+1432
+01:34:03.840 --> 01:34:04.920
+que es una columna.
+
+1433
+01:34:06.560 --> 01:34:10.100
+El objeto constructivo es para agrupar y el tipo es columna,
+
+1434
+01:34:11.380 --> 01:34:15.730
+okey, voy a ver sus sus preguntas.
+
+1435
+01:34:16.750 --> 01:34:18.250
+Una pregunta, dinero en autocar.
+
+1436
+01:34:18.250 --> 01:34:20.930
+La columna se dibujó de principio a fin en altura por
+
+1437
+01:34:20.930 --> 01:34:25.330
+tramos, por tramos por tramos, Manuel, por qué?
+
+1438
+01:34:25.690 --> 01:34:28.730
+Y no es indiferente, por lo que comenté de loses analíticos
+
+1439
+01:34:29.040 --> 01:34:31.660
+acá va conectado un nodo
+
+1440
+01:34:33.030 --> 01:34:35.560
+nodo analítico es analítico.
+
+1441
+01:34:36.120 --> 01:34:38.520
+Entonces aquí la columna como lo co
+
+1442
+01:34:39.420 --> 01:34:42.480
+en la primera parte de la clase por tramos,
+
+1443
+01:34:42.480 --> 01:34:46.480
+porque tengo nodos analíticos donde conecto las vigas.
+
+1444
+01:34:47.380 --> 01:34:51.680
+Si yo básicamente lo modelara como si fuese
+
+1445
+01:34:52.510 --> 01:34:55.690
+acá poner aquí,
+
+1446
+01:34:57.270 --> 01:35:00.720
+hubo una columna completa así al principio a fin,
+
+1447
+01:35:01.720 --> 01:35:03.100
+los esfuerzos de la viga
+
+1448
+01:35:03.970 --> 01:35:06.990
+no se van a transmitir a la columna porque no tengo el nodo,
+
+1449
+01:35:07.290 --> 01:35:08.670
+no lo tengo segmentado.
+
+1450
+01:35:09.590 --> 01:35:14.020
+Ve de igual manera, Manuel, yo les comparto el archivo,
+
+1451
+01:35:14.130 --> 01:35:15.780
+toca para que ve con
+
+1452
+01:35:16.480 --> 01:35:20.580
+lo que yo estoy y comentando que yo estoy comentando ya.
+
+1453
+01:35:22.600 --> 01:35:26.420
+Sí, sí. Y eso lo vamos aprender modelando desde ser un roll,
+
+1454
+01:35:26.420 --> 01:35:30.400
+la edificación irregular, esa sí tiene un mayor
+
+1455
+01:35:31.640 --> 01:35:33.670
+nivel de de complejidad.
+
+1456
+01:35:34.470 --> 01:35:35.960
+Okey. Y ahí vamos,
+
+1457
+01:35:35.960 --> 01:35:38.520
+aprender todas las opciones de modelado en robot robots.
+
+1458
+01:35:38.910 --> 01:35:41.960
+Pero antes de que me den todas las opciones de modelando en
+
+1459
+01:35:41.960 --> 01:35:44.280
+Robert, prefiero que vean esto primero y entiendan cómo
+
+1460
+01:35:44.460 --> 01:35:45.720
+se maneja ya.
+
+1461
+01:35:47.050 --> 01:35:50.700
+Y luego de la pregunta de, tiene una pregunta de Juan,
+
+1462
+01:35:51.240 --> 01:35:53.860
+hay algunas refuerzos tipo men las que se colocan en mitad
+
+1463
+01:35:53.860 --> 01:35:55.820
+de las vigas metálicas que tiene que cubrir grandes
+
+1464
+01:35:56.590 --> 01:35:58.380
+luces, ese tipo de refuerzo.
+
+1465
+01:35:58.380 --> 01:35:59.700
+Lo podemos hacer con el robot.
+
+1466
+01:35:59.880 --> 01:36:02.340
+Si aquí Juan en estructura,
+
+1467
+01:36:03.970 --> 01:36:06.930
+características adicionales, refuerzos, por ejemplo,
+
+1468
+01:36:07.430 --> 01:36:10.930
+si tienes un marco rígido y aquí en el refuerzo,
+
+1469
+01:36:10.930 --> 01:36:14.990
+le puedes indicar la men o es opción de de mens ya.
+
+1470
+01:36:17.790 --> 01:36:21.630
+Y la distribución es por no efectivamente cuál la
+
+1471
+01:36:21.750 --> 01:36:23.510
+distribución de los esfuerzos es por nodo?
+
+1472
+01:36:24.390 --> 01:36:25.830
+Y creo que ya no me queda ninguna
+
+1473
+01:36:26.150 --> 01:36:27.550
+pregunta por fuera, verdad?
+
+1474
+01:36:27.610 --> 01:36:29.070
+No, ya. Okey.
+
+1475
+01:36:29.710 --> 01:36:33.630
+Entonces ahí Juan, y ya no vamos a ver con mucho más calma
+
+1476
+01:36:34.180 --> 01:36:37.390
+para explicarles que este tema de de los refuerzos, pero
+
+1477
+01:36:38.050 --> 01:36:41.910
+son estas mens, las refuerzos que colocamos para apartar
+
+1478
+01:36:42.910 --> 01:36:46.550
+básicamente la luz y darle más rigidez más que cortar la luz
+
+1479
+01:36:46.730 --> 01:36:48.190
+es incrementar la rigidez.
+
+1480
+01:36:48.580 --> 01:36:53.280
+Okey, ahora vean que en la columna
+
+1481
+01:36:53.460 --> 01:36:55.320
+ya la tengo definida como una columna
+
+1482
+01:36:56.980 --> 01:36:58.880
+que se me da diseñar como una columna.
+
+1483
+01:36:59.520 --> 01:37:02.480
+Entonces, por lo tanto, los getto constructivo es pilar y el
+
+1484
+01:37:02.480 --> 01:37:05.720
+tipo es columna y como lo vuelven a hacer acá,
+
+1485
+01:37:05.720 --> 01:37:07.600
+seleccionó semejantes por sección.
+
+1486
+01:37:09.100 --> 01:37:10.420
+Y aquí en el dimensionamiento,
+
+1487
+01:37:11.320 --> 01:37:13.940
+las opciones parámetros normativos
+
+1488
+01:37:14.820 --> 01:37:17.780
+columnas seleccionan y le dan a aplicar y listo.
+
+1489
+01:37:18.890 --> 01:37:20.140
+Okey y listo.
+
+1490
+01:37:22.100 --> 01:37:25.260
+Ahora vamos a hacer lo
+
+1491
+01:37:25.270 --> 01:37:27.460
+mismo con las vigas.
+
+1492
+01:37:28.670 --> 01:37:30.980
+Vamos a hacer lo mismo vigas
+
+1493
+01:37:32.440 --> 01:37:35.620
+ahora con las vigas con las
+
+1494
+01:37:35.670 --> 01:37:37.880
+vigas acá.
+
+1495
+01:37:39.450 --> 01:37:42.470
+Fíjense que yo puedo hacer lo siguiente.
+
+1496
+01:37:43.810 --> 01:37:47.500
+Podemos hacer lo siguiente, lo cual es, digamos bastante
+
+1497
+01:37:48.170 --> 01:37:52.680
+interesante, ése que aquí y,
+
+1498
+01:37:52.710 --> 01:37:57.370
+pero diga acá yo tengo mis elementos vigas,
+
+1499
+01:37:57.470 --> 01:37:59.130
+los elementos vigas, cuáles son?
+
+1500
+01:37:59.670 --> 01:38:03.480
+Son los elementos que van columna a columna,
+
+1501
+01:38:04.070 --> 01:38:06.960
+pero viga principal y viga secundaria.
+
+1502
+01:38:07.160 --> 01:38:11.370
+Y ahí es donde va a venir el concepto a continuación
+
+1503
+01:38:13.080 --> 01:38:15.780
+de poder entender y discret
+
+1504
+01:38:21.140 --> 01:38:24.780
+acá la definición de los elementos,
+
+1505
+01:38:26.450 --> 01:38:31.440
+definición de los elementos,
+
+1506
+01:38:33.890 --> 01:38:38.620
+dónde voy a visualizarlo un momento
+
+1507
+01:38:38.650 --> 01:38:42.500
+así en planta, una vista superior, así como está acá.
+
+1508
+01:38:43.770 --> 01:38:46.370
+Si, como está aquí, tiene una vista superior
+
+1509
+01:38:47.610 --> 01:38:48.750
+en esta vista superior,
+
+1510
+01:38:50.060 --> 01:38:52.360
+yo voy a trabajar lo que se nominan por vanos.
+
+1511
+01:38:53.760 --> 01:38:58.380
+Esto es un vano, okey? Un vano.
+
+1512
+01:38:59.080 --> 01:39:03.760
+Ay. Pues si ustedes se dan cuenta acá,
+
+1513
+01:39:04.820 --> 01:39:07.200
+yo puedo acotar que creo que no lo hemos hecho hasta ahora.
+
+1514
+01:39:07.860 --> 01:39:10.680
+Voy a ir a la opción herramientas, líneas de cota,
+
+1515
+01:39:10.880 --> 01:39:15.360
+y voy acotar de este punto a este punto y de este punto,
+
+1516
+01:39:15.590 --> 01:39:17.600
+este punto y lo suelto acá.
+
+1517
+01:39:19.020 --> 01:39:22.180
+Okey? Entonces
+
+1518
+01:39:24.100 --> 01:39:26.420
+fíjense que en este caso,
+
+1519
+01:39:29.030 --> 01:39:32.880
+cuando yo estoy,
+
+1520
+01:39:33.010 --> 01:39:34.040
+vamos a verlo así.
+
+1521
+01:39:37.110 --> 01:39:41.680
+En este caso, cuando yo estoy desarrollando
+
+1522
+01:39:42.940 --> 01:39:47.100
+ojo, mis elementos, mis elementos,
+
+1523
+01:39:48.100 --> 01:39:51.180
+yo voy a tener bigas aquí.
+
+1524
+01:39:52.010 --> 01:39:54.190
+Voy a tener estos elementos billets
+
+1525
+01:39:57.550 --> 01:40:02.220
+sí, elementos billet sí, sí,
+
+1526
+01:40:02.880 --> 01:40:05.770
+sí, sí, sí, sí.
+
+1527
+01:40:08.660 --> 01:40:12.490
+Estos elementos bigas lo que va a suceder es que yo voy a
+
+1528
+01:40:12.490 --> 01:40:16.490
+tener un un paño acá.
+
+1529
+01:40:19.010 --> 01:40:20.410
+Llamemos un tablero,
+
+1530
+01:40:20.910 --> 01:40:24.490
+un estilo de una losa de cualquier tipo de elemento de
+
+1531
+01:40:24.490 --> 01:40:26.330
+entrepiso, okey.
+
+1532
+01:40:28.280 --> 01:40:31.460
+Y realmente aquí, yo puedo aplicar la carga.
+
+1533
+01:40:32.000 --> 01:40:34.780
+Ya vengo yo y aplico la carga
+
+1534
+01:40:34.790 --> 01:40:38.060
+aquí, okey?
+
+1535
+01:40:39.020 --> 01:40:43.390
+Y al aplicar la carga sobre ese paño,
+
+1536
+01:40:44.380 --> 01:40:48.480
+decir una carga distribuida acá,
+
+1537
+01:40:48.620 --> 01:40:50.240
+voy a tener mis elementos grieta.
+
+1538
+01:40:53.000 --> 01:40:56.980
+Esa carga se va a distribuir a los elementos viguetas.
+
+1539
+01:40:57.820 --> 01:41:02.540
+Y voy a tener realmente aquí, voy a tener realmente ahora
+
+1540
+01:41:10.250 --> 01:41:13.350
+una carga que se transmite a los elementos
+
+1541
+01:41:15.920 --> 01:41:16.210
+viga
+
+1542
+01:41:20.730 --> 01:41:25.460
+donde yo estoy apoyando mis elementos viguetas
+
+1543
+01:41:26.900 --> 01:41:30.720
+a mis elementos viga como tal.
+
+1544
+01:41:32.370 --> 01:41:34.380
+Esto vendrá a ser una viga de carga
+
+1545
+01:41:36.990 --> 01:41:40.030
+o lo que yo define una viga principal.
+
+1546
+01:41:41.900 --> 01:41:45.430
+Mientras que la viga paralela
+
+1547
+01:41:46.700 --> 01:41:50.110
+va de columna columna a mis viguetas
+
+1548
+01:41:50.770 --> 01:41:53.150
+en hacer una viga secundaria.
+
+1549
+01:41:56.020 --> 01:42:00.430
+Okey, no te preocupes,
+
+1550
+01:42:00.430 --> 01:42:01.750
+Brian, no te preocupes.
+
+1551
+01:42:02.990 --> 01:42:04.510
+Entonces la viga de carga
+
+1552
+01:42:05.050 --> 01:42:09.550
+es realmente donde yo estoy cargando el un, repito,
+
+1553
+01:42:10.250 --> 01:42:14.630
+la miga de carga es donde yo realmente,
+
+1554
+01:42:16.030 --> 01:42:19.120
+realmente estoy cargando mortal
+
+1555
+01:42:20.170 --> 01:42:21.250
+a mi vida principal.
+
+1556
+01:42:22.350 --> 01:42:26.830
+Mi vida principal, lo óptimo,
+
+1557
+01:42:27.810 --> 01:42:32.610
+lo óptimo es que si yo tengo este
+
+1558
+01:42:32.740 --> 01:42:37.400
+paño y aquí es cinco
+
+1559
+01:42:37.470 --> 01:42:41.400
+como más 60, bueno, sí, está bien.
+
+1560
+01:42:41.600 --> 01:42:43.040
+Y aquí cinco metros,
+
+1561
+01:42:47.060 --> 01:42:51.700
+la dirección de miss big lo más óptimo,
+
+1562
+01:42:51.760 --> 01:42:52.860
+vuelvo y repito,
+
+1563
+01:42:53.360 --> 01:42:56.940
+la dirección de miss viguetas se en el sentido corto
+
+1564
+01:43:05.330 --> 01:43:06.950
+porque en el sentido corto,
+
+1565
+01:43:06.950 --> 01:43:11.510
+porque las vietes a medida que yo incremento la longitud
+
+1566
+01:43:12.050 --> 01:43:16.730
+pierde al giez si sean para el sentido corto.
+
+1567
+01:43:18.180 --> 01:43:20.650
+Ven si ustedes se dan cuenta
+
+1568
+01:43:22.160 --> 01:43:23.940
+en este caso puntual,
+
+1569
+01:43:24.480 --> 01:43:27.700
+yo hice algo adrede y a propósito con este modelo,
+
+1570
+01:43:28.310 --> 01:43:30.290
+ya las coloqué en el sentido más largo.
+
+1571
+01:43:31.190 --> 01:43:33.970
+Yo les cambié la configuración inicial las
+
+1572
+01:43:33.990 --> 01:43:35.410
+emplea en el sentido más largo.
+
+1573
+01:43:37.150 --> 01:43:37.370
+Sí.
+
+1574
+01:43:41.990 --> 01:43:45.280
+Qué pasa cuando un elemento videta yo lo empleo en el
+
+1575
+01:43:45.280 --> 01:43:49.560
+sentido más largo como lo soluciono en realidad
+
+1576
+01:43:50.140 --> 01:43:54.220
+eso como tal va
+
+1577
+01:43:55.100 --> 01:43:59.770
+a a proporcionar o conferir
+
+1578
+01:43:59.950 --> 01:44:02.050
+un correcto comportamiento en la estructura.
+
+1579
+01:44:03.110 --> 01:44:06.190
+Honestamente, sigo cargando las vigas principales.
+
+1580
+01:44:06.670 --> 01:44:09.870
+Y tengo que entender que lo que estoy haciendo es cambiar
+
+1581
+01:44:10.410 --> 01:44:12.550
+la viga principal por la viga secundaria.
+
+1582
+01:44:14.390 --> 01:44:17.910
+Entonces, qué sucede? Por qué digo que lo más óptimo
+
+1583
+01:44:18.450 --> 01:44:21.880
+sería que mi viga o mi vieta
+
+1584
+01:44:22.570 --> 01:44:23.920
+está en el sentido corto?
+
+1585
+01:44:24.380 --> 01:44:26.960
+Porque la de flexión, si usted agarra una o hoja de papel,
+
+1586
+01:44:27.140 --> 01:44:28.360
+no colocan el dedo,
+
+1587
+01:44:28.990 --> 01:44:31.240
+colocan aquí en el dedo en el centro de la hoja de papel
+
+1588
+01:44:32.080 --> 01:44:34.040
+y la apoyan en dos vasos, por ejemplo,
+
+1589
+01:44:35.260 --> 01:44:36.960
+que simulen los puntos de apoyo.
+
+1590
+01:44:37.270 --> 01:44:39.040
+Ustedes van a ver que la flexión
+
+1591
+01:44:41.000 --> 01:44:45.150
+siempre va a atender el sentido más corto siempre
+
+1592
+01:44:46.150 --> 01:44:48.350
+o tiene la tendencia en el sentido más corto.
+
+1593
+01:44:48.410 --> 01:44:49.830
+Hay una relación de luces.
+
+1594
+01:44:50.310 --> 01:44:51.910
+Y cuando la luz, eh,
+
+1595
+01:44:52.110 --> 01:44:55.750
+o la relación de las luces es menor en entre dos o es mayor
+
+1596
+01:44:55.830 --> 01:44:59.590
+a dos, va cambiando este sentido de la defección, pero
+
+1597
+01:45:00.290 --> 01:45:04.560
+se mantiene esta premisa por esta condición, no,
+
+1598
+01:45:07.150 --> 01:45:10.920
+pero eso es siempre y cuando
+
+1599
+01:45:12.470 --> 01:45:17.370
+el lado largo entre el
+
+1600
+01:45:17.370 --> 01:45:20.130
+lado corto, ponerlo acá,
+
+1601
+01:45:21.510 --> 01:45:24.490
+esa relación del lado largo entre el lado corto
+
+1602
+01:45:25.140 --> 01:45:28.800
+entre dimensiones sea mayor dos,
+
+1603
+01:45:33.460 --> 01:45:35.430
+qué mayor dos.
+
+1604
+01:45:37.170 --> 01:45:40.950
+Mientras que cuando la relación
+
+1605
+01:45:41.810 --> 01:45:44.710
+de la luz largo,
+
+1606
+01:45:44.930 --> 01:45:49.330
+la luz del lado corto sea menor a dos, se indica
+
+1607
+01:45:50.530 --> 01:45:53.030
+que voy a tener la de flexión máxima en una elección
+
+1608
+01:45:53.030 --> 01:45:54.230
+en el sentido corto.
+
+1609
+01:45:56.330 --> 01:45:59.550
+Si acaba, vamos de hacer. Y les voy a mostrar los dos
+
+1610
+01:45:59.940 --> 01:46:04.790
+modelos para en clase,
+
+1611
+01:46:04.790 --> 01:46:07.550
+vamos a hacer la billetta en el sentido largo.
+
+1612
+01:46:09.210 --> 01:46:13.450
+Y ya yo tengo preparado todo dado para tema de
+
+1613
+01:46:14.630 --> 01:46:15.690
+tu proyecto en la empresa.
+
+1614
+01:46:16.350 --> 01:46:20.480
+Ya yo tengo preparado con la billetta en el sentido corto el
+
+1615
+01:46:20.480 --> 01:46:22.640
+círculo de billetta en el sentido de cinco metros y cinco.
+
+1616
+01:46:23.320 --> 01:46:25.160
+Y les voy a demostrar los dos resultados.
+
+1617
+01:46:26.280 --> 01:46:29.600
+Y con esos dos resultados se ven a dar cuenta, ah,
+
+1618
+01:46:30.550 --> 01:46:33.280
+realmente la billetta tiene que ir en el sentido corto.
+
+1619
+01:46:33.330 --> 01:46:35.910
+Bueno, el sentido largo, okey.
+
+1620
+01:46:37.070 --> 01:46:38.590
+Entonces, en un principio,
+
+1621
+01:46:38.590 --> 01:46:42.630
+lo que se estila si efectivamente Manuel que la billetta va
+
+1622
+01:46:42.630 --> 01:46:43.630
+en el sentido corto.
+
+1623
+01:46:43.630 --> 01:46:46.950
+Para qué? Porque si la flexión que yo tengo es en este
+
+1624
+01:46:46.950 --> 01:46:49.800
+sentido como puedo atenuar esa flexión
+
+1625
+01:46:50.910 --> 01:46:55.260
+colocando estos elementos en el sentido, se la de flexión.
+
+1626
+01:46:55.720 --> 01:46:58.180
+Esa es la premisa, pero yo se los voy a
+
+1627
+01:46:58.180 --> 01:46:59.220
+demostrar con cálculo.
+
+1628
+01:46:59.940 --> 01:47:04.540
+Y yo quiero que chequeemos en estas dos clases que vamos a
+
+1629
+01:47:04.540 --> 01:47:06.780
+tener de este tipo de estructura con la
+
+1630
+01:47:06.780 --> 01:47:07.900
+billete en el sentido largo.
+
+1631
+01:47:10.790 --> 01:47:14.070
+Y terminamos la clase y les muestro qué sucedió con la
+
+1632
+01:47:14.070 --> 01:47:16.790
+billete en el sentido corto y en función de resultados.
+
+1633
+01:47:19.180 --> 01:47:21.140
+Verifiquemos si realmente esto es
+
+1634
+01:47:21.140 --> 01:47:23.020
+correcto o no, es lo correcto.
+
+1635
+01:47:23.860 --> 01:47:28.270
+Okey, y antes de
+
+1636
+01:47:28.270 --> 01:47:30.710
+contestarle la pregunta, Juan, si, si.
+
+1637
+01:47:30.710 --> 01:47:31.830
+Está claro la premisa,
+
+1638
+01:47:32.060 --> 01:47:34.870
+estamos claros hasta aquí con la premisa.
+
+1639
+01:47:35.010 --> 01:47:36.590
+Si está claro que es viga principal,
+
+1640
+01:47:36.590 --> 01:47:37.950
+que es viga secundaria y vieta,
+
+1641
+01:47:38.430 --> 01:47:40.950
+y si está claro lo del sentido corto y sentido largo,
+
+1642
+01:47:41.380 --> 01:47:42.950
+estamos claro con esto.
+
+1643
+01:47:43.450 --> 01:47:44.470
+Sí, okey.
+
+1644
+01:47:46.110 --> 01:47:50.310
+Y Juan el tema de las de las luces, que es la otra
+
+1645
+01:47:51.230 --> 01:47:55.650
+pregunta, fíjense que aquí yo tengo una separación.
+
+1646
+01:47:55.920 --> 01:47:57.450
+Esta es una separación de CE loses.
+
+1647
+01:47:58.390 --> 01:48:00.920
+Este es tema de las luces como tal va a
+
+1648
+01:48:00.920 --> 01:48:02.160
+depender de dos factores.
+
+1649
+01:48:02.540 --> 01:48:06.070
+Va a depender del tipo de billetta sí.
+
+1650
+01:48:06.130 --> 01:48:08.390
+Si la billetta es muy esbelta.
+
+1651
+01:48:08.770 --> 01:48:11.470
+Es decir, no tiene, no tiene mucho memento inercia.
+
+1652
+01:48:11.470 --> 01:48:14.270
+Si la vieta, si tiene memento de inercia,
+
+1653
+01:48:15.030 --> 01:48:17.870
+y también va a depender de la colocación de los
+
+1654
+01:48:17.910 --> 01:48:20.470
+tableros, por qué?
+
+1655
+01:48:21.210 --> 01:48:21.670
+Por qué?
+
+1656
+01:48:28.390 --> 01:48:31.750
+Y claro, claro, José, claro, claro, no, no inconveniente.
+
+1657
+01:48:31.810 --> 01:48:34.430
+Ya lo hago. Yo lo hago. Y termino respondiendo la la
+
+1658
+01:48:34.630 --> 01:48:37.430
+pregunta de es Juan, fíjense,
+
+1659
+01:48:38.880 --> 01:48:40.570
+depende del tipo de billette y la
+
+1660
+01:48:40.570 --> 01:48:41.810
+colocación de los tableros.
+
+1661
+01:48:41.910 --> 01:48:44.490
+Por qué? Porque si los tableros vienen con una dimensión,
+
+1662
+01:48:44.560 --> 01:48:48.500
+digamos así con esta característica
+
+1663
+01:48:50.750 --> 01:48:54.120
+y yo quito estas billettes estén
+
+1664
+01:48:54.120 --> 01:48:56.150
+acá que va a pasar.
+
+1665
+01:48:57.090 --> 01:49:00.790
+Si yo le quito elementos de apoyo, mi tablero
+
+1666
+01:49:01.410 --> 01:49:03.230
+va a tener mayor de flexión.
+
+1667
+01:49:04.790 --> 01:49:06.880
+Pero si yo le coloco elementos de apoyo,
+
+1668
+01:49:07.380 --> 01:49:08.680
+va a tener menos de flexión.
+
+1669
+01:49:09.980 --> 01:49:13.900
+Entonces, la separación de las vieta como tal va a depender
+
+1670
+01:49:14.520 --> 01:49:18.260
+de la condición del tablero y la condición del tablero.
+
+1671
+01:49:18.260 --> 01:49:19.980
+Cuando uno lo compra con un proveedor,
+
+1672
+01:49:20.040 --> 01:49:21.980
+te indica la capacidad de carga
+
+1673
+01:49:23.410 --> 01:49:25.730
+y las luces de ltas para qué?
+
+1674
+01:49:26.280 --> 01:49:28.410
+Para que se pueda, eh,
+
+1675
+01:49:28.560 --> 01:49:32.370
+cumplir la condición de resistencia del tablero y de la de
+
+1676
+01:49:32.370 --> 01:49:34.470
+flexión y dos
+
+1677
+01:49:34.990 --> 01:49:38.430
+dependen también lo que verifiquemos nosotros en el cálculo,
+
+1678
+01:49:39.170 --> 01:49:41.950
+sea en un principio, partimos con la premisa del proveedor
+
+1679
+01:49:42.690 --> 01:49:44.530
+y luego nuestro cálculo,
+
+1680
+01:49:45.080 --> 01:49:47.440
+aunque la premisa del proveedor siempre debe ser,
+
+1681
+01:49:47.440 --> 01:49:50.170
+chequea verificada, pero digamos, si es un proveedor
+
+1682
+01:49:50.900 --> 01:49:54.240
+que tiene todo estandarizado, vamos a tener las luces
+
+1683
+01:49:54.880 --> 01:49:59.070
+y vamos a tener la capacidad de carga y la flexión sí.
+
+1684
+01:49:59.310 --> 01:50:01.430
+Y eso me va a dar la separación entre viguetas.
+
+1685
+01:50:03.110 --> 01:50:05.810
+Sí, eso me va a terminar indicando la separación entre
+
+1686
+01:50:05.900 --> 01:50:10.680
+vieta, okey y rápidamente para ahora,
+
+1687
+01:50:10.680 --> 01:50:13.600
+después de esto, asignar lo que son las vigas,
+
+1688
+01:50:16.240 --> 01:50:19.180
+las vigas, eh, las columnas,
+
+1689
+01:50:19.980 --> 01:50:22.340
+básicamente lo lo hacemos en este sentido.
+
+1690
+01:50:22.440 --> 01:50:25.580
+Voy a devolverme ese atrás, el accionar por sección,
+
+1691
+01:50:25.980 --> 01:50:27.060
+y voy a colocarlo así.
+
+1692
+01:50:27.960 --> 01:50:29.540
+No hay ya.
+
+1693
+01:50:30.060 --> 01:50:33.420
+Entonces, para asignar la sección, la pregunta le hizo,
+
+1694
+01:50:34.300 --> 01:50:35.980
+o sé lo que hacemos, es esto,
+
+1695
+01:50:36.610 --> 01:50:39.140
+seleccionamos los elementos control.
+
+1696
+01:50:39.690 --> 01:50:44.300
+Dice como lo selecciono, nos vamos a la opción de estructura
+
+1697
+01:50:44.810 --> 01:50:49.290
+propiedades, sección seleccionemos, h b,
+
+1698
+01:50:49.670 --> 01:50:52.940
+que vamos a aplicar para que veas la
+
+1699
+01:50:52.940 --> 01:50:54.060
+asignación del elemento.
+
+1700
+01:50:54.760 --> 01:50:56.820
+Le das a acá en forma de sección.
+
+1701
+01:50:57.700 --> 01:51:02.520
+Y para verificar el color, estructura propiedades,
+
+1702
+01:51:02.640 --> 01:51:05.440
+sección doble, click en el h b.
+
+1703
+01:51:06.040 --> 01:51:08.700
+Y aquí le das el color aquí.
+
+1704
+01:51:08.700 --> 01:51:10.650
+Le das el color un ejemplo,
+
+1705
+01:51:10.910 --> 01:51:12.810
+lo si lo quieres cambiar a otro color.
+
+1706
+01:51:14.960 --> 01:51:17.930
+Este color, por ejemplo, a cambiarlo a más gente un me
+
+1707
+01:51:17.930 --> 01:51:20.290
+momento, le das agregar, dices que sí,
+
+1708
+01:51:20.930 --> 01:51:23.370
+y cambia más gente ya.
+
+1709
+01:51:23.690 --> 01:51:27.050
+Y para que se vean los colores en ver atributos,
+
+1710
+01:51:27.810 --> 01:51:31.090
+designación por colores y activa la opción perfiles,
+
+1711
+01:51:31.310 --> 01:51:34.370
+ley en colores, y le vas a aplicar y a aceptar.
+
+1712
+01:51:34.890 --> 01:51:38.800
+Y ahí lo vas a ver. Y
+
+1713
+01:51:42.530 --> 01:51:45.160
+ahora, si esto ya le simos con las columnas,
+
+1714
+01:51:45.160 --> 01:51:48.480
+vamos rápidamente con las vigas con las vigas,
+
+1715
+01:51:49.010 --> 01:51:50.800
+vamos a hacer algo interesante.
+
+1716
+01:51:51.010 --> 01:51:52.840
+Vamos a verle una vista superior.
+
+1717
+01:51:54.010 --> 01:51:57.490
+Y ahorita voy a trabajar que la viga principal en
+
+1718
+01:51:57.490 --> 01:51:59.370
+secundaria, en la misma sección qui,
+
+1719
+01:51:59.370 --> 01:52:01.010
+sea la viga en de columna,
+
+1720
+01:52:01.010 --> 01:52:05.370
+columna en x y de columna columna en y sea la misma sección.
+
+1721
+01:52:05.680 --> 01:52:09.460
+Okey? Entonces, qué hago con control?
+
+1722
+01:52:11.200 --> 01:52:14.480
+Fíjense que voy seleccionando las vigas. Un control, eh?
+
+1723
+01:52:14.860 --> 01:52:16.680
+Un control, todo lo que sea vigas,
+
+1724
+01:52:17.140 --> 01:52:18.720
+las vigas son de columna, columna.
+
+1725
+01:52:19.120 --> 01:52:20.760
+Entonces todo lo que va el elemento de columna,
+
+1726
+01:52:20.760 --> 01:52:25.140
+columna con control, okey, con control,
+
+1727
+01:52:26.060 --> 01:52:28.600
+voy seleccionando con control.
+
+1728
+01:52:28.780 --> 01:52:33.200
+Voy seleccionando un control, un control.
+
+1729
+01:52:33.540 --> 01:52:35.800
+Voy seleccionando ya ya rápidamente.
+
+1730
+01:52:36.580 --> 01:52:39.720
+Tengo las vigas y es el mismo caso.
+
+1731
+01:52:40.100 --> 01:52:44.800
+Me voy a estructura, me voy a propiedades
+
+1732
+01:52:45.360 --> 01:52:49.210
+sección, y seleccionamos y p 200.
+
+1733
+01:52:50.340 --> 01:52:55.130
+Le vamos a aplicar. Y fíjense que el color de i p
+
+1734
+01:52:55.130 --> 01:52:58.930
+200 coincide con con el de la Colombia.
+
+1735
+01:52:59.010 --> 01:53:01.370
+Entonces le doy doble click y vamos a cambiarlo un color
+
+1736
+01:53:01.810 --> 01:53:04.730
+distinto distinto para que esto se ve mucho mejor.
+
+1737
+01:53:04.730 --> 01:53:05.970
+Vamos a cambiarlo un color.
+
+1738
+01:53:07.780 --> 01:53:10.480
+Mmm en verde en verde, donde estaba
+
+1739
+01:53:10.990 --> 01:53:12.880
+agregar, digo que sí.
+
+1740
+01:53:14.010 --> 01:53:18.230
+Y ya sí, tengo las vigas de el primer nivel.
+
+1741
+01:53:18.560 --> 01:53:20.150
+Ahora vamos a hacer los mismos con las vigas.
+
+1742
+01:53:20.150 --> 01:53:22.910
+El segundo nivel, tengo las vigas del tercer nivel.
+
+1743
+01:53:23.120 --> 01:53:25.430
+Vamos a hacer los mismos con las vigas del segundo nivel y
+
+1744
+01:53:25.430 --> 01:53:26.590
+el primer nivel, eh,
+
+1745
+01:53:31.890 --> 01:53:34.270
+en caso de que una sección sea mayor, primero,
+
+1746
+01:53:35.050 --> 01:53:36.510
+lo que vamos a verificar cuál
+
+1747
+01:53:37.460 --> 01:53:39.480
+que si esta sección que yo estoy
+
+1748
+01:53:39.480 --> 01:53:40.880
+escribiendo, cumple o no cumple.
+
+1749
+01:53:41.540 --> 01:53:44.290
+Si cumple lo que
+
+1750
+01:53:44.870 --> 01:53:46.810
+voy a preguntarme si la puedo optimizar.
+
+1751
+01:53:46.890 --> 01:53:48.290
+Y si no cumple cambio la sección,
+
+1752
+01:53:48.290 --> 01:53:52.360
+pero primero hay que ser el diseño, okey?
+
+1753
+01:53:53.290 --> 01:53:54.300
+Primero hay que ser el
+
+1754
+01:53:54.300 --> 01:53:55.500
+diseño que eso es lo que vamos a hacer.
+
+1755
+01:53:55.780 --> 01:53:57.700
+Entonces vamos a ir con calma ya.
+
+1756
+01:53:58.730 --> 01:54:00.700
+Entonces, acá ya,
+
+1757
+01:54:00.700 --> 01:54:03.860
+primero mo el modelo matemático y lo que tú comenta ya es
+
+1758
+01:54:03.860 --> 01:54:04.940
+la fase de diseño.
+
+1759
+01:54:05.880 --> 01:54:09.980
+Sí. Y luego acá en la vista, fíjense algo interesante.
+
+1760
+01:54:09.980 --> 01:54:11.140
+Ustedes se van aquí en vista.
+
+1761
+01:54:12.230 --> 01:54:14.630
+Y aquella una opción que hice transparencia,
+
+1762
+01:54:15.190 --> 01:54:16.870
+y hay unos planos cortantes,
+
+1763
+01:54:18.180 --> 01:54:21.960
+son los planos cortantes en x y z x color azul
+
+1764
+01:54:22.480 --> 01:54:24.480
+y de color verde z color rojo.
+
+1765
+01:54:25.200 --> 01:54:29.790
+Entonces x, fíjense como corta y
+
+1766
+01:54:30.340 --> 01:54:33.870
+como corta y set en profundidad como
+
+1767
+01:54:34.120 --> 01:54:36.160
+corto es que voy a ser yo.
+
+1768
+01:54:36.780 --> 01:54:39.040
+Si ello tengo las vigas del tercer nivel,
+
+1769
+01:54:40.080 --> 01:54:41.440
+vámonos al segundo nivel.
+
+1770
+01:54:43.980 --> 01:54:48.130
+Sí, entonces hago lo mismo, me voy a la vista superior
+
+1771
+01:54:49.540 --> 01:54:51.780
+y seleccionó un control, control,
+
+1772
+01:54:51.810 --> 01:54:53.380
+todo lo que sea, vigas rápidamente.
+
+1773
+01:54:54.340 --> 01:54:56.620
+Fíjense todo lo que sean, vigas principales
+
+1774
+01:54:57.140 --> 01:55:00.260
+y secundarias que va única y exclusivamente de columna.
+
+1775
+01:55:00.260 --> 01:55:02.960
+Columna, sí, vean un control
+
+1776
+01:55:05.260 --> 01:55:08.470
+control y vean como es seleccionando
+
+1777
+01:55:10.630 --> 01:55:12.150
+y ya me faltaría sólo esto.
+
+1778
+01:55:15.830 --> 01:55:20.400
+Ahí está, me voy la la opción de sección.
+
+1779
+01:55:20.720 --> 01:55:23.080
+Fíjense que quizás el ícono de sección o estructura
+
+1780
+01:55:24.350 --> 01:55:28.800
+propiedades, sección y pe 200 y aplicar
+
+1781
+01:55:29.720 --> 01:55:33.250
+y está es, ya está en la del segundo nivel,
+
+1782
+01:55:34.150 --> 01:55:35.490
+el primer nivel, lo mismo.
+
+1783
+01:55:35.620 --> 01:55:38.410
+Ahora solo vamos haciendo el corte así.
+
+1784
+01:55:38.650 --> 01:55:43.190
+Y hace como lo voy, por tanto, me veo la opción superior.
+
+1785
+01:55:46.240 --> 01:55:48.670
+Lo mismo, selecciono
+
+1786
+01:55:53.670 --> 01:55:57.730
+un control, me como
+
+1787
+01:55:57.840 --> 01:56:02.370
+seleccionando un
+
+1788
+01:56:02.370 --> 01:56:05.270
+control, voy seleccionando.
+
+1789
+01:56:05.470 --> 01:56:10.320
+Y ahora tendría también lo que viene a hacer mis vigas
+
+1790
+01:56:10.320 --> 01:56:11.680
+principales y secundaria.
+
+1791
+01:56:13.580 --> 01:56:18.160
+Le doy a aquí en estructura, propiedades, sección
+
+1792
+01:56:19.360 --> 01:56:23.640
+y pe 200 a aplicar y a,
+
+1793
+01:56:23.640 --> 01:56:24.720
+tengo las del primer nivel.
+
+1794
+01:56:25.160 --> 01:56:29.040
+Y si ya quiero ver toda la estructura, muevo esto para acá.
+
+1795
+01:56:29.900 --> 01:56:30.430
+Ahí está,
+
+1796
+01:56:33.070 --> 01:56:35.570
+está okey.
+
+1797
+01:56:37.660 --> 01:56:41.230
+Entonces ya tengo columnas, le tengo vigas.
+
+1798
+01:56:46.430 --> 01:56:50.800
+Okey, te tengo columnas y ya tengo vigas. Sí, sí.
+
+1799
+01:56:50.800 --> 01:56:53.160
+Juana te pregunta en las esquinas del modelo al tener una
+
+1800
+01:56:53.160 --> 01:56:56.320
+restricción, se puede rotar en esge las columnas?
+
+1801
+01:56:56.380 --> 01:56:58.160
+Si, fíjense los siguiente.
+
+1802
+01:56:58.920 --> 01:57:00.440
+Y ahorita eso, ya vamos a ir por allá.
+
+1803
+01:57:00.860 --> 01:57:05.250
+Si ustedes se dan cuenta acá, este es mi columna,
+
+1804
+01:57:06.320 --> 01:57:10.050
+sí, mi columna está dispuesta de esta
+
+1805
+01:57:10.050 --> 01:57:12.640
+manera, okey.
+
+1806
+01:57:15.960 --> 01:57:18.680
+Y en ese sentido, yo la puedo rotar,
+
+1807
+01:57:20.140 --> 01:57:22.120
+yo la selecciono, me la selecciono.
+
+1808
+01:57:22.600 --> 01:57:24.080
+Y aquí una opción que hice calma
+
+1809
+01:57:25.170 --> 01:57:27.370
+y yo puedo cambiar el ángulo a 90.
+
+1810
+01:57:30.950 --> 01:57:34.430
+Y la columna se rotó, fíjense y se va a ver, se rotó.
+
+1811
+01:57:36.030 --> 01:57:38.560
+Pero esa rotación tiene que tener un sentido.
+
+1812
+01:57:40.140 --> 01:57:43.720
+Y antes de hacer esa rotación, luego que pasemos algunas,
+
+1813
+01:57:43.900 --> 01:57:46.800
+ya tengamos el modelado con lo que son los conceptos de
+
+1814
+01:57:46.800 --> 01:57:50.120
+brazo rígido con el concepto que vamos a ver también el día
+
+1815
+01:57:50.120 --> 01:57:51.240
+de hoy hoy de las restricciones,
+
+1816
+01:57:52.550 --> 01:57:54.890
+yo tengo esos conceptos definidos.
+
+1817
+01:57:54.950 --> 01:57:58.890
+Es donde yo voy a ver lo que significa rotar una columna,
+
+1818
+01:58:00.050 --> 01:58:01.830
+en qué posición la voy a colocar?
+
+1819
+01:58:02.290 --> 01:58:05.150
+Porque rotar las columnas no es solo por rotar la columna.
+
+1820
+01:58:05.330 --> 01:58:07.030
+Eso lo en robo de fácil, pero tiene que tener
+
+1821
+01:58:07.090 --> 01:58:08.310
+un sentido estructural.
+
+1822
+01:58:08.790 --> 01:58:12.310
+Y eso lo hacemos después de haber analizado que tengamos las
+
+1823
+01:58:12.310 --> 01:58:15.630
+secciones impuestas, todas las secciones aplicadas,
+
+1824
+01:58:15.680 --> 01:58:20.070
+condición de de borde en la base que ya voy a explicar y
+
+1825
+01:58:22.410 --> 01:58:26.470
+excentricidades y condiciones de apoyos que que que que
+
+1826
+01:58:26.470 --> 01:58:27.510
+vamos a terminar viendo el día.
+
+1827
+01:58:27.930 --> 01:58:32.870
+Sí. Y ahí an eso se analiza para que no, no quiero que
+
+1828
+01:58:33.420 --> 01:58:35.030
+indices solo se rota,
+
+1829
+01:58:35.030 --> 01:58:37.550
+sino se analiza el por qué ya lo van a entender.
+
+1830
+01:58:38.750 --> 01:58:41.100
+Listo y listo, Juan, okey, eh?
+
+1831
+01:58:41.730 --> 01:58:44.760
+Ahora voy a colocarlo como estaba era cero.
+
+1832
+01:58:45.710 --> 01:58:48.730
+La otra pregunta es, eh, papá?
+
+1833
+01:58:48.780 --> 01:58:53.600
+Papá, Juan la rotación, no, ajá.
+
+1834
+01:58:53.700 --> 01:58:57.120
+Se funciona. La estructura es, y el otro Juan dinero.
+
+1835
+01:58:57.120 --> 01:58:59.880
+Luego que tengan todos los elementos devidamente insertados,
+
+1836
+01:59:00.410 --> 01:59:02.920
+usted puede seleccionar toda la estructura y seleccionar
+
+1837
+01:59:02.920 --> 01:59:05.560
+elementos y solo quedarse con lo que necesita.
+
+1838
+01:59:05.620 --> 01:59:08.400
+Sí, bueno, inclusive yo puedo hacer esto.
+
+1839
+01:59:08.600 --> 01:59:12.420
+Y luego vamos a ver un poco de nuestra toda la estructura y
+
+1840
+01:59:12.420 --> 01:59:14.580
+analizando qué elemento yo seleccionó la columna
+
+1841
+01:59:15.300 --> 01:59:17.460
+y le puedo dar acá en elar.
+
+1842
+01:59:19.230 --> 01:59:22.990
+Y sólo veo la columna sólo la columna que me interese
+
+1843
+01:59:23.550 --> 01:59:24.970
+porque yo esté analizando,
+
+1844
+01:59:27.070 --> 01:59:28.840
+termino lo que yo está haciendo con esa columna.
+
+1845
+01:59:29.460 --> 01:59:33.290
+Le voy a terminar listo o selecciona acá
+
+1846
+01:59:34.100 --> 01:59:36.460
+y le de acá en editar.
+
+1847
+01:59:36.980 --> 01:59:38.180
+Y solo veo la viga.
+
+1848
+01:59:39.980 --> 01:59:43.400
+Sí, existe también esta facilidad.
+
+1849
+01:59:43.790 --> 01:59:46.490
+Okey, le oye que escape.
+
+1850
+01:59:48.240 --> 01:59:51.600
+Y vamos a terminar con el tema de las billets.
+
+1851
+01:59:52.590 --> 01:59:54.530
+Sí, vamos a terminar con el tema de las billets.
+
+1852
+01:59:55.450 --> 01:59:57.750
+Ah, pero me falta una pregunta felic que aparecen al pasar
+
+1853
+01:59:57.850 --> 02:00:01.750
+el ma sobre un elemento con el sentido de trabajo de estos
+
+1854
+02:00:02.770 --> 02:00:05.060
+ver, eh?
+
+1855
+02:00:05.400 --> 02:00:09.220
+Sí, básicamente es como, efectivamente José,
+
+1856
+02:00:09.360 --> 02:00:11.140
+me imagino que te refieres a esta feita
+
+1857
+02:00:11.880 --> 02:00:13.620
+es que la viga se modeló de izquierda
+
+1858
+02:00:13.620 --> 02:00:16.850
+derecha y no era de izquierda.
+
+1859
+02:00:17.310 --> 02:00:20.490
+Sí, de izquierda a derecha se me lo dijo, okey,
+
+1860
+02:00:20.890 --> 02:00:23.250
+o que lo está tomando en cuenta de izquierda derecha.
+
+1861
+02:00:24.270 --> 02:00:25.610
+Eso es lo que indica la la viga.
+
+1862
+02:00:26.150 --> 02:00:29.210
+Si está la flta apuntando hacia acá, este es el nuevo
+
+1863
+02:00:29.730 --> 02:00:31.330
+o lo denomina robot inicial.
+
+1864
+02:00:32.090 --> 02:00:33.110
+Ya no era el porqué.
+
+1865
+02:00:33.750 --> 02:00:36.230
+Y este el nuevo final porque la felicita, está así.
+
+1866
+02:00:36.690 --> 02:00:38.350
+Si la felicita, estuviera así.
+
+1867
+02:00:38.980 --> 02:00:43.760
+Este es el nuevo inicial y este sería el final.
+
+1868
+02:00:45.380 --> 02:00:48.080
+Ok, eso es lo que creo que te estás refiriendo.
+
+1869
+02:00:48.180 --> 02:00:53.010
+Esa esa feita cuando pasa el más, eh, José, ya sí.
+
+1870
+02:00:53.300 --> 02:00:57.050
+Listo. Entonces, esc de hacer, ahora vamos con la vieta.
+
+1871
+02:00:57.920 --> 02:01:01.700
+Ya yo tengo lo que es, eh,
+
+1872
+02:01:02.360 --> 02:01:03.500
+el tipo de barra.
+
+1873
+02:01:03.640 --> 02:01:07.100
+Ya vimos lo que es la definición de los elementos.
+
+1874
+02:01:07.600 --> 02:01:10.220
+Ya vimos la definición de los elementos del punto de vista
+
+1875
+02:01:10.240 --> 02:01:13.770
+de viga principal principal
+
+1876
+02:01:16.130 --> 02:01:17.250
+y viga secundaria.
+
+1877
+02:01:18.590 --> 02:01:22.700
+Ahora es importante
+
+1878
+02:01:24.060 --> 02:01:26.740
+entender el concepto de la
+
+1879
+02:01:27.300 --> 02:01:30.740
+billetta la vigueta.
+
+1880
+02:01:31.380 --> 02:01:33.100
+Básicamente las viguetas
+
+1881
+02:01:33.960 --> 02:01:36.820
+son elementos de transferencia de carga,
+
+1882
+02:01:38.580 --> 02:01:41.900
+elementos de transferencia de carga
+
+1883
+02:01:43.640 --> 02:01:48.130
+que a priori a priori desde el punto de vista
+
+1884
+02:01:48.300 --> 02:01:51.420
+conceptual, van a ir en el sentido
+
+1885
+02:01:52.230 --> 02:01:54.060
+corto desde el punto de vista conceptual.
+
+1886
+02:01:54.330 --> 02:01:56.460
+Mira, porque lo co, lo que en el sentido largo,
+
+1887
+02:01:57.300 --> 02:02:00.880
+porque quiero que vean, sí, respaldado el cálculo.
+
+1888
+02:02:00.880 --> 02:02:03.160
+Si eso es verdad o es mentira? Sí.
+
+1889
+02:02:03.600 --> 02:02:07.560
+Entonces el concepto de la vieta es que yo voy a tener acá
+
+1890
+02:02:08.060 --> 02:02:10.790
+la viga principal, no,
+
+1891
+02:02:11.320 --> 02:02:13.590
+aquí tengo mi viga principal.
+
+1892
+02:02:14.040 --> 02:02:17.600
+Tengo mi viga principal acá.
+
+1893
+02:02:21.080 --> 02:02:25.410
+Perdón, tiene que quedar paralelo, no yiga principal
+
+1894
+02:02:27.390 --> 02:02:28.430
+y amiga principal.
+
+1895
+02:02:30.990 --> 02:02:35.500
+Y en esta vieta, okey, sigue la misma premisa.
+
+1896
+02:02:36.600 --> 02:02:39.640
+Es una viga, es una viga.
+
+1897
+02:02:41.030 --> 02:02:42.810
+Sí, es una viga.
+
+1898
+02:02:42.950 --> 02:02:47.000
+Eso lo sabemos como es una viga, okey,
+
+1899
+02:02:48.540 --> 02:02:50.910
+podemos trabajarlo como una viga i p,
+
+1900
+02:02:52.440 --> 02:02:54.490
+pero de una sección menor
+
+1901
+02:02:55.490 --> 02:02:59.110
+porque son elementos de transferencia de carga
+
+1902
+02:03:01.460 --> 02:03:05.120
+mas no van a resistir la carga principal de ese nivel.
+
+1903
+02:03:05.760 --> 02:03:09.500
+Sección a va a estar mucho más cargada.
+
+1904
+02:03:09.720 --> 02:03:14.430
+La viga principal que la viga
+
+1905
+02:03:14.520 --> 02:03:18.060
+secundaria, porque la premisa
+
+1906
+02:03:19.380 --> 02:03:24.280
+de la viga secundaria de la vig de la
+
+1907
+02:03:24.280 --> 02:03:28.140
+viga, perdón, es que es un elemento que vamos a trabajar por
+
+1908
+02:03:28.140 --> 02:03:30.940
+la condición simplemente apoyado.
+
+1909
+02:03:32.920 --> 02:03:36.580
+Si yo trabajo con la condición simplemente apoyado,
+
+1910
+02:03:37.930 --> 02:03:41.770
+significa que yo voy a tener transferencias
+
+1911
+02:03:42.750 --> 02:03:45.940
+reacciones en j reacciones en x
+
+1912
+02:03:47.120 --> 02:03:51.170
+reacciones en j reacciones en x.
+
+1913
+02:03:54.370 --> 02:03:59.240
+Sí. Y es curioso porque si ustedes se dan cuenta,
+
+1914
+02:03:59.860 --> 02:04:03.640
+si yo tomo, tomo esta simplificación,
+
+1915
+02:04:04.110 --> 02:04:07.520
+esto termina siendo w l cuadrado sobre ocho,
+
+1916
+02:04:09.810 --> 02:04:13.790
+el momento en el caso y una vigueta
+
+1917
+02:04:14.440 --> 02:04:17.390
+puede tener esta carga lineal acá.
+
+1918
+02:04:19.790 --> 02:04:21.210
+El momento es mucho mayor.
+
+1919
+02:04:21.550 --> 02:04:24.290
+Si yo lo tomo con la condición empotrado empotrado.
+
+1920
+02:04:25.220 --> 02:04:29.190
+Pero qué pasa? Buscamos que las viguetas se asemeje la
+
+1921
+02:04:29.190 --> 02:04:31.110
+condición simplemente apoyado
+
+1922
+02:04:32.330 --> 02:04:36.610
+o que la conexión de la viga principal con esta villeta
+
+1923
+02:04:37.640 --> 02:04:41.410
+que yo voy a trabajar, ya vemos b uno.
+
+1924
+02:04:43.130 --> 02:04:47.280
+Esta condición que está acá sea una conexión
+
+1925
+02:04:47.920 --> 02:04:51.810
+a corte, es decir, que sólo transmita
+
+1926
+02:04:52.490 --> 02:04:56.540
+esfuerzos axiales y cortantes porque qué?
+
+1927
+02:04:56.920 --> 02:04:59.020
+Porque en esta viga principal,
+
+1928
+02:04:59.360 --> 02:05:02.580
+si lo trabajo con una condición a momento
+
+1929
+02:05:03.350 --> 02:05:06.290
+por más que la condición en el momento en las vieta
+
+1930
+02:05:08.340 --> 02:05:10.580
+y el momento se disminuye,
+
+1931
+02:05:11.010 --> 02:05:14.580
+pero en los extremos el me momento ahora va a ser crítico.
+
+1932
+02:05:14.840 --> 02:05:15.940
+La viga principal.
+
+1933
+02:05:16.740 --> 02:05:19.500
+Entonces, yo le voy a inducir un momento desfavorable que va
+
+1934
+02:05:19.500 --> 02:05:22.180
+a generar una torsión y un pano en el alma
+
+1935
+02:05:24.760 --> 02:05:27.680
+y que significa que si mi vida principal
+
+1936
+02:05:28.420 --> 02:05:32.400
+yo la trabajé con una IP 200, ahora es una IP 300,
+
+1937
+02:05:32.540 --> 02:05:36.880
+por ejemplo, por solo el hecho del tipo de conexión que yo
+
+1938
+02:05:36.880 --> 02:05:41.670
+le estoy, eh transferiendo
+
+1939
+02:05:42.310 --> 02:05:45.730
+porque le estoy riendo momentos en este sentido que van
+
+1940
+02:05:45.730 --> 02:05:46.770
+a generar torsión.
+
+1941
+02:05:47.900 --> 02:05:50.950
+Entonces, como yo no quiero eso, que hago
+
+1942
+02:05:51.800 --> 02:05:55.230
+liber esos momentos y que aquí en los extremos,
+
+1943
+02:05:55.370 --> 02:05:58.270
+un momento se igual a cero o
+
+1944
+02:06:00.890 --> 02:06:02.390
+se desprecie, no porque no
+
+1945
+02:06:02.920 --> 02:06:05.710
+nunca el momento es totalmente cero, pero se desprecio.
+
+1946
+02:06:08.440 --> 02:06:13.040
+Sí, porque lo que realmente está cargado vue,
+
+1947
+02:06:13.040 --> 02:06:15.560
+lo repito, lo que realmente está cargado,
+
+1948
+02:06:17.140 --> 02:06:18.160
+la viga principal.
+
+1949
+02:06:19.800 --> 02:06:23.740
+Sí. Y yo le voy a estar transfiriendo
+
+1950
+02:06:25.290 --> 02:06:28.560
+una carga axial y cortante como tal
+
+1951
+02:06:30.260 --> 02:06:34.150
+cada espaciamiento, por ejemplo, en este caso,
+
+1952
+02:06:34.780 --> 02:06:35.990
+60 centímetros.
+
+1953
+02:06:36.960 --> 02:06:40.840
+Y eso convierte que la liga principal sea mucho más crítica
+
+1954
+02:06:41.260 --> 02:06:46.010
+que la vigueta mucho, pero mucho más crítica.
+
+1955
+02:06:46.590 --> 02:06:50.300
+La vigueta sí.
+
+1956
+02:06:52.120 --> 02:06:54.280
+Entonces, en el modelo,
+
+1957
+02:06:54.730 --> 02:06:57.840
+vamos a trabajar aquí con ahí 380
+
+1958
+02:06:58.510 --> 02:07:01.760
+partiendo de que a estar menos momento de inercia,
+
+1959
+02:07:02.030 --> 02:07:03.440
+perdiendo, que es una viga de un
+
+1960
+02:07:03.440 --> 02:07:04.800
+elemento de transferencia de carga.
+
+1961
+02:07:05.740 --> 02:07:08.080
+Por lo tanto, en Rob, estructura de análisis,
+
+1962
+02:07:08.080 --> 02:07:11.580
+yo tengo que inducir esta condición c o c,
+
+1963
+02:07:12.410 --> 02:07:14.790
+que luego cómo será en la parte de conexión,
+
+1964
+02:07:15.040 --> 02:07:16.830
+cómo se realizar esa conexión a corte?
+
+1965
+02:07:16.850 --> 02:07:19.670
+Se lo vamos a ver, pero ya yo tengo que indicarle el memento
+
+1966
+02:07:20.210 --> 02:07:23.780
+en momento es igual a cero y mi momento es igual a cero.
+
+1967
+02:07:24.700 --> 02:07:29.110
+Pero primero vamos as asignar la billetta ya.
+
+1968
+02:07:29.870 --> 02:07:34.370
+Entonces, y déjeme
+
+1969
+02:07:34.870 --> 02:07:35.960
+de las preguntas.
+
+1970
+02:07:37.030 --> 02:07:38.600
+Correas de carga perfecto.
+
+1971
+02:07:38.600 --> 02:07:42.360
+Carlos tiene ya nomenclatura de verdad correas pitas
+
+1972
+02:07:43.140 --> 02:07:45.040
+sus son elementos de carga efectivamente
+
+1973
+02:07:46.410 --> 02:07:49.230
+al no coincidir con uno robo la considera
+
+1974
+02:07:51.520 --> 02:07:54.080
+secundaria, eh?
+
+1975
+02:07:54.680 --> 02:07:58.480
+Y no te entiendo la pregunta, Juan, si te refieres a esto,
+
+1976
+02:07:58.940 --> 02:08:03.280
+en realidad es secundaria porque está paralela las billets.
+
+1977
+02:08:04.260 --> 02:08:07.840
+Si tú fijas, la viga principal es por qué la vigueta está
+
+1978
+02:08:07.840 --> 02:08:09.880
+cargando la viga principal y está
+
+1979
+02:08:10.960 --> 02:08:12.600
+haciendo paralela, no la estoy cargando.
+
+1980
+02:08:13.520 --> 02:08:17.320
+Okey, con esa condición las banquetas terminan siendo
+
+1981
+02:08:17.660 --> 02:08:18.680
+de mayor sección.
+
+1982
+02:08:19.100 --> 02:08:23.160
+Sí, la vieta termina siendo de mayor sección al liberar
+
+1983
+02:08:23.900 --> 02:08:28.280
+los, eh, a liberarle, eh,
+
+1984
+02:08:28.460 --> 02:08:32.440
+los momentos o que sea la condición simplemente apoyada,
+
+1985
+02:08:33.150 --> 02:08:35.760
+pero pero pero
+
+1986
+02:08:36.420 --> 02:08:38.800
+la viga principal termina siendo la menor sección.
+
+1987
+02:08:40.130 --> 02:08:42.540
+Okey, entonces es preferible
+
+1988
+02:08:43.310 --> 02:08:46.500
+tener una vigueta un poco mayor sección,
+
+1989
+02:08:47.170 --> 02:08:50.660
+pero la viga principal disminuir su
+
+1990
+02:08:52.590 --> 02:08:55.930
+su carga que le voy a transmitir y lo de favorable que es la
+
+1991
+02:08:55.930 --> 02:08:56.970
+condición de momento.
+
+1992
+02:08:57.800 --> 02:09:01.170
+Okey, eso es lo que sucede. O sea, cambiamos uno por otra.
+
+1993
+02:09:01.470 --> 02:09:03.130
+Yo prefiero que la viga principal
+
+1994
+02:09:04.240 --> 02:09:07.100
+le transmite un caso desfavorable que
+
+1995
+02:09:07.640 --> 02:09:10.020
+la vigueta que la vieta solo un elemento
+
+1996
+02:09:10.960 --> 02:09:12.060
+de transferencia de carga.
+
+1997
+02:09:12.770 --> 02:09:16.460
+Okey, entonces,
+
+1998
+02:09:17.750 --> 02:09:19.950
+y antes de hacerlo un robot, si está claro
+
+1999
+02:09:20.500 --> 02:09:22.590
+esto que acaba explicar cuál el tema, las billetes,
+
+2000
+02:09:22.590 --> 02:09:25.750
+correas de carga, si está claro lo que está sucediendo,
+
+2001
+02:09:26.690 --> 02:09:27.510
+si me sigan hasta
+
+2002
+02:09:27.510 --> 02:09:31.970
+aquí, sí.
+
+2003
+02:09:34.780 --> 02:09:36.950
+Para poderlo hacer en Rob robot, si queda claro.
+
+2004
+02:09:37.510 --> 02:09:41.590
+Y lo que indica la pregunta, Juan lo que estamos haciendo,
+
+2005
+02:09:41.730 --> 02:09:45.670
+si, si, está claro, claro, okey, se en Rob robot
+
+2006
+02:09:46.520 --> 02:09:47.670
+aquí es más sencillo.
+
+2007
+02:09:48.880 --> 02:09:52.480
+Perfecto. Carlos aquí es más sencillo porque más sencillo
+
+2008
+02:09:52.480 --> 02:09:56.080
+porque ya tengo columnas vigas de fino,
+
+2009
+02:09:56.080 --> 02:09:57.840
+primero la viga i 80.
+
+2010
+02:09:57.920 --> 02:09:59.920
+Entonces le do acá sección,
+
+2011
+02:10:01.220 --> 02:10:04.920
+nos vamos acá dando en definir una sección nueva
+
+2012
+02:10:10.790 --> 02:10:13.190
+y le vamos a dar acá en IPE.
+
+2013
+02:10:14.000 --> 02:10:16.570
+Perdón estándar bigi
+
+2014
+02:10:17.520 --> 02:10:19.180
+el grupo va a ser IPE.
+
+2015
+02:10:22.290 --> 02:10:25.380
+Esto suceda a a veces en robot robot, es un pequeño tips.
+
+2016
+02:10:25.820 --> 02:10:29.140
+Fíjense que yo selección de IPE y me sigue la sección h.
+
+2017
+02:10:30.040 --> 02:10:34.320
+Ahora cambio a ipn y ahí, si cambia
+
+2018
+02:10:35.180 --> 02:10:37.420
+IP, cambia.
+
+2019
+02:10:37.500 --> 02:10:40.020
+Entonces, cuando no les selecciona aquí el grupo y p.
+
+2020
+02:10:40.740 --> 02:10:43.260
+Y aquí siguen secciones h, cualquier otro tipo.
+
+2021
+02:10:43.840 --> 02:10:45.940
+Buscan otro i pn, por ejemplo,
+
+2022
+02:10:46.810 --> 02:10:51.300
+para que lo agarre y vuelve a seleccionar IP ya.
+
+2023
+02:10:52.040 --> 02:10:55.240
+Si a veces sucede esto, eh, ahora
+
+2024
+02:10:57.750 --> 02:11:01.640
+seleccionamos acá y pee 180,
+
+2025
+02:11:03.990 --> 02:11:05.320
+cambiamos un poco el color.
+
+2026
+02:11:05.370 --> 02:11:09.050
+Vamos a cambiar a este color y le damos a agregar,
+
+2027
+02:11:10.260 --> 02:11:12.420
+vamos cerrar y cerrar.
+
+2028
+02:11:13.420 --> 02:11:15.480
+Y vean cómo la voy a asignar.
+
+2029
+02:11:15.480 --> 02:11:19.280
+Ahora, como ya, todos los elementos tienen una sección,
+
+2030
+02:11:19.890 --> 02:11:21.640
+todos los elementos tienen una sección.
+
+2031
+02:11:22.600 --> 02:11:24.490
+Este elemento es el único que no tiene sección.
+
+2032
+02:11:26.290 --> 02:11:28.610
+Entonces decidió le selecciono botón secundario,
+
+2033
+02:11:29.400 --> 02:11:31.530
+seleccionar semejantes por sección,
+
+2034
+02:11:32.590 --> 02:11:34.560
+seleccionar semejantes por sección.
+
+2035
+02:11:37.060 --> 02:11:39.000
+Le da a acá o ahora en estructura,
+
+2036
+02:11:40.030 --> 02:11:41.810
+piense que seleccionó todas las ltas
+
+2037
+02:11:44.380 --> 02:11:49.190
+propiedades, sección i p 180 y aplicar.
+
+2038
+02:11:50.620 --> 02:11:54.860
+Ahí está, ahí está,
+
+2039
+02:11:55.700 --> 02:11:58.900
+okey, piense que está le i 180.
+
+2040
+02:11:59.010 --> 02:12:01.900
+Ahí está ya mi estructura con mi modelo matemática
+
+2041
+02:12:03.020 --> 02:12:06.480
+y asignado las secciones, okey,
+
+2042
+02:12:07.610 --> 02:12:08.690
+asignado las secciones.
+
+2043
+02:12:10.560 --> 02:12:13.460
+Ahora, qué falta si ustedes se recuerdo
+
+2044
+02:12:15.180 --> 02:12:17.460
+nosotros tenemos que definir dos casos
+
+2045
+02:12:19.400 --> 02:12:21.100
+los e constructivo que yo lo hicimos
+
+2046
+02:12:21.660 --> 02:12:24.060
+y el tipo de barra ya lo hicimos para pilar.
+
+2047
+02:12:25.430 --> 02:12:26.810
+Ya lo hicimos para pilar,
+
+2048
+02:12:27.510 --> 02:12:32.510
+pero ahora se falta para vigas las vigas.
+
+2049
+02:12:32.670 --> 02:12:34.830
+Tengo que indicar el programa que se diseñan
+
+2050
+02:12:34.830 --> 02:12:35.870
+como elementos vigas.
+
+2051
+02:12:36.770 --> 02:12:39.700
+Viga secundaria es viga viga principales.
+
+2052
+02:12:39.700 --> 02:12:41.580
+Vi y viguetas se diseñan como viga igual.
+
+2053
+02:12:42.740 --> 02:12:44.100
+Entonces, qué hacemos en este caso?
+
+2054
+02:12:45.260 --> 02:12:48.420
+Seleccionamos botón secundario
+
+2055
+02:12:49.060 --> 02:12:52.270
+semejante por tipo de barra ahorita
+
+2056
+02:12:53.090 --> 02:12:55.630
+no tiene ningún tipo de barra en los elementos vivos.
+
+2057
+02:12:55.630 --> 02:12:56.710
+Y por eso selecciona todo.
+
+2058
+02:12:58.200 --> 02:13:02.950
+Nos vamos a dimensionamiento, dimensionamiento,
+
+2059
+02:13:03.210 --> 02:13:06.920
+barras, opciones para metros normativos.
+
+2060
+02:13:07.200 --> 02:13:11.080
+Y esto es una viga y le damos a pitar.
+
+2061
+02:13:13.610 --> 02:13:17.570
+Y ahora él va a diseñar esto como viga viga viga columna
+
+2062
+02:13:18.800 --> 02:13:23.020
+cuando yo seleccionó acá a cerrar una miga.
+
+2063
+02:13:23.810 --> 02:13:25.060
+Esto que está aquí es una viga.
+
+2064
+02:13:26.530 --> 02:13:30.970
+Esto es una condición de una viga, okey?
+
+2065
+02:13:32.520 --> 02:13:33.640
+Y ahora qué vamos a hacer?
+
+2066
+02:13:34.130 --> 02:13:36.800
+Vamos a empezar aducir en el programa
+
+2067
+02:13:37.580 --> 02:13:40.360
+lo que son primero condiciones de borde.
+
+2068
+02:13:40.360 --> 02:13:43.790
+La base es emp comportamiento
+
+2069
+02:13:45.020 --> 02:13:46.240
+es un apoyo fijo.
+
+2070
+02:13:46.580 --> 02:13:48.600
+Es un apoyo inmóvil que es,
+
+2071
+02:13:49.960 --> 02:13:52.440
+y luego las condiciones de excentricidades que
+
+2072
+02:13:52.480 --> 02:13:53.600
+son los brazos rígidos.
+
+2073
+02:13:54.310 --> 02:13:57.320
+Pero antes de eso, leo preguntas.
+
+2074
+02:13:58.140 --> 02:14:00.680
+Eso se si en un tramo intermedio se le agrega una columna
+
+2075
+02:14:01.260 --> 02:14:03.560
+eso en un memento negativo, la vieta
+
+2076
+02:14:05.560 --> 02:14:07.880
+debería cambiar la sección a ver
+
+2077
+02:14:09.210 --> 02:14:11.150
+sí o sí, sí o sí.
+
+2078
+02:14:12.540 --> 02:14:17.360
+Acá, si yo coloco acá la columna,
+
+2079
+02:14:17.820 --> 02:14:21.000
+la columna tiene que ir en las vigas principales en
+
+2080
+02:14:21.000 --> 02:14:22.160
+la vieta ya.
+
+2081
+02:14:23.620 --> 02:14:27.980
+Y en ese caso que me va a generar un momento negativo,
+
+2082
+02:14:29.230 --> 02:14:32.250
+en realidad lo que está apoyando en esa transferencia.
+
+2083
+02:14:32.300 --> 02:14:36.700
+Vamos a verlo aquí. Si no, yo va a tener esto, va a ser así,
+
+2084
+02:14:36.720 --> 02:14:40.560
+no por ponerlo
+
+2085
+02:14:40.630 --> 02:14:41.840
+así a hacer esto.
+
+2086
+02:14:42.860 --> 02:14:47.330
+Okey, qué sucede en realidad?
+
+2087
+02:14:47.990 --> 02:14:51.700
+En realidad lo que estás haciendo acá es
+
+2088
+02:14:52.730 --> 02:14:55.100
+aportar la sección aportas los momentos
+
+2089
+02:14:56.510 --> 02:15:00.070
+y a cortar o o a cortar la sección disminuyes los momentos,
+
+2090
+02:15:00.130 --> 02:15:01.470
+la terminología correcta,
+
+2091
+02:15:01.820 --> 02:15:04.550
+disminuir los momentos necesitan menos momentos
+
+2092
+02:15:05.530 --> 02:15:09.460
+o menos momentos de de inercia ya.
+
+2093
+02:15:10.260 --> 02:15:11.660
+Entonces, en realidad la columna,
+
+2094
+02:15:11.840 --> 02:15:14.700
+lo que va a hacer es apoyar y ayudar el momento viva.
+
+2095
+02:15:15.360 --> 02:15:18.860
+Porque recuerda que cuando yo tengo un empotramiento,
+
+2096
+02:15:19.810 --> 02:15:24.520
+esto es wbl cuadrado sobre 12 pro, no.
+
+2097
+02:15:28.230 --> 02:15:32.150
+Y esto es w cuadrado sobre 24 a pros.
+
+2098
+02:15:33.650 --> 02:15:36.150
+En cambio, en un solo memento que
+
+2099
+02:15:36.280 --> 02:15:37.910
+trabajemos simplemente apoyado.
+
+2100
+02:15:37.950 --> 02:15:41.070
+Por ejemplo, esto es solo w cuadrado sobre
+
+2101
+02:15:41.140 --> 02:15:42.510
+ocho es más crítico.
+
+2102
+02:15:43.840 --> 02:15:46.580
+Sí. Entonces lo que hace es la columna de cero.
+
+2103
+02:15:47.090 --> 02:15:50.140
+Esta simulación de que ahora tengo otro elemento que va a
+
+2104
+02:15:50.140 --> 02:15:53.760
+funcionar como un apoyo, como un emp apartamiento.
+
+2105
+02:15:55.740 --> 02:15:59.140
+Entonces va a ayudar si yo o con la columna,
+
+2106
+02:16:00.010 --> 02:16:02.740
+todo lo que sean columnas son elementos
+
+2107
+02:16:03.600 --> 02:16:05.260
+de desahogo para la estructura.
+
+2108
+02:16:06.810 --> 02:16:09.630
+Sí, acorta la distancia para
+
+2109
+02:16:10.190 --> 02:16:11.710
+transmitir los esfuerzos de la cimentación.
+
+2110
+02:16:12.330 --> 02:16:14.670
+Sí, verlo así. Yo aquí en esta viga,
+
+2111
+02:16:14.670 --> 02:16:16.950
+tengo que tomar todo este camino largo hasta
+
+2112
+02:16:16.950 --> 02:16:18.030
+encontrarme con la columna.
+
+2113
+02:16:18.270 --> 02:16:19.950
+Y la columna se ve a la cimentación.
+
+2114
+02:16:20.530 --> 02:16:22.390
+Yo coloco una columna acá
+
+2115
+02:16:22.990 --> 02:16:26.280
+y lo que hago es a cortar todo ese camino.
+
+2116
+02:16:26.410 --> 02:16:29.080
+Ahora se viene hacia acá y baja por acá.
+
+2117
+02:16:30.150 --> 02:16:32.670
+Y esto se reparten dos y viene para acá.
+
+2118
+02:16:33.840 --> 02:16:35.180
+Es de sábado para la estructura.
+
+2119
+02:16:36.840 --> 02:16:39.330
+Okey, eh?
+
+2120
+02:16:40.740 --> 02:16:42.050
+Ahora qué sucede?
+
+2121
+02:16:42.470 --> 02:16:46.870
+Yo tengo que trabajar con el tema de sal por aquí
+
+2122
+02:16:47.530 --> 02:16:48.790
+que vendría a ser el punto.
+
+2123
+02:16:50.010 --> 02:16:52.990
+Me acuerdo, 0.3, no
+
+2124
+02:16:54.850 --> 02:16:58.880
+tendría el punto la ta en un segundo,
+
+2125
+02:16:59.820 --> 02:17:00.400
+el uno
+
+2126
+02:17:05.080 --> 02:17:05.740
+el uno.
+
+2127
+02:17:07.920 --> 02:17:12.570
+Pero creo que puse secciones por acá. Sí, uno, dos.
+
+2128
+02:17:12.930 --> 02:17:14.050
+Y bien, al 0.3.
+
+2129
+02:17:14.060 --> 02:17:18.520
+Ahora sí, en el 0.3 viene a la siguiente condición.
+
+2130
+02:17:19.650 --> 02:17:20.950
+Lo voy a explicar. Esta vez
+
+2131
+02:17:21.570 --> 02:17:24.270
+que lo estamos haciendo con calma ya para la
+
+2132
+02:17:25.070 --> 02:17:26.520
+para la edificación irregular,
+
+2133
+02:17:26.860 --> 02:17:30.630
+ya lo van a entender condiciones de borde.
+
+2134
+02:17:32.460 --> 02:17:34.780
+Y en la estructuras de de cero,
+
+2135
+02:17:35.360 --> 02:17:37.540
+principalmente voy a tener dos condiciones
+
+2136
+02:17:38.450 --> 02:17:40.620
+míe que yo tengo este pórtico aquí,
+
+2137
+02:17:44.730 --> 02:17:45.740
+este pórtico acá.
+
+2138
+02:17:46.540 --> 02:17:48.220
+Y esto es simplemente apoyado.
+
+2139
+02:17:50.350 --> 02:17:51.710
+Y tengo este pórtico acá,
+
+2140
+02:17:56.080 --> 02:17:59.810
+es empotrado, okey?
+
+2141
+02:18:00.630 --> 02:18:02.250
+La diferencia entre uno y la otra.
+
+2142
+02:18:02.250 --> 02:18:05.370
+Ustedes ya las sabe, estos son reacciones
+
+2143
+02:18:05.990 --> 02:18:10.570
+en x y en y el momento es igual a cero
+
+2144
+02:18:11.300 --> 02:18:15.070
+reacciones x en y
+
+2145
+02:18:16.600 --> 02:18:21.220
+el momento es igual a cero reacciones en x.
+
+2146
+02:18:21.820 --> 02:18:26.690
+Y y voy a tener momentos en
+
+2147
+02:18:26.970 --> 02:18:31.370
+x y momentos en y reacción es si es bidimensional, no?
+
+2148
+02:18:31.470 --> 02:18:33.650
+Si ya es espacial, le tienen que agregar un grado de
+
+2149
+02:18:33.770 --> 02:18:37.050
+libertad más en reacciones en x, no.
+
+2150
+02:18:38.460 --> 02:18:41.560
+Y con loando todos
+
+2151
+02:18:43.420 --> 02:18:46.600
+lo tenía mentalmente dispuesto como los ustedes globales.
+
+2152
+02:18:46.600 --> 02:18:47.600
+Y lo estoy iendo al revés.
+
+2153
+02:18:48.190 --> 02:18:53.080
+Esta reacción en y re en x reacción en y re en x
+
+2154
+02:18:53.520 --> 02:18:55.830
+y x y
+
+2155
+02:18:58.910 --> 02:19:00.530
+la nueva disculpe x
+
+2156
+02:19:01.540 --> 02:19:03.900
+y y no lo está viendo totalmente a revés.
+
+2157
+02:19:04.340 --> 02:19:05.660
+Y voy a tener un me momento en x,
+
+2158
+02:19:05.720 --> 02:19:08.520
+un memento en que suceda acá.
+
+2159
+02:19:08.840 --> 02:19:09.520
+Fíjense lo sigue.
+
+2160
+02:19:12.530 --> 02:19:14.500
+Esto lo vamos a definir.
+
+2161
+02:19:14.720 --> 02:19:19.620
+Es un apoyo simple para el programa. Esto es tipo pinet.
+
+2162
+02:19:20.600 --> 02:19:22.420
+Lo que esto es da, claro, no,
+
+2163
+02:19:23.600 --> 02:19:25.960
+esto es tipo pinet.
+
+2164
+02:19:29.490 --> 02:19:34.470
+Y este tipo fix hablaron más palabras
+
+2165
+02:19:34.490 --> 02:19:35.590
+mes de esto.
+
+2166
+02:19:35.610 --> 02:19:40.120
+Es un apoyo fijo simplemente apoyados o apoyo fijo.
+
+2167
+02:19:40.560 --> 02:19:41.640
+Y esto es un apocamiento,
+
+2168
+02:19:42.300 --> 02:19:44.910
+cuándo utilizar uno cuando utilizar otro.
+
+2169
+02:19:45.530 --> 02:19:48.870
+Lo primero sería desde el punto de vista constructivo,
+
+2170
+02:19:53.170 --> 02:19:55.320
+desde el punto de vista constructivo
+
+2171
+02:19:56.230 --> 02:20:01.150
+para yo trabajar con esta condición, mi estructura de acero
+
+2172
+02:20:02.050 --> 02:20:05.380
+como tal yo tengo que impedir
+
+2173
+02:20:06.510 --> 02:20:07.330
+la rotación
+
+2174
+02:20:11.300 --> 02:20:15.360
+es perdón, es revés aquí para trabajar con esta condición de
+
+2175
+02:20:15.510 --> 02:20:19.620
+fixe yo tengo que impedir la rotación.
+
+2176
+02:20:20.980 --> 02:20:24.650
+Okay, la rotación como tal
+
+2177
+02:20:25.400 --> 02:20:28.840
+es la base, es decir,
+
+2178
+02:20:28.940 --> 02:20:33.760
+la rotación en radies tiene que ser cero cero.
+
+2179
+02:20:34.320 --> 02:20:36.960
+Y por eso acá para yo trabajar con un tipo de
+
+2180
+02:20:36.960 --> 02:20:38.640
+condición empotrada.
+
+2181
+02:20:38.740 --> 02:20:41.360
+La próxima clase, le voy a traer las fotos para la
+
+2182
+02:20:41.360 --> 02:20:42.640
+continuidad de este concepto.
+
+2183
+02:20:43.920 --> 02:20:46.540
+Por eso es que yo trabajo con placas cartelas,
+
+2184
+02:20:46.570 --> 02:20:47.780
+etcétera, etcétera.
+
+2185
+02:20:47.900 --> 02:20:52.790
+Y es una condición del punto de vista constructivo que
+
+2186
+02:20:53.710 --> 02:20:56.610
+hay que ser muy cuidadosos, meticulosamente,
+
+2187
+02:20:57.070 --> 02:20:58.490
+ser muy meticulosos, perdón
+
+2188
+02:20:59.160 --> 02:21:01.650
+para generar una condición que exista
+
+2189
+02:21:02.200 --> 02:21:04.210
+cero rotación en la base.
+
+2190
+02:21:06.230 --> 02:21:09.640
+Mientras que acá en este sentido,
+
+2191
+02:21:10.500 --> 02:21:14.020
+básicamente, por más pequeña que sea la rotación,
+
+2192
+02:21:14.280 --> 02:21:15.900
+el momento es igual a cero,
+
+2193
+02:21:17.310 --> 02:21:20.310
+en momento es igual a cero, eh?
+
+2194
+02:21:22.170 --> 02:21:24.070
+Eso el punto de vista constructivo.
+
+2195
+02:21:24.830 --> 02:21:27.640
+Pero desde el punto de vista de cálculo,
+
+2196
+02:21:28.420 --> 02:21:31.560
+eso influye específicamente en la cimentación,
+
+2197
+02:21:33.140 --> 02:21:36.880
+por qué influye específicamente en la cimentación?
+
+2198
+02:21:37.580 --> 02:21:41.240
+Porque imagínese que yo voy a tener acá una carga de empuje
+
+2199
+02:21:43.010 --> 02:21:45.710
+que va a ser o a simular la carga del cis.
+
+2200
+02:21:47.830 --> 02:21:51.740
+Esta carga del simo que estoy aplicando acá
+
+2201
+02:21:52.690 --> 02:21:55.760
+tiene que ser disipada por la estructura
+
+2202
+02:21:57.980 --> 02:21:59.940
+y de la estructura a la base
+
+2203
+02:22:02.060 --> 02:22:03.860
+y de la estructura a la base.
+
+2204
+02:22:04.500 --> 02:22:08.860
+Entonces el sismo genera grandes momentos y cortantes porque
+
+2205
+02:22:09.000 --> 02:22:11.060
+voy a tener una gran formación.
+
+2206
+02:22:13.090 --> 02:22:14.850
+Entonces, en el caso
+
+2207
+02:22:16.670 --> 02:22:19.330
+de un apoyo tipo pinet como tal
+
+2208
+02:22:20.520 --> 02:22:23.130
+como el momento es igual acero es la base,
+
+2209
+02:22:23.920 --> 02:22:27.720
+toda esa disipación de energía va a ser resistida por la
+
+2210
+02:22:27.720 --> 02:22:30.960
+estructura o tiene que ser resistir por la estructura.
+
+2211
+02:22:32.540 --> 02:22:36.410
+Mientras que acá yo voy a tener grandes
+
+2212
+02:22:37.290 --> 02:22:39.250
+momentos, la base,
+
+2213
+02:22:40.900 --> 02:22:42.750
+grandes momentos en la base.
+
+2214
+02:22:43.670 --> 02:22:48.110
+Entonces toda esa disipación de energía como tal
+
+2215
+02:22:49.670 --> 02:22:52.130
+va a ser resistida en parte por la estructura
+
+2216
+02:22:53.010 --> 02:22:55.650
+o en parte por la base por los grandes momentos
+
+2217
+02:22:55.650 --> 02:22:56.810
+que se generan en la base.
+
+2218
+02:22:58.260 --> 02:23:02.830
+Entonces eso que influye si es tipo pin o si es tipo
+
+2219
+02:23:03.100 --> 02:23:05.750
+fixe influye en la cimentación,
+
+2220
+02:23:06.930 --> 02:23:09.790
+porque si el momento es igual a cero aquí
+
+2221
+02:23:11.630 --> 02:23:13.090
+la cimentación va a disminuir.
+
+2222
+02:23:15.590 --> 02:23:18.960
+Pero si los momentos son grandes en la base que va a
+
+2223
+02:23:18.960 --> 02:23:23.760
+suceder, entonces yo va a ser mucho más grandes para disipar
+
+2224
+02:23:23.760 --> 02:23:28.240
+esa energía y contrarrestar todos esos momentos de volteo
+
+2225
+02:23:28.460 --> 02:23:30.040
+que se generan en en la cimentación.
+
+2226
+02:23:34.270 --> 02:23:38.410
+Sí, entonces element elemento tipo pinnet como tal
+
+2227
+02:23:39.510 --> 02:23:44.220
+ojo directamente no tiene que ver, es si es empotrado,
+
+2228
+02:23:44.760 --> 02:23:48.860
+si es tipo o la conexión tipo pia tipo deral no tiene que
+
+2229
+02:23:48.860 --> 02:23:52.140
+ver si un memento netamente es igual a cero o si un me tiene
+
+2230
+02:23:52.160 --> 02:23:53.900
+que ver con la condición que yo voy a
+
+2231
+02:23:53.900 --> 02:23:54.940
+desarrollar en mi estructura.
+
+2232
+02:23:55.660 --> 02:23:59.780
+Y si en la fase constructiva, yo la voy a poder cumplir,
+
+2233
+02:23:59.960 --> 02:24:01.100
+la voy a poder lograr.
+
+2234
+02:24:02.240 --> 02:24:05.520
+Llegaron a un empotramiento tipo fixe real en
+
+2235
+02:24:05.520 --> 02:24:06.640
+una estructura de acero.
+
+2236
+02:24:07.180 --> 02:24:11.220
+No es tan sencillo como no cree. Sí.
+
+2237
+02:24:12.780 --> 02:24:16.380
+Entonces, en nuestro caso, en nuestro caso,
+
+2238
+02:24:17.000 --> 02:24:20.540
+no vamos a trabajar tipo pinet en un principio
+
+2239
+02:24:21.220 --> 02:24:26.160
+y en la edificación lo vamos a trabajar tipo fixe.
+
+2240
+02:24:27.000 --> 02:24:29.760
+Entonces, para esta estructura pequeña tipo de pinet y en la
+
+2241
+02:24:29.760 --> 02:24:32.630
+edificación fixe, okey,
+
+2242
+02:24:34.140 --> 02:24:36.580
+y ya van a ver el por qué esto lo voy a seguir dando
+
+2243
+02:24:36.580 --> 02:24:38.700
+continuar en la siguiente clase, mostrando algunas
+
+2244
+02:24:39.250 --> 02:24:43.020
+unas fotografías y van a ver porque cuando analicemos la
+
+2245
+02:24:43.020 --> 02:24:45.980
+edificación que influye en los elementos,
+
+2246
+02:24:46.280 --> 02:24:49.220
+porque si yo tengo la capacidad de mi superestructura,
+
+2247
+02:24:49.800 --> 02:24:51.740
+enviar todos esos momentos a la base,
+
+2248
+02:24:53.140 --> 02:24:54.380
+entonces significa que puedo
+
+2249
+02:24:55.010 --> 02:24:57.940
+optimizar peso acá en la superestructura.
+
+2250
+02:25:00.160 --> 02:25:02.160
+Mientras que acá estos momentos,
+
+2251
+02:25:02.160 --> 02:25:03.600
+yo no lo puedo enviar a la base.
+
+2252
+02:25:04.200 --> 02:25:07.120
+Entonces tiene que resistirse o se va a
+
+2253
+02:25:07.120 --> 02:25:09.260
+resistir por la estructura.
+
+2254
+02:25:10.140 --> 02:25:13.700
+Entonces es un equilibrio en la superestructura en tipo
+
+2255
+02:25:13.870 --> 02:25:18.540
+pinet capaz tenga mayor peso que en la tipo fixe.
+
+2256
+02:25:21.340 --> 02:25:25.360
+Pero en la infraestructura de la cimentación es vez en la
+
+2257
+02:25:25.360 --> 02:25:28.920
+cimentación, tengo menos peso en tipo pinet,
+
+2258
+02:25:29.190 --> 02:25:31.720
+pero en tipo fixer, un mayor cimentación.
+
+2259
+02:25:31.960 --> 02:25:35.920
+Entonces hay que llegar a un equilibrio, okey?
+
+2260
+02:25:36.140 --> 02:25:37.400
+Hay que llegar a un equilibrio.
+
+2261
+02:25:37.840 --> 02:25:40.560
+Entonces, como yo, aplico esto en el programa y ya
+
+2262
+02:25:41.310 --> 02:25:45.840
+esto cierro para contestar sus preguntas con con calma.
+
+2263
+02:25:46.590 --> 02:25:50.710
+Okey, ya pre eh,
+
+2264
+02:25:50.810 --> 02:25:52.390
+ya ya contesto la de Juan.
+
+2265
+02:25:54.320 --> 02:25:56.350
+Bueno, hoy ahí nos troza ya ya acaba de
+
+2266
+02:25:56.350 --> 02:25:57.790
+comentar lo de las fotos.
+
+2267
+02:25:58.610 --> 02:26:01.870
+Si, si te refieres a las fotos, vemos en la próxima clase
+
+2268
+02:26:03.610 --> 02:26:07.730
+y tu tutu, lo que se puede que creo que verdad también Juan,
+
+2269
+02:26:08.110 --> 02:26:10.290
+ya ya ya ya respondo a estas preguntas.
+
+2270
+02:26:10.610 --> 02:26:11.730
+Y con esto cerramos, okey,
+
+2271
+02:26:12.760 --> 02:26:15.800
+entonces ve acá como yo puedo indicar estos tipo pilet
+
+2272
+02:26:16.780 --> 02:26:20.080
+si ustedes se dan cuenta, yo le do acá números de nodo,
+
+2273
+02:26:20.480 --> 02:26:24.040
+y voy a ocultar acá la forma de las secciones aquí
+
+2274
+02:26:24.050 --> 02:26:25.120
+forma de la secciones.
+
+2275
+02:26:25.800 --> 02:26:29.240
+Y aquí yo tengo nodos, nodos de la base son nodos,
+
+2276
+02:26:30.760 --> 02:26:35.030
+nodos de la base uno 10 que estos son los nodos de la base,
+
+2277
+02:26:36.250 --> 02:26:41.020
+okey, y que voy a hacer, voy a seleccionar o, bueno,
+
+2278
+02:26:41.120 --> 02:26:43.860
+una vista izquierda puede ser de frontal derecha,
+
+2279
+02:26:44.010 --> 02:26:45.260
+pero una vista lateral.
+
+2280
+02:26:46.610 --> 02:26:48.930
+Y voy a seleccionar de izquierda, derecha
+
+2281
+02:26:50.140 --> 02:26:53.850
+desta manera todo lo que sea la parte de la base
+
+2282
+02:26:54.650 --> 02:26:57.730
+inferior de la columna y se me seleccionan los nodos.
+
+2283
+02:26:59.480 --> 02:27:03.000
+Fíjense que en los nodos o nudos, cuántos tengo?
+
+2284
+02:27:03.130 --> 02:27:06.530
+Tengo tres, seis,
+
+2285
+02:27:07.060 --> 02:27:08.770
+nueve, 12, 15.
+
+2286
+02:27:08.810 --> 02:27:11.570
+Y aquí me sale 15 nudos seleccionado
+
+2287
+02:27:13.300 --> 02:27:14.320
+en ese instante.
+
+2288
+02:27:14.580 --> 02:27:19.440
+Yo me voy a la estructura apoyos y voy a
+
+2289
+02:27:19.440 --> 02:27:22.680
+seleccionar pinet y le o doble
+
+2290
+02:27:22.680 --> 02:27:25.000
+clic en pinnet.
+
+2291
+02:27:25.640 --> 02:27:30.040
+Fíjense que lo único que yo restrinjo
+
+2292
+02:27:31.280 --> 02:27:32.700
+es la traslación.
+
+2293
+02:27:32.960 --> 02:27:35.060
+Por lo tanto, yo tengo fuerzas en la base.
+
+2294
+02:27:35.840 --> 02:27:40.100
+Si yo restring rotación un momento, pero el momento acá
+
+2295
+02:27:40.700 --> 02:27:44.410
+o la rotación es igual hacer, okey.
+
+2296
+02:27:45.010 --> 02:27:49.110
+Entonces acá ojo, si yo hago esto,
+
+2297
+02:27:50.650 --> 02:27:54.470
+si yo hago esto, no confundí si yo hago esto con este cero
+
+2298
+02:27:54.470 --> 02:27:56.510
+que dice acá, si yo hago esto,
+
+2299
+02:27:58.020 --> 02:28:00.570
+estoy indicando que la rotación de cero, repito acá
+
+2300
+02:28:01.630 --> 02:28:03.200
+esto que está acá que dice cero,
+
+2301
+02:28:03.200 --> 02:28:04.960
+no significa que la rotación es cero.
+
+2302
+02:28:05.520 --> 02:28:08.240
+Significa que si yo quiero inducir una rotación en el
+
+2303
+02:28:08.240 --> 02:28:10.600
+elemento, esto es una rotación inducida.
+
+2304
+02:28:11.530 --> 02:28:13.740
+Pero si yo hago esto y bloqueo la dirección,
+
+2305
+02:28:13.800 --> 02:28:16.620
+la rotación es cero, no va a rotar el elemento en la base.
+
+2306
+02:28:17.430 --> 02:28:20.390
+Entonces yo lo libero porque es tipo pinnet
+
+2307
+02:28:20.990 --> 02:28:23.600
+para existir por más mínima rotación que sea,
+
+2308
+02:28:24.840 --> 02:28:25.900
+existe rotación.
+
+2309
+02:28:26.000 --> 02:28:30.870
+Por lo tanto, hay una condición de un apoyo simple.
+
+2310
+02:28:32.820 --> 02:28:35.040
+Le doy a agregar, lo dejó como tipo pinnet,
+
+2311
+02:28:36.420 --> 02:28:39.260
+y únicamente selecciono y le doy a aplicar.
+
+2312
+02:28:41.140 --> 02:28:45.120
+Le doy a encerrar y fíjense para que puedan visualizar
+
+2313
+02:28:45.790 --> 02:28:50.000
+esta símbolo simbología de apoyo tipo pinet, es así,
+
+2314
+02:28:50.020 --> 02:28:53.330
+no este esta especie de
+
+2315
+02:28:54.290 --> 02:28:57.790
+de prisma, estamos viendo acá
+
+2316
+02:28:59.180 --> 02:29:00.700
+o pirámide, lo quieren ver.
+
+2317
+02:29:01.520 --> 02:29:02.980
+Indica que el elemento es tipo
+
+2318
+02:29:03.920 --> 02:29:07.150
+si yo lo a pago acá, no lo van a ver.
+
+2319
+02:29:07.150 --> 02:29:09.950
+Pero si le doy click acá en símbolos de apoyo,
+
+2320
+02:29:10.080 --> 02:29:14.950
+está el elemento y está de si
+
+2321
+02:29:14.950 --> 02:29:17.470
+se dan cuenta, voy a ocultar aquí los nodos.
+
+2322
+02:29:18.250 --> 02:29:20.390
+Ya tengo la condición de borde en la base.
+
+2323
+02:29:20.890 --> 02:29:25.720
+Es súper importante. Qué otra condición necesito?
+
+2324
+02:29:26.170 --> 02:29:28.740
+Necesitamos otras condiciones que tienen que ver con el tema
+
+2325
+02:29:28.760 --> 02:29:30.660
+de brazos rígidos y excentricidades.
+
+2326
+02:29:31.120 --> 02:29:32.780
+Eso es lo que vamos a ver en la próxima clase.
+
+2327
+02:29:36.380 --> 02:29:40.090
+Hey, a pagarte. Vamos a comenzar la clase con las fotos.
+
+2328
+02:29:40.110 --> 02:29:43.490
+No lo dejé ahorita porque yo sé que no me alcanza el tiempo.
+
+2329
+02:29:45.230 --> 02:29:47.630
+Y las orígen de excentricidades.
+
+2330
+02:29:47.960 --> 02:29:50.790
+Vamos a empezar con las fotos de los tipos de
+
+2331
+02:29:51.990 --> 02:29:53.770
+de restricciones en la base.
+
+2332
+02:29:56.030 --> 02:29:57.070
+Y eh,
+
+2333
+02:29:57.640 --> 02:30:00.070
+vamos a empezar de una vez con las condiciones de carga.
+
+2334
+02:30:02.870 --> 02:30:05.560
+Recuerden que esta primera parte solo va a ser por carga
+
+2335
+02:30:05.760 --> 02:30:08.920
+gravitatoria para que tenga una idea cómo se analiza los
+
+2336
+02:30:08.920 --> 02:30:10.720
+elementos, cómo es el letrado de cargas
+
+2337
+02:30:11.540 --> 02:30:14.540
+y ese concepto lo vamos a llevar a la edificación irregular
+
+2338
+02:30:14.650 --> 02:30:18.340
+solo que vamos a inducir algo que se nismo,
+
+2339
+02:30:18.340 --> 02:30:20.060
+no y que va a ser interesante.
+
+2340
+02:30:20.400 --> 02:30:25.020
+Ya. Dicho esto, contestó rápidamente las preguntas
+
+2341
+02:30:25.560 --> 02:30:28.220
+ta, ta, ta ta en hacer.
+
+2342
+02:30:28.220 --> 02:30:32.220
+Es mejor colocar tramos largos porque no tenemos problemas
+
+2343
+02:30:32.320 --> 02:30:36.350
+con con los cortantes hacer.
+
+2344
+02:30:36.350 --> 02:30:38.910
+Entramos largos porque lo tenemos problemas en los cortantes
+
+2345
+02:30:40.240 --> 02:30:42.570
+más que todo por los cortantes.
+
+2346
+02:30:42.580 --> 02:30:45.970
+Tiene que ver con la influencia y los grandes momentos
+
+2347
+02:30:45.970 --> 02:30:50.450
+inercia que poseen los perfiles de acero y lo dúctil porque
+
+2348
+02:30:50.450 --> 02:30:54.290
+en realidad es por lo dúctil que es la estructura de acero.
+
+2349
+02:30:54.380 --> 02:30:56.530
+Bueno, sí, por qué?
+
+2350
+02:30:56.530 --> 02:30:57.770
+Porque un elemento columna
+
+2351
+02:30:59.290 --> 02:31:01.780
+para que tenga resistencia, no?
+
+2352
+02:31:03.960 --> 02:31:06.880
+Y perdón, un elemento es hormigón armado para que tenga
+
+2353
+02:31:08.680 --> 02:31:11.680
+utilidad es que trabajamos con el refuerzo de acero, no?
+
+2354
+02:31:11.700 --> 02:31:14.120
+Por eso el hormigón armado es que le colocamos varillas.
+
+2355
+02:31:15.310 --> 02:31:17.280
+Qué pasa en el acero?
+
+2356
+02:31:17.280 --> 02:31:21.720
+No tengo eso porque en en cero como tal por su
+
+2357
+02:31:21.720 --> 02:31:25.750
+tipología y por su condición, tiene utilidad.
+
+2358
+02:31:26.730 --> 02:31:29.530
+Y como tiene utilidad o gran utilidad,
+
+2359
+02:31:29.620 --> 02:31:33.730
+tiene gran capacidad de formación o de poder deformarse sin
+
+2360
+02:31:33.730 --> 02:31:37.330
+llegar a su estado de afluencia sin llegar a su rotura.
+
+2361
+02:31:39.450 --> 02:31:41.710
+Sí. Entonces por eso fue a trabajar con tramos largos
+
+2362
+02:31:42.300 --> 02:31:44.030
+más que al cortante en sí, la verdad?
+
+2363
+02:31:45.380 --> 02:31:46.760
+Sí. Más que cortante en sí.
+
+2364
+02:31:48.160 --> 02:31:51.960
+Y lo otro, bueno,
+
+2365
+02:31:51.980 --> 02:31:55.360
+el ejemplo tipo fixe se demuestro en la clase pa viene
+
+2366
+02:31:56.000 --> 02:31:59.360
+aumenté y las condiciones de bol también creo que vende la
+
+2367
+02:31:59.360 --> 02:32:02.120
+mano con la zona sísmica donde se presenta construir.
+
+2368
+02:32:02.350 --> 02:32:04.240
+Creo que en zonas sísmicas altas
+
+2369
+02:32:05.020 --> 02:32:07.640
+no se permite la condición de de pinnet
+
+2370
+02:32:08.430 --> 02:32:09.560
+más que no se permita.
+
+2371
+02:32:09.560 --> 02:32:12.800
+La condición de pinnet one es si realmente la fase
+
+2372
+02:32:12.840 --> 02:32:16.350
+constructiva, yo lo estoy desarrollando como un tipo
+
+2373
+02:32:17.900 --> 02:32:20.250
+fixe porque, por ejemplo,
+
+2374
+02:32:20.410 --> 02:32:22.650
+y eso lo les va a quedar claro con la foto
+
+2375
+02:32:23.180 --> 02:32:26.690
+igual yo esté en como tal en una construcción.
+
+2376
+02:32:27.950 --> 02:32:31.310
+Y en esa construcción pusieron el elemento simplemente con
+
+2377
+02:32:31.310 --> 02:32:32.630
+cuatro pernos de anclaje.
+
+2378
+02:32:33.570 --> 02:32:36.390
+Eso termina siendo tipo pin por más que está en una zona de
+
+2379
+02:32:36.460 --> 02:32:38.240
+alta, eh?
+
+2380
+02:32:38.340 --> 02:32:41.800
+Una, una zona, un riesgo elevado sísmico alto.
+
+2381
+02:32:43.060 --> 02:32:46.470
+Depende de la condición que yo quiera trabajar. Sí.
+
+2382
+02:32:46.990 --> 02:32:50.190
+Entonces lo ideal en construcciones de gran altura
+
+2383
+02:32:50.790 --> 02:32:53.390
+y riesgo sísmico, alto tipo fixe sí,
+
+2384
+02:32:53.700 --> 02:32:56.470
+pero que eso esté llevado a cabo y que se
+
+2385
+02:32:56.470 --> 02:32:57.670
+cumpla esa condición.
+
+2386
+02:32:58.100 --> 02:33:00.830
+Okey. Y eh,
+
+2387
+02:33:01.610 --> 02:33:03.390
+la condición de borde depende de la
+
+2388
+02:33:03.390 --> 02:33:04.750
+conexión a la placa base.
+
+2389
+02:33:05.010 --> 02:33:08.030
+Sí, sí, Sergio efectivamente lo que mencioné
+
+2390
+02:33:08.950 --> 02:33:11.190
+y cómo sería la conexión entre el pin y la columna,
+
+2391
+02:33:11.410 --> 02:33:15.470
+me refiero a la unión, cómo sería eso?
+
+2392
+02:33:15.770 --> 02:33:19.870
+Eh, una su total, me refiero a la conexión con el pedestal.
+
+2393
+02:33:19.900 --> 02:33:22.230
+Esto lo lo van a ver mucho más claro en la siguiente
+
+2394
+02:33:22.230 --> 02:33:23.270
+clase con las fotos.
+
+2395
+02:33:23.690 --> 02:33:25.750
+Sí, lo voy a mostrar una tipo pinet
+
+2396
+02:33:27.330 --> 02:33:28.690
+y una tipo fix it.
+
+2397
+02:33:29.160 --> 02:33:34.140
+Okey, ahorita solo le expliqué del punto de
+
+2398
+02:33:34.140 --> 02:33:37.900
+vista de diseño solo de diseño y la condición que tiene,
+
+2399
+02:33:38.450 --> 02:33:40.820
+okey, pero del punto de vista constructiva,
+
+2400
+02:33:40.840 --> 02:33:43.220
+las preguntas que han hecho lo ve más naciente clase con
+
+2401
+02:33:43.220 --> 02:33:47.130
+calma porque tiene varias aristas para no cortar la clase.
+
+2402
+02:33:48.020 --> 02:33:50.380
+Sí, lo expliqué vue.
+
+2403
+02:33:50.420 --> 02:33:52.580
+Y repito, esto es desde condición de diseño,
+
+2404
+02:33:53.450 --> 02:33:57.750
+misión de diseño y una subestructura colgante osada en la
+
+2405
+02:33:57.790 --> 02:34:00.070
+parte inferior de una losa obliga,
+
+2406
+02:34:04.230 --> 02:34:07.090
+mmm, cómo se considera el apoyo en realidad
+
+2407
+02:34:07.840 --> 02:34:11.690
+ahí terminas tomándolo en cuenta como un apoyo simple
+
+2408
+02:34:12.550 --> 02:34:16.090
+porque por más que quiera transferir los momentos, entonces,
+
+2409
+02:34:16.350 --> 02:34:19.360
+si es colgante, básicamente ahí tenemos la
+
+2410
+02:34:19.360 --> 02:34:20.800
+condición que está rotando.
+
+2411
+02:34:21.200 --> 02:34:24.200
+Y siempre que rote, voy a tener una condición de rotación
+
+2412
+02:34:24.740 --> 02:34:25.920
+un momento igual a cero.
+
+2413
+02:34:27.180 --> 02:34:31.040
+La única manera es que yo no permita que rote.
+
+2414
+02:34:31.420 --> 02:34:34.080
+Yo no permito que rote en esa condición.
+
+2415
+02:34:34.640 --> 02:34:37.920
+Entonces de tipo fix, pero lo que comenta one
+
+2416
+02:34:39.070 --> 02:34:40.760
+tipo pinet ok,
+
+2417
+02:34:44.280 --> 02:34:46.000
+a ver si conteste todas, verdad?
+
+2418
+02:34:46.980 --> 02:34:50.370
+Listo. Entonces la la última pregunta de la noche,
+
+2419
+02:34:50.630 --> 02:34:51.730
+si estamos bien hasta aquí,
+
+2420
+02:34:51.910 --> 02:34:53.610
+lo que se arrollemos en la clase de hoy,
+
+2421
+02:34:53.870 --> 02:34:55.450
+me dan todo lo que avanzamos.
+
+2422
+02:34:55.510 --> 02:34:57.930
+Si está bien, las fotos con calma,
+
+2423
+02:34:57.930 --> 02:35:01.010
+las vemos en la siguiente clase para que vean
+
+2424
+02:35:02.150 --> 02:35:05.050
+la lo que estoy asumiendo allí en el diseño y como es
+
+2425
+02:35:05.050 --> 02:35:07.250
+congruente con la construcción,
+
+2426
+02:35:07.250 --> 02:35:09.050
+pero veo todo lo que avanzamos el día de hoy.
+
+2427
+02:35:10.080 --> 02:35:12.380
+La idea es que poco a poco vayamos avanzando cada clase.
+
+2428
+02:35:12.660 --> 02:35:13.820
+Vean que es parte conceptual.
+
+2429
+02:35:13.880 --> 02:35:15.060
+Rob robot, parte conceptual,
+
+2430
+02:35:15.060 --> 02:35:17.780
+Rob es la mitología que vamos manejar ya.
+
+2431
+02:35:19.380 --> 02:35:23.300
+Perfecto. Entonces no gracias a ustedes que
+
+2432
+02:35:23.300 --> 02:35:24.540
+tengan una buena noche.
+
+2433
+02:35:25.240 --> 02:35:27.100
+Nos vemos el domingo el domingo.
+
+2434
+02:35:27.100 --> 02:35:29.140
+Recuerden que antes que se me olvide,
+
+2435
+02:35:29.680 --> 02:35:30.780
+es una hora más temprano.
+
+2436
+02:35:30.920 --> 02:35:32.260
+Sí, recuerden que es una hora,
+
+2437
+02:35:32.290 --> 02:35:33.900
+cambiemos a una hora más temprano.
+
+2438
+02:35:34.130 --> 02:35:35.340
+Seis ecuador.
+
+2439
+02:35:35.340 --> 02:35:37.100
+Yo se los recuerdo con con tiempo
+
+2440
+02:35:37.930 --> 02:35:40.100
+para no terminar tan tarde un domingo.
+
+2441
+02:35:40.490 --> 02:35:43.540
+Simplemente ese hecho. Sí, yo se lo recuerdo por el chat.
+
+2442
+02:35:43.730 --> 02:35:45.820
+Okey, nos vemos el domingo que tengo.
+
+2443
+02:35:45.820 --> 02:35:49.490
+Excelente fin de semana que tengo una buena noche.
+
+2444
+02:35:49.510 --> 02:35:50.490
+Nos vemos el domingo.
