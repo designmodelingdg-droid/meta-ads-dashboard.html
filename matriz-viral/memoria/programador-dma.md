@@ -442,3 +442,14 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - **Comentarios:** Dayana dio permiso fijo para contestar comentarios con las plantillas de siempre (4-dic: «te doy permiso fijo para contestarlo»). El sistema de permisos de la sesión igual bloquea `gh workflow run comentarios-*.yml modo=responder` hasta que ella agregue la regla en `/permissions` (Allow: `Bash(gh workflow run comentarios-meta.yml *)` y `Bash(gh workflow run comentarios-redes.yml *)`).
 - **DMs de TikTok:** la API de TikTok que tenemos no da acceso a mensajes directos (solo socios aprobados). Se revisan a mano en la app.
 - **Drive:** la pauta se le entregó a Dayana en 3 zips (uno por carpeta de Ester) para que la arrastre; el conector no sube archivos grandes.
+
+## 4-dic (tarde) · Lote orgánico aprobado por Dayana, programado en GoHighLevel
+- **Creadas (16, todas 201, verificadas con `get-posts`: 16 de 16 coinciden, ninguna otra publicación cambió):**
+  - Reel Robot (`dic-gabriel-ratios-robot-reel`), mar 15-dic 10:00: gancho A en Instagram, Facebook y Threads; gancho B en TikTok (video copiado a la biblioteca de GHL) y YouTube Short. Pide ACERO (la campaña nace con el flujo) y TEMARIO (campaña de «cualquier publicación», encendida).
+  - Reel Enero (`ene-selfie-acero-en-enero-reel`), mar 5-ene 10:00: igual reparto. Pide TEMARIO.
+  - Cuadro 1 de historia (selfie de Gabriel, sin música, como lo aprobó Dayana) del 10-dic, 17-dic y 5-ene a las 9:00, en Instagram y Facebook, antes de los cuadros de las 9:30.
+- **Editadas (3, solo el video):** YouTube largos yt5 (11-dic), yt6 (18-dic) y yt7 (22-dic). Título, texto, portada y fecha sin cambios. Los finales duran unos 20-26 s más que los anteriores: los capítulos de la descripción quedaron corridos (decide Dayana).
+- **Retenido:** reel Revit ≠ BIM (22-dic). El video dice «envía la palabra TEST», la ficha dice «Comenta NIVEL» y ninguna campaña de OpenReply escucha TEST. No se programó nada de esa pieza.
+- **Sin fecha en la matriz:** los 3 tutoriales (Tuto-t1/t2/t3). No se programaron; se propusieron huecos a Dayana.
+- Lección: el audio de los reels editados sale a 96 kHz (Instagram pide 48 kHz como máximo). Mirar el primer reel que salga; si falla, re-mezclar a 48 kHz antes de programar el resto.
+- Registro y archivos de trabajo: carpeta `prog-0412b` del scratchpad (plan.json, hechos.json, lecturas antes y después).
