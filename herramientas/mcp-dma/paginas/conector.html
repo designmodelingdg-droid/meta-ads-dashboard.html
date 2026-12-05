@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conector MCP gratis · Design Modeling Academy</title>
+<meta name="description" content="Conecta Claude o ChatGPT a 20 guías de cálculo estructural, BIM + IA y planos de Design Modeling Academy. Gratis y sin instalar nada.">
+<meta name="theme-color" content="#001e30">
+<link rel="canonical" href="https://mcp.dgdesignmodeling.com/conector">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_EC">
+<meta property="og:site_name" content="Design Modeling Academy">
+<meta property="og:title" content="Conecta tu IA a las guías de Design Modeling Academy">
+<meta property="og:description" content="20 guías de cálculo, BIM + IA y planos para tu Claude o ChatGPT. Gratis.">
+<meta property="og:url" content="https://mcp.dgdesignmodeling.com/conector">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;600;700;800;900&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/paginas/conector.css">
+<script src="/paginas/conector.js" defer></script>
+</head>
+<body>
+<div class="mcp">
+  <header class="hero"><div class="caja">
+    <img class="logo" src="https://assets.cdn.filesafe.space/nkKbOarn5IwHeMv48uY9/media/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling Academy" width="160" height="40">
+    <div class="hero-grid">
+      <div class="hero-texto">
+        <h1>Tu IA comete errores en tus planos cuando trabaja sin método.</h1>
+        <p class="sub">Conecta Claude o ChatGPT a 20 guías de ingeniería de Design Modeling Academy. Gratis.</p>
+        <p class="firma">Tu agente arma el borrador y te ayuda a revisar. El plano lo firmas tú.</p>
+      </div>
+      <div class="form-card" id="formulario">
+        <h2>Recibe la dirección del conector</h2>
+        <p class="form-intro">En la página siguiente te damos la dirección y los pasos.</p>
+        <form id="form-lead" action="/api/lead" method="post" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre y apellido</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" maxlength="80" required aria-describedby="error-nombre">
+            <p class="error-campo" id="error-nombre" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" inputmode="email" maxlength="254" spellcheck="false" required aria-describedby="error-correo">
+            <p class="error-campo" id="error-correo" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="whatsapp">WhatsApp</label>
+            <div class="telefono">
+              <select id="prefijo" name="prefijo" autocomplete="tel-country-code" aria-label="Prefijo del país">
+                <option value="593" selected>+593 Ecuador</option>
+                <option value="57">+57 Colombia</option>
+                <option value="51">+51 Perú</option>
+                <option value="52">+52 México</option>
+                <option value="56">+56 Chile</option>
+                <option value="54">+54 Argentina</option>
+                <option value="591">+591 Bolivia</option>
+                <option value="58">+58 Venezuela</option>
+                <option value="595">+595 Paraguay</option>
+                <option value="598">+598 Uruguay</option>
+                <option value="507">+507 Panamá</option>
+                <option value="506">+506 Costa Rica</option>
+                <option value="502">+502 Guatemala</option>
+                <option value="503">+503 El Salvador</option>
+                <option value="504">+504 Honduras</option>
+                <option value="505">+505 Nicaragua</option>
+                <option value="1">+1 EE. UU., Canadá y R. Dominicana</option>
+                <option value="34">+34 España</option>
+              </select>
+              <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel-national" inputmode="tel" maxlength="24" placeholder="09XXXXXXXX" required aria-describedby="error-whatsapp">
+            </div>
+            <p class="error-campo" id="error-whatsapp" hidden></p>
+          </div>
+          <div class="trampa" aria-hidden="true">
+            <label for="sitio_web">No llenes este campo</label>
+            <input id="sitio_web" name="sitio_web" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn-form" id="enviar" type="submit">Quiero el conector</button>
+          <p class="error-general" id="error-general" role="alert" hidden></p>
+          <p class="legal">Usamos tus datos para darte el conector, avisarte cuando haya guías nuevas y ayudarte por WhatsApp si lo pides.</p>
+        </form>
+      </div>
+    </div>
+  </div></header>
+
+  <section class="tramo"><div class="caja">
+    <h2 class="t">Un conector es una dirección que pegas una vez.</h2>
+    <p class="lead">Tu agente de IA la usa para leer nuestras guías cuando las necesita, siempre en su versión más nueva. No instalas nada y el conector no te pide cuenta ni clave.</p>
+    <div class="conecta-grid">
+    <ol class="pasos">
+      <li><div><b>Llenas el formulario.</b><br>Te toma menos de un minuto.</div></li>
+      <li><div><b>Pegas la dirección en tu Claude o tu ChatGPT.</b><br>En Claude: Personalizar, Conectores, Agregar conector personalizado. En la página siguiente están los pasos de cada app.</div></li>
+      <li><div><b>Le pides a tu agente que trabaje con método.</b><br>Busca la guía que toca, sigue sus pasos y te dice qué revisar antes de entregar.</div></li>
+    </ol>
+    <figure class="figura figura-conecta">
+      <img src="/paginas/img/conector-como-se-conecta.webp" width="1440" height="1070" decoding="async" alt="Ilustración de la pantalla de ajustes de un asistente de IA: en Conectores, Agregar conector personalizado, con el nombre Design Modeling Academy, la dirección del conector y Sin inicio de sesión. Abajo, el conector ya encendido con sus tres herramientas de solo lectura: listar_guias, obtener_guia y buscar_guias.">
+      <figcaption>Ilustración: no es una captura de Claude ni de ChatGPT, y los menús cambian de nombre según la app. Las tres herramientas son las que publica el conector.</figcaption>
+    </figure>
+    </div>
+  </div></section>
+
+  <section class="tramo pico"><div class="caja">
+    <h2 class="t">Así le hablas a tu agente con el conector puesto.</h2>
+    <p class="lead">Tú sigues decidiendo. La diferencia es que tu agente ya no improvisa: trabaja con la guía y te dice de dónde sale cada paso.</p>
+    <div class="pico-grid">
+      <div class="chat">
+        <p class="burbuja"><small>Tú</small>Revisa conmigo esta zapata con la guía de zapata aislada. La columna baja 40 t y 12 t·m.</p>
+        <p class="burbuja"><small>Tú</small>Cruza el plano de cimentación con mi memoria de cálculo y dime qué no coincide.</p>
+        <p class="burbuja"><small>Tú</small>Antes de enviar los planos a aprobación, pásame la lista de revisión.</p>
+      </div>
+      <figure class="figura figura-chat">
+        <img src="/paginas/img/conector-conversacion.webp" width="1280" height="1722" loading="lazy" decoding="async" alt="Ilustración de una conversación con un asistente de IA. Pides cruzar el plano de cimentación con la memoria de cálculo; el asistente consulta Design Modeling Academy con buscar_guias, abre la guía plano-memoria-revision-cruzada versión 1.0.0, validada, y responde con la tabla de la guía: norma y versión, f'c, fy y tipo de acero, suelo y dimensiones de cada zapata, en la memoria y en el plano. Marca cada fila como igual, distinto o falta, avisa del error frecuente de un tipo de suelo distinto en memoria y lámina, recuerda que quién tiene razón lo decides tú y cita la guía como fuente.">
+        <figcaption>Así responde con la segunda pregunta. Es una ilustración, pero la búsqueda, la guía, su versión y las filas de la tabla salen tal cual del conector en vivo (consulta del 1 de diciembre de 2026).</figcaption>
+      </figure>
+    </div>
+  </div></section>
+
+  <section class="tramo"><div class="caja">
+    <h2 class="t">Las 20 guías, en cuatro bloques.</h2>
+    <p class="lead">Salen de nuestros recursos gratis, de las clases y de la documentación oficial. Cada una trae cuándo usarla, el método paso a paso, qué revisar antes de entregar y los errores frecuentes.</p>
+    <div class="bloques">
+      <div class="bloque"><h3>Planos estructurales</h3><ul>
+        <li>Qué lleva un juego de planos estructurales</li>
+        <li>Revisar los planos antes de enviar a aprobación</li>
+        <li>Revisión cruzada plano y memoria de cálculo</li>
+        <li>Del modelo de Revit al plano: láminas, tablas y emisión</li>
+        <li>Planilla de acero <span>por kilos, no por número de varillas</span></li>
+      </ul></div>
+      <div class="bloque"><h3>Cálculo estructural</h3><ul>
+        <li>Combinaciones de carga <span>sin mezclar normas</span></li>
+        <li>Cuantías ACI y NEC</li>
+        <li>Deflexiones admisibles</li>
+        <li>Ratios mayores que 1 en Robot</li>
+        <li>Uniones viga-columna en acero</li>
+      </ul></div>
+      <div class="bloque"><h3>Nuestros recursos, convertidos en método</h3><ul>
+        <li>Zapata aislada <span>con cortante y punzonamiento</span></li>
+        <li>Las 5 verificaciones en acero</li>
+        <li>Memoria de cálculo que pasa la revisión</li>
+        <li>Cotizar honorarios sin regalar revisiones</li>
+        <li>Test de nivel BIM</li>
+      </ul></div>
+      <div class="bloque"><h3>BIM + IA</h3><ul>
+        <li>Errores de Revit resueltos con IA, comprobando</li>
+        <li>IA conectada a Revit: niveles y cantidades</li>
+        <li>Coordinación en Navisworks</li>
+        <li>Los 3 orígenes de Revit</li>
+        <li>Automatizar con Dynamo y Python</li>
+      </ul></div>
+    </div>
+    <p class="nota">Cada guía lleva su número de versión. Lo que todavía revisa nuestro ingeniero con la norma en mano va marcado, y tu agente te lo dice.</p>
+  </div></section>
+
+  <section class="tramo sin-arriba"><div class="caja">
+    <h2 class="t">Lo que hace y lo que no.</h2>
+    <div class="limites">
+      <div><h3>Sí</h3><ul>
+        <li>Le da a tu agente el método y la lista de revisión.</li>
+        <li>Le dice qué norma y qué artículo citar, y qué está pendiente.</li>
+        <li>Se actualiza solo: siempre lees la última versión.</li>
+      </ul></div>
+      <div><h3>No</h3><ul>
+        <li>No dibuja en Revit ni en AutoCAD.</li>
+        <li>No calcula por ti ni reemplaza la norma de tu proyecto.</li>
+        <li>No firma. El cálculo y el plano los firmas tú.</li>
+      </ul></div>
+    </div>
+  </div></section>
+
+  <section class="tramo sin-arriba"><div class="caja">
+    <h2 class="t">Preguntas.</h2>
+    <details><summary>¿Cuánto cuesta?</summary><p>Nada. El conector y las guías son gratis.</p></details>
+    <details><summary>¿Con qué Claude o ChatGPT funciona?</summary><p>Con Claude, también en el plan gratis (permite un conector personalizado). En ChatGPT, los conectores personalizados están en los planes Pro, Business y Enterprise o Edu, y solo en la web. Si tu ChatGPT no muestra la opción, úsalo con Claude.</p></details>
+    <details><summary>¿Qué ve el conector de mis proyectos?</summary><p>Solo lo que tu agente le pide: el nombre de una guía o las palabras de una búsqueda. No recibe tus planos ni tus archivos.</p></details>
+    <details><summary>¿Por qué piden mis datos si el conector no pide cuenta?</summary><p>Para darte la dirección, avisarte cuando haya guías nuevas y, si quieres, ayudarte por WhatsApp a conectarlo.</p></details>
+  </div></section>
+
+  <section class="tramo final"><div class="caja">
+    <h2 class="t">Que tu agente trabaje con método desde hoy.</h2>
+    <p class="lead">Llenas el formulario, copias la dirección y la pegas una vez.</p>
+    <a class="btn" href="#formulario">Quiero el conector</a>
+  </div></section>
+
+  <footer><div class="caja">
+    <p><b>Material educativo.</b> Las guías son una herramienta de apoyo y predimensionamiento. No sustituyen el criterio ni la responsabilidad del profesional que firma, ni la norma vigente del proyecto. No es una certificación ni un diploma.</p>
+    <p>Design Modeling Academy · <a href="https://www.dgdesignmodeling.com" target="_blank" rel="noopener">dgdesignmodeling.com</a> · <a href="https://funnel.dgdesignmodeling.com/recursos" target="_blank" rel="noopener">Más recursos gratis</a></p>
+  </div></footer>
+</div>
+</body>
+</html>

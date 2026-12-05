@@ -1,0 +1,171 @@
+<!-- ============================================================
+     conector-mcp · PÁGINA DE GRACIAS para GoHighLevel (Custom Code)
+     Página: acceso-gratis-conector-mcp-gracias
+     Pegar en: Sites → funnel → página → elemento Custom Code,
+     a ancho completo y sin padding.
+     NO PUBLICAR hasta que URL_CONECTOR responda: ver GUIA-MONTAJE.md, paso 0.
+     Pasos de cada app comprobados en su documentación oficial el 1-dic-2026.
+     ============================================================ -->
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;600;700;800;900&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  .mcpg{--navy:#003e5c;--navy2:#001e30;--azul:#0a5a80;--naranja:#ca7520;--naranja-c:#e8a04a;--naranja-p:#f7e8cc;--crema:#fafaf7;--tinta:#22313d;--tinta2:#51626f;--linea:#dfe5ea;--ok:#1e9e6a}
+  .mcpg *{box-sizing:border-box;margin:0;padding:0}
+  .mcpg{font-family:'Nunito',system-ui,sans-serif;color:var(--tinta);background:var(--crema);line-height:1.6;overflow-x:hidden}
+  .mcpg h1,.mcpg h2,.mcpg h3{font-family:'Overpass',sans-serif;line-height:1.15;color:var(--navy)}
+  .mcpg .caja{max-width:860px;margin:0 auto;padding:0 20px}
+  .mcpg a{color:var(--azul)}
+
+  .mcpg .hero{background:linear-gradient(140deg,var(--navy2),var(--navy));color:#fff;padding:34px 0 70px}
+  .mcpg .hero .logo{height:40px;filter:brightness(0) invert(1);display:block;margin-bottom:28px}
+  .mcpg .hero h1{color:#fff;font-size:clamp(1.8rem,4.2vw,2.7rem);font-weight:900;text-wrap:balance}
+  .mcpg .hero p{color:#cfdbe4;margin-top:12px;font-size:1.08rem;max-width:44ch}
+
+  .mcpg .direccion{background:#fff;border-radius:18px;box-shadow:0 22px 50px rgba(0,30,48,.22);padding:26px;margin:-44px auto 0;position:relative}
+  .mcpg .direccion label{font-family:'Overpass',sans-serif;font-weight:800;color:var(--navy);font-size:.95rem}
+  .mcpg .fila{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+  .mcpg code.url{flex:1 1 300px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:1.06rem;background:#eef3f7;border:1px solid var(--linea);border-radius:10px;padding:14px 16px;color:var(--navy2);overflow-wrap:anywhere;user-select:all}
+  .mcpg button.copiar{flex:0 0 auto;border:none;border-radius:10px;background:var(--naranja);color:#fff;font-family:'Overpass',sans-serif;font-weight:900;font-size:1.2rem;padding:12px 22px;cursor:pointer}
+  .mcpg button.copiar:hover{background:#b3661b}
+  .mcpg button.copiar:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+  .mcpg button.copiar.ok{background:var(--ok)}
+  .mcpg .datos{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin-top:16px;font-size:.95rem}
+  .mcpg .datos b{font-family:'Overpass',sans-serif;color:var(--navy)}
+
+  .mcpg section{padding:52px 0 8px}
+  .mcpg h2.t{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:900;text-wrap:balance}
+  .mcpg p.lead{color:var(--tinta2);margin-top:10px;max-width:64ch}
+  .mcpg .fecha{font-size:.85rem;color:var(--tinta2);margin-top:6px}
+
+  .mcpg .app{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:22px 24px;margin-top:20px}
+  .mcpg .app h3{font-size:1.15rem}
+  .mcpg .app .para{font-size:.9rem;color:var(--tinta2);margin-top:2px}
+  .mcpg .app ol{margin:14px 0 0 20px;display:grid;gap:8px}
+  .mcpg .app li{padding-left:4px}
+  .mcpg .ui{font-family:'Overpass',sans-serif;font-weight:800;color:var(--navy2);background:#eef3f7;border-radius:5px;padding:1px 6px;white-space:nowrap}
+  .mcpg .aviso{background:var(--naranja-p);color:#6b3f0c;border-radius:10px;padding:12px 14px;font-size:.92rem;margin-top:14px}
+
+  .mcpg .prueba{list-style:none;display:grid;gap:10px;margin-top:18px}
+  .mcpg .prueba li{background:var(--navy2);color:#eaf1f6;border-left:4px solid var(--naranja-c);border-radius:4px 12px 12px 4px;padding:13px 16px}
+
+  .mcpg .cierre{background:var(--navy2);color:#fff;margin-top:52px;padding:44px 0}
+  .mcpg .cierre h2{color:#fff;font-size:clamp(1.4rem,3vw,1.9rem)}
+  .mcpg .cierre p{color:#c3d1dc;margin-top:10px;max-width:60ch}
+  .mcpg .cierre a.wa{display:inline-block;margin-top:18px;color:#fff;background:var(--azul);border-radius:10px;padding:12px 18px;text-decoration:none;font-family:'Overpass',sans-serif;font-weight:800}
+
+  .mcpg .cal{background:#fff;border-radius:16px;box-shadow:0 14px 38px rgba(0,62,92,.12);overflow:hidden;margin-top:20px}
+  .mcpg .cal iframe{width:100%;min-height:740px;border:none}
+
+  .mcpg footer{background:var(--navy2);color:#9fb0bf;padding:28px 0;font-size:.82rem;line-height:1.7;border-top:1px solid #0c3550}
+  .mcpg footer a{color:var(--naranja-c)}
+  @media (max-width:600px){ .mcpg .direccion{padding:20px} .mcpg .app{padding:18px} }
+</style>
+
+<div class="mcpg">
+  <header class="hero"><div class="caja">
+    <img class="logo" src="https://assets.cdn.filesafe.space/nkKbOarn5IwHeMv48uY9/media/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling Academy">
+    <h1>Listo. Esta es la dirección de tu conector.</h1>
+    <p>Cópiala y pégala una vez en tu Claude o tu ChatGPT. Abajo están los pasos de cada app.</p>
+  </div></header>
+
+  <div class="caja">
+    <div class="direccion">
+      <label for="url">Dirección del conector (MCP)</label>
+      <div class="fila">
+        <code class="url" id="url">https://mcp.dgdesignmodeling.com/mcp</code>
+        <button class="copiar" id="copiar" type="button">Copiar</button>
+      </div>
+      <div class="datos">
+        <b>Nombre</b><span>Design Modeling Academy</span>
+        <b>Autenticación</b><span>Sin inicio de sesión</span>
+      </div>
+    </div>
+  </div>
+
+  <section><div class="caja">
+    <h2 class="t">Cómo agregarlo</h2>
+    <p class="fecha">Pasos comprobados el 1 de diciembre de 2026 en la ayuda oficial de Anthropic y de OpenAI. Los menús pueden cambiar de nombre; si no ves uno, escríbenos.</p>
+
+    <div class="app">
+      <h3>Claude en la web (claude.ai)</h3>
+      <p class="para">Funciona también en el plan gratis, que permite un conector personalizado.</p>
+      <ol>
+        <li>Entra a <span class="ui">Personalizar</span> y luego a <span class="ui">Conectores</span>.</li>
+        <li>Toca <span class="ui">+ Agregar</span> y elige <span class="ui">Agregar conector personalizado</span>.</li>
+        <li>Escribe el nombre <b>Design Modeling Academy</b> y pega la dirección. Toca <span class="ui">Continuar</span>.</li>
+        <li>En autenticación elige <span class="ui">Sin inicio de sesión</span>, revisa y toca <span class="ui">Agregar</span>.</li>
+        <li>En un chat, abre el botón <span class="ui">+</span>, entra a <span class="ui">Conectores</span> y deja encendido Design Modeling Academy.</li>
+      </ol>
+    </div>
+
+    <div class="app">
+      <h3>Claude de escritorio</h3>
+      <p class="para">Los conectores remotos se guardan en tu cuenta de Claude.</p>
+      <ol>
+        <li>Si ya lo agregaste en la web con la misma cuenta, ya lo tienes: solo enciéndelo en el chat con <span class="ui">+</span> y <span class="ui">Conectores</span>.</li>
+        <li>Si no, haz los mismos pasos desde <span class="ui">Personalizar</span> y <span class="ui">Conectores</span> en la app.</li>
+      </ol>
+    </div>
+
+    <div class="app">
+      <h3>ChatGPT</h3>
+      <p class="para">Solo en la web, no en el móvil. Disponible en Pro (conectores de lectura, que es el caso de este), Business y Enterprise o Edu (ahí lo agrega quien administra el espacio de trabajo, o quien tenga ese permiso).</p>
+      <ol>
+        <li>Abre ChatGPT en el navegador y entra a <span class="ui">Plugins</span>.</li>
+        <li>Toca <span class="ui">+</span> y elige <span class="ui">Add custom MCP server</span>.</li>
+        <li>Escribe el nombre <b>Design Modeling Academy</b> y pega la dirección en <span class="ui">Connection</span>.</li>
+        <li>En la autenticación, elige sin autenticación.</li>
+        <li>Marca <span class="ui">I understand and want to continue</span> y toca <span class="ui">Create as a plugin</span>.</li>
+      </ol>
+      <p class="aviso">¿Tu ChatGPT no muestra Plugins ni la opción de servidor MCP? Tu plan no la trae. Usa el conector con Claude, que lo permite también en el plan gratis.</p>
+    </div>
+  </div></section>
+
+  <section><div class="caja">
+    <h2 class="t">Pruébalo con una de estas</h2>
+    <ul class="prueba">
+      <li>Usa el conector de Design Modeling Academy y dime qué guías tienes.</li>
+      <li>Busca en Design Modeling Academy la guía para revisar planos antes de enviarlos a aprobación y aplícala a mi proyecto.</li>
+      <li>Con la guía de zapata aislada, revisa conmigo una zapata de 1,80 × 1,80 m con 40 t y 12 t·m.</li>
+    </ul>
+    <p class="lead">El conector entrega texto: método, listas de revisión y fuentes. No abre Revit ni AutoCAD y no dibuja. El cálculo y el plano los firmas tú.</p>
+  </div></section>
+
+  <div class="cierre"><div class="caja">
+    <h2>¿No te aparece la opción o algo no conecta?</h2>
+    <p>Escríbenos y te ayudamos a dejarlo funcionando.</p>
+    <a class="wa" href="https://wa.me/593984372010" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+  </div></div>
+
+  <section><div class="caja">
+    <h2 class="t">¿Quieres que revisemos tu caso?</h2>
+    <p class="lead">Opcional y sin costo: agenda una sesión con nuestro equipo y vemos por dónde seguir.</p>
+    <div class="cal"><iframe src="https://api.leadconnectorhq.com/widget/booking/bIVuNHNojGEgH3gf6yXe" title="Agendar sesión"></iframe></div>
+  </div></section>
+
+  <footer><div class="caja">
+    <p><b>Material educativo.</b> Las guías son una herramienta de apoyo y predimensionamiento. No sustituyen el criterio ni la responsabilidad del profesional que firma, ni la norma vigente del proyecto. No es una certificación ni un diploma.</p>
+    <p>Design Modeling Academy · <a href="https://www.dgdesignmodeling.com" target="_blank" rel="noopener">dgdesignmodeling.com</a> · <a href="https://funnel.dgdesignmodeling.com/recursos" target="_blank" rel="noopener">Más recursos gratis</a></p>
+  </div></footer>
+</div>
+
+<script>
+/* URL_CONECTOR — la dirección pública del servidor MCP. Se pega aquí una sola
+   vez. Si el hosting cambia, se cambia aquí y en la campaña de OpenReply. */
+const URL_CONECTOR = 'https://mcp.dgdesignmodeling.com/mcp';
+
+(function(){
+  var code = document.getElementById('url');
+  var btn = document.getElementById('copiar');
+  code.textContent = URL_CONECTOR;
+  btn.addEventListener('click', function(){
+    function ok(){ btn.textContent = 'Copiada'; btn.classList.add('ok'); setTimeout(function(){ btn.textContent = 'Copiar'; btn.classList.remove('ok'); }, 1800); }
+    function aMano(){
+      var r = document.createRange(); r.selectNodeContents(code);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selecciónala y cópiala';
+      setTimeout(function(){ btn.textContent = 'Copiar'; }, 2400);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(URL_CONECTOR).then(ok, aMano); else aMano();
+  });
+})();
+</script>

@@ -252,13 +252,16 @@ def responder():
         if red == "facebook" and not ptoken:
             print("✖", cid, "sin token de página")
             continue
-        if ya_respondido(red, cid, ptoken):
+        # "nuevo": true → comentario propio en la publicación (cid = id de la publicación o del reel),
+        # no respuesta a un comentario: no se comprueba si ya había respuesta nuestra.
+        if not r.get("nuevo") and ya_respondido(red, cid, ptoken):
             print("= ya tenía respuesta nuestra:", red, cid)
             continue
         if red == "instagram":
             d = _req(f"{cid}/replies", "POST", message=texto)
         else:
-            d = _req(f"{cid}/comments", "POST", ptoken, message=texto)
+            extra = {"attachment_url": r["imagen"]} if r.get("imagen") else {}   # imagen: solo Facebook
+            d = _req(f"{cid}/comments", "POST", ptoken, message=texto, **extra)
         if "error" in d:
             print("✖", red, cid, "→", d["error"])
         else:

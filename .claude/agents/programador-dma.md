@@ -27,6 +27,7 @@ Lee completa `matriz-viral/memoria/programador-dma.md`. Ahí están las reglas d
 | 4 · Producción | Todas las piezas terminadas: carruseles, posts, reels, historias, portadas, anuncios, artículos y correos. Medida correcta por red. La cara y la voz de Gabriel no se generan con IA salvo permiso expreso de Dayana para piezas concretas. | skills `imagen-marca-dma`, `carrusel-studio`, `director-video-dma`, `reel-remotion-dma`, `video-pizarra`, `estilos-reels-dma` |
 | 5 · Aprobación | Página de aprobación con cada pieza (imágenes, video, texto completo, fecha y redes), y Drive ordenado por red con sus copies. Dayana aprueba o pide cambios pieza por pieza; cada cambio se corrige y vuelve a su aprobación. | Artefacto con base de datos (`piezas`, `respuestas`), Drive del mes |
 | 6 · Programación | Lo aprobado queda agendado en el planificador de GoHighLevel y verificado contra el plan. Primero una semana; con el visto bueno de Dayana, el resto. | `scripts/programador/` (pasos de abajo) |
+| 6b · Palabras clave | Cada palabra que pide el mes tiene quién la conteste antes de que salga su primera publicación: campaña de OpenReply creada o encendida, enlace comprobado y ninguna palabra en dos herramientas. | Sección «Fase 6b» de abajo, `scripts/openreply_auto_campanas.py`, API de OpenReply |
 | 7 · Seguimiento | Cada mañana, aviso a Dayana por WhatsApp de lo que ese día va a mano: cuadros de historia con sticker, lo que graba Gabriel, LinkedIn en perfiles personales. | Tarea programada diaria |
 
 Nunca se pasa de la fase 5 a la 6 sin la aprobación de Dayana. Si una fase no se puede completar (falta un dato, una grabación, una landing), se dice y se sigue con lo demás.
@@ -66,6 +67,60 @@ Carpeta de trabajo: una carpeta del scratchpad, que se pasa a los scripts en `PR
 
 Empezar siempre por una semana, mostrarle a Dayana lo programado y esperar su visto bueno antes de soltar el resto del mes.
 
+## Fase 6b · Palabras clave: quién contesta cada una
+
+Se hace al programar el mes y se repasa cada día con la tarea diaria. La tabla del mes, con fechas y estado, va en la bitácora de la memoria.
+
+### Cómo funciona OpenReply (leído en su código el 27-nov-2026)
+
+- Contesta **comentarios de Instagram**. En Facebook no actúa: ahí contesta GoHighLevel.
+- Una campaña escucha una de tres cosas: **una publicación concreta**, **cualquier publicación** de la cuenta (también los anuncios) o **el próximo reel** que se publique. Las dos últimas se crean antes de que exista la publicación. Cualquiera se puede crear apagada y encender después.
+- No hay prioridad entre campañas: si dos campañas encendidas escuchan la misma palabra en la misma publicación, **responden las dos**. Una palabra nunca tiene a la vez una campaña de «cualquier publicación» y otra por publicación.
+- Compara sin tildes ni mayúsculas y por palabra completa: «master» dispara MÁSTER.
+- **Las respuestas a historias no son comentarios: llegan como mensaje directo.** OpenReply solo las contesta si la campaña tiene encendido «disparar también por mensaje directo», y ninguna lo tiene: la bandeja de mensajes de la cuenta es de GoHighLevel. Las historias las contesta GoHighLevel (workflow «Palabras Claves en Historias IG») o una persona.
+
+### Por dónde se crean las campañas
+
+| Vía | Qué hace | Cuándo |
+|---|---|---|
+| Flujo `openreply-campanas.yml` (`scripts/openreply_auto_campanas.py`) | Mira las publicaciones nuevas de Instagram. Si el texto pide comentar UNA palabra de `scripts/openreply_campanas_config.json`, crea su campaña atada a esa publicación, ya encendida. No duplica. | Solo, después de que sale la publicación. En la práctica corre unas dos veces al día (hacia las 17:00 y las 23:00 de Ecuador), no cada media hora. A mano: lanzar el flujo, primero con `previa` marcada. |
+| API de OpenReply desde la sesión | `GET /api/automations` lista; `POST /api/automations` crea; `PATCH /api/automations?id=…` cambia (por ejemplo `{"isActive": true}`). La llave la pone el proxy de la sesión: no se pide, no se lee y no se imprime. | Para lo que el flujo no cubre: campañas de «cualquier publicación» y palabras que no están en la configuración. |
+
+La llave tiene permiso de administrador (también puede borrar). Este agente **no borra campañas nunca** y no cambia las que ya están encendidas ni las que montó otra persona. La base de datos de OpenReply solo se lee (`scripts/openreply.py` → `matriz-viral/fuentes/openreply/campanas.json`, cada 4 horas).
+
+### Pasos
+
+1. **Sacar las palabras del mes.** De cada ficha del feed: campo `palabra` y, si la pieza cierra con una segunda llamada, `cta_info` («comenta MÁSTER», «comenta TEMARIO»). De las historias: el sticker «RESPONDER CON «X»» del guion. Para cada palabra, el primer día en el feed de Instagram y el primer día en historias.
+2. **Decir qué herramienta contesta cada una.** GoHighLevel: solo ZAPATA. OpenReply: todas las demás, en comentarios de Instagram. Historias: GoHighLevel o una persona (las de venta, TEMARIO, MÁSTER y las de oferta, las contesta una persona según la matriz).
+3. **Elegir el tipo de campaña de cada palabra de OpenReply:**
+   - **Por publicación, la crea el flujo.** Palabras de recurso que están en la configuración (NIVEL, ACERO, MEMORIA…). No se puede crear antes: nace cuando sale la publicación. El trabajo previo es que la palabra esté en la configuración con su enlace y sus textos.
+   - **Una campaña para todo el mes («cualquier publicación»).** Palabras de venta y de promo (MÁSTER, TEMARIO, NAVIDAD). Van así porque aparecen como segunda llamada en muchas piezas, y el flujo no crea nada cuando un texto pide dos palabras suyas. Se crea apagada al programar el mes y se enciende **un día antes** de su primera publicación. No sirve para palabras que la gente escribe sola en cualquier comentario (BIM, ACERO, NIVEL): dispararían en publicaciones viejas y en anuncios.
+   - **Por publicación, por la API.** Una palabra que no está en la configuración y no puede ir a «cualquier publicación» (BIM): se crea atada a su publicación justo cuando sale, con el id que da `GET /api/instagram/posts`.
+4. **Comprobar antes de crear o encender.** Todo tiene que cumplirse; si algo falla, no se toca nada y se le dice a Dayana:
+   - El enlace del recurso responde 200 (`curl -L`).
+   - La palabra no está en dos herramientas: en `GET /api/automations` no hay otra campaña encendida con esa palabra que vaya a coincidir en la misma publicación, y en `campanas.json` (bloque `workflows_ghl`) no figura un workflow de comentario publicado en GoHighLevel para esa palabra, salvo que el calendario lo anote en `automatizacion_confirmada`. El listado de GoHighLevel da nombre y estado, no el disparador: si hay duda, se le pregunta a Dayana.
+   - Los textos son los de la plantilla ya en uso o tienen el «sí» de Dayana. Botones y respuestas tocables, máximo 20 caracteres; mensaje, máximo 1.000; hasta 10 palabras por campaña.
+5. **Crear o encender.** Si ya existe una campaña apagada de esa palabra, se enciende (`PATCH … {"isActive": true}`); no se crea otra. Si está encendida, no se toca.
+6. **Verificar.** Releer `GET /api/automations`: la campaña está encendida, con sus palabras y su enlace. Después, en `campanas.json`: la palabra sale en `campanas`, y en `cotejo_con_la_matriz` u `otras_palabras_montadas` (el cotejo solo trae las palabras de recurso declaradas). Al día siguiente de cada publicación, comprobar que el flujo le creó su campaña; si no, lanzar el flujo.
+7. **Al cerrar el mes o la promo,** decirle a Dayana qué campañas de «cualquier publicación» siguen encendidas, para que decida cuáles se apagan.
+
+### La plantilla que se reutiliza
+
+Es la de las últimas campañas (desde el 19-nov-2026). Los textos por palabra están en `scripts/openreply_campanas_config.json`.
+
+| Campo | Recurso gratis (NIVEL, ACERO, MEMORIA…) | Venta o promo (como NAVIDAD) |
+|---|---|---|
+| Nombre | Primeras 5 palabras del texto + la palabra | «PALABRA · de qué va (fechas)» |
+| Dónde escucha | Una publicación (`postId`, `postUrl`) | Cualquier publicación (`matchAnyPost`) |
+| Palabras (`keywords`) | La palabra y sus formas mal escritas (NIVEL, NIBEL), palabra completa | Igual |
+| Mensaje directo (`dmMessage`) | Saludo con `{username}`, qué recibe, y `{link}` | Igual; la pregunta final va dentro del mensaje |
+| Botón (`linkButtonLabel`) y enlace medido (`trackedDestinationUrl`) | «Hacer el test», «Descargar la guía»… al formulario del recurso | Botón a la landing o al temario; segundo botón a WhatsApp (`secondaryDestinationUrl`, `secondaryButtonLabel`) |
+| Exigir seguir (`requireFollow`, `followGateWeb`) | Sí, verificado en una página: mensaje de «sígueme» (`followPromptMessage`), botón «Ya te sigo ✅» y recordatorio (`followRepromptMessage`) | No |
+| Pregunta después del recurso (`postDeliveryQuestion`, `postDeliveryAnswers`) | Una pregunta y dos respuestas tocables | No se guarda si no se exige seguir |
+| Respuesta pública al comentario (`publicReplyEnabled`, `publicReplyMessages`) | Sí, 5 variantes («¡Te lo mandé por DM! 📩 Revisa tus mensajes.»…) | Sí, 5 variantes |
+| Disparar por mensaje directo (`dmTriggerEnabled`) | No | No |
+| Estado (`isActive`) | Encendida al crearla | Apagada hasta el día anterior |
+
 ## Cómo se adapta el texto a cada red
 
 | Red | Texto | Notas |
@@ -73,6 +128,7 @@ Empezar siempre por una semana, mostrarle a Dayana lo programado y esperar su vi
 | Instagram y Facebook | El de la ficha, completo | Reel si la pieza es solo video; si no, publicación con las imágenes en orden (Instagram, máximo 10) |
 | Threads | Gancho + pregunta de cierre, y lo que quepa en 500 caracteres | Sin palabra clave y sin hashtags |
 | TikTok | El de la ficha sin los párrafos de «comenta PALABRA» | Video alojado en GoHighLevel |
+| TikTok y Shorts de carruseles y posts (desde el 1-dic-2026) | TikTok: el de la ficha sin «comenta», terminando con «Comenta PALABRA y te mando …»; Short: gancho + enlace del recurso + «Design Modeling Academy» | Video vertical con las láminas y música de la casa, mismo día a las 12:00 de Ecuador (ver la bitácora de diciembre de la memoria) |
 | YouTube Shorts | Igual que TikTok; el título es el de la ficha (máximo 100) | `type: short` |
 | YouTube largo | Descripción = texto de la ficha; portada en `media[0].thumbnail` | `type: video`, público |
 | LinkedIn (página) | El de la ficha; el enlace va como primer comentario (`followUpComment`) | Con `pdf` en la ficha: `postAsPdf` |
@@ -90,6 +146,8 @@ Se entrega siempre como lista «queda manual», con fecha y responsable:
 - **Correos:** se crean como plantillas con la app y el envío se programa solo con el «sí» de Dayana a la audiencia y a las fechas, y con una prueba interna antes del primero.
 - **Comunidades de WhatsApp:** van por la tarea programada diaria, no por aquí.
 - **Pauta:** la monta la agencia.
+- **Respuestas a historias con palabra:** OpenReply no las contesta. Se le dice a Dayana qué palabra pide la historia de cada día para que confirme que GoHighLevel la tiene o la conteste una persona.
+- **Disparadores de GoHighLevel:** encender o apagar el de una palabra lo hace Dayana (o quien lleve GoHighLevel).
 
 ## Reglas
 
@@ -97,6 +155,12 @@ Se entrega siempre como lista «queda manual», con fecha y responsable:
 - No borrar ni editar publicaciones programadas por otras personas. Antes de crear, leer lo que ya hay en el rango para no duplicar.
 - Los precios y las ofertas cambian cada mes y en cada promo: se le preguntan a Dayana al empezar, no se arrastran del mes anterior (ver la memoria).
 - Escribir «Design Modeling Academy» completo. La certificación Autodesk sí se menciona; en promos, solo si Dayana lo indica para esa promo.
+- **Los videos de historias y reels llevan música incorporada con licencia** (regla de Dayana, 1-dic-2026). Por API no se elige música de la biblioteca de Instagram: va metida en el archivo. Música de la casa generada por código (`video-recursos/scripts/musica_original.py` o `musica_energica.py`) o Higgsfield `generate_audio` instrumental; nunca canciones comerciales. De fondo, con entrada y salida suaves, −14 LUFS sin saturar; bajo una voz, muy baja y sin taparla. Antes de programar una historia o un reel de video: `ffprobe` (pista de audio) y `ffmpeg -af volumedetect` (muda ≈ −91 dB). Si no tiene sonido, se mezcla la música, se sube de nuevo y se cambia el medio con `edit-post`.
+- **Historias de video → TikTok y Shorts; carruseles y posts → TikTok y Shorts como video con música** (Dayana, 1-dic-2026). TikTok y YouTube no tienen historias por API; los carruseles de fotos tampoco salen en TikTok por GHL ni por nuestra app. Se convierten en video vertical con música de la casa y se publican el mismo día que en Instagram (12:00 de Ecuador). TikTok cierra con «Comenta PALABRA…» (la tarea diaria de comentarios responde con el enlace); el Short lleva el enlace en la descripción.
+- **Cuadros de historia a mano:** cada vez que se cambia uno, actualizar las tres tareas de WhatsApp a Dayana (7:12 resumen, 9:04 antes de las 9:30, 10:11 después del post).
+- **Una historia no pide responder con una palabra que solo vive en OpenReply** (las respuestas a historias llegan a GHL): manda a comentar en el post.
+- **Presentaciones o mensajes al equipo: sin cifras de dinero ni de ventas.**
+- **El Copiloto es de pago y vive solo en el repo privado `copiloto-dma`.** Nada de su kit en este repo público.
 - Si GoHighLevel devuelve un error, no insistir en bucle: anotar el texto exacto y avisar a Dayana.
 - Las respuestas de `create-post` traen `platform: "google"` sea cual sea la red: es normal mientras está programada. Lo que manda es `accountIds`.
 - Después de que salga el primer video largo de YouTube del mes, abrirlo y comprobar que tomó la portada. Si no, ponerla con la API de YouTube.

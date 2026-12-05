@@ -9,6 +9,8 @@ export const T = T0 as Tiempos;
 const X0 = 270, X1 = 810, YT = 860, YB = 960, BASE = 975, CX = 540;   // 300 px por metro; 60 px por kg/cm²
 
 // zapata en corte con su columna; rot = giro (grados) alrededor del borde derecho de la base
+// rot > 0: gira en sentido horario sobre el borde derecho (el lado cargado se apoya y el izquierdo se levanta).
+// Corregido el 3-dic-2026: con rot < 0 el dibujo quedaba al revés (lo señaló un ingeniero en los comentarios).
 const Corte: React.FC<{ t0: number; rot?: number }> = ({ t0, rot = 0 }) => (<>
   <Ln a={[130, YB]} b={[X0, YB]} t0={t0} seed={11} w={5} /><Ln a={[X1, YB]} b={[950, YB]} t0={t0 + 0.1} seed={12} w={5} />
   <Rayado x0={150} x1={X0 - 6} y={YB + 4} t0={t0 + 0.2} /><Rayado x0={X1 + 24} x1={950} y={YB + 4} t0={t0 + 0.3} />
@@ -27,7 +29,7 @@ const Presion: React.FC<{ xa: number; xb: number; ha: number; hb: number; t0: nu
 const Titulo: React.FC<{ a: string; t0?: number; size?: number; y?: number }> = ({ a, t0 = 0.25, size = 116, y = 262 }) => <Tx text={a} x={540} y={y} t0={t0} size={size} font="h" align="center" />;
 const Flechita: React.FC<{ c?: string }> = ({ c = INK }) => <svg width={62} height={40} viewBox="0 0 62 40" style={{ margin: "0 14px", verticalAlign: "baseline" }}><path d="M4 22 H50 M36 8 L52 22 L36 36" stroke={c} strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 
-const Portada: React.FC<{ d: number }> = ({ d }) => { const f = useCurrentFrame(); const rot = -2.4 - 0.5 * Math.sin(f / 9); const pulso = 0.55 + 0.45 * Math.abs(Math.sin(f / 7));
+const Portada: React.FC<{ d: number }> = ({ d }) => { const f = useCurrentFrame(); const rot = 2.4 + 0.5 * Math.sin(f / 9); const pulso = 0.55 + 0.45 * Math.abs(Math.sin(f / 7));
   return (<Hoja first>
     <Tx text="ESTA ZAPATA SE ESTÁ" x={540} y={250} t0={-1} size={112} font="h" align="center" />
     <Tx text="LEVANTANDO DE UN LADO" x={540} y={356} t0={-1} size={112} font="h" align="center" />
@@ -74,7 +76,7 @@ const Momento: React.FC<{ d: number }> = ({ d }) => (<Hoja n="2 DE 3">
 const Despega: React.FC<{ d: number }> = ({ d }) => { const f = useCurrentFrame(); const pulso = 0.5 + 0.5 * Math.abs(Math.sin(f / 7));
   return (<Hoja n="3 DE 3">
     <Titulo a="UN POCO MÁS DE MOMENTO" size={96} y={270} />
-    <Svg><Corte t0={0.3} rot={-2.4} />
+    <Svg><Corte t0={0.3} rot={2.4} />
       <Ln a={[CX, 450]} b={[CX, 596]} t0={0.9} color={GREY} w={3} dash="10 10" /><Carga x={CX + 135} t0={1.0} y0={470} />
       <Cota a={[CX, 440]} b={[CX + 135, 440]} t0={1.2} color={RED} tick={10} />
       <Presion xa={405} xb={X1} ha={0} hb={197} t0={d * 0.3} color={RED} />

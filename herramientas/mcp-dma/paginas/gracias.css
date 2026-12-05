@@ -1,0 +1,68 @@
+/* Página de gracias del conector MCP · Design Modeling Academy
+   Adaptada de conector-mcp/ghl-gracias.html (camino B: servida desde Vercel). */
+:root{--navy:#003e5c;--navy2:#001e30;--azul:#0a5a80;--naranja:#ca7520;--naranja-c:#e8a04a;--naranja-p:#f7e8cc;--crema:#fafaf7;--tinta:#22313d;--tinta2:#51626f;--linea:#dfe5ea;--ok:#1b7f56;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--navy2)}
+::selection{background:var(--naranja-p);color:var(--navy2)}
+.mcpg{font-family:'Nunito',system-ui,sans-serif;color:var(--tinta);background:var(--crema);line-height:1.6;overflow-x:hidden}
+.mcpg h1,.mcpg h2,.mcpg h3{font-family:'Overpass',sans-serif;line-height:1.15;color:var(--navy)}
+.mcpg p,.mcpg li{text-wrap:pretty}
+.mcpg .caja{max-width:860px;margin:0 auto;padding:0 20px}
+.mcpg a{color:var(--azul);text-underline-offset:.18em}
+
+.mcpg .hero{background:linear-gradient(140deg,var(--navy2),var(--navy));color:#fff;padding:34px 0 78px}
+.mcpg .hero .logo{height:40px;width:auto;filter:brightness(0) invert(1);display:block;margin-bottom:28px}
+.mcpg .hero h1{color:#fff;font-size:clamp(1.75rem,4.2vw,2.7rem);font-weight:900;letter-spacing:-.015em;line-height:1.08;text-wrap:balance}
+.mcpg .hero p{color:#cfdbe4;margin-top:12px;font-size:1.08rem;max-width:44ch}
+
+.mcpg .direccion{background:#fff;border-radius:14px;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 22px 50px rgba(0,30,48,.22);padding:26px;margin:-48px auto 0;position:relative}
+.mcpg .etiqueta{font-family:'Overpass',sans-serif;font-weight:800;color:var(--navy);font-size:.95rem}
+.mcpg .fila{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.mcpg code.url{flex:1 1 300px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:1.06rem;background:#eef3f7;border:1px solid var(--linea);border-radius:10px;padding:14px 16px;color:var(--navy2);overflow-wrap:anywhere;user-select:all}
+.mcpg button.copiar{flex:0 0 auto;min-width:9rem;border:none;border-radius:10px;background:var(--naranja);color:#fff;font-family:'Overpass',sans-serif;font-weight:900;font-size:1.2rem;padding:12px 22px;cursor:pointer;transition:background-color .15s ease-out,transform .12s ease-out}
+.mcpg button.copiar:active{transform:translateY(1px)}
+.mcpg button.copiar:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.mcpg button.copiar.ok{background:var(--ok)}
+@media (hover:hover) and (pointer:fine){.mcpg button.copiar:not(.ok):hover{background:#b3661b}}
+.mcpg .estado-copia{min-height:1.2em;font-size:.88rem;color:var(--tinta2);margin-top:6px}
+.mcpg .datos{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin-top:8px;font-size:.95rem}
+.mcpg .datos dt{font-family:'Overpass',sans-serif;font-weight:800;color:var(--navy)}
+
+.mcpg section{padding:56px 0 8px}
+.mcpg h2.t{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:900;letter-spacing:-.01em;text-wrap:balance}
+.mcpg p.lead{color:var(--tinta2);margin-top:12px;max-width:64ch}
+.mcpg .fecha{font-size:.86rem;color:var(--tinta2);margin-top:6px;max-width:70ch}
+
+.mcpg .app{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:22px 24px;margin-top:20px}
+.mcpg .app h3{font-size:1.15rem}
+.mcpg .app .para{font-size:.92rem;color:var(--tinta2);margin-top:4px}
+.mcpg .app ol{margin:14px 0 0 20px;display:grid;gap:8px}
+.mcpg .app li{padding-left:4px}
+.mcpg .ui{font-family:'Overpass',sans-serif;font-weight:800;color:var(--navy2);background:#eef3f7;border-radius:5px;padding:1px 6px}
+.mcpg .aviso{background:var(--naranja-p);color:#6b3f0c;border-radius:10px;padding:12px 14px;font-size:.92rem;margin-top:14px}
+
+.mcpg .prueba{list-style:none;display:grid;gap:10px;margin-top:18px}
+.mcpg .prueba li{background:var(--navy2);color:#eef4f8;border:1px solid #0c3550;box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 8px 20px rgba(0,30,48,.18);border-radius:14px 14px 4px 14px;padding:14px 18px;letter-spacing:.005em}
+
+.mcpg .cierre{background:var(--navy2);color:#fff;margin-top:56px;padding:48px 0}
+.mcpg .cierre h2{color:#fff;font-size:clamp(1.4rem,3vw,1.9rem);text-wrap:balance}
+.mcpg .cierre p{color:#c3d1dc;margin-top:10px;max-width:60ch}
+.mcpg .cierre a.wa{display:inline-block;margin-top:18px;color:#fff;background:var(--azul);border-radius:10px;padding:12px 18px;text-decoration:none;font-family:'Overpass',sans-serif;font-weight:800}
+.mcpg .cierre a.wa:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.mcpg section.agenda{padding-bottom:56px}
+.mcpg .cal{background:#fff;border-radius:14px;box-shadow:0 14px 38px rgba(0,62,92,.12);overflow:hidden;margin-top:20px}
+.mcpg .cal iframe{display:block;width:100%;min-height:740px;border:none}
+
+.mcpg footer{background:var(--navy2);color:#9fb0bf;padding:28px 0;font-size:.82rem;line-height:1.7}
+.mcpg footer p+p{margin-top:6px}
+.mcpg footer a{color:var(--naranja-c)}
+@media (max-width:600px){
+  .mcpg .hero{padding:26px 0 70px}
+  .mcpg .hero .logo{height:34px;margin-bottom:22px}
+  .mcpg .direccion{padding:20px}
+  .mcpg button.copiar{flex:1 1 100%}
+  .mcpg .app{padding:18px}
+  .mcpg section{padding-top:44px}
+}

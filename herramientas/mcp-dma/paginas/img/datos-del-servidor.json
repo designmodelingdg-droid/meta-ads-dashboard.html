@@ -1,0 +1,53 @@
+{
+ "servidor": "https://mcp.dgdesignmodeling.com/mcp",
+ "consultado": "2026-12-01T20:34:29.383Z",
+ "consulta": "plano memoria no coincide",
+ "guiaId": "plano-memoria-revision-cruzada",
+ "version": "1.0.0",
+ "fecha": "2026-12-01",
+ "estado": "validada",
+ "titulo": "Revisión cruzada plano ↔ memoria de cálculo",
+ "nResultados": 3,
+ "filas": [
+  [
+   "Norma y versión",
+   "§4 Marco teórico",
+   "Notas generales"
+  ],
+  [
+   "f'c, fy, tipo de acero",
+   "§5 Parámetros",
+   "Notas generales"
+  ],
+  [
+   "Suelo: capacidad admisible, desplante, autor del estudio",
+   "§1 y §6",
+   "Notas y lámina de cimentación"
+  ],
+  [
+   "Dimensiones de cada zapata",
+   "§10",
+   "Detalle de cimentación"
+  ]
+ ],
+ "paso3": "**Marca cada fila:** igual · distinto · falta en uno de los dos.",
+ "errorSuelo": "Memoria con un tipo de suelo y lámina de cimentación con otro.",
+ "decide": "cuál de los dos documentos tiene razón lo decides tú, en el modelo y en el cálculo.",
+ "herramientas": [
+  "listar_guias",
+  "obtener_guia",
+  "buscar_guias"
+ ],
+ "imagenes": {
+  "conector-conversacion": {
+   "ancho": 1280,
+   "alto": 1722,
+   "kb": 132
+  },
+  "conector-como-se-conecta": {
+   "ancho": 1440,
+   "alto": 1070,
+   "kb": 57
+  }
+ }
+}
