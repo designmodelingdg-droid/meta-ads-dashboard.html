@@ -126,21 +126,21 @@
    "creada": "2026-12-03T15:43:30.36",
    "actualizada": "2026-12-03T15:43:30.36",
    "cuenta": "design_modeling_dg",
-   "enviados": 15,
+   "enviados": 17,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 1,
    "pendientes": 0,
    "primer_envio": "2026-12-03T15:47:21.472",
-   "ultimo_envio": "2026-12-04T21:24:22.847",
+   "ultimo_envio": "2026-12-05T14:56:30.056",
    "clics": 15,
    "clics_limpios": 15,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 1.0,
-   "ctr": 1.0,
-   "lectura_clics": "15 clics limpios sobre 15 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
+   "clics_por_dm": 0.88,
+   "ctr": 0.8824,
+   "lectura_clics": "15 clics limpios sobre 17 DM enviados (88%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmuc38lqr000004lhs407u63j",
@@ -357,8 +357,8 @@
    "actualizada": "2026-12-03T15:43:31.26",
    "cuenta": "design_modeling_dg",
    "enviados": 4,
-   "fallidos": 19,
-   "entregados_sin_confirmar": 0,
+   "fallidos": 18,
+   "entregados_sin_confirmar": 1,
    "saltados": 0,
    "pendientes": 0,
    "primer_envio": "2026-12-03T15:47:23.635",
@@ -1299,12 +1299,12 @@
    "palabra": "ACERO",
    "campana": "6 FORMAS DE UNIR UNA ACERO",
    "campana_activa": true,
-   "enviados": 15,
+   "enviados": 17,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 1,
    "primer_envio": "2026-12-03T15:47:21.472",
-   "ultimo_envio": "2026-12-04T21:24:22.847"
+   "ultimo_envio": "2026-12-05T14:56:30.056"
   },
   {
    "palabra": "PARTE",
@@ -1388,8 +1388,8 @@
    "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
    "campana_activa": true,
    "enviados": 3,
-   "fallidos": 19,
-   "entregados_sin_confirmar": 0,
+   "fallidos": 18,
+   "entregados_sin_confirmar": 1,
    "saltados": 0,
    "primer_envio": "2026-12-03T15:47:23.635",
    "ultimo_envio": "2026-12-04T10:39:54.637"
@@ -1582,6 +1582,13 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AXiQWWxpY6bcqzMwK7kHutr]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:22.509"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=Ah87wmOEHLANAhyS8x8Im-4]",
    "veces": 1,
    "ultima_vez": "2026-11-24T00:42:10.762"
@@ -1596,9 +1603,16 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A9WdTgKw5TuKZa8tjhqtdzz]",
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AR8_iuPrlel5z0sEB60wlGg]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:19.172"
+   "ultima_vez": "2026-12-03T15:47:24.615"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AeXHOz6470fQmWeh3_hWHoL]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:21.73"
   },
   {
    "estado": "FAILED",
@@ -1631,6 +1645,13 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AIkJyU3mPCU9OlHEiw6uFQE]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.225"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AxOgXodw43Uuebr5FSmADZ4]",
    "veces": 1,
    "ultima_vez": "2026-09-30T12:14:05.949"
@@ -1645,13 +1666,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A9uNRESKjuCnAn5segaGQEZ]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:21.951"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=ApiD9kPVUMmW_mynWnPzRuG]",
    "veces": 1,
    "ultima_vez": "2026-11-24T00:42:10.767"
@@ -1659,16 +1673,9 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AqVf_cvaZqnAlD5_SHnnc_s]",
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A4l1rKOIIWDlwOygBJ3gAL3]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.65"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A8_ZhqBRrzYb5pr3csM-Bd1]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.625"
+   "ultima_vez": "2026-12-03T15:47:23.689"
   },
   {
    "estado": "FAILED",
@@ -1715,34 +1722,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=An9VNCkFXsyPYe53o9H7CFD]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:22.555"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A9dTv55EuS-ZWHDI5PIdskp]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:20.51"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=ALL3iBEI3-oVMiRYv66JuII]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:24.615"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A95lU3uXNws9Uyx9H7RudhQ]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:20.678"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=A9LQ8VErbmAY1COtKp4JdG1]",
    "veces": 1,
    "ultima_vez": "2026-09-30T17:34:30.76"
@@ -1750,23 +1729,16 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AWxjZZp4SlJS6YN5syLP5cn]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:19.185"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AvCtRYm2DDFUaUI0bAP84CQ]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:22.509"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AN8IFWL-fImTXSi0bY6YRiT]",
    "veces": 1,
    "ultima_vez": "2026-09-30T21:27:08.002"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AkHS6FzNo4oSms1JUu7LfTb]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.625"
   },
   {
    "estado": "FAILED",
@@ -1785,6 +1757,20 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AXunZ8lNP3rAGwd8f6Q2UOL]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:20.51"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A2TuSbOkQbd8n2UC4wB4gvn]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.226"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A1QAdCd4jRl8dVaNORO1JqW]",
    "veces": 1,
    "ultima_vez": "2026-11-27T03:57:09.911"
@@ -1799,6 +1785,13 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AGJUNEv_ACnTUkLy9BLFLwN]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:19.185"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AoDH8FEtt2u2dOgccYK5Pyf]",
    "veces": 1,
    "ultima_vez": "2026-10-13T14:58:20.339"
@@ -1809,13 +1802,6 @@
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AOxn4wASau1W8n8QtoJvbkI]",
    "veces": 1,
    "ultima_vez": "2026-09-30T12:10:15.702"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AuJPHZJEKP53pHfYD0z8uRt]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.225"
   },
   {
    "estado": "FAILED",
@@ -1876,16 +1862,16 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AeJlMAgRf8w-Su0VFnrzcQ7]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=Acl13mykuaDG1Rhu9th4O9X]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.689"
+   "ultima_vez": "2026-12-03T15:47:20.504"
   },
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A-2gd5_txFmT2CrHfOwVdmG]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A5tcxcgUK6ocqefPGN9tfhN]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.226"
+   "ultima_vez": "2026-12-03T15:47:19.192"
   },
   {
    "estado": "FAILED",
@@ -1904,9 +1890,9 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=Al8vvW4pv5YqdnDx60DhRjY]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AzpwbWfMsrkQUgduLgNnnqz]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:19.192"
+   "ultima_vez": "2026-12-03T15:47:19.194"
   },
   {
    "estado": "FAILED",
@@ -1921,6 +1907,20 @@
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AWK-jbXwIcXS0zPYsJgy6at]",
    "veces": 1,
    "ultima_vez": "2026-11-25T15:27:12.904"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": true,
+   "motivo": "MetaApiError 1: An unknown error has occurred. (/v25.0/17841404048578200/messages) [code=1 sub=- type=OAuthException trace=AcFWhfypEeEPuN-HW5NVB-H]",
+   "veces": 1,
+   "ultima_vez": "2026-09-17T15:28:57.984"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AcBtrCVCVe1GvpKom_BRRrR]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:19.172"
   }
  ],
  "enlaces": [
@@ -2433,10 +2433,6 @@
  ],
  "envios_por_dia": [
   {
-   "fecha": "2026-11-05",
-   "enviados": 1
-  },
-  {
    "fecha": "2026-11-08",
    "enviados": 1
   },
@@ -2502,7 +2498,7 @@
   },
   {
    "fecha": "2026-12-05",
-   "enviados": 1
+   "enviados": 3
   }
  ],
  "seguidores": [
@@ -2679,7 +2675,7 @@
     ],
     "en_borrador": [],
     "bot_total": 336,
-    "bot_nuevos_7d": 18
+    "bot_nuevos_7d": 17
    },
    "ACERO": {
     "publicados": [
@@ -2720,8 +2716,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 995,
-    "bot_nuevos_7d": 43
+    "bot_total": 998,
+    "bot_nuevos_7d": 42
    },
    "CHATGPT": {
     "publicados": [
@@ -2743,7 +2739,7 @@
     ],
     "en_borrador": [],
     "bot_total": 245,
-    "bot_nuevos_7d": 8
+    "bot_nuevos_7d": 7
    },
    "DYNAMO": {
     "publicados": [
@@ -2768,7 +2764,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-12-04T23:14Z"
+  "embudo_generado": "2026-12-05T07:43Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -2794,8 +2790,8 @@
     "NAVE ACERO 5 VERIFICACIONES",
     "UNIONES EN ACERO Y PARA ACERO"
    ],
-   "dms_enviados": 18,
-   "lectura": "Viva: 18 DM enviados."
+   "dms_enviados": 20,
+   "lectura": "Viva: 20 DM enviados."
   },
   {
    "palabra": "NIVEL",
