@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04",
+ "generado": "2026-12-05",
  "ventana_series_dias": 30,
  "fuente": "OpenReply — base propia (Postgres), solo lectura",
  "nota_privacidad": "Solo agregados. No se lee `commenterName`, ni `commentText`, ni `accessToken`. Ningún dato personal sale de la base.",
@@ -126,21 +126,21 @@
    "creada": "2026-12-03T15:43:30.36",
    "actualizada": "2026-12-03T15:43:30.36",
    "cuenta": "design_modeling_dg",
-   "enviados": 14,
+   "enviados": 15,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 1,
    "pendientes": 0,
    "primer_envio": "2026-12-03T15:47:21.472",
-   "ultimo_envio": "2026-12-04T11:23:15.671",
+   "ultimo_envio": "2026-12-04T21:24:22.847",
    "clics": 15,
    "clics_limpios": 15,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 1.07,
-   "ctr": null,
-   "lectura_clics": "15 clics limpios sobre 14 DM enviados — 1.07 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM."
+   "clics_por_dm": 1.0,
+   "ctr": 1.0,
+   "lectura_clics": "15 clics limpios sobre 15 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmuc38lqr000004lhs407u63j",
@@ -274,39 +274,6 @@
    "lectura_clics": "8 clics limpios sobre 5 DM enviados — 1.6 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM."
   },
   {
-   "id": "cmud2sii4000004l601kw0av0",
-   "nombre": "5 ERRORES REVIT",
-   "palabras": [
-    "BIM",
-    "IA"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18192494158398442",
-   "post_url": "https://www.instagram.com/p/DdjbuaijVrN/",
-   "creada": "2026-09-22T19:37:10.06",
-   "actualizada": "2026-10-30T16:23:50.035",
-   "cuenta": "design_modeling_dg",
-   "enviados": 5,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-09-22T19:38:56.264",
-   "ultimo_envio": "2026-10-04T20:29:06.988",
-   "clics": 3,
-   "clics_limpios": 3,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 0.6,
-   "ctr": 0.6,
-   "lectura_clics": "3 clics limpios sobre 5 DM enviados (60%). Son aperturas, no personas: la misma persona puede contar varias veces."
-  },
-  {
    "id": "cmtxm6vfz000604kwmijsiudi",
    "nombre": "GUIA CHATGPT",
    "palabras": [
@@ -339,36 +306,37 @@
    "lectura_clics": "7 clics limpios sobre 5 DM enviados — 1.4 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM. (1 clics más son anteriores al 2026-09-15 y NO se cuentan: eran bots de vista previa.)"
   },
   {
-   "id": "cmu7a81vd000004jkiwsba9dy",
-   "nombre": "MEMORIA DE CÁLCULO",
+   "id": "cmud2sii4000004l601kw0av0",
+   "nombre": "5 ERRORES REVIT",
    "palabras": [
-    "MEMORIA"
+    "BIM",
+    "IA"
    ],
    "casa_palabra_parcial": false,
    "cualquier_post": false,
    "dispara_con_dm": false,
    "exige_seguir": true,
    "activa": true,
-   "post_id": "18124446184853329",
-   "post_url": "https://www.instagram.com/reel/DdbueT_lJ0h/",
-   "creada": "2026-09-18T18:18:35.257",
-   "actualizada": "2026-10-30T16:23:51.108",
+   "post_id": "18192494158398442",
+   "post_url": "https://www.instagram.com/p/DdjbuaijVrN/",
+   "creada": "2026-09-22T19:37:10.06",
+   "actualizada": "2026-10-30T16:23:50.035",
    "cuenta": "design_modeling_dg",
-   "enviados": 4,
-   "fallidos": 31,
-   "entregados_sin_confirmar": 2,
-   "saltados": 1,
+   "enviados": 5,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
    "pendientes": 0,
-   "primer_envio": "2026-09-18T18:22:33.071",
-   "ultimo_envio": "2026-09-18T19:08:42.001",
-   "clics": 2,
-   "clics_limpios": 2,
+   "primer_envio": "2026-09-22T19:38:56.264",
+   "ultimo_envio": "2026-10-04T20:29:06.988",
+   "clics": 3,
+   "clics_limpios": 3,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 0.5,
-   "ctr": 0.5,
-   "lectura_clics": "2 clics limpios sobre 4 DM enviados (50%). Son aperturas, no personas: la misma persona puede contar varias veces."
+   "clics_por_dm": 0.6,
+   "ctr": 0.6,
+   "lectura_clics": "3 clics limpios sobre 5 DM enviados (60%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmx7q5dj0000204kubke7j5zw",
@@ -403,6 +371,38 @@
    "clics_por_dm": 0.25,
    "ctr": 0.25,
    "lectura_clics": "1 clics limpios sobre 4 DM enviados (25%). Son aperturas, no personas: la misma persona puede contar varias veces."
+  },
+  {
+   "id": "cmu7a81vd000004jkiwsba9dy",
+   "nombre": "MEMORIA DE CÁLCULO",
+   "palabras": [
+    "MEMORIA"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18124446184853329",
+   "post_url": "https://www.instagram.com/reel/DdbueT_lJ0h/",
+   "creada": "2026-09-18T18:18:35.257",
+   "actualizada": "2026-10-30T16:23:51.108",
+   "cuenta": "design_modeling_dg",
+   "enviados": 4,
+   "fallidos": 31,
+   "entregados_sin_confirmar": 2,
+   "saltados": 1,
+   "pendientes": 0,
+   "primer_envio": "2026-09-18T18:22:33.071",
+   "ultimo_envio": "2026-09-18T19:08:42.001",
+   "clics": 2,
+   "clics_limpios": 2,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 0.5,
+   "ctr": 0.5,
+   "lectura_clics": "2 clics limpios sobre 4 DM enviados (50%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmwo0h3tt000004jncg9tqpg7",
@@ -471,6 +471,71 @@
    "lectura_clics": "1 clics limpios sobre 2 DM enviados (50%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
+   "id": "cmwpgo1jl000004i5fy6pox4d",
+   "nombre": "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
+   "palabras": [
+    "NIVEL",
+    "NIBEL"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "17958047751331128",
+   "post_url": "https://www.instagram.com/reel/Df-JL3_FAxT/",
+   "creada": "2026-11-20T20:58:14.865",
+   "actualizada": "2026-11-20T20:58:14.865",
+   "cuenta": "design_modeling_dg",
+   "enviados": 1,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-11-20T21:02:16.565",
+   "ultimo_envio": "2026-11-20T21:02:16.565",
+   "clics": 3,
+   "clics_limpios": 3,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 3.0,
+   "ctr": null,
+   "lectura_clics": "3 clics limpios sobre 1 DM enviados — 3.0 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM."
+  },
+  {
+   "id": "cmueb8c2u000004jyheyllvli",
+   "nombre": "4 PUERTAS RUTA BIM",
+   "palabras": [
+    "RUTA"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18114651212070666",
+   "post_url": "https://www.instagram.com/p/DdolTx9DPqP/",
+   "creada": "2026-09-23T16:21:11.334",
+   "actualizada": "2026-10-30T16:23:49.5",
+   "cuenta": "design_modeling_dg",
+   "enviados": 1,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-09-23T16:23:56.895",
+   "ultimo_envio": "2026-09-23T16:23:56.895",
+   "clics": 1,
+   "clics_limpios": 1,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 1.0,
+   "ctr": 1.0,
+   "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
+  },
+  {
    "id": "cmuebgnsu000604jyzxl3pnjz",
    "nombre": "PACK DYNAMO",
    "palabras": [
@@ -501,6 +566,138 @@
    "clics_por_dm": 1.0,
    "ctr": 1.0,
    "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
+  },
+  {
+   "id": "cmuyhvnb6000004lbmvnkr9g1",
+   "nombre": "Guía Revit copy",
+   "palabras": [
+    "GUIA"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18344553535248025",
+   "post_url": "https://www.instagram.com/reel/DeM9CbfkvkR/",
+   "creada": "2026-10-07T19:22:40.194",
+   "actualizada": "2026-10-30T16:23:45.734",
+   "cuenta": "design_modeling_dg",
+   "enviados": 1,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-10-07T19:23:44.293",
+   "ultimo_envio": "2026-10-07T19:23:44.293",
+   "clics": 1,
+   "clics_limpios": 1,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 1.0,
+   "ctr": 1.0,
+   "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
+  },
+  {
+   "id": "cmufw6bbz000a04l5csi0gc8g",
+   "nombre": "TUTOR IA DIPLOMADO",
+   "palabras": [
+    "TUTOR",
+    "IA",
+    "DIPLOMADO"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "17971435773170012",
+   "post_url": "https://www.instagram.com/reel/Ddrj9bGpZXK/",
+   "creada": "2026-09-24T18:55:15.167",
+   "actualizada": "2026-10-30T16:23:47.866",
+   "cuenta": "design_modeling_dg",
+   "enviados": 1,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-09-24T19:12:58.28",
+   "ultimo_envio": "2026-09-24T19:12:58.28",
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 0,
+   "mide_clics": false,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "SIN ENLACE RASTREADO: esta campaña no mide clics. El cero es del medidor, no del público. Para medirla hay que montarle un enlace rastreado en OpenReply."
+  },
+  {
+   "id": "cmwmjyhw5000004l6caew5m9o",
+   "nombre": "IA EN VIVO NIVEL",
+   "palabras": [
+    "NIVEL",
+    "NIBEL"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18195733312407307",
+   "post_url": "https://www.instagram.com/p/Df5UKVJF-oe/",
+   "creada": "2026-11-18T20:07:02.933",
+   "actualizada": "2026-11-19T20:53:45.627",
+   "cuenta": "design_modeling_dg",
+   "enviados": 1,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-11-18T20:20:29.501",
+   "ultimo_envio": "2026-11-18T20:20:29.501",
+   "clics": 1,
+   "clics_limpios": 1,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 1.0,
+   "ctr": 1.0,
+   "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
+  },
+  {
+   "id": "cmwnswc5c000004lbgvr7rdbz",
+   "nombre": "IA NIVELES DUPLICADOS NIVEL",
+   "palabras": [
+    "NIVEL",
+    "NIBEL"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "17934224262424393",
+   "post_url": "https://www.instagram.com/reel/Df7kWT0khFb/",
+   "creada": "2026-11-19T17:05:04.897",
+   "actualizada": "2026-11-19T20:53:46.202",
+   "cuenta": "design_modeling_dg",
+   "enviados": 1,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-11-19T19:47:32.637",
+   "ultimo_envio": "2026-11-19T19:47:32.637",
+   "clics": 3,
+   "clics_limpios": 3,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 3.0,
+   "ctr": null,
+   "lectura_clics": "3 clics limpios sobre 1 DM enviados — 3.0 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM."
   },
   {
    "id": "cmwqu0ga5000004l1k58fkdsq",
@@ -570,72 +767,6 @@
    "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
-   "id": "cmwmjyhw5000004l6caew5m9o",
-   "nombre": "IA EN VIVO NIVEL",
-   "palabras": [
-    "NIVEL",
-    "NIBEL"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18195733312407307",
-   "post_url": "https://www.instagram.com/p/Df5UKVJF-oe/",
-   "creada": "2026-11-18T20:07:02.933",
-   "actualizada": "2026-11-19T20:53:45.627",
-   "cuenta": "design_modeling_dg",
-   "enviados": 1,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-11-18T20:20:29.501",
-   "ultimo_envio": "2026-11-18T20:20:29.501",
-   "clics": 1,
-   "clics_limpios": 1,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 1.0,
-   "ctr": 1.0,
-   "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
-  },
-  {
-   "id": "cmwnswc5c000004lbgvr7rdbz",
-   "nombre": "IA NIVELES DUPLICADOS NIVEL",
-   "palabras": [
-    "NIVEL",
-    "NIBEL"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "17934224262424393",
-   "post_url": "https://www.instagram.com/reel/Df7kWT0khFb/",
-   "creada": "2026-11-19T17:05:04.897",
-   "actualizada": "2026-11-19T20:53:46.202",
-   "cuenta": "design_modeling_dg",
-   "enviados": 1,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-11-19T19:47:32.637",
-   "ultimo_envio": "2026-11-19T19:47:32.637",
-   "clics": 3,
-   "clics_limpios": 3,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 3.0,
-   "ctr": null,
-   "lectura_clics": "3 clics limpios sobre 1 DM enviados — 3.0 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM."
-  },
-  {
    "id": "cmwvao16s000204jni34he849",
    "nombre": "UNIONES EN ACERO Y PARA ACERO",
    "palabras": [
@@ -669,300 +800,36 @@
    "lectura_clics": "0 clics limpios sobre 1 DM enviados (0%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
-   "id": "cmuyhvnb6000004lbmvnkr9g1",
-   "nombre": "Guía Revit copy",
+   "id": "cmwza9c31000304jzewq5r9yl",
+   "nombre": "TEMARIO · Especialización en Acero (dic-2026)",
    "palabras": [
-    "GUIA"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18344553535248025",
-   "post_url": "https://www.instagram.com/reel/DeM9CbfkvkR/",
-   "creada": "2026-10-07T19:22:40.194",
-   "actualizada": "2026-10-30T16:23:45.734",
-   "cuenta": "design_modeling_dg",
-   "enviados": 1,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-10-07T19:23:44.293",
-   "ultimo_envio": "2026-10-07T19:23:44.293",
-   "clics": 1,
-   "clics_limpios": 1,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 1.0,
-   "ctr": 1.0,
-   "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
-  },
-  {
-   "id": "cmwpgo1jl000004i5fy6pox4d",
-   "nombre": "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
-   "palabras": [
-    "NIVEL",
-    "NIBEL"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "17958047751331128",
-   "post_url": "https://www.instagram.com/reel/Df-JL3_FAxT/",
-   "creada": "2026-11-20T20:58:14.865",
-   "actualizada": "2026-11-20T20:58:14.865",
-   "cuenta": "design_modeling_dg",
-   "enviados": 1,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-11-20T21:02:16.565",
-   "ultimo_envio": "2026-11-20T21:02:16.565",
-   "clics": 3,
-   "clics_limpios": 3,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 3.0,
-   "ctr": null,
-   "lectura_clics": "3 clics limpios sobre 1 DM enviados — 3.0 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM."
-  },
-  {
-   "id": "cmueb8c2u000004jyheyllvli",
-   "nombre": "4 PUERTAS RUTA BIM",
-   "palabras": [
-    "RUTA"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18114651212070666",
-   "post_url": "https://www.instagram.com/p/DdolTx9DPqP/",
-   "creada": "2026-09-23T16:21:11.334",
-   "actualizada": "2026-10-30T16:23:49.5",
-   "cuenta": "design_modeling_dg",
-   "enviados": 1,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-09-23T16:23:56.895",
-   "ultimo_envio": "2026-09-23T16:23:56.895",
-   "clics": 1,
-   "clics_limpios": 1,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 1.0,
-   "ctr": 1.0,
-   "lectura_clics": "1 clics limpios sobre 1 DM enviados (100%). Son aperturas, no personas: la misma persona puede contar varias veces."
-  },
-  {
-   "id": "cmufw6bbz000a04l5csi0gc8g",
-   "nombre": "TUTOR IA DIPLOMADO",
-   "palabras": [
-    "TUTOR",
-    "IA",
-    "DIPLOMADO"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "17971435773170012",
-   "post_url": "https://www.instagram.com/reel/Ddrj9bGpZXK/",
-   "creada": "2026-09-24T18:55:15.167",
-   "actualizada": "2026-10-30T16:23:47.866",
-   "cuenta": "design_modeling_dg",
-   "enviados": 1,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-09-24T19:12:58.28",
-   "ultimo_envio": "2026-09-24T19:12:58.28",
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 0,
-   "mide_clics": false,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "SIN ENLACE RASTREADO: esta campaña no mide clics. El cero es del medidor, no del público. Para medirla hay que montarle un enlace rastreado en OpenReply."
-  },
-  {
-   "id": "cmx56o2q1000004l50qxiuwrr",
-   "nombre": "MCP · Conector de guías para tu IA (dic-2026)",
-   "palabras": [
-    "MCP",
-    "MPC"
+    "TEMARIO"
    ],
    "casa_palabra_parcial": false,
    "cualquier_post": true,
    "dispara_con_dm": false,
    "exige_seguir": true,
-   "activa": false,
-   "post_id": null,
-   "post_url": null,
-   "creada": "2026-12-01T21:02:39.049",
-   "actualizada": "2026-12-01T21:02:39.049",
-   "cuenta": "design_modeling_dg",
-   "enviados": 0,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": null,
-   "ultimo_envio": null,
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
-  },
-  {
-   "id": "cmx620l4w000004l6el003kaf",
-   "nombre": "LLEVAS AÑOS EN BIM Y NIVEL",
-   "palabras": [
-    "NIVEL",
-    "NIBEL"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "17945137659399728",
-   "post_url": "https://www.instagram.com/p/DgaQ0dRD0SQ/",
-   "creada": "2026-12-02T11:40:10.88",
-   "actualizada": "2026-12-02T11:40:10.88",
-   "cuenta": "design_modeling_dg",
-   "enviados": 0,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": null,
-   "ultimo_envio": null,
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
-  },
-  {
-   "id": "cmuebgoip000804jy0run8y19",
-   "nombre": "TUTOR IA ACERO",
-   "palabras": [
-    "TUTOR"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18111245060148632",
-   "post_url": "https://www.instagram.com/p/DdmKz_mjQy3/",
-   "creada": "2026-09-23T16:27:40.705",
-   "actualizada": "2026-10-30T16:23:48.402",
-   "cuenta": "design_modeling_dg",
-   "enviados": 0,
-   "fallidos": 1,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": null,
-   "ultimo_envio": null,
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
-  },
-  {
-   "id": "cmwwk0god000504l2o6cs3gfq",
-   "nombre": "NAVIDAD · Los jefes se fueron de vacaciones (4-dic al 5-ene)",
-   "palabras": [
-    "NAVIDAD",
-    "NABIDAD",
-    "NAVIDA"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": true,
-   "dispara_con_dm": false,
-   "exige_seguir": false,
    "activa": true,
    "post_id": null,
    "post_url": null,
-   "creada": "2026-11-25T20:06:16.429",
-   "actualizada": "2026-12-04T14:31:22.005",
+   "creada": "2026-11-27T17:56:32.749",
+   "actualizada": "2026-12-02T13:18:47.567",
    "cuenta": "design_modeling_dg",
-   "enviados": 0,
+   "enviados": 1,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 0,
    "pendientes": 0,
-   "primer_envio": null,
-   "ultimo_envio": null,
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 2,
-   "mide_clics": true,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
-  },
-  {
-   "id": "cmwas81gm000004jpx9m0oy6h",
-   "nombre": "BIM PERU NIVEL",
-   "palabras": [
-    "NIVEL",
-    "NIBEL"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18004139063809795",
-   "post_url": "https://www.instagram.com/p/DfhmrHJF0d-/",
-   "creada": "2026-11-10T14:25:11.014",
-   "actualizada": "2026-11-19T20:53:45.057",
-   "cuenta": "design_modeling_dg",
-   "enviados": 0,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": null,
-   "ultimo_envio": null,
+   "primer_envio": "2026-12-05T04:18:11.134",
+   "ultimo_envio": "2026-12-05T04:18:11.134",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+   "clics_por_dm": 0.0,
+   "ctr": 0.0,
+   "lectura_clics": "0 clics limpios sobre 1 DM enviados (0%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmwtyw5ay000204l785wzxsci",
@@ -998,72 +865,6 @@
    "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
   },
   {
-   "id": "cmwvanzxy000004jnrth2tel5",
-   "nombre": "UN DATO QUE CASI NADIE NIVEL",
-   "palabras": [
-    "NIVEL",
-    "NIBEL"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "17889586086502711",
-   "post_url": "https://www.instagram.com/reel/DgIcUnQDO9s/",
-   "creada": "2026-11-24T22:56:52.15",
-   "actualizada": "2026-11-24T22:56:52.15",
-   "cuenta": "design_modeling_dg",
-   "enviados": 0,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": null,
-   "ultimo_envio": null,
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
-  },
-  {
-   "id": "cmx930gkd000004jk22au553j",
-   "nombre": "TEST · Test de nivel BIM (reel Revit ≠ BIM, dic-2026)",
-   "palabras": [
-    "TEST",
-    "TESTNIVEL"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": true,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": null,
-   "post_url": null,
-   "creada": "2026-12-04T14:31:23.101",
-   "actualizada": "2026-12-04T14:31:23.101",
-   "cuenta": "design_modeling_dg",
-   "enviados": 0,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": null,
-   "ultimo_envio": null,
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "ctr": null,
-   "clics_por_dm": null,
-   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
-  },
-  {
    "id": "cmwwoktrz000004jh5i21qmz3",
    "nombre": "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL",
    "palabras": [
@@ -1079,6 +880,39 @@
    "post_url": "https://www.instagram.com/reel/DgLBHsEy7bE/",
    "creada": "2026-11-25T22:14:04.991",
    "actualizada": "2026-11-25T22:14:04.991",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmwas81gm000004jpx9m0oy6h",
+   "nombre": "BIM PERU NIVEL",
+   "palabras": [
+    "NIVEL",
+    "NIBEL"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18004139063809795",
+   "post_url": "https://www.instagram.com/p/DfhmrHJF0d-/",
+   "creada": "2026-11-10T14:25:11.014",
+   "actualizada": "2026-11-19T20:53:45.057",
    "cuenta": "design_modeling_dg",
    "enviados": 0,
    "fallidos": 0,
@@ -1163,20 +997,21 @@
    "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
   },
   {
-   "id": "cmwza9c31000304jzewq5r9yl",
-   "nombre": "TEMARIO · Especialización en Acero (dic-2026)",
+   "id": "cmx9hsppr000304l0mwjj19mr",
+   "nombre": "TU AÑO EN REVIT RESUMIDO NIVEL",
    "palabras": [
-    "TEMARIO"
+    "NIVEL",
+    "NIBEL"
    ],
    "casa_palabra_parcial": false,
-   "cualquier_post": true,
+   "cualquier_post": false,
    "dispara_con_dm": false,
    "exige_seguir": true,
    "activa": true,
-   "post_id": null,
-   "post_url": null,
-   "creada": "2026-11-27T17:56:32.749",
-   "actualizada": "2026-12-02T13:18:47.567",
+   "post_id": "18137528245753131",
+   "post_url": "https://www.instagram.com/p/DgiT53Okq89/",
+   "creada": "2026-12-04T21:25:15.951",
+   "actualizada": "2026-12-04T21:25:15.951",
    "cuenta": "design_modeling_dg",
    "enviados": 0,
    "fallidos": 0,
@@ -1210,6 +1045,204 @@
    "post_url": null,
    "creada": "2026-11-27T17:56:31.76",
    "actualizada": "2026-11-30T13:22:09.72",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 2,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmx56o2q1000004l50qxiuwrr",
+   "nombre": "MCP · Conector de guías para tu IA (dic-2026)",
+   "palabras": [
+    "MCP",
+    "MPC"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": true,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": false,
+   "post_id": null,
+   "post_url": null,
+   "creada": "2026-12-01T21:02:39.049",
+   "actualizada": "2026-12-01T21:02:39.049",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmx620l4w000004l6el003kaf",
+   "nombre": "LLEVAS AÑOS EN BIM Y NIVEL",
+   "palabras": [
+    "NIVEL",
+    "NIBEL"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "17945137659399728",
+   "post_url": "https://www.instagram.com/p/DgaQ0dRD0SQ/",
+   "creada": "2026-12-02T11:40:10.88",
+   "actualizada": "2026-12-02T11:40:10.88",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmx930gkd000004jk22au553j",
+   "nombre": "TEST · Test de nivel BIM (reel Revit ≠ BIM, dic-2026)",
+   "palabras": [
+    "TEST",
+    "TESTNIVEL"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": true,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": null,
+   "post_url": null,
+   "creada": "2026-12-04T14:31:23.101",
+   "actualizada": "2026-12-04T14:31:23.101",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmuebgoip000804jy0run8y19",
+   "nombre": "TUTOR IA ACERO",
+   "palabras": [
+    "TUTOR"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18111245060148632",
+   "post_url": "https://www.instagram.com/p/DdmKz_mjQy3/",
+   "creada": "2026-09-23T16:27:40.705",
+   "actualizada": "2026-10-30T16:23:48.402",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 1,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmwvanzxy000004jnrth2tel5",
+   "nombre": "UN DATO QUE CASI NADIE NIVEL",
+   "palabras": [
+    "NIVEL",
+    "NIBEL"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "17889586086502711",
+   "post_url": "https://www.instagram.com/reel/DgIcUnQDO9s/",
+   "creada": "2026-11-24T22:56:52.15",
+   "actualizada": "2026-11-24T22:56:52.15",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
+   "id": "cmwwk0god000504l2o6cs3gfq",
+   "nombre": "NAVIDAD · Los jefes se fueron de vacaciones (4-dic al 5-ene)",
+   "palabras": [
+    "NAVIDAD",
+    "NABIDAD",
+    "NAVIDA"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": true,
+   "dispara_con_dm": false,
+   "exige_seguir": false,
+   "activa": true,
+   "post_id": null,
+   "post_url": null,
+   "creada": "2026-11-25T20:06:16.429",
+   "actualizada": "2026-12-04T14:31:22.005",
    "cuenta": "design_modeling_dg",
    "enviados": 0,
    "fallidos": 0,
@@ -1266,12 +1299,12 @@
    "palabra": "ACERO",
    "campana": "6 FORMAS DE UNIR UNA ACERO",
    "campana_activa": true,
-   "enviados": 14,
+   "enviados": 15,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 1,
    "primer_envio": "2026-12-03T15:47:21.472",
-   "ultimo_envio": "2026-12-04T11:23:15.671"
+   "ultimo_envio": "2026-12-04T21:24:22.847"
   },
   {
    "palabra": "PARTE",
@@ -1393,6 +1426,17 @@
    "saltados": 0,
    "primer_envio": "2026-11-23T21:17:14.16",
    "ultimo_envio": "2026-11-23T21:17:14.16"
+  },
+  {
+   "palabra": "TEMARIO",
+   "campana": "TEMARIO · Especialización en Acero (dic-2026)",
+   "campana_activa": true,
+   "enviados": 1,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "primer_envio": "2026-12-05T04:18:11.134",
+   "ultimo_envio": "2026-12-05T04:18:11.134"
   },
   {
    "palabra": "NIVEL",
@@ -1538,20 +1582,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A_f-WMZR8DWKetDpo3BxQtM]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.625"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AaiNDyG5Ftq-JG1jvNNv1gq]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:19.192"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=Ah87wmOEHLANAhyS8x8Im-4]",
    "veces": 1,
    "ultima_vez": "2026-11-24T00:42:10.762"
@@ -1566,23 +1596,9 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=ARIVKWQA9UhJeNOhGGOl1KX]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A9WdTgKw5TuKZa8tjhqtdzz]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:20.678"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=Az9pxUPGzDrXWarW93ksgwp]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.689"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=Azh7Fmvn9K7kgra-mYPG58r]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:22.555"
+   "ultima_vez": "2026-12-03T15:47:19.172"
   },
   {
    "estado": "FAILED",
@@ -1615,13 +1631,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=Ahygbj5FYRMKrv3ISXl44JZ]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:20.504"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AxOgXodw43Uuebr5FSmADZ4]",
    "veces": 1,
    "ultima_vez": "2026-09-30T12:14:05.949"
@@ -1636,16 +1645,9 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AknjxM9VV3WHOMUu1waHRGe]",
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A9uNRESKjuCnAn5segaGQEZ]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:21.489"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AeML2dyLVL22jOHLWVr57ZV]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:19.185"
+   "ultima_vez": "2026-12-03T15:47:21.951"
   },
   {
    "estado": "FAILED",
@@ -1653,6 +1655,20 @@
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=ApiD9kPVUMmW_mynWnPzRuG]",
    "veces": 1,
    "ultima_vez": "2026-11-24T00:42:10.767"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AqVf_cvaZqnAlD5_SHnnc_s]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.65"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A8_ZhqBRrzYb5pr3csM-Bd1]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.625"
   },
   {
    "estado": "FAILED",
@@ -1671,13 +1687,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A1_VCaRmYZp75-V6R3ogsgc]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:22.509"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AJJ1o9_SCUHnZXrqXYRv7Hq]",
    "veces": 1,
    "ultima_vez": "2026-09-30T18:33:03.104"
@@ -1688,13 +1697,6 @@
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AVGC9BAeiil46O_LBzzhjWs]",
    "veces": 1,
    "ultima_vez": "2026-09-30T13:02:55.781"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=ABIf-ZRIgATxdZGlN42wdyy]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:19.172"
   },
   {
    "estado": "FAILED",
@@ -1713,9 +1715,30 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AJjJtr3chX9u4d-HJwwhqu7]",
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=An9VNCkFXsyPYe53o9H7CFD]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.226"
+   "ultima_vez": "2026-12-03T15:47:22.555"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A9dTv55EuS-ZWHDI5PIdskp]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:20.51"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=ALL3iBEI3-oVMiRYv66JuII]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:24.615"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A95lU3uXNws9Uyx9H7RudhQ]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:20.678"
   },
   {
    "estado": "FAILED",
@@ -1723,6 +1746,20 @@
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=A9LQ8VErbmAY1COtKp4JdG1]",
    "veces": 1,
    "ultima_vez": "2026-09-30T17:34:30.76"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AWxjZZp4SlJS6YN5syLP5cn]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:19.185"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AvCtRYm2DDFUaUI0bAP84CQ]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:22.509"
   },
   {
    "estado": "FAILED",
@@ -1769,23 +1806,16 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AkCNk3MlTd672ZHLt96wZxK]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:19.194"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=ANczVygHs7hCa3gIMoBkQrH]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:20.51"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AOxn4wASau1W8n8QtoJvbkI]",
    "veces": 1,
    "ultima_vez": "2026-09-30T12:10:15.702"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AuJPHZJEKP53pHfYD0z8uRt]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.225"
   },
   {
    "estado": "FAILED",
@@ -1825,13 +1855,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AAF260cL3H2qaUMTV6l-S2i]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.225"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AaoDUjiQzH76xGOR8p5Woef]",
    "veces": 1,
    "ultima_vez": "2026-11-24T22:57:14.012"
@@ -1853,9 +1876,16 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A4eT8RfXLWE32Jyqhosg0-v]",
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AeJlMAgRf8w-Su0VFnrzcQ7]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:21.951"
+   "ultima_vez": "2026-12-03T15:47:23.689"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A-2gd5_txFmT2CrHfOwVdmG]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.226"
   },
   {
    "estado": "FAILED",
@@ -1873,10 +1903,24 @@
   },
   {
    "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=Al8vvW4pv5YqdnDx60DhRjY]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:19.192"
+  },
+  {
+   "estado": "FAILED",
    "pero_si_se_entrego": true,
    "motivo": "MetaApiError 1: An unknown error has occurred. (/v25.0/17841404048578200/messages) [code=1 sub=- type=OAuthException trace=ADi07oqxKQLjI2nAPkL9y33]",
    "veces": 1,
    "ultima_vez": "2026-10-06T01:06:53.126"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AWK-jbXwIcXS0zPYsJgy6at]",
+   "veces": 1,
+   "ultima_vez": "2026-11-25T15:27:12.904"
   }
  ],
  "enlaces": [
@@ -2200,6 +2244,17 @@
    "ultimo_clic": null
   },
   {
+   "slug": "dnXeGdjl2A",
+   "etiqueta": "Primary campaign link",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
+   "campana": "TU AÑO EN REVIT RESUMIDO NIVEL",
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "primer_clic": null,
+   "ultimo_clic": null
+  },
+  {
    "slug": "5nuZkmsCkw",
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
@@ -2443,15 +2498,14 @@
   },
   {
    "fecha": "2026-12-04",
-   "enviados": 7
+   "enviados": 8
+  },
+  {
+   "fecha": "2026-12-05",
+   "enviados": 1
   }
  ],
  "seguidores": [
-  {
-   "cuenta": "design_modeling_dg",
-   "fecha": "2026-11-04",
-   "seguidores": 81951
-  },
   {
    "cuenta": "design_modeling_dg",
    "fecha": "2026-11-05",
@@ -2601,11 +2655,16 @@
    "cuenta": "design_modeling_dg",
    "fecha": "2026-12-04",
    "seguidores": 82110
+  },
+  {
+   "cuenta": "design_modeling_dg",
+   "fecha": "2026-12-05",
+   "seguidores": 82122
   }
  ],
  "workflows_ghl": {
-  "generado": "2026-12-01",
-  "total": 159,
+  "generado": "2026-12-04",
+  "total": 163,
   "por_palabra": {
    "ZAPATA": {
     "publicados": [
@@ -2629,15 +2688,15 @@
       "estado": "published"
      },
      {
-      "nombre": "✅ (SMS) FACEBOOK FORM PRE FILTRO ACERO",
-      "estado": "published"
-     },
-     {
       "nombre": "✅ Comentario ACERO - Verificación de Acero",
       "estado": "published"
      },
      {
       "nombre": "✅ Comentario TEMARIO - Especializacion Acero",
+      "estado": "published"
+     },
+     {
+      "nombre": "✅ (SMS) FACEBOOK FORM PRE FILTRO ACERO",
       "estado": "published"
      },
      {
@@ -2647,7 +2706,7 @@
     ],
     "en_borrador": [],
     "bot_total": 276,
-    "bot_nuevos_7d": 6
+    "bot_nuevos_7d": 5
    },
    "NIVEL": {
     "publicados": [
@@ -2661,8 +2720,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 993,
-    "bot_nuevos_7d": 44
+    "bot_total": 995,
+    "bot_nuevos_7d": 43
    },
    "CHATGPT": {
     "publicados": [
@@ -2709,7 +2768,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-12-04T13:53Z"
+  "embudo_generado": "2026-12-04T23:14Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -2735,8 +2794,8 @@
     "NAVE ACERO 5 VERIFICACIONES",
     "UNIONES EN ACERO Y PARA ACERO"
    ],
-   "dms_enviados": 17,
-   "lectura": "Viva: 17 DM enviados."
+   "dms_enviados": 18,
+   "lectura": "Viva: 18 DM enviados."
   },
   {
    "palabra": "NIVEL",
@@ -2744,16 +2803,17 @@
    "montada_en_openreply": true,
    "campana_activa": true,
    "campanas": [
-    "CASI TODOS LOS MODELOS QUE NIVEL",
+    "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
     "IA EN VIVO NIVEL",
     "IA NIVELES DUPLICADOS NIVEL",
-    "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
-    "LLEVAS AÑOS EN BIM Y NIVEL",
-    "BIM PERU NIVEL",
+    "CASI TODOS LOS MODELOS QUE NIVEL",
     "ELIGE LA FRASE QUE MÁS NIVEL",
-    "UN DATO QUE CASI NADIE NIVEL",
     "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL",
-    "QUE CONECTES UNA IA A NIVEL"
+    "BIM PERU NIVEL",
+    "QUE CONECTES UNA IA A NIVEL",
+    "TU AÑO EN REVIT RESUMIDO NIVEL",
+    "LLEVAS AÑOS EN BIM Y NIVEL",
+    "UN DATO QUE CASI NADIE NIVEL"
    ],
    "dms_enviados": 4,
    "lectura": "Viva: 4 DM enviados."
@@ -2961,16 +3021,17 @@
    "montada_en_openreply": true,
    "campana_activa": true,
    "campanas": [
-    "CASI TODOS LOS MODELOS QUE NIVEL",
+    "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
     "IA EN VIVO NIVEL",
     "IA NIVELES DUPLICADOS NIVEL",
-    "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
-    "LLEVAS AÑOS EN BIM Y NIVEL",
-    "BIM PERU NIVEL",
+    "CASI TODOS LOS MODELOS QUE NIVEL",
     "ELIGE LA FRASE QUE MÁS NIVEL",
-    "UN DATO QUE CASI NADIE NIVEL",
     "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL",
-    "QUE CONECTES UNA IA A NIVEL"
+    "BIM PERU NIVEL",
+    "QUE CONECTES UNA IA A NIVEL",
+    "TU AÑO EN REVIT RESUMIDO NIVEL",
+    "LLEVAS AÑOS EN BIM Y NIVEL",
+    "UN DATO QUE CASI NADIE NIVEL"
    ],
    "dms_enviados": 0,
    "lectura": "Montada y activa, pero todavía no ha disparado ni una vez."
@@ -3029,8 +3090,8 @@
    "campanas": [
     "TEMARIO · Especialización en Acero (dic-2026)"
    ],
-   "dms_enviados": 0,
-   "lectura": "Montada y activa, pero todavía no ha disparado ni una vez."
+   "dms_enviados": 1,
+   "lectura": "Viva: 1 DM enviados."
   },
   {
    "palabra": "TEST",

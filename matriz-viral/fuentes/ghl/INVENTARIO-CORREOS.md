@@ -1,8 +1,8 @@
 # Inventario de correos — GoHighLevel
 
-Generado el 2026-12-01.
+Generado el 2026-12-04.
 
-**476 plantillas** en **62 carpetas**. 476 con contenido descargado, 0 fallidas, 0 sin enlace de vista previa.
+**483 plantillas** en **62 carpetas**. 483 con contenido descargado, 0 fallidas, 0 sin enlace de vista previa.
 
 > Lo que NO sale por API: que workflow usa que plantilla. El endpoint de automatizaciones devuelve solo metadatos. En esta cuenta las plantillas estan nombradas por su flujo, asi que el cruce se puede hacer leyendo.
 
@@ -283,6 +283,38 @@ designmodelingacademy.com
 {{unsubscribe_url}}
 ```
 
+### DMA App · Genérica · 2026-12-07 · Navidad · lanzamiento
+
+- **id:** `6b0f3c61d9671b7feefd0b8d`
+- **tipo:** html
+- **actualizada:** 2026-12-01T21:30:10.654Z
+- **Cuerpo:**
+
+```
+Los jefes se fueron de vacaciones y dejaron al equipo a cargo de la academia.
+Los jefes se fueron de vacaciones
+Hola {{contact.first_name}} ,
+Los jefes se fueron de vacaciones y dejaron al equipo a cargo de la academia.
+El resultado: hasta el martes 5 de enero, cada uno de nuestros 40 cursos pregrabados está a $46.50. Antes costaban $154.99; es un 70 % menos.
+Son cursos de BIM con IA aplicada e ingeniería estructural, y eliges el que te haga falta:
+· Acero estructural: 7 cursos
+· Hormigón armado: 11 cursos
+· Cimentaciones, muros y tanques: 8 cursos
+· BIM, CAD y modelado: 6 cursos
+· Costos y puentes: 3 cursos
+· BIM con IA aplicada: 5 cursos (los nuevos)
+Con cada curso tienes 1 mes de acceso en el nuevo campus, desde la compu o desde la app para Android, y al terminar recibes tu certificado de Design Modeling DG S.A.S.
+Pagas con tarjeta o con PayPal y el acceso te llega por correo y WhatsApp.
+Ver los 40 cursos &#8594;
+La promo termina el martes 5 de enero a las 23:59 (hora de Ecuador).
+P.D.: Responde este correo y cuéntame qué estás calculando o modelando ahora: te digo cuál de los 40 te sirve más.
+Un abrazo,
+Design Modeling Academy
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+designmodelingacademy.com
+{{unsubscribe_url}}
+```
+
 ### DMA App · Genérica · 2026-12-09 · La memoria devuelta
 
 - **id:** `6b08fe5158f82053240e61f6`
@@ -299,6 +331,34 @@ Casi siempre es esto: la memoria no dice qué norma usaste, qué combinación go
 Te dejo la plantilla de memoria verificable que usamos: cada número con su norma y su artículo.
 Descargar la plantilla &#8594;
 P.D.: Responde este correo: ¿qué es lo que más te observan cuando te devuelven una memoria?
+Un abrazo,
+Design Modeling Academy
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+designmodelingacademy.com
+{{unsubscribe_url}}
+```
+
+### DMA App · Genérica · 2026-12-16 · Navidad · regálalo
+
+- **id:** `6b0f3c6468e98c8bfafa37eb`
+- **tipo:** html
+- **actualizada:** 2026-12-01T21:30:12.993Z
+- **Cuerpo:**
+
+```
+¿Te falta el regalo de un colega, de alguien de tu equipo o de ese familiar que estudia in
+¿No sabes qué regalar esta Navidad?
+Hola {{contact.first_name}} ,
+¿Te falta el regalo de un colega, de alguien de tu equipo o de ese familiar que estudia ingeniería o arquitectura?
+Regálale un curso. Hasta el martes 5 de enero, cualquiera de nuestros 40 cursos pregrabados de BIM con IA aplicada e ingeniería estructural está a $46.50 (antes $154.99).
+Se hace así:
+1 · Eliges el curso.
+2 · Al pagar, pones el correo de quien lo va a recibir. Pagas tú, con tarjeta o con PayPal.
+3 · El acceso le llega a esa persona: 1 mes en el nuevo campus, desde la compu o la app para Android.
+4 · Al terminar, recibe su certificado de Design Modeling DG S.A.S.
+Elegir el curso para regalar &#8594;
+Un detalle: el mes de acceso empieza a contar el día de la compra. Tenlo en cuenta para decidir cuándo comprarlo. Y si el regalo es para ti, también vale.
+P.D.: Si no sabes cuál elegir, responde este correo, dime a qué se dedica esa persona y te recomiendo uno.
 Un abrazo,
 Design Modeling Academy
 Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
@@ -371,6 +431,33 @@ Fue el que cotizaste por m² sin decir cuántas rondas de revisión incluías. C
 Para 2027: separa entregables, deja escritas las rondas incluidas y ponle precio a la siguiente antes de firmar.
 Usar el cotizador &#8594;
 P.D.: Responde este correo: ¿cuántas rondas de revisión incluyes hoy?
+Un abrazo,
+Design Modeling Academy
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+designmodelingacademy.com
+{{unsubscribe_url}}
+```
+
+### DMA App · Genérica · 2027-01-04 · Navidad · últimas horas
+
+- **id:** `6b0f3c6763f8dcda9486414a`
+- **tipo:** html
+- **actualizada:** 2026-12-01T21:30:16.225Z
+- **Cuerpo:**
+
+```
+Los jefes vuelven mañana. Y con ellos vuelven los precios normales.
+Los jefes vuelven mañana
+Hola {{contact.first_name}} ,
+Los jefes vuelven mañana. Y con ellos vuelven los precios normales.
+Hasta el martes 5 de enero a las 23:59 (hora de Ecuador), cada uno de nuestros 40 cursos pregrabados sigue a $46.50. Después vuelven a su precio normal de $154.99.
+Lo que te llevas por $46.50:
+· Un curso completo de BIM con IA aplicada o de ingeniería estructural, el que tú elijas.
+· 1 mes de acceso en el nuevo campus, desde la compu o la app para Android.
+· Tu certificado de Design Modeling DG S.A.S. al terminar.
+Pagas con tarjeta o con PayPal. Y si lo vas a regalar, al pagar pones el correo de quien lo recibe.
+Elegir mi curso &#8594;
+P.D.: Si dudas entre dos cursos, responde este correo hoy y te ayudo a decidir antes del cierre.
 Un abrazo,
 Design Modeling Academy
 Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
@@ -10700,6 +10787,53 @@ designmodelingacademy.com
 
 ## ✅ CAMPAÑAS MENSUALES/ANUNCIOS > Calendarios
 
+### ✅ Calendario DICIEMBRE 2026
+
+- **id:** `6b1053b0ff2061d974eba259`
+- **tipo:** html
+- **actualizada:** 2026-12-03T18:30:13.839Z
+- **Cuerpo:**
+
+```
+Marketing -> Correos -> Plantillas -> Code Editor (Ctrl+A, Ctrl+V)
+Encabezado: https://files.leadconnectorhq.com/file/6b1186ce0997e861a86772d2/encabezado-navidad.png
+Pie: https://files.leadconnectorhq.com/file/6b1186ce5a8392240df73dac/pie-navidad.png
+Imagen Máster: https://files.leadconnectorhq.com/file/6b1198a3ab9c968c9ca3a7ec/masterdic16-9v4.png
+Imagen promo cursos: https://files.leadconnectorhq.com/file/6b1059688bdde3860a575b1a/navidad16-9v2.png
+Imagen Acero: https://files.leadconnectorhq.com/file/6b11b2ceef302ee7b0c26539/acerodic16-9v3.png
+Variables: {{contact.first_name}} y la baja (pie)
+-->
+El Máster por bloques, la Especialización en Acero y 40 cursos a $46.50 hasta el 5 de enero.
+Novedades de diciembre &#10052;
+Diciembre: cierra el a&ntilde;o aprendiendo
+Hola {{contact.first_name}} ,
+Este mes te dejamos dos caminos para avanzar en serio en 2027 y, como es Navidad, un regalo que dura hasta el 5 de enero.
+01
+M&aacute;ster BIM + IA: empieza el 2027 por el bloque que necesitas
+02
+Especializaci&oacute;n en Acero: la m&aacute;s elegida
+03
+&#127873; Regalo de Navidad: cursos a $46.50
+01 &middot; M&aacute;ster Internacional BIM + IA
+De modelador a l&iacute;der de proyecto
+El M&aacute;ster avanza por bloques : no tienes que empezar de cero, empiezas por el que necesitas hoy. Y cada bloque que cierras te deja una microcredencial.
+Agenda tu llamada &#8594;
+Prefiero escribir por WhatsApp
+02 &middot; Especializaci&oacute;n en Acero
+La especializaci&oacute;n m&aacute;s elegida
+Aprende a calcular y dise&ntilde;ar estructuras de acero con proyectos reales: 4 meses, un curso por mes , 120 horas en total. Ideal para arrancar enero con un objetivo claro.
+Quiero la especializaci&oacute;n &middot; WhatsApp
+03 &middot; Regalo de Navidad &#127873;
+Los jefes se fueron de vacaciones&hellip;
+Y dejamos los 40 cursos de BIM con IA aplicada e ingenier&iacute;a estructural con 70% OFF. Tambi&eacute;n los puedes regalar.
+Ver los 40 cursos &#8594;
+&iexcl;Felices fiestas y nos vemos en 2027!
+Equipo Design Modeling Academy
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+designmodelingacademy.com
+{{unsubscribe_url}}
+```
+
 ### ✅ Calendario NOVIEMBRE 2026
 
 - **id:** `6af3409c3f62ac8f7f30550f`
@@ -10802,6 +10936,126 @@ Material descargable
 &#128197; Solo del viernes 30 de octubre al domingo 1 de noviembre
 VER LOS 35 CURSOS &#8594;
 &iquest;DUDAS? ESCR&Iacute;BENOS
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+designmodelingacademy.com
+{{unsubscribe_url}}
+```
+
+## ✅ CAMPAÑAS MENSUALES/ANUNCIOS > Navidad 2026
+
+### ✅ A · La locura
+
+- **id:** `6b10529dbb07610e89a16870`
+- **tipo:** html
+- **actualizada:** 2026-12-03T18:30:51.380Z
+- **Cuerpo:**
+
+```
+Marketing -> Correos -> Plantillas -> Code Editor (Ctrl+A, Ctrl+V)
+Imagen principal: https://files.leadconnectorhq.com/file/6b10596853656c2d51de762a/navidad16-9v1.png
+Encabezado: https://files.leadconnectorhq.com/file/6b1186ce0997e861a86772d2/encabezado-navidad.png
+Pie: https://files.leadconnectorhq.com/file/6b1186ce5a8392240df73dac/pie-navidad.png
+Variables: {{contact.first_name}} y la baja (pie)
+-->
+Y bajamos cada curso a $46.50 (antes $154.99). Solo hasta el 5 de enero.
+&#10052; &#10053; &#10052; &#10053; &#10052;
+&#127876; Promo de Navidad
+Los jefes se fueron de vacaciones&hellip; y nos volvimos locos
+Hola {{contact.first_name}} ,
+Te cuento algo, pero que quede entre nosotros: encontramos esta nota pegada en la oficina&hellip;
+Y s&iacute;, es en serio: el mismo curso que cuesta $154.99, hoy lo tienes en $46.50 . Esto es lo que te llevas:
+&#127876;
+40 cursos pregrabados
+BIM con IA aplicada, acero, hormig&oacute;n, cimentaciones, CAD, costos y m&aacute;s.
+&#128187;
+Nuevo Campus Design Modeling Academy
+En la compu o en el celular, a tu ritmo.
+&#9203;
+1 mes de acceso completo
+31 d&iacute;as desde el d&iacute;a de tu compra.
+&#127941;
+Certificado al terminar
+Emitido por Design Modeling DG S.A.S.
+Elegir mi curso antes de que vuelvan &#8594;
+El martes 5 de enero a las 23:59 (hora de Ecuador) vuelven los jefes&hellip; y vuelven los precios normales &#128517;
+&iexcl;Felices fiestas!
+Equipo Design Modeling Academy
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+designmodelingacademy.com
+{{unsubscribe_url}}
+```
+
+### ✅ B · El regalo para ti
+
+- **id:** `6b1052fa8a7cd47beb3d24e3`
+- **tipo:** html
+- **actualizada:** 2026-12-03T18:30:41.361Z
+- **Cuerpo:**
+
+```
+Marketing -> Correos -> Plantillas -> Code Editor (Ctrl+A, Ctrl+V)
+Imagen principal: https://files.leadconnectorhq.com/file/6b1059688bdde3860a575b1a/navidad16-9v2.png
+Encabezado: https://files.leadconnectorhq.com/file/6b1186ce0997e861a86772d2/encabezado-navidad.png
+Pie: https://files.leadconnectorhq.com/file/6b1186ce5a8392240df73dac/pie-navidad.png
+Variables: {{contact.first_name}} y la baja (pie)
+-->
+Cursos BIM con IA aplicada a $46.50 por esta Navidad (antes $154.99).
+&#10052; &#10053; &#10052; &#10053; &#10052;
+&#127873; Un regalo para ti
+Tenemos un regalo especial para ti esta Navidad
+&#127873;
+Para: {{contact.first_name}} &middot; De: Design Modeling Academy
+Hola {{contact.first_name}} ,
+Este a&ntilde;o quisimos darte algo que s&iacute; vas a usar: un curso de BIM con IA aplicada o de ingenier&iacute;a estructural , el que t&uacute; elijas. Lo ves a tu ritmo en el nuevo Campus Design Modeling Academy, desde la compu o el celular.
+Elige el que te haga falta para empezar el 2027 con una habilidad nueva: Revit con IA, naves industriales en SAP2000, cimentaciones, CypeCAD, AutoCAD, costos y presupuestos&hellip; t&uacute; decides.
+Abrir mi regalo &#127873;
+&iexcl;Felices fiestas!
+Equipo Design Modeling Academy
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+designmodelingacademy.com
+{{unsubscribe_url}}
+```
+
+### ✅ C · Regálalo
+
+- **id:** `6b10532658e5d544f0c8b99c`
+- **tipo:** html
+- **actualizada:** 2026-12-03T18:30:31.022Z
+- **Cuerpo:**
+
+```
+Marketing -> Correos -> Plantillas -> Code Editor (Ctrl+A, Ctrl+V)
+Imagen principal: https://files.leadconnectorhq.com/file/6b10596866f2f87a81df71b3/navidad16-9v3.png
+Encabezado: https://files.leadconnectorhq.com/file/6b1186ce0997e861a86772d2/encabezado-navidad.png
+Pie: https://files.leadconnectorhq.com/file/6b1186ce5a8392240df73dac/pie-navidad.png
+Variables: {{contact.first_name}} y la baja (pie)
+-->
+Regala un curso BIM con IA aplicada a $46.50 y le llega el acceso a su correo.
+&#10052; &#10053; &#10052; &#10053; &#10052;
+&#129420; Ideas de regalo
+&iquest;No sabes qu&eacute; regalar esta Navidad?
+Hola {{contact.first_name}} ,
+Ni otra taza, ni otra corbata. Este a&ntilde;o regala algo que de verdad le sirva.
+&#128119; Para tu colega que siempre pide ayuda con Revit
+&#127891; Para tu hijo o sobrino que estudia arquitectura o ingenier&iacute;a
+&#11088; O para ti, que tambi&eacute;n te lo mereces
+&#129420; C&oacute;mo regalar un curso
+1
+Elige el curso
+Entre los 40 cursos de la promo, el que le sirva a esa persona.
+2
+Paga $46.50
+Con tarjeta (Stripe) o PayPal, desde la p&aacute;gina de la promo.
+3
+Pon sus datos
+Al pagar, escribe el nombre y el correo de la persona a quien se lo vas a dar.
+4
+Le llega su acceso
+Directo a su correo y WhatsApp.
+Regalar un curso &#127873;
+&iquest;Tienes dudas para regalarlo? Resp&oacute;ndenos este correo y te ayudamos.
+&iexcl;Felices fiestas!
+Equipo Design Modeling Academy
 Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
 designmodelingacademy.com
 {{unsubscribe_url}}
