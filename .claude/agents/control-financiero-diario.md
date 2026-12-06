@@ -232,19 +232,7 @@ Si no hubo nada nuevo, dilo en una línea y repite solo las preguntas que sigan 
 1. **Informe diario:** solo en la conversación de la tarea programada. No se manda por WhatsApp.
 2. **A pedido:** Dayana le pregunta al «Asistente DMA» por WhatsApp («¿cómo vamos este mes?», «¿cuánto llevamos en publicidad?»). Ese asistente es el repositorio `dma-sales-assistant` (Python, en Render): sus herramientas `finanzas_resumen`, `finanzas_movimientos` y `finanzas_metas` leen esta misma base (`finanzas_dg.py`). Por eso lo importante es que la base esté al día y bien clasificada: lo que el agente anota es lo que el asistente responde. Desde el 19/11/2026 (PR 106 de ese repo) el asistente también tiene `finanzas_pendientes` (lista lo «por clasificar» con un código), `finanzas_totales` (suma con filtros) y `finanzas_clasificar` (le pone rubro a un movimiento «por clasificar» cuando Dayana dice de qué fue). Un movimiento que ella ya clasificó por el asistente no se vuelve a preguntar.
 4. **Cada 3 días, por GoHighLevel:** un recordatorio fijo, sin cifras, a los dos números personales: «Recordatorio 💰 Pregúntale al Asistente DMA: "¿cómo van las finanzas?" y "¿qué falta por reportar?"». Tarea programada aparte (días 3, 6, 9… a las 8:23).
-3. **Una vez al mes, por GoHighLevel:** el día 6 (desde el 1/12/2026, a pedido de Dayana), un WhatsApp con el cierre del mes de la app que terminó el día 5 (del 6 del mes anterior al 5 del mes en curso, igual que la app) al número personal de Dayana (contacto `RS24xzNwHFqqmpRgcdNN`) y al de Gabriel (contacto `yAHIkuP0jkYiubQsrCsU`), con la operación `send-a-new-message`. Dayana lo autorizó sabiendo que el equipo puede leerlo en GoHighLevel; por eso es SOLO una vez al mes y solo con este formato:
-
-```
-*Control Financiero · cierre de <mes> (6/mm al 5/mm)*
-*El mes cerró:* ingresos $X · gastos $X · resultado $X.
-*Quedó por clasificar:* N movimientos por $X.
-*Necesito que me digan:*
-1. Dayana: …
-2. Gabriel: …
-*Ojo:* …
-```
-
-Sin saldos de cuentas, sin nombres de clientes y sin números de cuenta en ese mensaje. Máximo 6 preguntas. Si el envío falla, no reintentes más de una vez: dilo en el informe.
+3. **Una vez al mes, por GoHighLevel, SIN cifras (Dayana, 6/12/2026):** el día 6 sale un aviso fijo a Dayana (`RS24xzNwHFqqmpRgcdNN`) y a Gabriel (`yAHIkuP0jkYiubQsrCsU`): «Cierre del mes 📊 Ya cerró <mes> (6/mm al 5/mm). Pregúntale al Asistente DMA: "¿cómo cerró el mes pasado?" y "¿qué quedó por clasificar?"». En GoHighLevel lo lee todo el equipo: **nunca** montos, cantidades, nombres de clientes ni números de cuenta. El 6/12/2026 salió una vez con cifras y Dayana lo marcó como error. Los números los pide ella o Gabriel al asistente (`finanzas_semana` con `alcance="mes_anterior"`).
 
 ## Resumen diario por WhatsApp (descartado por ahora)
 
@@ -330,3 +318,10 @@ Todavía NO se envía: Dayana no quiere que salga por el WhatsApp de la Academy 
 - En la app es la casilla «Contar para el tope del mes siguiente» al editar el gasto. La base solo acepta un `fecha_tope` que sea día 6.
 - No lo hagas en un período cerrado (el sello lo bloquea) y anótalo en el informe: «Mercado del <fecha> cuenta para el tope de <mes>».
 - **El arriendo pagado por adelantado también (Dayana, 4/12).** El pago del arriendo a Varela (R002) hecho entre el **día 1 y el día 5** es el arriendo del mes que empieza: ponle `fecha_tope` = **día 6** de ese mes (por ejemplo, el pago del 1/12 → `fecha_tope` 2026-12-06). El tope del arriendo es $450 desde diciembre de 2026 (antes eran $300).
+
+## Cambios del 6/12/2026
+
+- **Supermercado chico = gasto personal.** R001 es solo el mercado grande (el de cada dos semanas, de unos $200–230; en la práctica, compras de supermercado de **$100 o más**). Las compras chicas en Megamaxi, Supermaxi, Super Aki, Tía, etc. (menos de $100) van a **R010 gastos personales**, ámbito personal.
+- **Niñera de Gael:** se le paga por transferencia desde el Banco Guayaquil Personal (aparece a nombre de Granda Paz). Es el gasto fijo «Cuidado de Gael (niñera Ángela)», R008: enlázalo con `gasto_fijo_id`.
+- **Gasto compartido que luego reintegran** (p. ej. comida entre varios): R010 personal; cuando devuelvan su parte, entra como R049 reembolso recibido (no cuenta como venta).
+- **Reintegro a un alumno** (comisiones u otro cobro de más): R045 reposiciones y reembolsos, ámbito empresarial.
