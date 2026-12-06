@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05",
+ "generado": "2026-12-06",
  "ventana_series_dias": 30,
  "fuente": "OpenReply — base propia (Postgres), solo lectura",
  "nota_privacidad": "Solo agregados. No se lee `commenterName`, ni `commentText`, ni `accessToken`. Ningún dato personal sale de la base.",
@@ -126,21 +126,21 @@
    "creada": "2026-12-03T15:43:30.36",
    "actualizada": "2026-12-03T15:43:30.36",
    "cuenta": "design_modeling_dg",
-   "enviados": 17,
+   "enviados": 18,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 1,
    "pendientes": 0,
    "primer_envio": "2026-12-03T15:47:21.472",
-   "ultimo_envio": "2026-12-05T14:56:30.056",
+   "ultimo_envio": "2026-12-06T00:29:47.783",
    "clics": 15,
    "clics_limpios": 15,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 0.88,
-   "ctr": 0.8824,
-   "lectura_clics": "15 clics limpios sobre 17 DM enviados (88%). Son aperturas, no personas: la misma persona puede contar varias veces."
+   "clics_por_dm": 0.83,
+   "ctr": 0.8333,
+   "lectura_clics": "15 clics limpios sobre 18 DM enviados (83%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmuc38lqr000004lhs407u63j",
@@ -306,6 +306,40 @@
    "lectura_clics": "7 clics limpios sobre 5 DM enviados — 1.4 clics por DM. Al haber MÁS clics que envíos esto NO es un porcentaje de conversión: son aperturas repetidas de la misma persona o el enlace circulando fuera del DM. (1 clics más son anteriores al 2026-09-15 y NO se cuentan: eran bots de vista previa.)"
   },
   {
+   "id": "cmx7q5dj0000204kubke7j5zw",
+   "nombre": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+   "palabras": [
+    "ZAPATA",
+    "ZAPATAS",
+    "SAPATA"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18028819124944289",
+   "post_url": "https://www.instagram.com/reel/Dgc1_nMqETe/",
+   "creada": "2026-12-03T15:43:31.26",
+   "actualizada": "2026-12-03T15:43:31.26",
+   "cuenta": "design_modeling_dg",
+   "enviados": 5,
+   "fallidos": 18,
+   "entregados_sin_confirmar": 1,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-12-03T15:47:23.635",
+   "ultimo_envio": "2026-12-05T23:57:34.064",
+   "clics": 2,
+   "clics_limpios": 2,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 0.4,
+   "ctr": 0.4,
+   "lectura_clics": "2 clics limpios sobre 5 DM enviados (40%). Son aperturas, no personas: la misma persona puede contar varias veces."
+  },
+  {
    "id": "cmud2sii4000004l601kw0av0",
    "nombre": "5 ERRORES REVIT",
    "palabras": [
@@ -337,40 +371,6 @@
    "clics_por_dm": 0.6,
    "ctr": 0.6,
    "lectura_clics": "3 clics limpios sobre 5 DM enviados (60%). Son aperturas, no personas: la misma persona puede contar varias veces."
-  },
-  {
-   "id": "cmx7q5dj0000204kubke7j5zw",
-   "nombre": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
-   "palabras": [
-    "ZAPATA",
-    "ZAPATAS",
-    "SAPATA"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18028819124944289",
-   "post_url": "https://www.instagram.com/reel/Dgc1_nMqETe/",
-   "creada": "2026-12-03T15:43:31.26",
-   "actualizada": "2026-12-03T15:43:31.26",
-   "cuenta": "design_modeling_dg",
-   "enviados": 4,
-   "fallidos": 18,
-   "entregados_sin_confirmar": 1,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-12-03T15:47:23.635",
-   "ultimo_envio": "2026-12-04T10:39:54.637",
-   "clics": 1,
-   "clics_limpios": 1,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 0.25,
-   "ctr": 0.25,
-   "lectura_clics": "1 clics limpios sobre 4 DM enviados (25%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmu7a81vd000004jkiwsba9dy",
@@ -997,21 +997,20 @@
    "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
   },
   {
-   "id": "cmx9hsppr000304l0mwjj19mr",
-   "nombre": "TU AÑO EN REVIT RESUMIDO NIVEL",
+   "id": "cmxawrbve000004i6hf2wc0mr",
+   "nombre": "TE DEVOLVIERON LA MEMORIA Y MEMORIA",
    "palabras": [
-    "NIVEL",
-    "NIBEL"
+    "MEMORIA"
    ],
    "casa_palabra_parcial": false,
    "cualquier_post": false,
    "dispara_con_dm": false,
    "exige_seguir": true,
    "activa": true,
-   "post_id": "18137528245753131",
-   "post_url": "https://www.instagram.com/p/DgiT53Okq89/",
-   "creada": "2026-12-04T21:25:15.951",
-   "actualizada": "2026-12-04T21:25:15.951",
+   "post_id": "17891761938690844",
+   "post_url": "https://www.instagram.com/p/DgkkZBWG7NR/",
+   "creada": "2026-12-05T21:11:51.77",
+   "actualizada": "2026-12-05T21:11:51.77",
    "cuenta": "design_modeling_dg",
    "enviados": 0,
    "fallidos": 0,
@@ -1194,6 +1193,40 @@
    "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
   },
   {
+   "id": "cmwwk0god000504l2o6cs3gfq",
+   "nombre": "NAVIDAD · Los jefes se fueron de vacaciones (4-dic al 5-ene)",
+   "palabras": [
+    "NAVIDAD",
+    "NABIDAD",
+    "NAVIDA"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": true,
+   "dispara_con_dm": false,
+   "exige_seguir": false,
+   "activa": true,
+   "post_id": null,
+   "post_url": null,
+   "creada": "2026-11-25T20:06:16.429",
+   "actualizada": "2026-12-04T14:31:22.005",
+   "cuenta": "design_modeling_dg",
+   "enviados": 0,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": null,
+   "ultimo_envio": null,
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 2,
+   "mide_clics": true,
+   "ctr": null,
+   "clics_por_dm": null,
+   "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
+  },
+  {
    "id": "cmwvanzxy000004jnrth2tel5",
    "nombre": "UN DATO QUE CASI NADIE NIVEL",
    "palabras": [
@@ -1227,22 +1260,21 @@
    "lectura_clics": "Mide clics, pero todavía no ha enviado ningún DM."
   },
   {
-   "id": "cmwwk0god000504l2o6cs3gfq",
-   "nombre": "NAVIDAD · Los jefes se fueron de vacaciones (4-dic al 5-ene)",
+   "id": "cmx9hsppr000304l0mwjj19mr",
+   "nombre": "TU AÑO EN REVIT RESUMIDO NIVEL",
    "palabras": [
-    "NAVIDAD",
-    "NABIDAD",
-    "NAVIDA"
+    "NIVEL",
+    "NIBEL"
    ],
    "casa_palabra_parcial": false,
-   "cualquier_post": true,
+   "cualquier_post": false,
    "dispara_con_dm": false,
-   "exige_seguir": false,
+   "exige_seguir": true,
    "activa": true,
-   "post_id": null,
-   "post_url": null,
-   "creada": "2026-11-25T20:06:16.429",
-   "actualizada": "2026-12-04T14:31:22.005",
+   "post_id": "18137528245753131",
+   "post_url": "https://www.instagram.com/p/DgiT53Okq89/",
+   "creada": "2026-12-04T21:25:15.951",
+   "actualizada": "2026-12-04T21:25:15.951",
    "cuenta": "design_modeling_dg",
    "enviados": 0,
    "fallidos": 0,
@@ -1254,7 +1286,7 @@
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
-   "enlaces_rastreados": 2,
+   "enlaces_rastreados": 1,
    "mide_clics": true,
    "ctr": null,
    "clics_por_dm": null,
@@ -1299,12 +1331,12 @@
    "palabra": "ACERO",
    "campana": "6 FORMAS DE UNIR UNA ACERO",
    "campana_activa": true,
-   "enviados": 17,
+   "enviados": 18,
    "fallidos": 0,
    "entregados_sin_confirmar": 0,
    "saltados": 1,
    "primer_envio": "2026-12-03T15:47:21.472",
-   "ultimo_envio": "2026-12-05T14:56:30.056"
+   "ultimo_envio": "2026-12-06T00:29:47.783"
   },
   {
    "palabra": "PARTE",
@@ -1373,6 +1405,17 @@
    "ultimo_envio": "2026-10-03T09:47:09.764"
   },
   {
+   "palabra": "ZAPATA",
+   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+   "campana_activa": true,
+   "enviados": 4,
+   "fallidos": 18,
+   "entregados_sin_confirmar": 1,
+   "saltados": 0,
+   "primer_envio": "2026-12-03T15:47:23.635",
+   "ultimo_envio": "2026-12-05T23:57:34.064"
+  },
+  {
    "palabra": "MEMORIA",
    "campana": "MEMORIA DE CÁLCULO",
    "campana_activa": true,
@@ -1382,17 +1425,6 @@
    "saltados": 1,
    "primer_envio": "2026-09-18T18:22:33.071",
    "ultimo_envio": "2026-09-18T19:08:42.001"
-  },
-  {
-   "palabra": "ZAPATA",
-   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
-   "campana_activa": true,
-   "enviados": 3,
-   "fallidos": 18,
-   "entregados_sin_confirmar": 1,
-   "saltados": 0,
-   "primer_envio": "2026-12-03T15:47:23.635",
-   "ultimo_envio": "2026-12-04T10:39:54.637"
   },
   {
    "palabra": "BIM",
@@ -1582,13 +1614,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AXiQWWxpY6bcqzMwK7kHutr]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:22.509"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=Ah87wmOEHLANAhyS8x8Im-4]",
    "veces": 1,
    "ultima_vez": "2026-11-24T00:42:10.762"
@@ -1603,16 +1628,9 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AR8_iuPrlel5z0sEB60wlGg]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A_3zoZarN6qMNac8ZTAInel]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:24.615"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AeXHOz6470fQmWeh3_hWHoL]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:21.73"
+   "ultima_vez": "2026-12-03T15:47:23.689"
   },
   {
    "estado": "FAILED",
@@ -1645,13 +1663,6 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AIkJyU3mPCU9OlHEiw6uFQE]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.225"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AxOgXodw43Uuebr5FSmADZ4]",
    "veces": 1,
    "ultima_vez": "2026-09-30T12:14:05.949"
@@ -1673,9 +1684,9 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A4l1rKOIIWDlwOygBJ3gAL3]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=Afka4dZZ_UMN139DgfWPXo5]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.689"
+   "ultima_vez": "2026-12-03T15:47:22.555"
   },
   {
    "estado": "FAILED",
@@ -1683,6 +1694,13 @@
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=ARyiexKEaFhf0gzVTBxZppt]",
    "veces": 1,
    "ultima_vez": "2026-09-24T02:23:54.339"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AxxEfISpc4mkCCzM9wOX8G4]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:21.73"
   },
   {
    "estado": "FAILED",
@@ -1729,16 +1747,23 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AN8IFWL-fImTXSi0bY6YRiT]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AjkqiF_4KQAk0uiXYB4dQWT]",
    "veces": 1,
-   "ultima_vez": "2026-09-30T21:27:08.002"
+   "ultima_vez": "2026-12-03T15:47:23.65"
   },
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=AkHS6FzNo4oSms1JUu7LfTb]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AX8eBET7hglrIelSyjIVITo]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.625"
+   "ultima_vez": "2026-12-03T15:47:21.489"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AN8IFWL-fImTXSi0bY6YRiT]",
+   "veces": 1,
+   "ultima_vez": "2026-09-30T21:27:08.002"
   },
   {
    "estado": "FAILED",
@@ -1753,20 +1778,6 @@
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=AnGw9kpxdlAxVz5QDJnDt7J]",
    "veces": 1,
    "ultima_vez": "2026-09-30T03:04:26.163"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AXunZ8lNP3rAGwd8f6Q2UOL]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:20.51"
-  },
-  {
-   "estado": "FAILED",
-   "pero_si_se_entrego": false,
-   "motivo": "MetaApiError 613: The rate limit has exceeded. Please retry again after some time (/v25.0/17841404048578200/messages) [code=613 sub=2534040 type=IGApiException trace=A2TuSbOkQbd8n2UC4wB4gvn]",
-   "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:23.226"
   },
   {
    "estado": "FAILED",
@@ -1788,6 +1799,13 @@
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AGJUNEv_ACnTUkLy9BLFLwN]",
    "veces": 1,
    "ultima_vez": "2026-12-03T15:47:19.185"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A_CjNLQU5Ja4Zm4UQPICskB]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:20.51"
   },
   {
    "estado": "FAILED",
@@ -1816,6 +1834,13 @@
    "motivo": "PermissionError 100: The action is invalid since it's not the thread owner. (/v25.0/17841404048578200/messages) [code=100 sub=2534037 type=IGApiException trace=Ahe010FLjh8y2MU9lT5znX3]",
    "veces": 1,
    "ultima_vez": "2026-09-30T11:44:38.646"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=Ag-aaDIhmOHzj_lYBK-NdKO]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:21.433"
   },
   {
    "estado": "FAILED",
@@ -1862,6 +1887,13 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AA6DD30_r8S4XRkTPNGkmrL]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.226"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=Acl13mykuaDG1Rhu9th4O9X]",
    "veces": 1,
    "ultima_vez": "2026-12-03T15:47:20.504"
@@ -1904,23 +1936,23 @@
   {
    "estado": "FAILED",
    "pero_si_se_entrego": false,
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=Av1k2r9bcNvuy2l1hL5buiu]",
+   "veces": 1,
+   "ultima_vez": "2026-12-03T15:47:23.225"
+  },
+  {
+   "estado": "FAILED",
+   "pero_si_se_entrego": false,
    "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AWK-jbXwIcXS0zPYsJgy6at]",
    "veces": 1,
    "ultima_vez": "2026-11-25T15:27:12.904"
   },
   {
    "estado": "FAILED",
-   "pero_si_se_entrego": true,
-   "motivo": "MetaApiError 1: An unknown error has occurred. (/v25.0/17841404048578200/messages) [code=1 sub=- type=OAuthException trace=AcFWhfypEeEPuN-HW5NVB-H]",
-   "veces": 1,
-   "ultima_vez": "2026-09-17T15:28:57.984"
-  },
-  {
-   "estado": "FAILED",
    "pero_si_se_entrego": false,
-   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=AcBtrCVCVe1GvpKom_BRRrR]",
+   "motivo": "MetaApiError -1: The comment you are trying to reply to, already has a reply. (/v25.0/17841404048578200/messages) [code=-1 sub=2534023 type=IGApiException trace=A2IpEFTdCrcE3fOxoNZIHis]",
    "veces": 1,
-   "ultima_vez": "2026-12-03T15:47:19.172"
+   "ultima_vez": "2026-12-03T15:47:21.951"
   }
  ],
  "enlaces": [
@@ -2024,17 +2056,6 @@
    "ultimo_clic": "2026-10-04T20:29:36.556"
   },
   {
-   "slug": "ciY8SNGNhg",
-   "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
-   "campana": "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
-   "clics": 3,
-   "clics_limpios": 3,
-   "clics_con_bots": 0,
-   "primer_clic": "2026-11-22T17:38:43.37",
-   "ultimo_clic": "2026-11-22T18:11:41.97"
-  },
-  {
    "slug": "gA3NsUkvVA",
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
@@ -2046,15 +2067,26 @@
    "ultimo_clic": "2026-11-20T03:33:14.225"
   },
   {
-   "slug": "cKgFa5DELA",
+   "slug": "ciY8SNGNhg",
    "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-memoria-calculo-form",
-   "campana": "MEMORIA VERIFICABLE",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
+   "campana": "ANTES DE PEDIRLE NADA COMPLEJO NIVEL",
+   "clics": 3,
+   "clics_limpios": 3,
+   "clics_con_bots": 0,
+   "primer_clic": "2026-11-22T17:38:43.37",
+   "ultimo_clic": "2026-11-22T18:11:41.97"
+  },
+  {
+   "slug": "m57n41lU_w",
+   "etiqueta": "Primary campaign link",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-calculadora-zapatas-form",
+   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
    "clics": 2,
    "clics_limpios": 2,
    "clics_con_bots": 0,
-   "primer_clic": "2026-09-26T19:49:30.98",
-   "ultimo_clic": "2026-09-26T23:13:05.414"
+   "primer_clic": "2026-12-03T23:01:54.923",
+   "ultimo_clic": "2026-12-05T23:58:08.044"
   },
   {
    "slug": "P1jZRzaqQw",
@@ -2068,15 +2100,26 @@
    "ultimo_clic": "2026-09-18T18:23:36.952"
   },
   {
-   "slug": "Om8QyP5Y-g",
+   "slug": "cKgFa5DELA",
    "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-calculadora-zapatas-form",
-   "campana": "TU ZAPATA NO FALLA POR ZAPATA",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-memoria-calculo-form",
+   "campana": "MEMORIA VERIFICABLE",
+   "clics": 2,
+   "clics_limpios": 2,
+   "clics_con_bots": 0,
+   "primer_clic": "2026-09-26T19:49:30.98",
+   "ultimo_clic": "2026-09-26T23:13:05.414"
+  },
+  {
+   "slug": "7cYeDl_HhQ",
+   "etiqueta": "Primary campaign link",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
+   "campana": "IA EN VIVO NIVEL",
    "clics": 1,
    "clics_limpios": 1,
    "clics_con_bots": 0,
-   "primer_clic": "2026-11-24T01:52:14.092",
-   "ultimo_clic": "2026-11-24T01:52:14.092"
+   "primer_clic": "2026-11-18T20:21:36.158",
+   "ultimo_clic": "2026-11-18T20:21:36.158"
   },
   {
    "slug": "T-7xnWGVLA",
@@ -2123,17 +2166,6 @@
    "ultimo_clic": "2026-11-20T01:01:18.273"
   },
   {
-   "slug": "m57n41lU_w",
-   "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-calculadora-zapatas-form",
-   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
-   "clics": 1,
-   "clics_limpios": 1,
-   "clics_con_bots": 0,
-   "primer_clic": "2026-12-03T23:01:54.923",
-   "ultimo_clic": "2026-12-03T23:01:54.923"
-  },
-  {
    "slug": "G3EoWg2h5w",
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-guia-revit-chatgpt-form",
@@ -2145,21 +2177,21 @@
    "ultimo_clic": "2026-10-07T19:23:51.406"
   },
   {
-   "slug": "7cYeDl_HhQ",
+   "slug": "Om8QyP5Y-g",
    "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
-   "campana": "IA EN VIVO NIVEL",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-calculadora-zapatas-form",
+   "campana": "TU ZAPATA NO FALLA POR ZAPATA",
    "clics": 1,
    "clics_limpios": 1,
    "clics_con_bots": 0,
-   "primer_clic": "2026-11-18T20:21:36.158",
-   "ultimo_clic": "2026-11-18T20:21:36.158"
+   "primer_clic": "2026-11-24T01:52:14.092",
+   "ultimo_clic": "2026-11-24T01:52:14.092"
   },
   {
-   "slug": "NmaOOyeUuw",
+   "slug": "mezAQLYIJg",
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
-   "campana": "QUE CONECTES UNA IA A NIVEL",
+   "campana": "TEST · Test de nivel BIM (reel Revit ≠ BIM, dic-2026)",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
@@ -2167,10 +2199,10 @@
    "ultimo_clic": null
   },
   {
-   "slug": "yedM7SSfSw",
-   "etiqueta": "Hacer el test",
+   "slug": "NmaOOyeUuw",
+   "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
-   "campana": "MÁSTER · Máster por bloques, agendar (dic-2026)",
+   "campana": "QUE CONECTES UNA IA A NIVEL",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
@@ -2189,10 +2221,10 @@
    "ultimo_clic": null
   },
   {
-   "slug": "F8YRcsiBqA",
-   "etiqueta": "Primary campaign link",
-   "destino": "https://drive.google.com/file/d/1K0cRiCofWt__tw-Yge21nJ2Wg25EpHlC/view?usp=sharing",
-   "campana": "TEMARIO · Especialización en Acero (dic-2026)",
+   "slug": "yedM7SSfSw",
+   "etiqueta": "Hacer el test",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
+   "campana": "MÁSTER · Máster por bloques, agendar (dic-2026)",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
@@ -2200,10 +2232,10 @@
    "ultimo_clic": null
   },
   {
-   "slug": "-UDNcxnVAg",
+   "slug": "F8YRcsiBqA",
    "etiqueta": "Primary campaign link",
-   "destino": "https://designmodelingacademy.com/es/especializacion/diseno-estructural-bim-acero",
-   "campana": "TUTOR IA ACERO",
+   "destino": "https://drive.google.com/file/d/1K0cRiCofWt__tw-Yge21nJ2Wg25EpHlC/view?usp=sharing",
+   "campana": "TEMARIO · Especialización en Acero (dic-2026)",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
@@ -2266,10 +2298,10 @@
    "ultimo_clic": null
   },
   {
-   "slug": "4oDcin74HQ",
-   "etiqueta": "Hablar por WhatsApp",
-   "destino": "https://wa.me/593984372010",
-   "campana": "NAVIDAD · Los jefes se fueron de vacaciones (4-dic al 5-ene)",
+   "slug": "-UDNcxnVAg",
+   "etiqueta": "Primary campaign link",
+   "destino": "https://designmodelingacademy.com/es/especializacion/diseno-estructural-bim-acero",
+   "campana": "TUTOR IA ACERO",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
@@ -2299,21 +2331,10 @@
    "ultimo_clic": null
   },
   {
-   "slug": "H8LTdNs8bQ",
+   "slug": "ID8lnuxWIw",
    "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-verificacion-acero-form",
-   "campana": "UNIONES EN ACERO Y PARA ACERO",
-   "clics": 0,
-   "clics_limpios": 0,
-   "clics_con_bots": 0,
-   "primer_clic": null,
-   "ultimo_clic": null
-  },
-  {
-   "slug": "NgpKsR0L_g",
-   "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos",
-   "campana": "NAVIDAD · Los jefes se fueron de vacaciones (4-dic al 5-ene)",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-memoria-calculo-form",
+   "campana": "TE DEVOLVIERON LA MEMORIA Y MEMORIA",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
@@ -2332,10 +2353,32 @@
    "ultimo_clic": null
   },
   {
-   "slug": "mezAQLYIJg",
+   "slug": "NgpKsR0L_g",
    "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
-   "campana": "TEST · Test de nivel BIM (reel Revit ≠ BIM, dic-2026)",
+   "destino": "https://funnel.dgdesignmodeling.com/promo-navidad-descuentos-cursos",
+   "campana": "NAVIDAD · Los jefes se fueron de vacaciones (4-dic al 5-ene)",
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "primer_clic": null,
+   "ultimo_clic": null
+  },
+  {
+   "slug": "4oDcin74HQ",
+   "etiqueta": "Hablar por WhatsApp",
+   "destino": "https://wa.me/593984372010",
+   "campana": "NAVIDAD · Los jefes se fueron de vacaciones (4-dic al 5-ene)",
+   "clics": 0,
+   "clics_limpios": 0,
+   "clics_con_bots": 0,
+   "primer_clic": null,
+   "ultimo_clic": null
+  },
+  {
+   "slug": "H8LTdNs8bQ",
+   "etiqueta": "Primary campaign link",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-verificacion-acero-form",
+   "campana": "UNIONES EN ACERO Y PARA ACERO",
    "clics": 0,
    "clics_limpios": 0,
    "clics_con_bots": 0,
@@ -2429,6 +2472,11 @@
    "fecha": "2026-12-04",
    "clics": 7,
    "limpio": true
+  },
+  {
+   "fecha": "2026-12-05",
+   "clics": 1,
+   "limpio": true
   }
  ],
  "envios_por_dia": [
@@ -2498,15 +2546,14 @@
   },
   {
    "fecha": "2026-12-05",
-   "enviados": 3
+   "enviados": 4
+  },
+  {
+   "fecha": "2026-12-06",
+   "enviados": 1
   }
  ],
  "seguidores": [
-  {
-   "cuenta": "design_modeling_dg",
-   "fecha": "2026-11-05",
-   "seguidores": 81982
-  },
   {
    "cuenta": "design_modeling_dg",
    "fecha": "2026-11-06",
@@ -2716,8 +2763,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 998,
-    "bot_nuevos_7d": 42
+    "bot_total": 1003,
+    "bot_nuevos_7d": 46
    },
    "CHATGPT": {
     "publicados": [
@@ -2739,7 +2786,7 @@
     ],
     "en_borrador": [],
     "bot_total": 245,
-    "bot_nuevos_7d": 7
+    "bot_nuevos_7d": 6
    },
    "DYNAMO": {
     "publicados": [
@@ -2764,7 +2811,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-12-05T07:43Z"
+  "embudo_generado": "2026-12-05T17:12Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -2777,8 +2824,8 @@
     "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
     "TU ZAPATA NO FALLA POR ZAPATA"
    ],
-   "dms_enviados": 11,
-   "lectura": "Viva: 11 DM enviados."
+   "dms_enviados": 12,
+   "lectura": "Viva: 12 DM enviados."
   },
   {
    "palabra": "ACERO",
@@ -2790,8 +2837,8 @@
     "NAVE ACERO 5 VERIFICACIONES",
     "UNIONES EN ACERO Y PARA ACERO"
    ],
-   "dms_enviados": 20,
-   "lectura": "Viva: 20 DM enviados."
+   "dms_enviados": 21,
+   "lectura": "Viva: 21 DM enviados."
   },
   {
    "palabra": "NIVEL",
@@ -2807,9 +2854,9 @@
     "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL",
     "BIM PERU NIVEL",
     "QUE CONECTES UNA IA A NIVEL",
-    "TU AÑO EN REVIT RESUMIDO NIVEL",
     "LLEVAS AÑOS EN BIM Y NIVEL",
-    "UN DATO QUE CASI NADIE NIVEL"
+    "UN DATO QUE CASI NADIE NIVEL",
+    "TU AÑO EN REVIT RESUMIDO NIVEL"
    ],
    "dms_enviados": 4,
    "lectura": "Viva: 4 DM enviados."
@@ -2832,7 +2879,8 @@
     "MEMORIA · carrusel Te devolvieron la memoria (25-nov)",
     "MEMORIA VERIFICABLE copy",
     "MEMORIA VERIFICABLE",
-    "MEMORIA DE CÁLCULO"
+    "MEMORIA DE CÁLCULO",
+    "TE DEVOLVIERON LA MEMORIA Y MEMORIA"
    ],
    "dms_enviados": 85,
    "lectura": "Viva: 85 DM enviados."
@@ -3025,9 +3073,9 @@
     "LO MÍNIMO VIABLE PARA GESTIONAR NIVEL",
     "BIM PERU NIVEL",
     "QUE CONECTES UNA IA A NIVEL",
-    "TU AÑO EN REVIT RESUMIDO NIVEL",
     "LLEVAS AÑOS EN BIM Y NIVEL",
-    "UN DATO QUE CASI NADIE NIVEL"
+    "UN DATO QUE CASI NADIE NIVEL",
+    "TU AÑO EN REVIT RESUMIDO NIVEL"
    ],
    "dms_enviados": 0,
    "lectura": "Montada y activa, pero todavía no ha disparado ni una vez."
