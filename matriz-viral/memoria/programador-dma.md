@@ -468,3 +468,8 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
   - Portada de un reel por API: va en `media[0].thumbnail` al crear y GoHighLevel la guarda en el campo `thumbnail` de la publicación.
   - `subir_img.py` lee `img_local.json` del directorio actual si no hay `PROG_DIR`: para correrlo desde la raíz del repo se dejó ahí el `img_local.json` un momento y luego se movió a la carpeta de trabajo.
   - Sigue pendiente: Threads vencido en GHL; los avisos de las 7:12 y 9:04 (ver arriba), y ahora también el del 22-dic, que dice «Reel que graba Gabriel, falta el video» y ya está programado; comunidades de WhatsApp sin los Acero.
+
+## Regla de historias a mano (Dayana, 7-dic-2026)
+- **Ningún cuadro que va DESPUÉS de uno que Dayana sube a mano se programa a hora fija.** Queda en BORRADOR en GoHighLevel (Instagram) y se suelta solo cuando se comprueba que el suyo ya salió: se lanza `historias.yml` (ref rama de trabajo), se cuentan en `historias.json` las historias de Instagram publicadas ese día y, si ya están, se reprograma el cuadro para dentro de 3 minutos. Si no, un WhatsApp corto a Dayana (una vez) y nueva comprobación cada 30 min hasta las 19:00; si no sale, no se publica.
+- Aplicado el 7-dic a: 8-dic cuadros 2 y 3, 9-dic cuadro 3, 11-dic cuadro 4 (Instagram). Facebook no se toca (ahí Dayana no sube cuadros).
+- **Del 12-dic al 4-ene Dayana está de vacaciones:** solo historias que salen solas (sin stickers, sin cuadros a mano). Interacción con texto («Respóndeme PALABRA», «Responde 1, 2 o 3») y la respuesta en un cuadro posterior.
