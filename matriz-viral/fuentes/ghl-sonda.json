@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04",
+  "generado": "2026-12-07",
   "location": "nkKbOarn5IwHeMv48uY9",
   "nota": "Sonda: comprueba QUE endpoints responden con nuestro token. No baja datos de negocio. Lo importante es si abren 'cursos · productos' y 'membresias': ahi vive el progreso de los alumnos, que Windsor NO expone.",
   "resultados": {
@@ -184,7 +184,7 @@
     "pagos · transacciones": {
       "ok": true,
       "http": 200,
-      "registros": 494,
+      "registros": 495,
       "claves": [
         "data",
         "totalCount",
@@ -194,17 +194,17 @@
     },
     "v1 · contactos": {
       "ok": false,
-      "http": 401,
-      "detalle": "{\"msg\":\"Api key is invalid.\"}",
-      "lectura": "el token no autentica aquí",
+      "http": 503,
+      "detalle": "no healthy upstream",
+      "lectura": null,
       "bloqueo_cloudflare": false,
       "ruta": "/contacts/?limit=1"
     },
     "v1 · pipelines": {
       "ok": false,
-      "http": 401,
-      "detalle": "{\"msg\":\"Api key is invalid.\"}",
-      "lectura": "el token no autentica aquí",
+      "http": 503,
+      "detalle": "no healthy upstream",
+      "lectura": null,
       "bloqueo_cloudflare": false,
       "ruta": "/pipelines/"
     }
@@ -1246,17 +1246,17 @@
       },
       "lista v1": {
         "ok": false,
-        "http": 401,
-        "detalle": "{\"msg\":\"Api key is invalid.\"}",
-        "lectura": "el token no autentica aquí",
+        "http": 503,
+        "detalle": "no healthy upstream",
+        "lectura": null,
         "bloqueo_cloudflare": false,
         "ruta": "/workflows/"
       },
       "detalle v1": {
         "ok": false,
-        "http": 404,
-        "detalle": "{\"msg\":\"Not found\"}",
-        "lectura": "la ruta no existe en la API (no es cuestión de permisos)",
+        "http": 503,
+        "detalle": "no healthy upstream",
+        "lectura": null,
         "bloqueo_cloudflare": false,
         "ruta": "/workflows/9d19091c-0736-47b5-801a-76ac64ff0736"
       }
