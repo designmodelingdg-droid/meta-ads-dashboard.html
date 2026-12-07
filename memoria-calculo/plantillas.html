@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plantillas de memoria de cálculo · Design Modeling Academy</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;600;700;800;900&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  Página de las dos plantillas (Word y Excel) de la guía de memoria de cálculo.
+
+  Por qué existe (7-dic-2026): un lead que llegó por Messenger no pudo bajar
+  el Word ni el Excel desde el celular. El navegador interno de Facebook,
+  Messenger e Instagram no descarga .docx ni .xlsx. Esta página da tres
+  salidas por archivo, de la que funciona en cualquier sitio a la que pide
+  un navegador de verdad:
+    1. VER en línea  → visor de Microsoft Office (es una página web: abre
+                        también dentro de Facebook/Instagram).
+    2. PDF           → versión de solo lectura (scripts/build_memoria_pdf.py).
+    3. DESCARGAR     → el archivo editable, enlace directo.
+  Y un aviso, solo dentro de los navegadores internos, para abrirla fuera.
+
+  Con ?app=1 se fuerza el aviso (para probarlo desde una computadora).
+-->
+<style>
+  :root{
+    --navy:#003e5c; --navy2:#001e30; --azul-medio:#0a5a80;
+    --orange:#ca7520; --orange-d:#e8a04a; --orange-p:#f7e8cc;
+    --crema:#fafaf7; --ink:#333; --ink2:#5a6b7b; --line:#e5e7eb; --ok:#1e9e6a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:var(--crema);line-height:1.6;-webkit-text-size-adjust:100%}
+  h1,h2,h3{font-family:'Overpass',sans-serif;line-height:1.2;text-wrap:balance}
+  .wrap{max-width:640px;margin:0 auto;padding:0 16px}
+
+  .top{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff;text-align:center;padding:34px 0 44px}
+  .top img{height:40px;margin-bottom:12px;filter:brightness(0) invert(1)}
+  .top .eyebrow{display:block;font-family:'Overpass',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--orange-d)}
+  .top h1{font-size:clamp(1.55rem,6vw,2.2rem);font-weight:800;margin:10px 0 8px}
+  .top p{color:#c3d1dc;font-size:1rem}
+
+  /* Aviso del navegador interno: solo se muestra dentro de FB/IG/Messenger */
+  .app{background:#fff7ea;border:2px solid var(--orange);border-radius:14px;padding:18px 18px 16px;margin:-24px 0 0;position:relative;z-index:2;box-shadow:0 14px 34px rgba(0,62,92,.14)}
+  .app[hidden]{display:none}
+  .app h2{font-size:1.06rem;color:#7a4a10;margin-bottom:6px}
+  .app p{font-size:.95rem;color:#5c3a0e}
+  .app .pasos{margin:10px 0 12px;padding-left:0;list-style:none;font-size:.95rem;color:#5c3a0e}
+  .app .pasos li{display:grid;grid-template-columns:28px 1fr;gap:6px;margin-bottom:6px}
+  .app .pasos b.num{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;font-family:'Overpass',sans-serif;font-size:.78rem}
+  .menu{display:inline-block;background:#fff;border:1px solid #e6c48f;border-radius:6px;padding:0 7px;font-weight:800;letter-spacing:.06em}
+  .app .acciones{display:grid;gap:8px}
+  .app button,.app a.btn{display:block;width:100%;min-height:48px;padding:12px 14px;border-radius:10px;border:0;font-family:'Overpass',sans-serif;font-weight:800;font-size:.98rem;text-align:center;text-decoration:none;cursor:pointer}
+  .app a.btn{background:var(--navy);color:#fff}
+  .app button{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+  .app .ok{font-size:.85rem;color:var(--ok);font-weight:700;margin-top:6px;min-height:1.2em;text-align:center}
+  .app .url{width:100%;margin-top:8px;padding:10px;border:1px solid #e6c48f;border-radius:8px;font-size:.85rem;color:var(--ink);background:#fff}
+  .app .url[hidden]{display:none}
+
+  main{padding:22px 0 30px}
+  .sinapp{margin-top:-24px}
+  .card{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,62,92,.10);padding:22px 18px;margin-top:18px;scroll-margin-top:16px}
+  .card .tipo{display:inline-block;font-family:'Overpass',sans-serif;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:99px;margin-bottom:10px}
+  .card.word .tipo{background:#e6eef8;color:#1f4f8f}
+  .card.excel .tipo{background:#e3f2ea;color:#17683f}
+  .card h2{font-size:1.22rem;color:var(--navy);margin-bottom:6px}
+  .card p.d{font-size:.93rem;color:var(--ink2);margin-bottom:16px}
+
+  .b{display:flex;align-items:center;gap:12px;min-height:58px;padding:12px 16px;border-radius:12px;text-decoration:none;font-family:'Overpass',sans-serif;font-weight:800;font-size:1.02rem;margin-bottom:10px;line-height:1.25}
+  .b small{display:block;font-family:'Nunito',sans-serif;font-weight:600;font-size:.8rem;opacity:.85;margin-top:2px}
+  .b .ic{flex:0 0 30px;font-size:1.35rem;text-align:center}
+  .b.ver{background:var(--orange);color:#fff}
+  .b.ver:hover{background:var(--orange-d)}
+  .b.pdf{background:#eef2f6;color:var(--navy)}
+  .b.pdf:hover{background:#e2e9f0}
+  .b.bajar{background:#fff;color:var(--navy);border:2px solid #cfd9e3}
+  .b.bajar:hover{border-color:var(--navy)}
+
+  .nota{background:#fff;border-left:3px solid var(--azul-medio);border-radius:0 10px 10px 0;padding:14px 16px;margin-top:22px;font-size:.9rem;color:var(--ink2)}
+  .nota b{color:var(--navy)}
+  .nota ul{margin:6px 0 0 18px}
+  .nota li{margin-bottom:4px}
+
+  .ayuda{text-align:center;margin-top:22px;font-size:.92rem;color:var(--ink2)}
+  .ayuda a{color:var(--navy);font-weight:700}
+
+  footer{background:var(--navy2);color:#8fa2b3;padding:28px 0;font-size:.8rem;text-align:center;line-height:1.7;margin-top:30px}
+  footer a{color:var(--orange-d)}
+  .disc{margin:0 auto 10px;font-size:.77rem;color:#7f93a4}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <img src="https://assets.cdn.filesafe.space/nkKbOarn5IwHeMv48uY9/media/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling Academy">
+  <span class="eyebrow">Memoria de cálculo · gratis</span>
+  <h1>Tus dos plantillas</h1>
+  <p>Ábrelas aquí mismo en el celular, o bájalas para editarlas.</p>
+</div></div>
+
+<div class="wrap">
+
+  <!-- Solo dentro de Facebook, Messenger o Instagram -->
+  <div class="app" id="avisoApp" hidden role="note">
+    <h2>Estás dentro de <span id="appNombre">Facebook</span>: desde aquí no se descargan archivos</h2>
+    <p>Los botones <b>«Ver en el celular»</b> sí funcionan aquí. Para <b>descargar</b> el Word o el Excel, abre esta página en tu navegador:</p>
+    <ol class="pasos">
+      <li><b class="num">1</b><span>Toca <span class="menu" id="appMenu">⋮</span> arriba a la derecha.</span></li>
+      <li><b class="num">2</b><span>Elige <b>«Abrir en el navegador»</b> <span id="appNav">(o «Abrir en Chrome»)</span>.</span></li>
+    </ol>
+    <div class="acciones">
+      <a class="btn" id="btnFuera" href="#" hidden>Abrir en el navegador</a>
+      <button type="button" id="btnCopiar">Copiar el enlace de esta página</button>
+    </div>
+    <input class="url" id="urlPagina" readonly hidden aria-label="Enlace de esta página">
+    <div class="ok" id="copiado" aria-live="polite"></div>
+  </div>
+
+  <main id="contenido">
+
+    <div class="card word" id="word">
+      <span class="tipo">Word · .docx</span>
+      <h2>Plantilla de memoria de cálculo</h2>
+      <p class="d">Las 12 secciones en orden, con el texto de apoyo dentro de cada una y la convención de figuras y tablas.</p>
+
+      <a class="b ver" id="verWord" href="#" target="_blank" rel="noopener">
+        <span class="ic">👁</span><span>Ver en el celular<small>Se abre en el navegador · sin instalar nada</small></span>
+      </a>
+      <a class="b pdf" id="pdfWord" href="./Plantilla-Memoria-de-Calculo-DMA.pdf" target="_blank" rel="noopener">
+        <span class="ic">📄</span><span>Abrir en PDF<small>Solo lectura · 7 páginas</small></span>
+      </a>
+      <a class="b bajar" id="bajarWord" href="./Plantilla-Memoria-de-Calculo-DMA.docx" download>
+        <span class="ic">⬇</span><span>Descargar el Word editable<small>Plantilla-Memoria-de-Calculo-DMA.docx · 16 KB</small></span>
+      </a>
+    </div>
+
+    <div class="card excel" id="excel">
+      <span class="tipo">Excel · .xlsx</span>
+      <h2>Hoja de resumen de verificaciones</h2>
+      <p class="d">Estado límite último y de servicio. Escribes solicitación, resistencia y límite; la hoja calcula el ratio y marca CUMPLE / NO CUMPLE.</p>
+
+      <a class="b ver" id="verExcel" href="#" target="_blank" rel="noopener">
+        <span class="ic">👁</span><span>Ver en el celular<small>Se abre en el navegador · sin instalar nada</small></span>
+      </a>
+      <a class="b pdf" id="pdfExcel" href="./Resumen-Verificaciones-DMA.pdf" target="_blank" rel="noopener">
+        <span class="ic">📄</span><span>Abrir en PDF<small>Solo lectura · 3 hojas</small></span>
+      </a>
+      <a class="b bajar" id="bajarExcel" href="./Resumen-Verificaciones-DMA.xlsx" download>
+        <span class="ic">⬇</span><span>Descargar el Excel editable<small>Resumen-Verificaciones-DMA.xlsx · 9 KB</small></span>
+      </a>
+    </div>
+
+    <div class="nota">
+      <b>Para editarlas desde el celular</b>
+      <ul>
+        <li>Descárgalas desde el navegador del teléfono (Chrome o Safari), no desde Facebook ni Instagram.</li>
+        <li>Ábrelas con la app de <b>Word</b> y de <b>Excel</b>, o con <b>Google Docs</b> y <b>Hojas de cálculo</b>. Las fórmulas del Excel funcionan en las dos.</li>
+        <li>Para trabajar la memoria completa, mejor en la computadora: guarda esta página y ábrela allí.</li>
+      </ul>
+    </div>
+
+    <p class="ayuda">¿Aun así no se abre? <a href="https://wa.me/593984372010?text=Hola%2C%20no%20puedo%20abrir%20las%20plantillas%20de%20la%20memoria%20de%20c%C3%A1lculo" target="_blank" rel="noopener">Escríbenos por WhatsApp</a> y te las mandamos.</p>
+  </main>
+</div>
+
+<footer><div class="wrap">
+  <p class="disc"><b>Plantillas de estructura documental.</b> No son un método de cálculo ni una norma. No sustituyen el criterio ni la responsabilidad del ingeniero que firma la memoria. La normativa aplicable y todos los valores de diseño los determina el profesional responsable del proyecto. No es una certificación ni un diploma.</p>
+  <p>Design Modeling Academy · <a href="https://www.dgdesignmodeling.com" target="_blank" rel="noopener">dgdesignmodeling.com</a></p>
+</div></footer>
+
+<script>
+/* URL_BASE absoluta: el visor de Office necesita la dirección pública del
+   archivo, y esta página también puede abrirse desde dentro de un marco. */
+const URL_BASE = 'https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/memoria-calculo/';
+const ARCHIVOS = {
+  Word:  'Plantilla-Memoria-de-Calculo-DMA.docx',
+  Excel: 'Resumen-Verificaciones-DMA.xlsx'
+};
+
+/* 1. «Ver en el celular» → visor en línea de Microsoft Office. Es una página
+      web normal: funciona también dentro del navegador de Facebook/Instagram,
+      donde las descargas no. */
+/* Word va por embed.aspx y Excel por view.aspx: probado el 7-dic-2026 en
+   teléfono emulado, view.aspx del Word salta a la versión móvil (mWord) y
+   se queda en blanco; embed.aspx muestra las 7 páginas. En Excel las dos
+   funcionan y view.aspx trae las pestañas de las tres hojas. */
+const VISOR = {
+  Word:  'https://view.officeapps.live.com/op/embed.aspx?src=',
+  Excel: 'https://view.officeapps.live.com/op/view.aspx?src='
+};
+Object.keys(ARCHIVOS).forEach(function(k){
+  var abs = URL_BASE + ARCHIVOS[k];
+  document.getElementById('ver' + k).href = VISOR[k] + encodeURIComponent(abs);
+  /* Los enlaces de descarga y PDF van absolutos por si esta página se pega
+     en otro sitio (GHL) donde las rutas relativas no llevan al repositorio. */
+  document.getElementById('bajar' + k).href = abs;
+  document.getElementById('pdf' + k).href = abs.replace(/\.(docx|xlsx)$/, '.pdf');
+});
+
+/* 2. El aviso, solo dentro de los navegadores internos. */
+(function(){
+  var ua = navigator.userAgent || '';
+  var forzado = /[?&]app=1\b/.test(location.search);
+  var interno = /FBAN|FBAV|FB_IAB|FB4A|FBIOS|Instagram|Messenger|Orca-Android|LinkedInApp|BytedanceWebview|musical_ly|TikTok/i.test(ua);
+  if (!interno && !forzado) return;
+
+  var ios = /iPhone|iPad|iPod/i.test(ua);
+  var android = /Android/i.test(ua);
+  var nombre = /Instagram/i.test(ua) ? 'Instagram'
+             : /Messenger|Orca-Android/i.test(ua) ? 'Messenger'
+             : /LinkedInApp/i.test(ua) ? 'LinkedIn'
+             : /TikTok|musical_ly|Bytedance/i.test(ua) ? 'TikTok'
+             : 'Facebook';
+  document.getElementById('appNombre').textContent = nombre;
+  if (ios) {
+    document.getElementById('appMenu').textContent = '···';
+    document.getElementById('appNav').textContent = '(o «Abrir en navegador externo»)';
+  }
+
+  /* Sin el #ancla: en el intent de Android, un # de más rompe el «#Intent». */
+  var aqui = (location.origin + location.pathname + location.search)
+               .replace(/([?&])app=1&?/, '$1').replace(/[?&]$/, '');
+  var fuera = document.getElementById('btnFuera');
+  if (android) {
+    /* En Android el navegador interno sí entiende un intent hacia Chrome.
+       Si Chrome no está, cae a la misma página. */
+    var sinEsquema = aqui.replace(/^https?:\/\//, '');
+    fuera.href = 'intent://' + sinEsquema + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(aqui) + ';end';
+    fuera.textContent = 'Abrir en Chrome';
+    fuera.hidden = false;
+  } else if (ios) {
+    /* iOS 17 o superior abre Safari con este esquema. En versiones viejas no
+       hace nada; por eso los dos pasos de arriba quedan siempre visibles. */
+    fuera.href = 'x-safari-' + aqui;
+    fuera.textContent = 'Abrir en Safari';
+    fuera.hidden = false;
+  }
+
+  var aviso = document.getElementById('avisoApp');
+  aviso.hidden = false;
+  document.getElementById('contenido').classList.add('conapp');
+
+  var campo = document.getElementById('urlPagina');
+  var msg = document.getElementById('copiado');
+  document.getElementById('btnCopiar').addEventListener('click', function(){
+    function aMano(){
+      campo.value = aqui; campo.hidden = false; campo.focus(); campo.select();
+      try { document.execCommand('copy'); msg.textContent = 'Enlace copiado. Pégalo en Chrome o Safari.'; }
+      catch(e){ msg.textContent = 'Mantén pulsado el enlace de arriba y copia.'; }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(aqui).then(function(){
+        msg.textContent = 'Enlace copiado. Pégalo en Chrome o Safari.';
+      }, aMano);
+    } else { aMano(); }
+  });
+})();
+
+/* Sin aviso, las tarjetas suben al hueco del encabezado. */
+if (document.getElementById('avisoApp').hidden) {
+  document.getElementById('contenido').classList.add('sinapp');
+}
+</script>
+</body>
+</html>
