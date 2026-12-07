@@ -8,7 +8,78 @@ Gracias   …/memoria-calculo/gracias-agenda.html
 La guía   …/memoria-calculo/guia.html?acceso=dm2026
 Word      …/memoria-calculo/Plantilla-Memoria-de-Calculo-DMA.docx
 Excel     …/memoria-calculo/Resumen-Verificaciones-DMA.xlsx
+Plantillas (ver · PDF · descargar)   …/memoria-calculo/plantillas.html
 ```
+
+> **Para mandar las plantillas a alguien, se manda `plantillas.html`, no el
+> .docx ni el .xlsx sueltos.** Ver la sección siguiente.
+
+---
+
+## 7-dic-2026 · «No puedo descargar el Word ni el Excel desde el celular»
+
+Un lead que llegó por **Messenger** no pudo bajar las plantillas. Los archivos
+estaban bien (responden 200). Lo que falla es el camino:
+
+1. **El navegador interno de Facebook, Messenger e Instagram no descarga
+   .docx ni .xlsx.** En Android el toque no hace nada; en iPhone sale una
+   página en blanco. Quien abre el enlace desde el DM está dentro de ese
+   navegador.
+2. **La página de gracias viva en GHL no tiene botón de Word ni de Excel**:
+   solo «Abrir la guía», que lleva al campus. Y la guía decía «se descargan
+   desde la misma página en la que entraste», que en el camino real no es
+   verdad. Lo único que traía los dos enlaces era el correo de acceso.
+
+### Qué se cambió (GitHub Pages: sale en vivo al hacer merge)
+
+| Archivo | Cambio |
+|---|---|
+| `plantillas.html` (nueva) | Por archivo: **Ver en el celular** (visor en línea de Office, que sí abre dentro de Facebook/Instagram), **PDF** de solo lectura y **Descargar** el editable. Dentro de FB/IG/Messenger muestra un aviso: «Toca ⋮ / ··· y elige Abrir en el navegador», con botón «Abrir en Chrome» (Android) o «Abrir en Safari» (iPhone, iOS 17+) y «Copiar el enlace». Con `?app=1` se fuerza el aviso para probarlo desde la computadora. |
+| `Plantilla-Memoria-de-Calculo-DMA.pdf`, `Resumen-Verificaciones-DMA.pdf` (nuevos) | Salen de los mismos .docx/.xlsx con `python3 scripts/build_memoria_pdf.py`. **Si cambia la plantilla, se vuelve a correr.** |
+| `guia.html` | La sección «La plantilla» trae dos botones a `plantillas.html`. Como la lección del campus muestra esta guía por iframe, **el campus queda arreglado solo** al publicar. |
+| `gracias-agenda.html` / `ghl-gracias.html` | Los botones de Word y Excel llevan a `plantillas.html` en vez de al archivo suelto. |
+| `index.html` / `ghl-landing.html` | La FAQ de formato dice que se ven en el celular, en PDF o se descargan. |
+
+### Lo que hay que pegar en GoHighLevel (no se puede desde el repositorio)
+
+**1. La página de gracias viva** — `funnel.dgdesignmodeling.com/acceso-gratis-memoria-calculo-gracias`
+
+Abrir el elemento **Custom Code** de esa página y, justo **después** de esta
+línea (está debajo del botón «Abrir la guía»):
+
+```html
+<p class="btn-note">Se abre en el Campus Design Modeling Academy &middot; También te enviamos el acceso al correo</p>
+```
+
+pegar el contenido entero de **`memoria-calculo/ghl-gracias-bloque-plantillas.html`**.
+Guardar y **publicar**. Añade dos botones blancos, «Plantilla en Word» y «Hoja
+de verificaciones en Excel», que llevan a `plantillas.html`. No toca nada más
+de la página.
+
+**2. El correo «✅Acceso Memoria de Cálculo»** (id `6aa309166f9d413fbe682c10`)
+
+Cambiar el destino de los dos enlaces:
+
+| Texto del enlace | Nuevo destino |
+|---|---|
+| Descargar la plantilla de memoria en Word | `https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/memoria-calculo/plantillas.html#word` |
+| Descargar la hoja de cálculo en Excel | `https://designmodelingdg-droid.github.io/meta-ads-dashboard.html/memoria-calculo/plantillas.html#excel` |
+
+Si el texto se puede tocar, mejor «Ver o descargar la plantilla en Word» y
+«Ver o descargar la hoja en Excel».
+
+**3. Si alguien escribe que no puede bajarlas**, se le manda
+`…/memoria-calculo/plantillas.html` — no el .docx.
+
+### Comprobar en un teléfono de verdad (no se puede emular del todo)
+
+1. Desde **Messenger** (Android y iPhone), abrir `plantillas.html`: sale el
+   aviso naranja con el nombre de la app.
+2. «Ver en el celular» del Word y del Excel: se ve la plantilla.
+3. «Abrir en Chrome» (Android) / «Abrir en Safari» (iPhone): la página se abre
+   fuera de Messenger, sin aviso, y «Descargar» baja el archivo.
+4. La página de gracias viva muestra los dos botones nuevos y llevan a
+   `plantillas.html`.
 
 **Palabra clave: `MEMORIA`** · Etiquetas: `lead-memoria-calculo` · `origen-bot-MEMORIA`
 
@@ -155,8 +226,8 @@ diferencia se pierde si todos caen en la misma bandeja.
 4. El enlace abre la landing **en teléfono**.
 5. Enviar el formulario → redirige a gracias.
 6. El botón de la guía abre **sin pedir registro**.
-7. **El botón de Word descarga un .docx que abre en Word.**
-8. **El botón de Excel descarga un .xlsx y las fórmulas calculan el ratio.**
+7. **El botón de Word lleva a `plantillas.html`; desde el navegador del teléfono descarga un .docx que abre en Word, y desde Messenger «Ver en el celular» lo muestra.**
+8. **Lo mismo con el Excel, y las fórmulas calculan el ratio.**
 9. El contacto aparece en el CRM con sus dos etiquetas.
 10. Borrar los contactos de prueba.
 
