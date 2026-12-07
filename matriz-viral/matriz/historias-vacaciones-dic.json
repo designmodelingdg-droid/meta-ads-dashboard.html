@@ -18,17 +18,18 @@
   ]
  },
  "palabras": {
-  "NIVEL": "GHL (respuesta a historia) — confirmar que está en «Palabras Claves en Historias IG»",
-  "ACERO": "GHL (respuesta a historia) — confirmar",
-  "ZAPATA": "GHL (respuesta a historia) — confirmar",
-  "MEMORIA": "GHL (respuesta a historia) — confirmar",
-  "NAVIDAD": "GHL (respuesta a historia) — confirmar; respaldo: «Comenta NAVIDAD en cualquier post» (OpenReply, campaña de cualquier publicación, encendida)",
-  "COTIZA": "OpenReply, comentando en el carrusel (campaña de cualquier publicación; la enciende la tarea diaria el 12-dic)",
-  "MCP": "OpenReply, comentando en el carrusel (campaña de cualquier publicación; se enciende el 15-dic)",
-  "GUIA": "OpenReply, comentando en el carrusel (la campaña la crea el flujo al salir el post)",
-  "MÁSTER": "OpenReply, comentando en el post (campaña de cualquier publicación, encendida) → WhatsApp de ventas",
-  "DIPLOMADO": "OpenReply, comentando en el post — HOY NO HAY campaña para el post del 2-ene: hay que crearla atada a ese post",
-  "número": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+  "NIVEL": "OpenReply, comentando en el post del día (la campaña por publicación la crea el flujo)",
+  "TEST": "OpenReply, comentando en cualquier post (campaña TEST de cualquier publicación, encendida)",
+  "ACERO": "OpenReply, comentando en el post del día (la crea el flujo)",
+  "ZAPATA": "OpenReply, comentando en el reel (la crea el flujo). Ojo: GHL tiene además un workflow de comentario ZAPATA publicado",
+  "MEMORIA": "OpenReply, comentando en el post del 12-dic (la crea el flujo)",
+  "NAVIDAD": "OpenReply, comentando en cualquier post (campaña NAVIDAD de cualquier publicación, encendida)",
+  "COTIZA": "OpenReply, comentando en el carrusel (cualquier publicación; la enciende la tarea diaria el 12-dic)",
+  "MCP": "OpenReply, comentando en el carrusel (cualquier publicación; se enciende el 15-dic)",
+  "GUIA": "OpenReply, comentando en el carrusel (la crea el flujo)",
+  "MÁSTER": "OpenReply, comentando en el post (cualquier publicación, encendida) → WhatsApp de ventas",
+  "DIPLOMADO": "OpenReply, comentando en el post del 2-ene (DIPLOMADO añadido a la configuración del flujo el 7-dic)",
+  "número": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
  },
  "dias": [
   {
@@ -48,7 +49,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-12T14:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "19:30",
@@ -67,14 +68,14 @@
      "hora_ecuador": "19:31",
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
-     "pieza": "C-MEMORIA",
-     "visual": "Cierre naranja «RESPÓNDEME MEMORIA» (mismo estilo que los cierres ya aprobados)",
-     "texto": "Respóndeme MEMORIA y te mando la plantilla de memoria de cálculo.",
+     "pieza": "C-MEMORIA-12",
+     "visual": "Cierre «COMENTA MEMORIA» (estilo de los cierres aprobados, sin barra de respuesta)",
+     "texto": "Comenta MEMORIA en el post de hoy y te mando la plantilla de memoria de cálculo gratis.",
      "palabra": "MEMORIA",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-13T00:31:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar"
+     "contesta": "OpenReply, comentando en el post del 12-dic (la crea el flujo)"
     }
    ]
   },
@@ -95,7 +96,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-13T14:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "19:30",
@@ -108,7 +109,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-14T00:30:00Z",
-     "contesta": "OpenReply, comentando en el carrusel (campaña de cualquier publicación; la enciende la tarea diaria el 12-dic)"
+     "contesta": "OpenReply, comentando en el carrusel (cualquier publicación; la enciende la tarea diaria el 12-dic)"
     }
    ]
   },
@@ -129,7 +130,7 @@
      "accion_ghl": "reusar el hueco de g-1214-c1 (edit-post: medio nuevo, 13:30Z)",
      "ghl": "g-1214-c1",
      "hora_utc": "2026-12-14T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente",
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30",
      "ghl_ids": {
       "ig": "6b08fc7e189fcd9e6ace15a1",
       "fb": "6b08fc8842a04d31fb6b70af"
@@ -164,15 +165,15 @@
     {
      "hora_ecuador": "19:30",
      "momento": "Tarde · venta o prueba social",
-     "origen": "existente",
-     "pieza": "historia test de nivel BIM (con música, cierra «Respóndeme NIVEL»)",
-     "visual": "Video ya hecho el 1-dic: …/externos/videos/1ae0656c-…/01-historia-test-nivel-bim-musica-01dic.mp4",
-     "texto": "¿En qué nivel BIM estás? Respóndeme NIVEL y te mando el test (20 preguntas, 5 minutos).",
-     "palabra": "NIVEL",
+     "origen": "nueva",
+     "pieza": "C-TEST",
+     "visual": "Cierre «COMENTA TEST»",
+     "texto": "Comenta TEST en cualquier post del perfil y te mando el test de nivel BIM: 20 preguntas, 5 minutos.",
+     "palabra": "TEST",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-15T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar que está en «Palabras Claves en Historias IG»"
+     "contesta": "OpenReply, comentando en cualquier post (campaña TEST de cualquier publicación, encendida)"
     }
    ]
   },
@@ -193,7 +194,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-15T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -228,15 +229,15 @@
     {
      "hora_ecuador": "19:30",
      "momento": "Tarde · venta o prueba social",
-     "origen": "existente",
-     "pieza": "g-1215-acero",
-     "visual": "Ya programado",
-     "texto": "Respóndeme ACERO y te mando las 5 verificaciones.",
+     "origen": "nueva",
+     "pieza": "C-ACERO-15",
+     "visual": "Cierre «COMENTA ACERO» (reemplaza la imagen «Respóndeme ACERO»)",
+     "texto": "Comenta ACERO en el reel de hoy y te mando las 5 verificaciones que hago antes de dar por buena una nave.",
      "palabra": "ACERO",
-     "accion_ghl": "edit-post: 15:46Z → 00:30Z del 16-dic",
+     "accion_ghl": "edit-post: medio C-ACERO-15 y hora 15:46Z → 00:30Z del 16-dic",
      "ghl": "g-1215-acero",
      "hora_utc": "2026-12-16T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar",
+     "contesta": "OpenReply, comentando en el post del día (la crea el flujo)",
      "ghl_ids": {
       "ig": "6b08fcc90666d29181c356fe",
       "fb": "6b08fcd2189fcd9e6ace7b27"
@@ -261,7 +262,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-16T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -291,7 +292,7 @@
      "accion_ghl": "edit-post: 15:45Z → 17:31Z",
      "ghl": "g-1216-mcp3",
      "hora_utc": "2026-12-16T17:31:00Z",
-     "contesta": "OpenReply, comentando en el carrusel (campaña de cualquier publicación; se enciende el 15-dic)",
+     "contesta": "OpenReply, comentando en el carrusel (cualquier publicación; se enciende el 15-dic)",
      "ghl_ids": {
       "ig": "6b08fcf29355530b76c32704",
       "fb": "6b08fcfc6f47c196589f29a4"
@@ -308,7 +309,7 @@
      "accion_ghl": "edit-post: 15:00Z → 00:30Z del 17-dic",
      "ghl": "g-1216-navregalo",
      "hora_utc": "2026-12-17T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar; respaldo: «Comenta NAVIDAD en cualquier post» (OpenReply, campaña de cualquier publicación, encendida)",
+     "contesta": "OpenReply, comentando en cualquier post (campaña NAVIDAD de cualquier publicación, encendida)",
      "ghl_ids": {
       "ig": "6b0f2fb7efaf2740ad4110c6",
       "fb": "6b0f2fbbc2da902654ddd67d"
@@ -373,14 +374,14 @@
      "hora_ecuador": "19:30",
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
-     "pieza": "C-MEMORIA",
-     "visual": "Cierre MEMORIA (el mismo del 12-dic)",
-     "texto": "Respóndeme MEMORIA y te mando la plantilla de memoria de cálculo, para que no te la devuelvan por la escritura.",
+     "pieza": "C-MEMORIA-17",
+     "visual": "Cierre «COMENTA MEMORIA»",
+     "texto": "Comenta MEMORIA en el post del sábado 12 y te mando la plantilla de memoria de cálculo, para que no te la devuelvan por la escritura.",
      "palabra": "MEMORIA",
-     "accion_ghl": "reusar el hueco de g-1217-estructuras (edit-post: medio C-MEMORIA, 00:30Z del 18-dic). Si Dayana prefiere dejar ESTRUCTURAS, solo si una persona del equipo de ventas contesta esos DM en vacaciones",
+     "accion_ghl": "reusar el hueco de g-1217-estructuras (edit-post: medio C-MEMORIA-17, 00:30Z del 18-dic). ESTRUCTURAS sale, como pidió Dayana",
      "ghl": "g-1217-estructuras",
      "hora_utc": "2026-12-18T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar",
+     "contesta": "OpenReply, comentando en el post del 12-dic (la crea el flujo)",
      "ghl_ids": {
       "ig": "6b08fbae2bb3696e857c2f0f",
       "fb": "6b08fbb749a8c818eecdd626"
@@ -405,7 +406,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-18T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -442,13 +443,13 @@
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
      "pieza": "V-NAV3",
-     "visual": "Montaje: reel de Gabriel «¿No sabes qué regalar?» (nav3-feed, salió ayer a las 19:00) + cierre de 3 s «Respóndeme NAVIDAD»",
-     "texto": "¿No sabes qué regalar? Respóndeme NAVIDAD y te mando los 40 cursos a $46.50. Hasta el 5 de enero.",
+     "visual": "Montaje: reel de Gabriel «¿No sabes qué regalar?» (nav3-feed, salió ayer a las 19:00) + cierre de 3 s «Comenta NAVIDAD en cualquier post del perfil»",
+     "texto": "¿No sabes qué regalar? Comenta NAVIDAD en cualquier post del perfil y te mandamos los 40 cursos a $46.50. Hasta el 5 de enero.",
      "palabra": "NAVIDAD",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-19T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar; respaldo: «Comenta NAVIDAD en cualquier post» (OpenReply, campaña de cualquier publicación, encendida)"
+     "contesta": "OpenReply, comentando en cualquier post (campaña NAVIDAD de cualquier publicación, encendida)"
     }
    ]
   },
@@ -469,7 +470,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-19T14:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "19:30",
@@ -487,15 +488,15 @@
     {
      "hora_ecuador": "19:31",
      "momento": "Tarde · venta o prueba social",
-     "origen": "existente",
-     "pieza": "g-1214-acero",
-     "visual": "Cierre ACERO ya programado para el 14-dic",
-     "texto": "Respóndeme ACERO y te mando las 5 verificaciones que hago antes de dar por buena una nave.",
+     "origen": "nueva",
+     "pieza": "C-ACERO-19",
+     "visual": "Cierre «COMENTA ACERO» (reemplaza la imagen «Respóndeme ACERO» del 14-dic)",
+     "texto": "Comenta ACERO en el carrusel de hoy y te mando las 5 verificaciones que hago antes de dar por buena una nave.",
      "palabra": "ACERO",
-     "accion_ghl": "edit-post: 14-dic 14:30Z → 20-dic 00:31Z",
+     "accion_ghl": "edit-post: medio C-ACERO-19 y fecha 14-dic 14:30Z → 20-dic 00:31Z",
      "ghl": "g-1214-acero",
      "hora_utc": "2026-12-20T00:31:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar",
+     "contesta": "OpenReply, comentando en el post del día (la crea el flujo)",
      "ghl_ids": {
       "ig": "6b08fc91f8f0854ff5d3b4c0",
       "fb": "6b08fc9b9355530b76c2dac7"
@@ -520,20 +521,20 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-20T14:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "19:30",
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
      "pieza": "R-07",
-     "visual": "La respuesta + fotograma del reel",
-     "texto": "Pasa. La IA encontró 3 niveles a la misma altura (8,70 m) en un modelo real. Míralo en el reel de hoy. Ya está en nuestro perfil 👉 @design_modeling_dg",
-     "palabra": null,
+     "visual": "La respuesta",
+     "texto": "Pasa. La IA encontró 3 niveles a la misma altura (8,70 m) en un modelo real. Míralo en el reel de hoy. Comenta NIVEL en el reel y te mando el test. Ya está en nuestro perfil 👉 @design_modeling_dg",
+     "palabra": "NIVEL",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-21T00:30:00Z",
-     "contesta": null
+     "contesta": "OpenReply, comentando en el post del día (la campaña por publicación la crea el flujo)"
     },
     {
      "hora_ecuador": "19:31",
@@ -567,7 +568,7 @@
      "accion_ghl": "reusar el hueco de g-1221-bim (edit-post: medio P-08, 13:30Z)",
      "ghl": "g-1221-bim",
      "hora_utc": "2026-12-21T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente",
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30",
      "ghl_ids": {
       "ig": "6b08fc5ab58e3812b8414a8e",
       "fb": "6b08fc63aefb7f28ae37befc"
@@ -584,7 +585,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-21T17:30:00Z",
-     "contesta": "OpenReply, comentando en el carrusel (la campaña la crea el flujo al salir el post)"
+     "contesta": "OpenReply, comentando en el carrusel (la crea el flujo)"
     },
     {
      "hora_ecuador": "12:31",
@@ -610,7 +611,7 @@
      "accion_ghl": "edit-post: 15:00Z → 00:30Z del 22-dic",
      "ghl": "g-1221-navequipo",
      "hora_utc": "2026-12-22T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar; respaldo: «Comenta NAVIDAD en cualquier post» (OpenReply, campaña de cualquier publicación, encendida)",
+     "contesta": "OpenReply, comentando en cualquier post (campaña NAVIDAD de cualquier publicación, encendida)",
      "ghl_ids": {
       "ig": "6b0f2fbf781551b81687a5e5",
       "fb": "6b0f2fc325837a41f6cbf908"
@@ -635,7 +636,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-22T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -667,14 +668,14 @@
      "hora_ecuador": "19:30",
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
-     "pieza": "C-NIVEL",
-     "visual": "Cierre naranja «RESPÓNDEME NIVEL»",
-     "texto": "Respóndeme NIVEL y te mando el test para ver en qué bloque estás (5 minutos).",
-     "palabra": "NIVEL",
+     "pieza": "C-TEST",
+     "visual": "Cierre «COMENTA TEST» (el del 14-dic)",
+     "texto": "Comenta TEST en cualquier post del perfil y te mando el test de nivel BIM: 20 preguntas, 5 minutos.",
+     "palabra": "TEST",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-23T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar que está en «Palabras Claves en Historias IG»"
+     "contesta": "OpenReply, comentando en cualquier post (campaña TEST de cualquier publicación, encendida)"
     }
    ]
   },
@@ -695,7 +696,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-23T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -728,13 +729,13 @@
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
      "pieza": "C-NAV-1",
-     "visual": "Cierre Navidad «RESPÓNDEME NAVIDAD» con precio",
-     "texto": "Último día hábil antes de Navidad. Respóndeme NAVIDAD y te mando los 40 cursos a $46.50. Hasta el 5 de enero a las 23:59.",
+     "visual": "Cierre naranja «COMENTA NAVIDAD» (fondo naranja)",
+     "texto": "Último día hábil antes de Navidad. Comenta NAVIDAD en el post de hoy y te mandamos los 40 cursos a $46.50 (antes $154.99). Hasta el 5 de enero a las 23:59.",
      "palabra": "NAVIDAD",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-24T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar; respaldo: «Comenta NAVIDAD en cualquier post» (OpenReply, campaña de cualquier publicación, encendida)"
+     "contesta": "OpenReply, comentando en cualquier post (campaña NAVIDAD de cualquier publicación, encendida)"
     }
    ]
   },
@@ -797,7 +798,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-26T14:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "19:30",
@@ -816,14 +817,14 @@
      "hora_ecuador": "19:31",
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
-     "pieza": "C-NIVEL",
-     "visual": "Cierre NIVEL (el mismo del 22-dic)",
-     "texto": "Respóndeme NIVEL y te mando el test para ver en qué nivel BIM estás.",
-     "palabra": "NIVEL",
+     "pieza": "C-TEST",
+     "visual": "Cierre «COMENTA TEST» (el del 14-dic)",
+     "texto": "Comenta TEST en cualquier post del perfil y te mando el test de nivel BIM: 20 preguntas, 5 minutos.",
+     "palabra": "TEST",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-27T00:31:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar que está en «Palabras Claves en Historias IG»"
+     "contesta": "OpenReply, comentando en cualquier post (campaña TEST de cualquier publicación, encendida)"
     }
    ]
   },
@@ -844,7 +845,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-27T14:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "19:30",
@@ -879,15 +880,15 @@
     {
      "hora_ecuador": "19:32",
      "momento": "Tarde · venta o prueba social",
-     "origen": "existente",
-     "pieza": "g-1223-zapata",
-     "visual": "Ya programado para el 23-dic",
-     "texto": "Respóndeme ZAPATA y te mando la calculadora de zapatas gratis.",
+     "origen": "nueva",
+     "pieza": "C-ZAPATA",
+     "visual": "Cierre «COMENTA ZAPATA» (reemplaza la imagen «Respóndeme ZAPATA» del 23-dic)",
+     "texto": "Comenta ZAPATA en el reel de hoy y te mando la calculadora de zapatas gratis: revisa el cortante y el punzonamiento por ti.",
      "palabra": "ZAPATA",
-     "accion_ghl": "edit-post: 23-dic 14:01Z → 28-dic 00:32Z",
+     "accion_ghl": "edit-post: medio C-ZAPATA y fecha 23-dic 14:01Z → 28-dic 00:32Z",
      "ghl": "g-1223-zapata",
      "hora_utc": "2026-12-28T00:32:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar",
+     "contesta": "OpenReply, comentando en el reel (la crea el flujo). Ojo: GHL tiene además un workflow de comentario ZAPATA publicado",
      "ghl_ids": {
       "ig": "6b08fc8d189fcd9e6ace221f",
       "fb": "6b08fc96189fcd9e6ace301d"
@@ -912,7 +913,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-28T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -945,13 +946,13 @@
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
      "pieza": "C-NAV-2",
-     "visual": "Cierre Navidad con cuenta de días",
-     "texto": "Quedan 8 días. 40 cursos a $46.50 (antes $154.99) hasta el 5 de enero. Respóndeme NAVIDAD y te mando el enlace.",
+     "visual": "Cierre naranja «COMENTA NAVIDAD» (fondo naranja) con cuenta de días",
+     "texto": "Quedan 8 días. Comenta NAVIDAD en el post de hoy y te mandamos el enlace: 40 cursos a $46.50 (antes $154.99) hasta el 5 de enero.",
      "palabra": "NAVIDAD",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-29T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar; respaldo: «Comenta NAVIDAD en cualquier post» (OpenReply, campaña de cualquier publicación, encendida)"
+     "contesta": "OpenReply, comentando en cualquier post (campaña NAVIDAD de cualquier publicación, encendida)"
     }
    ]
   },
@@ -972,7 +973,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-29T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -1003,15 +1004,15 @@
     {
      "hora_ecuador": "19:30",
      "momento": "Tarde · venta o prueba social",
-     "origen": "existente",
-     "pieza": "g-1228-nivel",
-     "visual": "Ya programado para el 28-dic",
-     "texto": "Respóndeme NIVEL y te mando el test para ver si estás listo para coordinar.",
+     "origen": "nueva",
+     "pieza": "C-NIVEL-29",
+     "visual": "Cierre «COMENTA NIVEL» (reemplaza la imagen «Respóndeme NIVEL» del 28-dic)",
+     "texto": "Comenta NIVEL en el carrusel de hoy y te mando el test para ver si ya estás listo para coordinar.",
      "palabra": "NIVEL",
-     "accion_ghl": "edit-post: 28-dic 14:30Z → 30-dic 00:30Z",
+     "accion_ghl": "edit-post: medio C-NIVEL-29 y fecha 28-dic 14:30Z → 30-dic 00:30Z",
      "ghl": "g-1228-nivel",
      "hora_utc": "2026-12-30T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar que está en «Palabras Claves en Historias IG»",
+     "contesta": "OpenReply, comentando en el post del día (la campaña por publicación la crea el flujo)",
      "ghl_ids": {
       "ig": "6b08fbb01729c3201d5fd8bf",
       "fb": "6b08fbb72bb3696e857c3357"
@@ -1036,7 +1037,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-30T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -1073,13 +1074,13 @@
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
      "pieza": "V-NAV2",
-     "visual": "Montaje: reel de Gabriel «Este año te tengo un regalo…» (nav2-feed) + cierre de 3 s «Respóndeme NAVIDAD»",
-     "texto": "Últimos días del año: cursos a $46.50 hasta el 5 de enero. Respóndeme NAVIDAD.",
+     "visual": "Montaje: reel de Gabriel «Este año te tengo un regalo…» (nav2-feed) + cierre de 3 s «Comenta NAVIDAD en cualquier post del perfil»",
+     "texto": "Últimos días del año: cursos a $46.50 hasta el 5 de enero. Comenta NAVIDAD en cualquier post del perfil.",
      "palabra": "NAVIDAD",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-31T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar; respaldo: «Comenta NAVIDAD en cualquier post» (OpenReply, campaña de cualquier publicación, encendida)"
+     "contesta": "OpenReply, comentando en cualquier post (campaña NAVIDAD de cualquier publicación, encendida)"
     }
    ]
   },
@@ -1142,7 +1143,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2027-01-02T14:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "19:30",
@@ -1155,7 +1156,7 @@
      "accion_ghl": "reusar el hueco de g-0104-diplomado (edit-post: medio R-15, 3-ene 00:30Z). Solo si existe la campaña DIPLOMADO atada al post del 2-ene; si no, quitar la última frase",
      "ghl": "g-0104-diplomado",
      "hora_utc": "2027-01-03T00:30:00Z",
-     "contesta": "OpenReply, comentando en el post — HOY NO HAY campaña para el post del 2-ene: hay que crearla atada a ese post",
+     "contesta": "OpenReply, comentando en el post del 2-ene (DIPLOMADO añadido a la configuración del flujo el 7-dic)",
      "ghl_ids": {
       "ig": "6b08fcb6b58e3812b841c399",
       "fb": "6b08fcbd1eaabb4277894221"
@@ -1180,7 +1181,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2027-01-03T14:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "19:30",
@@ -1193,7 +1194,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2027-01-04T00:30:00Z",
-     "contesta": "OpenReply, comentando en el post (campaña de cualquier publicación, encendida) → WhatsApp de ventas"
+     "contesta": "OpenReply, comentando en el post (cualquier publicación, encendida) → WhatsApp de ventas"
     }
    ]
   },
@@ -1214,7 +1215,7 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2027-01-04T13:30:00Z",
-     "contesta": "Nadie: es una respuesta de votación. Llega como DM a GHL; la respuesta del día sale en el cuadro siguiente"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
     },
     {
      "hora_ecuador": "12:30",
@@ -1234,13 +1235,13 @@
      "momento": "Tarde · venta o prueba social",
      "origen": "nueva",
      "pieza": "C-NAV-3",
-     "visual": "Cierre Navidad «últimas horas»",
-     "texto": "Últimas horas: hasta mañana martes 5 de enero a las 23:59. 40 cursos a $46.50 (antes $154.99). Respóndeme NAVIDAD y te mando el enlace.",
+     "visual": "Cierre naranja «COMENTA NAVIDAD» (fondo naranja) «últimas horas»",
+     "texto": "Últimas horas: hasta mañana martes 5 de enero a las 23:59. Comenta NAVIDAD en el post de hoy y te mandamos el enlace: 40 cursos a $46.50 (antes $154.99).",
      "palabra": "NAVIDAD",
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2027-01-05T00:30:00Z",
-     "contesta": "GHL (respuesta a historia) — confirmar; respaldo: «Comenta NAVIDAD en cualquier post» (OpenReply, campaña de cualquier publicación, encendida)"
+     "contesta": "OpenReply, comentando en cualquier post (campaña NAVIDAD de cualquier publicación, encendida)"
     }
    ]
   }
@@ -1267,7 +1268,7 @@
    "destino": [
     "2026-12-19",
     "19:31",
-    "edit-post: 14-dic 14:30Z → 20-dic 00:31Z"
+    "edit-post: medio C-ACERO-19 y fecha 14-dic 14:30Z → 20-dic 00:31Z"
    ]
   },
   {
@@ -1291,7 +1292,7 @@
    "destino": [
     "2026-12-15",
     "19:30",
-    "edit-post: 15:46Z → 00:30Z del 16-dic"
+    "edit-post: medio C-ACERO-15 y hora 15:46Z → 00:30Z del 16-dic"
    ]
   },
   {
@@ -1363,7 +1364,7 @@
    "destino": [
     "2026-12-17",
     "19:30",
-    "reusar el hueco de g-1217-estructuras (edit-post: medio C-MEMORIA, 00:30Z del 18-dic). Si Dayana prefiere dejar ESTRUCTURAS, solo si una persona del equipo de ventas contesta esos DM en vacaciones"
+    "reusar el hueco de g-1217-estructuras (edit-post: medio C-MEMORIA-17, 00:30Z del 18-dic). ESTRUCTURAS sale, como pidió Dayana"
    ]
   },
   {
@@ -1423,7 +1424,7 @@
    "destino": [
     "2026-12-27",
     "19:32",
-    "edit-post: 23-dic 14:01Z → 28-dic 00:32Z"
+    "edit-post: medio C-ZAPATA y fecha 23-dic 14:01Z → 28-dic 00:32Z"
    ]
   },
   {
@@ -1435,7 +1436,7 @@
    "destino": [
     "2026-12-29",
     "19:30",
-    "edit-post: 28-dic 14:30Z → 30-dic 00:30Z"
+    "edit-post: medio C-NIVEL-29 y fecha 28-dic 14:30Z → 30-dic 00:30Z"
    ]
   },
   {
@@ -1470,9 +1471,8 @@
   "R-01": [
    "2026-12-12"
   ],
-  "C-MEMORIA": [
-   "2026-12-12",
-   "2026-12-17"
+  "C-MEMORIA-12": [
+   "2026-12-12"
   ],
   "P-02": [
    "2026-12-13"
@@ -1486,16 +1486,27 @@
   "R-03": [
    "2026-12-14"
   ],
+  "C-TEST": [
+   "2026-12-14",
+   "2026-12-22",
+   "2026-12-26"
+  ],
   "V-G1": [
    "2026-12-15"
   ],
   "D-01": [
    "2026-12-15"
   ],
+  "C-ACERO-15": [
+   "2026-12-15"
+  ],
   "P-04": [
    "2026-12-16"
   ],
   "V-RUTA-DIP": [
+   "2026-12-17"
+  ],
+  "C-MEMORIA-17": [
    "2026-12-17"
   ],
   "P-05": [
@@ -1511,6 +1522,9 @@
    "2026-12-19"
   ],
   "R-06": [
+   "2026-12-19"
+  ],
+  "C-ACERO-19": [
    "2026-12-19"
   ],
   "P-07": [
@@ -1533,10 +1547,6 @@
   ],
   "V-RUTA-MASTER": [
    "2026-12-22"
-  ],
-  "C-NIVEL": [
-   "2026-12-22",
-   "2026-12-26"
   ],
   "P-10": [
    "2026-12-23"
@@ -1568,6 +1578,9 @@
   "R-12": [
    "2026-12-27"
   ],
+  "C-ZAPATA": [
+   "2026-12-27"
+  ],
   "V-G3": [
    "2026-12-28"
   ],
@@ -1581,6 +1594,9 @@
    "2026-12-29"
   ],
   "R-13": [
+   "2026-12-29"
+  ],
+  "C-NIVEL-29": [
    "2026-12-29"
   ],
   "P-14": [
