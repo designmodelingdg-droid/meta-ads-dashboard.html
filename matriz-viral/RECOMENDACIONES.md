@@ -52,6 +52,9 @@ estado: 🔴 pendiente · 🟡 en curso · 🟢 hecho · ⚫ descartada (con el 
 | 34 | **Revisar la campaña de OpenReply de «Tu zapata no falla…» (23-nov):** 1 DM enviado y 3 fallidos con 12 comentarios. Mandar el recurso a mano a quien comentó sin respuesta | Revisión 30-nov | Dayana | 🔴 |
 | 35 | **Pasar a Facebook el dato de MEMORIA y del Black Friday:** vistas y comentarios en FB del post del 25-nov y de las dos piezas de BF (la API solo ve 2 comentarios en FB). Y confirmar si el BF se adelantó al lun 23, como dijo el post de ese día | Revisión 30-nov | Dayana | 🔴 |
 | 36 | **El caption de la chuleta se revisa antes de subir.** Tercera seguida con el gancho de lista (cerchas, LOD, uniones: 0, 0 y 3 comentarios). Sigue abierta la #31 | Revisión 30-nov | Daniela / Patricio | 🔴 |
+| 37 | **Revisar quién contesta ZAPATA y mandar el recurso a quien se quedó sin él.** El reel de la zapata del 2-dic sacó 81 comentarios; su campaña de OpenReply se creó un día tarde (3-dic) y registra 6 DM enviados y 18 fallidos. El calendario dice que ZAPATA va por GHL (19 contactos nuevos al bot en 7 días). Sigue abierta la #34 | Revisión 7-dic | Dayana | 🔴 |
+| 38 | **Decidir el formato del 12-dic y del 19-dic:** volver `dic-combinaciones-no-se-mezclan` a reel animado y pasar `dic-deflexiones-l360-carrusel` a reel animado isométrico. Los dos reels animados de la semana sacaron 126 de 136 comentarios y las 4 imágenes, 3 | Revisión 7-dic | Dayana (decide) / Patricio | 🔴 |
+| 39 | **Pasar a mano las vistas y comentarios de Facebook de los reels de la zapata y de las uniones** (la API solo ve 23 y 34 vistas de video) | Revisión 7-dic | Dayana | 🔴 |
 | 16 | **Tres piezas del calendario siguen sin salir:** `pauta-guia` (Mar 8, reel), `lm-revit-chatgpt-feed` (Jue 10, carrusel) y `reel-advertencias` (Vie 18, reel). El del Jue 10 no necesita cámara | Revisión 21-sep | Contenido | 🔴 |
 
 ---
@@ -74,7 +77,7 @@ Estas ya no se discuten cada semana. Salieron de medir.
 | **Las piezas de evento no llevan CTA de producto** y se miden por alcance, no por comentarios | Civil 3D: 5.469 views, 0 comentarios, 0 guardados. Es presencia |
 | **Facebook es canal propio, no espejo.** Cada pieza fuerte se publica cuidada en FB | 9.103 de las 11.193 views del ganador vinieron de Facebook |
 | **Anunciar el producto, solo, no conversa.** Toda pieza de producto lleva una palabra viva y una pregunta al lector | 3 semanas seguidas. 21-sep y 28-sep: tutor 2 comentarios, Máster 1. 5-oct: tutor del Diplomado 3.230 vistas y 0 comentarios. 12-oct: post de las clases grabadas del Diplomado, 946 vistas y 0 en todo. En las mismas semanas, los datos de cálculo con palabra hicieron 10 (deriva) y los recursos MEMORIA 82 |
-| 🆕 **Cimentaciones + ZAPATA conversa siempre.** Si hay que asegurar comentarios en una semana, va una pieza de suelo o zapata con la palabra | Noviembre, 4 de 4: 7-nov 34, 11-nov 87, 23-nov 12, 26-nov 20 comentarios, todas en el top 3 de su semana |
+| 🆕 **Cimentaciones + ZAPATA conversa siempre.** Si hay que asegurar comentarios en una semana, va una pieza de suelo o zapata con la palabra | Noviembre, 4 de 4: 7-nov 34, 11-nov 87, 23-nov 12, 26-nov 20 comentarios, todas en el top 3 de su semana. 2-dic: 81, la primera de su semana (reel animado) |
 | 🆕 **La venta en el feed no conversa, ni con la mejor oferta del año.** El descuento va a historias, DM y pauta | 16-nov: combo y Máster por bloques, 0. 23-nov: «Antes de preguntar el precio» fue la excepción (8). 30-nov: las 4 piezas del Black Friday suman 5 comentarios con 3.274 vistas |
 | 🆕 **El clip de clase de los sábados no conversa.** Los sábados van para la chuleta o se dejan libres | 3 semanas seguidas. 10-oct: clips de 936 a 1.177 vistas con 0 a 2 comentarios. 17-oct: OneFilter 787 y 0. 24-oct: add-in 967 y 0 |
 
@@ -104,6 +107,10 @@ Estas ya no se discuten cada semana. Salieron de medir.
 ---
 
 ## Historial
+
+### 7-dic-2026 · Revisión semanal (30 nov – 6 dic)
+
+**Los dos reels animados se llevan la semana:** «Esta zapata se está levantando de un lado…» (mié 2) sacó 8.080 vistas, 81 comentarios y 167 guardados, y «6 formas de unir una viga de acero a una columna» (jue 3), 5.719, 45 y 115. Son el 93 % de los comentarios y el 78 % de los guardados de la semana, en la primera semana del formato animado sin grabar. Las otras 8 piezas suman 10 comentarios: las 4 imágenes (autodiagnóstico, testimonio, cuantía y «Tu año en Revit»), 3 con 9.920 vistas, aunque los guiones cerraban con pregunta; y lo de NÚCLEO-IA, 0. Corrige la lección del 30-nov: el dolor de MEMORIA en una tabla de norma sacó 3, no 161; lo que ganó aquel día fue el recurso. Salió todo el plan (6 de 6, más la chuleta 4 y los shorts s1 y s5) y una pieza fuera del plan. La semana supera a noviembre en la media (13,6 comentarios por pieza contra 11,9), pero la mediana es 0. → recomendaciones #37, #38 y #39.
 
 ### 30-nov-2026 · Revisión semanal (23–29 nov, Black Friday)
 
