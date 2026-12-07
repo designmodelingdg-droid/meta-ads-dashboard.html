@@ -158,6 +158,9 @@ jobs:
           # Artefacto y JSON completo de cada mes (el JSON completo es el archivo
           # único que se sube a la app), y los creativos de pauta del mes.
           cp matriz-viral/entregables/matriz-*-artefacto.html public/entregables/ 2>/dev/null || true
+          # Vista «cómo quedó todo» del mes: cada pieza con su arte real y cómo
+          # se ve en cada red (la enlaza el artefacto). El patrón de arriba no la cubre.
+          cp matriz-viral/entregables/matriz-*-artes.html public/entregables/ 2>/dev/null || true
           cp matriz-viral/entregables/matriz-*-COMPLETA.json public/entregables/ 2>/dev/null || true
           cp -r matriz-viral/entregables/pauta-* public/entregables/ 2>/dev/null || true
           ls -la public/entregables/ || true

@@ -22,9 +22,14 @@ AHORA = int(time.time())
 ORGS = {"65456800": "Design Modeling Academy", "98810392": "Design Modeling DG"}
 
 
+TODOS = False   # "todos": true en la orden → listar también los que ya tienen respuesta nuestra (p. ej. la automática de GHL)
+
+
 def orden():
+    global TODOS
     if os.environ.get("EVENTO") == "push":
         o = json.load(open("matriz-viral/comentarios/orden-redes.json"))
+        TODOS = bool(o.get("todos"))
         return o.get("modo", "listar"), int(o.get("dias", 7)), o.get("redes") or ["tiktok", "linkedin", "youtube"], o.get("respuestas") or []
     redes = [r.strip() for r in (os.environ.get("IN_REDES") or "tiktok,linkedin,youtube").split(",") if r.strip()]
     return (os.environ.get("IN_MODO") or "listar", int(os.environ.get("IN_DIAS") or 7), redes,
@@ -135,7 +140,7 @@ class TikTok:
                 hijos = c.get("reply_list") or []
                 propio = c.get("owner") is True
                 respondido = any(h.get("owner") is True for h in hijos)
-                if propio or respondido or c.get("parent_comment_id") not in (None, "", "0", 0, c.get("comment_id")):
+                if propio or (respondido and not TODOS) or c.get("parent_comment_id") not in (None, "", "0", 0, c.get("comment_id")):
                     continue
                 if AHORA - int(c.get("create_time") or 0) > dias * 86400:
                     continue
@@ -325,7 +330,8 @@ def main():
     hechas = 0
     for r in mias:
         k = api.clave(r["ref"])
-        if k not in libres:
+        # "forzar": true → responde aunque ya haya una respuesta nuestra (la automática no contesta lo que dijo la persona)
+        if k not in libres and not r.get("forzar"):
             print(f"  SALTADO {k}: ya tiene respuesta nuestra o no se encontró."); continue
         ok, nota = api.responder(r["ref"], r["texto"])
         hechas += ok

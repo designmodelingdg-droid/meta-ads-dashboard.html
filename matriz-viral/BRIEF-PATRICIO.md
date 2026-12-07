@@ -824,3 +824,123 @@ ZAPATA trae la gente: 37 contactos nuevos al bot contra 6 accesos nuevos a la ca
 - Clips del workshop que quedan: cerrar con una pregunta a quien mira («¿Qué le preguntarías tú a tu modelo?») además de NIVEL.
 - El jueves 26 sale `nov-valor-grava-zapata-reel`: si repite lo de las dos zapatas anteriores, cimentaciones + palabra de recurso pasa a regla permanente.
 - Pendiente técnico: los comentarios de Facebook orgánico no llegan en `meta_organico.py` para las piezas nuevas.
+
+## Actualización 2026-11-30 · semana 23–29 nov (Black Friday): MEMORIA se lleva la semana y la promo del feed queda en cero
+
+Datos: Graph API (Action «Métricas semanales» lanzada hoy, 30-nov), OpenReply y embudos de GHL al 30-nov. Las piezas tienen entre 1 y 7 días. Las vistas de Facebook solo llegan para algunos reels; donde no vienen, `s/d`.
+
+| Semana | Piezas | Vistas/pieza | Comentarios/pieza | Guardados/pieza |
+|---|---|---|---|---|
+| Octubre (referencia) | 28 | 7.632 | 36,2 | 213,9 |
+| 1–22 nov | 25 | 3.404 | 7,0 | 14,2 |
+| **23–29 nov** | **12** | **1.283** | **16,8** | **9,6** |
+| 23–29 nov sin la de MEMORIA | 11 | 945 | 3,6 | 5,3 |
+
+Medianas: 726 vistas, 0 comentarios y 4 guardados (octubre 2.560 / 3 / 8,5; 1–22 nov 2.147 / 2 / 5). La media de comentarios sube por una sola pieza.
+
+| Fecha | Pieza | Formato | Vistas IG | Vistas FB | Coment. IG | Coment. FB | Guard. |
+|---|---|---|---|---|---|---|---|
+| Mié 25 | «Te devolvieron la memoria de cálculo. Otra vez.» (MEMORIA) · fuera de plan | post | 5.006 | s/d | **161** | 2 | 57 |
+| Jue 26 | «Un suelo saturado pierde resistencia…» (ZAPATA) | reel | 2.243 | 329 | **20** | s/d | 14 |
+| Lun 23 | «Tu zapata no falla por el cálculo…» (ZAPATA) · fuera de plan | reel | 1.315 | 43 | **12** | 2 | 10 |
+| Lun 23 | «Black Friday sin letra pequeña. Del lunes 23 al lunes 30» · fuera de plan | imagen | 682 | s/d | 5 | s/d | 1 |
+| Mar 24 | Chuleta 3 «Uniones en acero y para qué sirve cada una» (ACERO) | reel | 733 | 4 | 3 | 2 | 3 |
+| Lun 23 | «Elige la frase que más se parece a tu trabajo hoy» (Máster, NIVEL) | carrusel | 1.534 | s/d | 0 | s/d | 3 |
+| Mar 24 | Clip workshop «Un dato que casi nadie dice…» · fuera de plan | reel | 821 | s/d | 0 | s/d | 5 |
+| Mié 25 | Clip workshop «Lo mínimo viable…» · fuera de plan | reel | 718 | 14 | 0 | s/d | 5 |
+| Sáb 28 | Clip workshop «IA a Revit en 3 pasos» (NIVEL) | reel | 686 | s/d | 0 | s/d | 13 |
+| Dom 29 | Clip workshop «…tu criterio» · fuera de plan | reel | 603 | s/d | 0 | s/d | 2 |
+| Mié 25 | Gabriel «No compres un curso solo por el descuento» (TEMARIO) | reel | 552 | 1 | 0 | s/d | 2 |
+| Vie 27 | «Black Friday del viernes 27 al lunes 30» (BLACK) | reel | 506 | s/d | 0 | s/d | 0 |
+
+**Lecciones**
+1. **El dolor de MEMORIA es el formato ganador del mes.** «Te devolvieron la memoria de cálculo. Otra vez.» sacó 161 comentarios: 80 % de los de la semana y lo más alto en Instagram desde «Simbología de niveles» (20-oct). Su campaña de OpenReply mandó 50 DM y MEMORIA sumó 37 contactos al bot y 17 accesos en 7 días. Es la tercera vez que ese mismo dolor gana (29-sep: 56; 1-oct: 48 IG + 240 FB), siempre igual: un rechazo que el ingeniero ya vivió + recurso con palabra. Y salió en imagen fija, no en reel.
+2. **Cimentaciones + ZAPATA pasa a regla permanente.** Las dos zapatas de la semana (20 y 12 comentarios) son la 2.ª y la 3.ª pieza; con las del 7 y el 11-nov (34 y 87) son cuatro de cuatro en noviembre. Pendiente: la campaña de «Tu zapata no falla…» registra 1 DM enviado y 3 fallidos.
+3. **La promo en el feed no conversa, ni siquiera en Black Friday.** Las cuatro piezas de venta (autodiagnóstico del Máster, BF del 23, «no compres por el descuento» y BF del 27) suman 5 comentarios con 3.274 vistas. Ya es regla y se repite con la oferta más fuerte del año: el descuento se mueve por historias, DM y pauta.
+4. **Los clips del workshop se guardan, pero nadie comenta.** Salieron cinco esta semana (cuatro fuera del plan): 0 comentarios en todos, aunque «3 pasos» sacó 13 guardados. No llevaban pregunta a quien mira, el ajuste del 23-nov no se aplicó.
+5. **La chuleta salió otra vez con el gancho de lista.** «Uniones en acero y para qué sirve cada una 👇»: 3 comentarios. Es la tercera seguida (cerchas, LOD, uniones) que ignora el gancho que acusa un error, y las tres quedaron en 0–3.
+6. **Reglas viejas que se confirman:** el humor en imagen plana no conversa («GTA VI», 22-nov: 4.126 vistas, 0 comentarios), y el gancho de trivia da alcance sin conversación («¿Los videojuegos evolucionan?», 21-nov: 12.031 vistas, 0 comentarios).
+
+**Plan contra lo publicado (feed, grupo 1):** salieron las 6 piezas planificadas del lun 23 al sáb 28, más 6 fuera del plan (la de MEMORIA, la zapata del 23, el BF del 23 y 3 clips del workshop). La chuleta 4 (perfiles) es de hoy, lun 30, y entra en la próxima lectura.
+- El BF del vie 27 estaba planificado como post de 1 imagen («lo que de verdad incluye cada opción») y salió como reel de anuncio, sin el desglose.
+- El post del lun 23 anunció el Black Friday «del lunes 23 al lunes 30», cuando el plan (y el reel del 27) dicen del viernes 27 al lunes 30. Hay que confirmar con Dayana si se adelantó a propósito.
+- Las palabras del plan: TEMARIO tiene la campaña de OpenReply pausada (en GHL hay un workflow publicado); BLACK no tiene campaña en OpenReply (en GHL existen las etiquetas `origen-bot-black` y `lead-black`).
+
+**Historias:** 17 frames entre el lun 23 y el dom 29, con 12 respuestas (10 el mar 24, con alcance de 571 en el primer frame). Del mié 25 al vie 27 no hubo ni una respuesta, y el viernes del Black Friday el primer frame llegó a 81 personas.
+
+**Embudos (7 días, contactos nuevos al bot / accesos nuevos)**
+
+| Embudo | Bot | Accesos |
+|---|---|---|
+| MEMORIA | 37 | 17 |
+| NIVEL | 38 | 4 |
+| ZAPATA | 8 | 2 |
+| ACERO | 3 | 2 |
+| COTIZA | 0 | 0 |
+
+**Preguntas para Dayana** (la API no lo trae)
+- Vistas y comentarios en Facebook del post de MEMORIA (25-nov) y de los dos de Black Friday. En octubre MEMORIA sacó 240 comentarios en FB; aquí la API solo ve 2.
+- ¿El Black Friday se adelantó al lun 23 o el post de ese día tenía mal las fechas?
+
+**Propuesta para diciembre (solo propuesta: el calendario ya está aprobado y no se ha tocado)**
+- Las 3 piezas de MEMORIA de diciembre (5, 10 y 12-dic) deberían abrir con el dolor del rechazo («Te devolvieron…», «Te la observaron…») y no con el dato. Y la del 12-dic, que es un reel animado, se podría pasar a imagen fija o carrusel, que es el formato que ganó.
+- Diciembre trae 10 piezas de venta NAVIDAD en el feed. Con lo que dio el Black Friday (5 comentarios en 4 piezas de venta), conviene que cada una lleve un dato útil o un dolor antes de la oferta, o que dos o tres pasen a historias.
+- El clip del workshop del 20-dic y el reel «tres bandas» del 6-dic necesitan una pregunta directa a quien mira, además de NIVEL. Sin eso, el dato de noviembre apunta a 0 comentarios.
+
+---
+
+## Actualización 2026-12-07 · semana 30 nov – 6 dic: los dos reels animados se llevan el 93 % de los comentarios
+
+Datos: Graph API (Action «Métricas semanales» lanzada hoy, 7-dic), OpenReply e historias al 7-dic, embudos de GHL de 7 días. Las piezas tienen entre 1 y 7 días; las de noviembre, hasta 5 semanas. La API solo da vistas de Facebook para videos y no las da para imágenes ni carruseles; donde no vienen, `s/d`. Fechas en hora de Ecuador.
+
+| Periodo | Piezas | Vistas/pieza (IG+FB) | Comentarios/pieza (IG+FB) | Guardados/pieza |
+|---|---|---|---|---|
+| Noviembre (1–29 nov, referencia) | 37 | 2.796 | 11,9 | 13,1 |
+| **30 nov – 6 dic** | **10** | **2.805** | **13,6** | **36,0** |
+| 30 nov – 6 dic sin los 2 reels animados | 8 | 1.775 | 1,1 | 9,8 |
+
+Medianas: 2.200 vistas, 0 comentarios y 5 guardados (noviembre: 1.685 / 2 / 5). La media sube por dos piezas: las otras ocho suman 10 comentarios.
+
+| Fecha | Pieza | Formato | Vistas IG | Vistas FB | Coment. IG | Coment. FB | Guard. |
+|---|---|---|---|---|---|---|---|
+| Mié 2 | «Esta zapata se está levantando de un lado…» (ZAPATA) | reel animado | 8.080 | 23 | **81** | 1 | 167 |
+| Jue 3 | «6 formas de unir una viga de acero a una columna» (ACERO) | reel animado | 5.719 | 34 | **45** | 0 | 115 |
+| Lun 30 | Chuleta 4 «Perfiles de acero» (plan de noviembre) | reel | 2.372 | 1 | 6 | 0 | 37 |
+| Sáb 5 | «Te devolvieron la memoria y el cálculo estaba bien» · cuantía ACI/NEC (MEMORIA) | carrusel¹ | 3.600 | s/d | 3 | 0 | 23 |
+| Mar 1 | «Llevas años en BIM y sigues siendo el que modela» (NIVEL) | carrusel¹ | 2.530 | s/d | 0 | 0 | 6 |
+| Vie 4 | Testimonio de Acero «Ustedes han sido una gran solución» (TEMARIO) | post | 2.028 | s/d | 0 | s/d | 1 |
+| Vie 4 | «Tu año en Revit, resumido» · fuera del plan | post | 1.762 | s/d | 0 | 0 | 2 |
+| Mié 2 | Short s1 del workshop «1.880 muros» | reel | 796 | s/d | 0 | s/d | 4 |
+| Dom 6 | «Lo que uso según lo que necesito» · IA + Revit (NIVEL) | reel tres bandas | 616 | s/d | 0 | s/d | 4 |
+| Jue 3 | Short s5 del workshop «Si entra cualquier cosa…» | reel | 493 | s/d | 0 | s/d | 1 |
+
+¹ El calendario dice carrusel; la API no distingue carrusel de imagen fija.
+
+**Lecciones**
+1. **El reel animado de un problema de estructuras es el formato ganador.** Era la primera semana del formato del replan del 26-nov (pizarra o isométrico, voz de Gabriel con IA, sin grabar), y salieron dos de dos: zapata 81 comentarios y uniones 45. Juntos suman el 93 % de los comentarios y el 78 % de los guardados de la semana. Los dos muestran un problema que se ve, cierran con una pregunta que se contesta con un número y terminan con la palabra. La zapata es además la quinta seguida que gana.
+2. **La pregunta sola no basta en imagen fija.** Los tres guiones del plan en imagen (autodiagnóstico, testimonio y cuantía) cerraban con pregunta directa, y entre las cuatro imágenes de la semana sacaron 3 comentarios con 9.920 vistas. Esto corrige la lección 1 del 30-nov: el dolor de «te devolvieron la memoria» no se repite solo. El 25-nov ganó (161 comentarios) porque regalaba la guía; el 5-dic la misma frase abría una tabla de norma y sacó 3. **Me equivoqué al proponer el 30-nov que la pieza del 12-dic pasara de reel animado a imagen fija:** el dato de esta semana dice lo contrario.
+3. **Lo del Máster y la IA no conversa en el feed.** Las cinco piezas NÚCLEO-IA (autodiagnóstico, dos shorts del workshop, tres bandas y «Tu año en Revit») suman 0 comentarios con 6.197 vistas, y sus campañas NIVEL de OpenReply mandaron 0 DM. Los clips del workshop llevan tres semanas en cero. GHL sí sumó 42 contactos nuevos al bot de NIVEL en 7 días, pero no salen de estas piezas: hay que mirar de dónde vienen.
+4. **El bot de ZAPATA falló en la mejor pieza.** La campaña de OpenReply del reel de la zapata se creó el 3-dic, un día después de publicar, y registra 6 DM enviados y 18 fallidos con 81 comentarios. El calendario decía que ZAPATA va por GHL, que sumó 19 contactos nuevos al bot. Hay que confirmar quién contesta esa palabra y mandar el recurso a mano a quien se quedó sin él. La de ACERO sí funcionó: 20 DM sin fallos y 16 clics.
+
+**Plan contra lo publicado (feed, grupo 1):** salieron las 6 piezas del 1 al 6-dic, en su día y con su palabra, más la chuleta 4 del lun 30 (plan de noviembre). Los shorts s1 (2-dic) y s5 (3-dic) del grupo de YouTube también salieron como reel. Fuera del plan solo salió «Tu año en Revit» (vie 4). No faltó nada: no hay huecos ni de producción ni de publicación.
+
+**Historias:** 24 frames entre el lun 30 y el dom 6, con 4 respuestas. El primer frame llegó a entre 58 y 218 personas.
+
+**Embudos (7 días, contactos nuevos al bot / accesos nuevos)**
+
+| Embudo | Bot | Accesos |
+|---|---|---|
+| NIVEL | 42 | 3 |
+| ZAPATA | 19 | 5 |
+| MEMORIA | 6 | 2 |
+| ACERO | 5 | 5 |
+| COTIZA | 0 | 0 |
+
+**Preguntas para Dayana** (la API no lo trae)
+- Vistas y comentarios en Facebook de los dos reels animados (zapata e uniones). La API solo ve 23 y 34 vistas de video, y un comentario.
+- ¿Quién contesta ZAPATA: el bot de GHL, la campaña de OpenReply o los dos?
+
+**Propuesta para diciembre (solo propuesta: el calendario no se ha tocado)**
+- **Sáb 12-dic, `dic-combinaciones-no-se-mezclan`:** que vuelva a ser reel animado de pizarra, su formato antes del cambio del 30-nov. Es un problema de estructuras con MEMORIA, como los dos ganadores. Hay 5 días para animarlo; si no llega, mejor que salga como imagen antes que dejar el día vacío.
+- **Sáb 19-dic, `dic-deflexiones-l360-carrusel` (ACERO):** pasarlo de carrusel a reel animado isométrico, como el de las 6 uniones, con el reto en forma de número («¿con qué límite revisas tú: 1, 2 o 3?»). Hay 12 días.
+- Mirar el mar 8-dic (`dic-revit-3-origenes-vinculo-reel`): es el primer reel animado sobre un tema BIM y no de estructuras. Si conversa, el formato sirve para el Máster; si sale en cero como el resto de NÚCLEO-IA, el problema es el tema y no el formato.

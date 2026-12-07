@@ -1,0 +1,125 @@
+/* Landing del conector MCP · Design Modeling Academy
+   Adaptada de conector-mcp/ghl-landing.html para servirse desde Vercel con
+   formulario propio (camino B). Paleta y tipografías de la casa. */
+:root{--navy:#003e5c;--navy2:#001e30;--azul:#0a5a80;--naranja:#ca7520;--naranja-claro:#a7611b;--naranja-c:#e8a04a;--naranja-p:#f7e8cc;--crema:#fafaf7;--tinta:#22313d;--tinta2:#51626f;--linea:#dfe5ea;--error:#b3261e;--error-p:#fdecea;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--navy2)}
+::selection{background:var(--naranja-p);color:var(--navy2)}
+.mcp{font-family:'Nunito',system-ui,sans-serif;color:var(--tinta);background:var(--crema);line-height:1.6;overflow-x:hidden;caret-color:var(--naranja)}
+.mcp h1,.mcp h2,.mcp h3{font-family:'Overpass',sans-serif;line-height:1.15;color:var(--navy)}
+.mcp p,.mcp li{text-wrap:pretty}
+.mcp .caja{max-width:1080px;margin:0 auto;padding:0 20px}
+.mcp a{color:var(--azul);text-underline-offset:.18em}
+
+.mcp .hero{background:linear-gradient(140deg,var(--navy2) 0%,var(--navy) 70%);color:#fff;padding:36px 0 64px}
+.mcp .hero .logo{height:40px;width:auto;filter:brightness(0) invert(1);display:block;margin-bottom:34px}
+.mcp .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.mcp .hero-texto{padding-top:12px}
+.mcp .hero h1{color:#fff;font-size:clamp(1.75rem,4.2vw,3rem);font-weight:900;letter-spacing:-.015em;line-height:1.06;text-wrap:balance}
+.mcp .hero p.sub{color:#cfdbe4;font-size:1.12rem;margin-top:18px;max-width:34ch}
+.mcp .hero .firma{margin-top:26px;color:var(--naranja-c);font-family:'Overpass',sans-serif;font-weight:800;font-size:1.05rem;max-width:34ch}
+
+/* El formulario */
+.mcp .form-card{background:#fff;border-radius:14px;box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 22px 50px rgba(0,20,34,.45);padding:26px 24px 22px;color:var(--tinta)}
+.mcp .form-card h2{font-size:1.3rem;font-weight:900;letter-spacing:-.01em}
+.mcp .form-intro{font-size:.94rem;color:var(--tinta2);margin-top:4px}
+.mcp form{margin-top:16px;display:grid;gap:14px}
+.mcp .campo label{display:block;font-family:'Overpass',sans-serif;font-weight:800;color:var(--navy);font-size:.92rem;margin-bottom:5px}
+.mcp input,.mcp select{font:inherit;font-size:1rem;color:var(--navy2);background:#fff;border:1px solid #b9c6d0;border-radius:10px;padding:12px 14px;width:100%;min-height:48px;transition:border-color .15s ease-out,box-shadow .15s ease-out}
+.mcp select{padding-right:30px;appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--navy) 50%),linear-gradient(135deg,var(--navy) 50%,transparent 50%);background-position:calc(100% - 17px) 52%,calc(100% - 12px) 52%;background-size:5px 5px;background-repeat:no-repeat;cursor:pointer}
+.mcp input::placeholder{color:#7d8d99}
+.mcp input:focus-visible,.mcp select:focus-visible{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(202,117,32,.45)}
+.mcp input[aria-invalid="true"]{border-color:var(--error);background:#fffafa}
+.mcp .telefono{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr);gap:8px}
+.mcp .error-campo{color:var(--error);font-size:.88rem;font-weight:600;margin-top:5px}
+.mcp .error-general{background:var(--error-p);color:#7c1a14;border:1px solid #f0b8b3;border-radius:10px;padding:12px 14px;font-size:.93rem}
+.mcp .error-general a{color:#7c1a14;font-weight:700}
+.mcp .legal{font-size:.8rem;color:var(--tinta2);line-height:1.5}
+/* Campo trampa: fuera de la vista y del lector de pantalla, pero en el formulario */
+.mcp .trampa{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+
+.mcp .btn{display:inline-block;margin-top:24px;padding:16px 28px;border:none;border-radius:10px;background:var(--naranja);color:#fff;font-family:'Overpass',sans-serif;font-weight:900;font-size:1.2rem;line-height:1.2;text-decoration:none;cursor:pointer;box-shadow:0 6px 16px rgba(120,60,10,.25);transition:background-color .15s ease-out,transform .12s ease-out}
+.mcp .btn-form{margin-top:4px;width:100%;padding:15px 20px}
+.mcp .btn:active{transform:translateY(1px)}
+.mcp .btn:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.mcp .final .btn:focus-visible{outline-color:#fff}
+.mcp .btn[disabled]{background:#9a8572;cursor:progress;box-shadow:none}
+@media (hover:hover) and (pointer:fine){.mcp .btn:not([disabled]):hover{background:#b3661b}}
+
+/* Tramos */
+.mcp section.tramo{padding:72px 0 64px}
+.mcp section.sin-arriba{padding-top:8px}
+.mcp h2.t{font-size:clamp(1.5rem,3.2vw,2.15rem);font-weight:900;letter-spacing:-.01em;text-wrap:balance;max-width:24ch}
+.mcp p.lead{color:var(--tinta2);font-size:1.06rem;margin-top:12px;max-width:62ch}
+
+.mcp .pasos{list-style:none;margin-top:28px;display:grid;gap:18px;max-width:760px;counter-reset:p}
+.mcp .pasos li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.mcp .pasos li::before{content:counter(p);width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;font-family:'Overpass',sans-serif;font-weight:900;display:grid;place-items:center;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.mcp .pasos b{font-family:'Overpass',sans-serif;color:var(--navy);font-size:1.05rem}
+
+/* El pico: cómo se habla con el agente */
+.mcp .pico{background:var(--navy2);color:#fff;padding:88px 0 96px}
+.mcp .pico h2.t{color:#fff}
+.mcp .pico p.lead{color:#c3d1dc}
+.mcp .pico-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:48px;align-items:start;margin-top:34px}
+.mcp .chat{display:grid;gap:14px;max-width:760px;position:sticky;top:24px}
+/* Imágenes del conector: ilustraciones con datos reales del servidor */
+.mcp .figura img{display:block;width:100%;height:auto;border-radius:14px}
+.mcp .figura figcaption{margin-top:12px;font-size:.86rem;line-height:1.5;color:var(--tinta2);max-width:60ch}
+.mcp .conecta-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:start;margin-top:28px}
+.mcp .conecta-grid .pasos{margin-top:4px}
+.mcp .figura-conecta{max-width:720px}
+.mcp .figura-conecta img{box-shadow:0 22px 44px -26px rgba(0,30,48,.55)}
+.mcp .pico .figura figcaption{color:#a9bccb}
+.mcp .burbuja{background:#0c3550;border:1px solid #1a4a68;box-shadow:0 1px 0 rgba(255,255,255,.07) inset,0 10px 24px rgba(0,8,14,.35);border-radius:14px 14px 4px 14px;padding:16px 20px;font-size:1.06rem;line-height:1.55;color:#eef4f8;letter-spacing:.005em}
+.mcp .burbuja small{display:block;font-family:'Overpass',sans-serif;font-weight:800;color:var(--naranja-c);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+
+.mcp .bloques{display:grid;grid-template-columns:1.2fr 1fr;gap:34px 48px;margin-top:34px}
+.mcp .bloque h3{font-size:1.12rem;border-bottom:2px solid var(--naranja);padding-bottom:6px;margin-bottom:10px}
+.mcp .bloque ul{list-style:none;display:grid;gap:7px}
+.mcp .bloque li{font-size:.97rem;color:var(--tinta)}
+.mcp .bloque li span{color:var(--tinta2)}
+.mcp .nota{font-size:.9rem;color:var(--tinta2);margin-top:24px;max-width:70ch}
+
+.mcp .limites{display:grid;grid-template-columns:1fr 1fr;margin-top:30px;border:1px solid var(--linea);border-radius:14px;overflow:hidden;background:#fff}
+.mcp .limites div{padding:22px 24px}
+.mcp .limites div+div{border-left:1px solid var(--linea);background:#f3f6f8}
+.mcp .limites h3{font-size:1.02rem;margin-bottom:8px}
+.mcp .limites ul{padding-left:18px;display:grid;gap:6px;font-size:.96rem}
+
+.mcp details{border-bottom:1px solid var(--linea);padding:16px 0;max-width:780px}
+.mcp summary{cursor:pointer;font-family:'Overpass',sans-serif;font-weight:800;color:var(--navy);font-size:1.04rem}
+.mcp summary:focus-visible{outline:3px solid var(--naranja);outline-offset:3px;border-radius:4px}
+.mcp details p{margin-top:8px;color:var(--tinta2)}
+
+.mcp .final{background:linear-gradient(140deg,var(--navy) 0%,var(--azul) 100%);color:#fff}
+.mcp .final h2.t{color:#fff}
+.mcp .final p.lead{color:#d6e2ea}
+
+.mcp footer{background:var(--navy2);color:#9fb0bf;padding:30px 0;font-size:.82rem;line-height:1.7}
+.mcp footer p+p{margin-top:6px}
+.mcp footer a{color:var(--naranja-c)}
+
+@media (max-width:820px){
+  .mcp .hero-grid,.mcp .bloques,.mcp .limites{grid-template-columns:1fr}
+  .mcp .hero-grid{gap:26px}
+  .mcp .hero-texto{padding-top:0}
+  .mcp .hero .logo{margin-bottom:24px;height:34px}
+  .mcp .hero p.sub{margin-top:12px}
+  .mcp .hero .firma{margin-top:14px;font-size:.98rem}
+  .mcp .limites div+div{border-left:none;border-top:1px solid var(--linea)}
+  .mcp .hero{padding:26px 0 44px}
+  .mcp section.tramo{padding:52px 0 46px}
+  .mcp section.sin-arriba{padding-top:4px}
+  .mcp .pico{padding:60px 0 64px}
+  .mcp .pico-grid{grid-template-columns:1fr;gap:30px}
+  .mcp .chat{position:static}
+  .mcp .conecta-grid{grid-template-columns:1fr;gap:30px}
+}
+@media (max-width:420px){
+  .mcp .form-card{padding:22px 18px 18px}
+  .mcp .telefono{grid-template-columns:minmax(0,9rem) minmax(0,1fr)}
+  .mcp select{padding-left:12px}
+}

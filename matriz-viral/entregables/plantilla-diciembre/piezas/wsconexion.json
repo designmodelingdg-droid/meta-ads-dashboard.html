@@ -1,0 +1,81 @@
+{
+ "id": "dic-ws-clip-conexion",
+ "tagline": "PREGUNTA | COMPRUEBA | ENTREGA",
+ "fin_ultima": "COMENTA GUIA",
+ "nota": "30-nov: pieza del banco de reserva (clip del workshop) como carrusel 4:5 de 4 láminas para el lun 21-dic.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "fondo": "navy",
+   "kicker": "IA conectada a Revit",
+   "titulo": "Le pediste que modelara\n*y no hizo nada*",
+   "tam": 100,
+   "sub": "No está mal instalada. Mira qué hace y qué no →",
+   "zona_style": "top:230px;bottom:520px",
+   "iconos": [
+    {
+     "k": "revit",
+     "x": 120,
+     "y": 930,
+     "w": 170,
+     "r": -8
+    },
+    {
+     "k": "robot",
+     "x": 760,
+     "y": 900,
+     "w": 180,
+     "r": 8
+    }
+   ],
+   "pino": "tr"
+  },
+  {
+   "tipo": "dato",
+   "fondo": "crema",
+   "kicker": "Lo que mostramos en vivo (17-nov)",
+   "titulo": "ChatGPT + pyRevit + servidor MCP de código abierto *es de lectura*",
+   "tam": 66,
+   "cards": [
+    {
+     "label": "SÍ",
+     "valor": "CONSULTA",
+     "size": 92,
+     "nota": "lee el modelo"
+    },
+    {
+     "label": "NO",
+     "valor": "MODELA",
+     "size": 92,
+     "nota": "no crea, no mueve, no borra",
+     "color": "var(--acc)"
+    }
+   ],
+   "pino": "br"
+  },
+  {
+   "tipo": "puntos",
+   "fondo": "navy",
+   "kicker": "Para qué sí sirve",
+   "titulo": "Preguntarle al modelo *sin exportar a Excel*",
+   "tam": 76,
+   "puntos": [
+    "Cuántos muros y puertas tiene",
+    "Qué niveles hay y a qué cota",
+    "Qué ve raro antes de entregar"
+   ],
+   "pie": "Y lo que encuentra *lo compruebas tú en Revit.*",
+   "pino": "tr"
+  },
+  {
+   "tipo": "cta",
+   "fondo": "navy",
+   "titulo": "¿Qué le pedirías\n*primero a tu modelo?*",
+   "tam": 112,
+   "sub": "Responde abajo: ~contar~, ~listar~ o ~revisar~ 👇",
+   "palabra": "GUIA",
+   "detalle": "y te mando la Guía Revit + IA: 10 errores de Revit con el prompt para cada uno.",
+   "pino": "tr"
+  }
+ ]
+}

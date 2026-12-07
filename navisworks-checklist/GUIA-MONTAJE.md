@@ -1,4 +1,19 @@
-# Checklist de coordinación BIM en Navisworks — montaje en GoHighLevel
+# Checklist de coordinación BIM en Navisworks — montaje en GoHighLevel (RETIRADO)
+
+> **RETIRADO el 1-dic-2026 (Dayana: «vamos a sacar esa parte o ese producto
+> porque no me está funcionando»).** Este paquete no se monta. El formulario
+> `acceso-gratis-navisworks-checklist-form` nunca llegó a publicarse (da 404) y
+> no se ofrece en ningún sitio nuevo: ni en el hub, ni en el conector MCP, ni en
+> campañas. **En particular, el Paso 4 queda anulado: NO se cambia el enlace de
+> la campaña de OpenReply al formulario.**
+>
+> Lo que sigue vivo y no se tocó: la campaña vieja de OpenReply **CHECKLIST
+> NAVISWORKS** (ligada al post de septiembre DdRyKTvm9mI, escucha `BIM` e `IA`)
+> sigue mandando a `guia.html?acceso=dm2026`, que da 200. Por eso `guia.html` y
+> `gracias-agenda.html` siguen publicadas en Pages. La landing `index.html` ya
+> no ofrece el checklist: manda al hub de recursos. Si algún día se apaga esa
+> campaña, se pueden retirar también `guia.html` y `gracias-agenda.html`.
+
 
 Para **Ester y Aylin**. Construido y probado en navegador; falta conectarlo al
 CRM y al embudo.
@@ -73,8 +88,8 @@ singular/plural entre lo que escribimos y lo que se publicó.
 Propuesta, siguiendo la convención `acceso-gratis-<tema>-form` / `-gracias`:
 
 ```
-https://funnel.dgdesignmodeling.com/acceso-gratis-navisworks-checklist-form
-https://funnel.dgdesignmodeling.com/acceso-gratis-navisworks-checklist-gracias
+(retirado) acceso-gratis-navisworks-checklist-form
+(retirado) acceso-gratis-navisworks-checklist-gracias
 ```
 
 Si se cambia, se avisa antes de publicar y se corrige aquí, en `recursos/` y en
@@ -162,7 +177,7 @@ las páginas del Paso 3 existan y den 200, el enlace principal de la campaña
 pasa a:
 
 ```
-https://funnel.dgdesignmodeling.com/acceso-gratis-navisworks-checklist-form
+(retirado) acceso-gratis-navisworks-checklist-form
 ```
 
 Así el contacto entra al CRM antes de recibir el recurso. **No se cambia antes

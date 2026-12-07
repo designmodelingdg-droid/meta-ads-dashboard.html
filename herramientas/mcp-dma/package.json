@@ -1,0 +1,17 @@
+{
+  "name": "mcp-dma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Conector MCP de Design Modeling Academy: guías de cálculo estructural, BIM + IA y planos para el agente de IA de cada persona. Solo lectura, sin cuenta.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "guias": "node scripts/construir-guias.mjs",
+    "start": "node server.js",
+    "test": "node scripts/construir-guias.mjs --comprobar && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "3.25.76"
+  }
+}

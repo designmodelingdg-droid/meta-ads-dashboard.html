@@ -109,7 +109,10 @@ Cada palabra la contesta **una sola** herramienta:
 - **GHL:** solo **ZAPATA** (calculadora de zapatas).
 - **OpenReply:** todas las demás: NIVEL, MEMORIA, ACERO, COTIZA, BIM, DIPLOMADO, DYNAMO, NAVISWORKS, las palabras sueltas (TUTORIAL, GUIA, PARTE) y las de venta (TEMARIO, MÁSTER).
 - **NIVEL y MEMORIA ya salen solo por OpenReply** (Dayana apagó su disparador en GHL el 23-nov-2026). Las demás pasan a OpenReply al montar su campaña, y en ese momento se apaga su disparador en GHL.
-- **Las campañas de OpenReply las hace Dayana.**
+- **Las campañas de OpenReply las hace Dayana**, salvo que pida que las cree Claude (así se crearon MÁSTER, TEMARIO, COTIZA y MCP, siempre apagadas y con su visto bueno al texto).
+
+- **MCP** (conector de guías, desde el 1-dic-2026): OpenReply, campaña apagada hasta el 15-dic, enlace https://mcp.dgdesignmodeling.com/conector. Las respuestas a historias no llegan a OpenReply: una historia manda a comentar en el post.
+- **TikTok y YouTube:** no hay mensajes automáticos; la tarea diaria de comentarios contesta con el enlace del recurso (Dayana, 1-dic-2026).
 
 > *Cambio del 23-nov-2026 (Dayana):* hasta esa fecha las palabras con embudo (ZAPATA, ACERO, NIVEL, MEMORIA, DYNAMO) y BIM/IA vivían en GHL. Desde la matriz de diciembre, GHL queda solo con ZAPATA. Si `fuentes/openreply/campanas.json` todavía muestra una palabra en las dos (es una foto de la última corrida), el calendario del mes la anota en `automatizacion_confirmada` y `verificar_matriz_mes.py` lo informa en vez de avisar.
 

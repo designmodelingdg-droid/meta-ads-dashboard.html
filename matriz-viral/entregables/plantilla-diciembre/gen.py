@@ -137,5 +137,5 @@ for i, s in enumerate(spec['slides'], 1):
     tag = mk(s.get('tagline', spec.get('tagline', 'MODELA | ENTREGA | COBRA'))).replace('|', '<em>|</em>')
     fin = s.get('fin', 'DESLIZA →' if i < n else spec.get('fin_ultima', 'GUARDA ESTE POST'))
     body.append(f"<footer><span class='tag'>{tag}</span><b>{html.escape(fin)}</b></footer>")
-    open(os.path.join(out, f'l{i}.html'), 'w').write(f"<!doctype html><html><head><meta charset='utf-8'><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Barlow:wght@500;600;700&family=Barlow+Condensed:wght@600;700&display=swap'><style>{vars_}{css}</style></head><body>{''.join(body)}</body></html>")
+    open(os.path.join(out, f'l{i}.html'), 'w').write(f"<!doctype html><html><head><meta charset='utf-8'><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;600;700&family=Barlow:wght@500;600;700&family=Barlow+Condensed:wght@600;700&display=swap'><style>{vars_}{css}{s.get('css', '')}</style></head><body>{''.join(body)}</body></html>")
 print(n, 'láminas en', out)

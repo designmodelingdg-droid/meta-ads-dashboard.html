@@ -474,7 +474,7 @@ class Mes:
     def artefacto(self):
         css, js = estilos_de_septiembre()
         js = js.replace("dma-matriz-sep-", f"dma-matriz-{self.mes}-")
-        extra_css = ".creativos{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 10px}.creativos img{height:260px;width:auto;max-width:100%;border-radius:6px;border:1px solid var(--line)}.tipo{white-space:normal}.pegar,code,.nota,.cta-linea,td{overflow-wrap:anywhere}.pieza-cab h3{min-width:0}.lm-nuevo p{margin:6px 0 0}.chkline small{color:var(--ink-3)}details.prompt{margin-top:10px}details.prompt summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:13px;color:var(--amber-deep)}td code{font-size:12px;white-space:pre-wrap}"
+        extra_css = ".creativos{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 10px}.creativos img{height:260px;width:auto;max-width:100%;border-radius:6px;border:1px solid var(--line)}.tipo{white-space:normal}.pegar,code,.nota,.cta-linea,td{overflow-wrap:anywhere}.pieza-cab h3{min-width:0}.lm-nuevo p{margin:6px 0 0}.chkline small{color:var(--ink-3)}details.prompt{margin-top:10px}details.prompt summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:13px;color:var(--amber-deep)}td code{font-size:12px;white-space:pre-wrap}.artes-link{margin:14px 0 0}.artes-link a{display:inline-block;background:#E8A04A;color:#0B1F3A;font-weight:800;text-decoration:none;border-radius:8px;padding:10px 16px}.artes-link a:hover{background:#f2b468}"
         partes = [f"<title>Matriz {self.nombre.capitalize()} DMA</title>",
                   '<link rel="preconnect" href="https://fonts.googleapis.com">',
                   '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
@@ -484,8 +484,12 @@ class Mes:
                   '<header><div class="wrap">',
                   f'<p class="eyebrow">Design Modeling Academy · {e(self.cal.get("subtitulo", "").split(" · ")[0])}</p>',
                   f"<h1>Matriz de {self.nombre.capitalize()}</h1>",
-                  f'<p class="lede">{e(self.cal.get("resumen_cierre", ""))}</p>',
-                  "</div></header>", '<nav><div class="wrap" role="tablist">']
+                  f'<p class="lede">{e(self.cal.get("resumen_cierre", ""))}</p>']
+        # Vista «cómo quedó todo» (artes reales y cómo se ve en cada red), si existe para este mes.
+        artes = ENTREGABLES / f"matriz-{self.nombre}-artes.html"
+        if artes.exists():
+            partes.append(f'<p class="artes-link"><a href="./{artes.name}">Ver las artes y cómo se ve en cada red →</a></p>')
+        partes += ["</div></header>", '<nav><div class="wrap" role="tablist">']
         tabs = self.pestanas()
         for k, etq, _ in tabs:
             partes.append(f'<button data-t="{k}" role="tab" aria-selected="false">{e(etq)}</button>')
