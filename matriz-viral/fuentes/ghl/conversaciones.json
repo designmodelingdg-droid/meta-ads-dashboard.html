@@ -1,47 +1,87 @@
 {
- "generado": "2026-12-05",
+ "generado": "2026-12-07",
  "nota": "Agregados de conversaciones para perfilar leads. NO contiene nombres, telefonos ni correos: los fragmentos pasan por un limpiador antes de escribirse.",
  "conversaciones_traidas": 300,
  "con_mensajes_revisadas": 300,
- "menciona_master": 31,
+ "menciona_master": 26,
  "mensajes_por_conversacion": {
-  "mediana": 20,
-  "media": 38.1,
-  "solo_un_mensaje": 8
+  "mediana": 16,
+  "media": 35.5,
+  "solo_un_mensaje": 2
  },
  "quien_habla_ultimo": {
-  "nosotros": 270,
-  "la persona (quedó sin responder)": 30
+  "nosotros": 281,
+  "la persona (quedó sin responder)": 19
  },
- "quedaron_sin_responder": 30,
+ "quedaron_sin_responder": 19,
  "canales": {
   "TYPE_PHONE": 300
  },
  "temas_todas": {
-  "software": 146,
-  "temario": 144,
-  "precio": 82,
-  "perfil_propio": 74,
-  "duracion": 49,
+  "software": 165,
+  "temario": 163,
+  "precio": 80,
+  "perfil_propio": 79,
+  "duracion": 46,
   "certificado": 41,
-  "modalidad": 31,
+  "modalidad": 30,
   "empleo": 22,
-  "inicio": 18,
-  "requisitos": 14
+  "inicio": 20,
+  "requisitos": 15
  },
  "temas_solo_master": {
-  "perfil_propio": 27,
-  "precio": 20,
-  "certificado": 20,
-  "temario": 19,
-  "duracion": 17,
-  "software": 16,
-  "empleo": 9,
-  "modalidad": 8,
-  "inicio": 6,
-  "requisitos": 2
+  "perfil_propio": 23,
+  "certificado": 18,
+  "precio": 16,
+  "temario": 15,
+  "duracion": 13,
+  "software": 11,
+  "empleo": 8,
+  "modalidad": 6,
+  "inicio": 4,
+  "requisitos": 3
  },
  "ejemplos_anonimos": [
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "👤 [nombre] ([telefono]) yo ya tenia una conversación con claude para hoy darle el ok, y arranca 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 38,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Hola, me interesa el Master Internacional en Preventa ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Design Modeling Academy 🔗 Description: ¿Y si te dijera que el futuro de la construcción ya está aquí, y lo lideran quie"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "👤 [nombre] ([telefono]) Por fa Ester respóndeles ahorita porque uno quedó con un enlace de pago y el otro no supo decirle lo de las licencias y corto la conversación 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Ya te sigo ✅"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "👤 [nombre] ([telefono]) Intente ayudarlo, pero ahora pidio devolución, o cambiar de diplomado a otro curso, que con un abono que hizo, como no tengo el contexto claro no puedo seguir ayudandole, por favor peudes escribir"
+  },
+  {
+   "mensajes": 36,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Full name: [nombre] Phone number: [telefono] Email: [correo] ¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000, etc.)?: Sí, manejo básico ¿A qué rubro perteneces?: Arquitecto ¿Has cursado "
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "↪︎ Hola Soy Gabriela Linares de Design Modeling Academy. Vi que completaste nuestro formulario en Facebook y quiero contarte sobre el Máster Internacional BIM + IA y cómo puede impulsar tu crecimiento profesional. ¿Te gu"
+  },
+  {
+   "mensajes": 51,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Hola👋 ¿Podrias darme más información sobre el Máster BIM+IA? 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
   {
    "mensajes": 100,
    "quedo_sin_responder": false,
@@ -73,29 +113,9 @@
    "primer_mensaje": "Hola, me interesa el Master Internacional en Preventa ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Aprende BIM desde cero y certifícate con 50% OFF 🔗 Description: ¿Quién liderará la revolución en construcción con BIM y"
   },
   {
-   "mensajes": 100,
-   "quedo_sin_responder": true,
-   "primer_mensaje": "👤 [nombre] ([telefono]) Revisamos los 3 casos del informe de hoy y ninguno es una falla del bot: 1) Jose: no dijo que no. El bot le preguntó cuántas horas a la semana podía dedicarle y respondió «3 no más que eso». El in"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) puedes dejarmelo a mi? esa parte @[telefono] por que quiero actualizar el pipeline, y ahor asi trasladar hasta con la parte de progreso, por que es lo que mas se quejaron la otra vez. porfa 📱 [Rec"
-  },
-  {
    "mensajes": 26,
    "quedo_sin_responder": true,
    "primer_mensaje": "Hello! I filled out your form and would like to know more about your business. Full name: [nombre] El Máster va por módulos y se paga en cuotas: necesitas USD 750 para empezar. ¿Cuándo podrías hacerlo?: En los próximos 1"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Ya te sigo ✅"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) Creo que es de @[telefono] me confirmas? 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
    "mensajes": 100,
@@ -146,26 +166,6 @@
    "mensajes": 100,
    "quedo_sin_responder": true,
    "primer_mensaje": "↩️ Replied to: Dennys, espero que estés teniendo un buen fin de semana. ↪️ Message: Hola Eber que tal, me va muy bien gracias 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": true,
-   "primer_mensaje": "👤 [nombre] ([telefono]) Gabriela : [telefono] [correo] DIPLOMADO DE ARQUITECTURA. Realizo 1 pago de 270 usd, en la fecha 05/11/26 reliza el restante de 130 usd 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 69,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Hola, quiero info de la Colección BIM + IA 2026 con descuento Autodesk ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Chatea con nosotros 🔗 Description: ¿Estás listo para liderar la construcción digital en 2026? Olvida s"
-  },
-  {
-   "mensajes": 13,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "¡Hola! 👋 Quiero más información sobre la promo NAVIDAD costo ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Chatea con nosotros 🔗 Description: 🎄✨Esta Navidad no regales cosas: regala crecimiento profesional. Durante dici"
-  },
-  {
-   "mensajes": 27,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "↩️ Replied to: Hola Alberto, ¿lograste conectarte al workshop de Revit con IA? Si no, aquí está el video: [enlace] ✨ Hay una promo activa: bloque Máster + App DG BIM Intelligence ¿Te interesa que te envíe la información?"
   }
  ],
  "limite_aplicado": 300,
