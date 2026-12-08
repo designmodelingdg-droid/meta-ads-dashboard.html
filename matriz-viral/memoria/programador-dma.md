@@ -500,3 +500,7 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 Los mensajes a comunidades y grupos de WhatsApp de una campaña con pauta usan **el mismo arte de la pauta** (carpeta de Drive de la campaña, formato 1:1), para que todo tenga la misma armonía visual. Nada de imágenes propias distintas, y nunca la misma imagen en dos envíos de la misma campaña.
 - Navidad 2026: 10-dic → «Tenemos un regalo especial para ti» (Navidad1-1v2), 17-dic → «¿No sabes qué regalar?» (Navidad1-1v3). El 4-ene se queda con «Los jefes vuelven mañana» porque es el único que dice último día. Cambiado en `dma-sales-assistant/envios/comunidades-dic/` (commit 8936335, main).
 - Al armar la matriz del mes siguiente: si la pieza de comunidades es de una campaña pagada, tomar el arte de la carpeta de pauta antes de diseñar uno nuevo.
+
+## Regla de portadas en reels (Dayana, 8-dic-2026)
+
+Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].thumbnail` (JPEG público ≤ 2 MB, el fotograma 0 del video, que es la portada de marca). Sin ese campo Instagram elige un cuadro cualquiera y Dayana tiene que ajustar la vista previa a mano. GHL la guarda en el `thumbnail` del post. El 8-dic se agregó a los 19 reels programados del 9-dic al 5-ene que no la tenían (verificado: texto, hora y cuentas sin cambios). Los carruseles no la necesitan: su vista previa es la primera imagen.
