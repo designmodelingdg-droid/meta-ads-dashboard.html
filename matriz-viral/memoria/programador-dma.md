@@ -504,3 +504,8 @@ Los mensajes a comunidades y grupos de WhatsApp de una campaña con pauta usan *
 ## Regla de portadas en reels (Dayana, 8-dic-2026)
 
 Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].thumbnail` (JPEG público ≤ 2 MB, el fotograma 0 del video, que es la portada de marca). Sin ese campo Instagram elige un cuadro cualquiera y Dayana tiene que ajustar la vista previa a mano. GHL la guarda en el `thumbnail` del post. El 8-dic se agregó a los 19 reels programados del 9-dic al 5-ene que no la tenían (verificado: texto, hora y cuentas sin cambios). Los carruseles no la necesitan: su vista previa es la primera imagen.
+
+## Precios y enlaces de pago (Dayana, 8-dic-2026)
+- Acero en pauta: USD 225 (confirmado por Dayana el 8-dic).
+- Los enlaces de pago los manda el **bot de Olympus**, no el bot de DMA (`dma-sales-assistant`). Dayana probó que el de Acero sale correcto. No cambiar precios ni enlaces en `claude_agent.py` por una diferencia con el anuncio sin preguntarle antes.
+- El brief del conector MCP para el bot se le mandó a Patricio por el grupo Soporte TECH/BOT el 8-dic (él lo carga).
