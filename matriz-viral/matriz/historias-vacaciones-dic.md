@@ -1,6 +1,6 @@
 # Historias de vacaciones · 12-dic-2026 al 4-ene-2027
 
-**Estado (7-dic, tarde): Dayana aprobó la estructura, las horas y el calendario. Las 55 piezas nuevas están hechas y esperan su revisión pieza por pieza (miércoles 9) en la página https://claude.ai/artifact/VtZF6bbnVfBS6KfW1eG4u8. No hay nada programado: el jueves se programa la primera semana con su visto bueno y el viernes el resto.**
+**Estado (8-dic): Dayana aprobó todas las piezas («ya las vi, están todos chéveres») y pidió sumar el campus. Páginas de revisión: https://claude.ai/artifact/VtZF6bbnVfBS6KfW1eG4u8. El registro de lo programado en GoHighLevel está en `matriz-viral/matriz/historias-vacaciones-dic-programado.json`.**
 Datos usados: `matriz-viral/fuentes/historias/historias.json` (187 cuadros de Instagram del 22-sep al 7-dic, leídos el 7-dic), lo programado hoy en GoHighLevel (`get-posts`, historias del 12-dic al 4-ene, solo lectura) y la matriz de diciembre. Versión para programar: `historias-vacaciones-dic.json` (misma carpeta).
 
 ## En corto
@@ -8,7 +8,8 @@ Datos usados: `matriz-viral/fuentes/historias/historias.json` (187 cuadros de In
 - Las historias dejaron de generar conversación. En septiembre salían 7,8 respuestas por día; en lo que va de diciembre, 0,6. El primer cuadro llegaba a unas 309 personas (mediana); ahora a 142.
 - Las que funcionaron tenían un patrón: Gabriel planteaba un problema concreto y el último cuadro decía «Responde PALABRA y te lo mando», con un recurso gratis. Las que fallan solo comparten («Hoy en el feed», «Ya vieron…»): 8 cuadros así, 1 respuesta en total.
 - Propuesta: cada día tiene 3 momentos. A la mañana va una pregunta que se contesta con un número o una palabra. Al mediodía va la respuesta y cómo es el producto por dentro. En la tarde va la venta o la prueba social, con una palabra clave.
-- Son 24 días y 73 cuadros, todos sin sticker, que en GoHighLevel son 146 publicaciones entre Instagram y Facebook. Se reaprovechan los 18 cuadros que ya están programados (en 5 se cambia la imagen) y se produjeron 55 piezas nuevas: 48 imágenes y 7 videos.
+- Son 24 días y 86 cuadros, todos sin sticker, que en GoHighLevel son 172 publicaciones entre Instagram y Facebook. Se reaprovechan los 18 cuadros que ya estaban programados (en 5 se cambia la imagen) y se produjeron 58 piezas nuevas: 48 imágenes y 10 videos.
+- **Campus (pedido del 8-dic):** un video de 10 s en 3 variantes (CAMPUS-A, B y C) que recorre pantallas reales del campus (recursos gratis, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil». Sale 13 veces: justo después de cada cuadro que da un recurso y todos los fines de semana; nunca en días de venta fuerte ni en los saludos de feriados. Además, el 9 y el 11-dic a las 19:30, antes de las vacaciones. CAMPUS lo contesta el bot de ventas (rama `claude/bf-workshop`).
 - La venta fuerte va 2 días por semana, siempre de Navidad: 16, 18, 21, 23, 28 y 30-dic y 4-ene. No se vende el 24, 25 y 31-dic ni el 1-ene. El Máster va sin precio y Acero sin precio.
 - Palabras clave (decidido el 7-dic): todos los cierres piden **«Comenta PALABRA en el post»** y los contesta OpenReply en comentarios, sin nadie pendiente de GoHighLevel. Las respuestas a la historia (los números de la mañana o una palabra suelta) llegan como DM y las contesta el bot de ventas; su conocimiento se amplió en la rama `claude/bf-workshop` de dma-sales-assistant (falta desplegarlo). No se activó el disparo por DM en OpenReply: ver sección 2.
 
@@ -107,6 +108,7 @@ Feed del día: post «1,4 y 1,7 o 1,2 y 1,6: no se mezclan» (MEMORIA) · 18:00 
 | 09:30 | Mañana · gancho | **P-01** (nueva). Plantilla «Pregunta del día» (azul, titular Bebas, barra de respuesta dibujada «1 · 2 · Enviar») | ¿Con qué factores diseñas tú? 1 = 1,4 y 1,7 · 2 = 1,2 y 1,6. Respóndeme el número 👇 | número |
 | 19:30 | Tarde · venta o prueba social | **R-01** (nueva). Plantilla «La respuesta» con la portada del post del día | Las dos valen, pero no mezcladas: cada combinación trae su φ. Si mayoras con 1,2 y 1,6 y reduces el cortante con 0,85, te regalas un 13 % de resistencia que no existe. Ya está en nuestro perfil 👉 @design_modeling_dg | — |
 | 19:31 | Tarde · venta o prueba social | **C-MEMORIA-12** (nueva). Cierre «COMENTA MEMORIA» (estilo de los cierres aprobados, sin barra de respuesta) | Comenta MEMORIA en el post de hoy y te mando la plantilla de memoria de cálculo gratis. | MEMORIA |
+| 19:32 | Campus · recursos gratis | **CAMPUS-A** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | En el campus tienes todos nuestros recursos gratis 🎁 · Guías, calculadoras, plantillas… y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Dom 13-dic · fin de semana
 
@@ -116,6 +118,7 @@ Feed del día: carrusel honorarios (COTIZA, TEMARIO).
 |---|---|---|---|---|
 | 09:30 | Mañana · gancho | **P-02** (nueva). Pregunta del día | ¿Cuántas rondas de revisión incluyes en tu cotización? 1 = ninguna · 2 = una · 3 = dos · 4 = las que pidan. Respóndeme el número 👇 | número |
 | 19:30 | Tarde · venta o prueba social | **R-02** (nueva). La respuesta + portada del carrusel | Si respondiste 4, ahí se va la plata: cotiza por entregable, deja escritas las rondas incluidas y ponle precio a la siguiente antes de firmar. Comenta COTIZA en el carrusel de hoy y te mando el cotizador de honorarios. Ya está en nuestro perfil 👉 @design_modeling_dg | COTIZA |
+| 19:31 | Campus · recursos gratis | **CAMPUS-B** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | ¿Ya tienes tu cuenta en el campus? Es gratis · Adentro está el catálogo de cursos · Y todos nuestros recursos gratis 🎁 · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Lun 14-dic · valor
 
@@ -127,6 +130,7 @@ Feed del día: reel «Así se ve por dentro un curso de la promo» (fragmento de
 | 12:30 | Mediodía · respuesta / por dentro | **R-03** (nueva). La respuesta | Es la 1: L/180 con carga viva (L/120 con carga total), IBC 2021, tabla 1604.3. Con L/360 «por seguridad» sobredimensionas las correas. El sábado 19 sale el carrusel con todos los límites 👉 @design_modeling_dg | — |
 | 12:31 | Mediodía · respuesta / por dentro | **nav-fragmento-clase-1-reel** (ya existe). El reel del feed de hoy como historia (ya tiene música) | Así se ve por dentro un curso de la promo. Ya está en nuestro perfil 👉 @design_modeling_dg | — |
 | 19:30 | Tarde · venta o prueba social | **C-TEST** (nueva). Cierre «COMENTA TEST» | Comenta TEST en cualquier post del perfil y te mando el test de nivel BIM: 20 preguntas, 5 minutos. | TEST |
+| 19:31 | Campus · recursos gratis | **CAMPUS-C** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | Calculadora de zapatas, test de nivel, plantilla de memoria… · Todo gratis, en el campus 🎁 · Y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Mar 15-dic · valor
 
@@ -138,6 +142,7 @@ Feed del día: reel de Gabriel «Ratios de 1,4» (ACERO, TEMARIO).
 | 12:30 | Mediodía · respuesta / por dentro | **g-1215-texto** (ya existe). Ya programado → *edit-post: 15:45Z → 17:30Z* | Antes de cambiar la sección: apoyos, longitudes de pandeo y viento. | — |
 | 12:31 | Mediodía · respuesta / por dentro | **D-01** (nueva). «Por dentro»: captura real de la herramienta de las 5 verificaciones (campus/verificaciones-acero.png) en marco 9:16 | Así se ve la herramienta de las 5 verificaciones que hago antes de dar por buena una nave. | — |
 | 19:30 | Tarde · venta o prueba social | **C-ACERO-15** (nueva). Cierre «COMENTA ACERO» (reemplaza la imagen «Respóndeme ACERO») → *edit-post: medio C-ACERO-15 y hora 15:46Z → 00:30Z del 16-dic* | Comenta ACERO en el reel de hoy y te mando las 5 verificaciones que hago antes de dar por buena una nave. | ACERO |
+| 19:31 | Campus · recursos gratis | **CAMPUS-A** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | En el campus tienes todos nuestros recursos gratis 🎁 · Guías, calculadoras, plantillas… y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Mié 16-dic · VENTA FUERTE (Navidad)
 
@@ -160,6 +165,7 @@ Feed del día: carrusel «No tengo tiempo» (MÁSTER) · 19:00 reel Navidad «¿
 | 12:30 | Mediodía · respuesta / por dentro | **g-1217-luis** (ya existe). Ya programado → *edit-post: 14:30Z → 17:30Z* | «Una inversión clave para mantenerse vigente en la ingeniería moderna.» — Luis Fernández, alumno del diplomado. | — |
 | 12:31 | Mediodía · respuesta / por dentro | **V-RUTA-DIP** (nueva). «Por dentro»: 8-10 s de RutaDiplomado-vertical (composición ya hecha en historias-dma), con música de la casa, sin precio | Así se avanza en el diplomado: grabado, a tu ritmo, módulo por módulo. | — |
 | 19:30 | Tarde · venta o prueba social | **C-MEMORIA-17** (nueva). Cierre «COMENTA MEMORIA» → *reusar el hueco de g-1217-estructuras (edit-post: medio C-MEMORIA-17, 00:30Z del 18-dic). ESTRUCTURAS sale, como pidió Dayana* | Comenta MEMORIA en el post del sábado 12 y te mando la plantilla de memoria de cálculo, para que no te la devuelvan por la escritura. | MEMORIA |
+| 19:31 | Campus · recursos gratis | **CAMPUS-B** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | ¿Ya tienes tu cuenta en el campus? Es gratis · Adentro está el catálogo de cursos · Y todos nuestros recursos gratis 🎁 · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Vie 18-dic · VENTA FUERTE (Navidad)
 
@@ -181,6 +187,7 @@ Feed del día: carrusel deflexiones (ACERO) · 18:00 tutorial t2.
 | 09:30 | Mañana · gancho | **P-06** (nueva). Pregunta del día | Vigas de entrepiso, carga viva: ¿L/180 o L/360? 1 = L/180 · 2 = L/360. Respóndeme el número 👇 | número |
 | 19:30 | Tarde · venta o prueba social | **R-06** (nueva). La respuesta + portada del carrusel | L/360. Con L/180 la viga vibra y fisura los acabados. Todos los límites (IBC 2021, tabla 1604.3) en el carrusel de hoy. Ya está en nuestro perfil 👉 @design_modeling_dg | — |
 | 19:31 | Tarde · venta o prueba social | **C-ACERO-19** (nueva). Cierre «COMENTA ACERO» (reemplaza la imagen «Respóndeme ACERO» del 14-dic) → *edit-post: medio C-ACERO-19 y fecha 14-dic 14:30Z → 20-dic 00:31Z* | Comenta ACERO en el carrusel de hoy y te mando las 5 verificaciones que hago antes de dar por buena una nave. | ACERO |
+| 19:32 | Campus · recursos gratis | **CAMPUS-C** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | Calculadora de zapatas, test de nivel, plantilla de memoria… · Todo gratis, en el campus 🎁 · Y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Dom 20-dic · fin de semana
 
@@ -190,7 +197,8 @@ Feed del día: reel «3 niveles a la misma altura» (NIVEL) · 18:00 Acero orgá
 |---|---|---|---|---|
 | 09:30 | Mañana · gancho | **P-07** (nueva). Pregunta del día | ¿Revisas niveles duplicados antes de entregar un modelo? 1 = siempre · 2 = nunca · 3 = ¿eso pasa? Respóndeme el número 👇 | número |
 | 19:30 | Tarde · venta o prueba social | **R-07** (nueva). La respuesta | Pasa. La IA encontró 3 niveles a la misma altura (8,70 m) en un modelo real. Míralo en el reel de hoy. Comenta NIVEL en el reel y te mando el test. Ya está en nuestro perfil 👉 @design_modeling_dg | NIVEL |
-| 19:31 | Tarde · venta o prueba social | **testimonio de Mark (30 s)** (ya existe). Video del 3-dic (scratchpad hist1203), con su voz y música baja | Lo que cambió para Mark con la Especialización en Acero. | — |
+| 19:31 | Campus · recursos gratis | **CAMPUS-A** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | En el campus tienes todos nuestros recursos gratis 🎁 · Guías, calculadoras, plantillas… y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
+| 19:32 | Tarde · venta o prueba social | **testimonio de Mark (30 s)** (ya existe). Video del 3-dic (scratchpad hist1203), con su voz y música baja | Lo que cambió para Mark con la Especialización en Acero. | — |
 
 ### Lun 21-dic · VENTA FUERTE (Navidad)
 
@@ -213,6 +221,7 @@ Feed del día: reel «Sabes Revit, pero no sabes BIM» (TEST, MÁSTER).
 | 12:30 | Mediodía · respuesta / por dentro | **R-09** (nueva). La respuesta | Revit es el programa. BIM es saber qué información lleva cada elemento, quién la usa y cuándo se entrega. Ya está en nuestro perfil 👉 @design_modeling_dg | — |
 | 12:31 | Mediodía · respuesta / por dentro | **V-RUTA-MASTER** (nueva). «Por dentro»: 8-10 s de RutaMaster-vertical (bloques modelado → coordinación → gestión → IA), música de la casa, SIN precio | Así se pasa de modelar a coordinar: por bloques, empezando por el que resuelve tu problema de hoy. | — |
 | 19:30 | Tarde · venta o prueba social | **C-TEST** (nueva). Cierre «COMENTA TEST» (el del 14-dic) | Comenta TEST en cualquier post del perfil y te mando el test de nivel BIM: 20 preguntas, 5 minutos. | TEST |
+| 19:31 | Campus · recursos gratis | **CAMPUS-B** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | ¿Ya tienes tu cuenta en el campus? Es gratis · Adentro está el catálogo de cursos · Y todos nuestros recursos gratis 🎁 · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Mié 23-dic · VENTA FUERTE (Navidad)
 
@@ -250,6 +259,7 @@ Feed del día: carrusel «Haces todo dos veces» (BIM).
 | 09:30 | Mañana · gancho | **P-11** (nueva). Pregunta del día | ¿Cuántas horas a la semana se te van en volver a medir? 1 = menos de 2 · 2 = de 2 a 5 · 3 = más de 5. Respóndeme el número 👇 | número |
 | 19:30 | Tarde · venta o prueba social | **R-11** (nueva). La respuesta + portada del carrusel | En un modelo BIM la cantidad sale del mismo elemento que dibujas: cambias el muro y la tabla se actualiza. Te lo contamos en el carrusel de hoy. Ya está en nuestro perfil 👉 @design_modeling_dg | — |
 | 19:31 | Tarde · venta o prueba social | **C-TEST** (nueva). Cierre «COMENTA TEST» (el del 14-dic) | Comenta TEST en cualquier post del perfil y te mando el test de nivel BIM: 20 preguntas, 5 minutos. | TEST |
+| 19:32 | Campus · recursos gratis | **CAMPUS-C** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | Calculadora de zapatas, test de nivel, plantilla de memoria… · Todo gratis, en el campus 🎁 · Y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Dom 27-dic · fin de semana
 
@@ -261,6 +271,7 @@ Feed del día: reel «5 medidas de una zapata» (ZAPATA).
 | 19:30 | Tarde · venta o prueba social | **R-12** (nueva). La respuesta + fotograma del reel | La 2: a d de la cara. El punzonamiento va a d/2 y la flexión, en la cara (ACI 318-19; revisa tu norma local). Las 5 medidas en el reel de hoy. Ya está en nuestro perfil 👉 @design_modeling_dg | — |
 | 19:31 | Tarde · venta o prueba social | **g-1223-cimentaciones** (ya existe). Ya programado para el 23-dic → *edit-post: 23-dic 14:00Z → 28-dic 00:31Z* | Las 5 cimentaciones y cuándo va cada una. Guárdalo. | — |
 | 19:32 | Tarde · venta o prueba social | **C-ZAPATA** (nueva). Cierre «COMENTA ZAPATA» (reemplaza la imagen «Respóndeme ZAPATA» del 23-dic) → *edit-post: medio C-ZAPATA y fecha 23-dic 14:01Z → 28-dic 00:32Z* | Comenta ZAPATA en el reel de hoy y te mando la calculadora de zapatas gratis: revisa el cortante y el punzonamiento por ti. | ZAPATA |
+| 19:33 | Campus · recursos gratis | **CAMPUS-A** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | En el campus tienes todos nuestros recursos gratis 🎁 · Guías, calculadoras, plantillas… y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Lun 28-dic · VENTA FUERTE (Navidad)
 
@@ -283,6 +294,7 @@ Feed del día: carrusel «Te pidieron coordinar» (NIVEL, MÁSTER) · YouTube ni
 | 12:30 | Mediodía · respuesta / por dentro | **R-13** (nueva). La respuesta + portada del carrusel | Coordinar no es correr el programa de choques: filtra con tolerancias, agrupa por nivel y sistema, y lleva a la mesa solo lo que necesita una decisión, con responsable y fecha. Ya está en nuestro perfil 👉 @design_modeling_dg | — |
 | 12:31 | Mediodía · respuesta / por dentro | **V-RUTA-MASTER** (ya existe). El del 22-dic, otra vez (bloque de coordinación) | Coordinar es un bloque del Máster: se aprende. | — |
 | 19:30 | Tarde · venta o prueba social | **C-NIVEL-29** (nueva). Cierre «COMENTA NIVEL» (reemplaza la imagen «Respóndeme NIVEL» del 28-dic) → *edit-post: medio C-NIVEL-29 y fecha 28-dic 14:30Z → 30-dic 00:30Z* | Comenta NIVEL en el carrusel de hoy y te mando el test para ver si ya estás listo para coordinar. | NIVEL |
+| 19:31 | Campus · recursos gratis | **CAMPUS-B** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | ¿Ya tienes tu cuenta en el campus? Es gratis · Adentro está el catálogo de cursos · Y todos nuestros recursos gratis 🎁 · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Mié 30-dic · VENTA FUERTE (Navidad)
 
@@ -319,6 +331,7 @@ Feed del día: post «Hice tres cursos de Revit…» (DIPLOMADO) · 18:00 Acero 
 |---|---|---|---|---|
 | 09:30 | Mañana · gancho | **P-15** (nueva). Pregunta del día | ¿Cuántos cursos de Revit hiciste en 2026? 1 = ninguno · 2 = uno · 3 = tres o más. Respóndeme el número 👇 | número |
 | 19:30 | Tarde · venta o prueba social | **R-15** (nueva). La respuesta + portada del post → *reusar el hueco de g-0104-diplomado (edit-post: medio R-15, 3-ene 00:30Z). Solo si existe la campaña DIPLOMADO atada al post del 2-ene; si no, quitar la última frase* | Los cursos enseñan botones; un proyecto se entrega con un orden: qué se modela, con qué información y para quién. El Diplomado BIM es grabado: empiezas hoy. Comenta DIPLOMADO en el post de hoy y te mando gratis el primer módulo. Ya está en nuestro perfil 👉 @design_modeling_dg | DIPLOMADO |
+| 19:31 | Campus · recursos gratis | **CAMPUS-C** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | Calculadora de zapatas, test de nivel, plantilla de memoria… · Todo gratis, en el campus 🎁 · Y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 
 ### Dom 3-ene · fin de semana
 
@@ -327,6 +340,7 @@ Feed del día: post testimonio de Albino Piñeiro (MÁSTER).
 | Hora | Momento | Qué se ve | Texto del cuadro | Palabra |
 |---|---|---|---|---|
 | 09:30 | Mañana · gancho | **P-16** (nueva). Pregunta del día | ¿En qué bloque te ves empezando 2027? 1 = modelado · 2 = coordinación · 3 = gestión · 4 = IA. Respóndeme el número 👇 | número |
+| 12:30 | Campus · recursos gratis | **CAMPUS-A** (nueva). Video de 10 s con música (sin voz): recorre pantallas reales del campus (recursos, catálogo, crear cuenta) y cierra con «Respóndeme CAMPUS» | En el campus tienes todos nuestros recursos gratis 🎁 · Guías, calculadoras, plantillas… y el catálogo de cursos · Crea tu cuenta gratis · Respóndeme CAMPUS y te mando el enlace, o entra desde el enlace de nuestro perfil. | CAMPUS |
 | 19:30 | Tarde · venta o prueba social | **R-16** (nueva). Prueba social: cita sobre la portada del post | «La mejor decisión que he tomado en mi formación profesional.» — Albino Piñeiro, egresado del Diplomado BIM. Su siguiente paso: el Máster por bloques. La cohorte empieza en febrero. Comenta MÁSTER en el post de hoy y agendamos 20 minutos. Ya está en nuestro perfil 👉 @design_modeling_dg | MÁSTER |
 
 ### Lun 4-ene · VENTA FUERTE (Navidad, último día completo)
@@ -381,11 +395,12 @@ Están todas en la página de revisión: https://claude.ai/artifact/VtZF6bbnVfBS
 | Saludos (S-) | 4 imágenes | El arte aprobado del post de cada feriado, en 9:16 |
 | Gabriel a cámara (V-G1, V-G2, V-G3) | 3 videos de 6 a 8 s | Gancho de robot-a, revit-a y nav1-feed con la pregunta a la altura del pecho; su voz, sin música |
 | Navidad (V-NAV2, V-NAV3) | 2 videos de 33 y 36 s | Los reels aprobados del 11 y 17-dic con un cierre de 3,5 s «Comenta NAVIDAD en cualquier post del perfil» y música de la casa |
+| Campus (CAMPUS-A, CAMPUS-B, CAMPUS-C) | 3 videos de 10 s | Capturas reales con Playwright de campus.designmodelingacademy.com (recursos, catálogo e inicio de sesión, sin datos personales) dentro de un celular, con música de la casa y cierre «Respóndeme CAMPUS» |
 | Rutas (V-RUTA-MASTER, V-RUTA-DIP) | 2 videos de 28 y 39 s | Los videos de ruta del Máster y del Diplomado ya editados, cortados antes del botón final; sin precio |
 
 Todos los videos tienen pista de audio a 48 kHz (volumen medio entre −16 y −20 dB). Los archivos finales están en la carpeta de trabajo `vac-hist/out` (imágenes) y `vac-hist/vid` (videos), y las imágenes además en `matriz-viral/entregables/historias-vacaciones/`.
 
-Programación: 55 cuadros nuevos × 2 redes = **110 `create-post`**, y 18 cuadros existentes × 2 = **36 `edit-post`** (13 cambian hora o fecha y 5 cambian además la imagen). Después se verifica todo con `get-posts`.
+Programación: 68 cuadros nuevos × 2 redes = **136 `create-post`** (más 4 del campus del 9 y 11-dic), y 18 cuadros existentes × 2 = **36 `edit-post`** (13 cambian hora o fecha y 5 cambian además la imagen). Después se verifica todo con `get-posts`.
 
 Calendario: miércoles 9, Dayana revisa pieza por pieza; jueves 10, se programa y verifica la semana del 12 al 20-dic con su visto bueno; viernes 11, el resto.
 
@@ -397,9 +412,10 @@ Calendario: miércoles 9, Dayana revisa pieza por pieza; jueves 10, se programa 
 2. Palabras: todas a OpenReply. Se pide «Comenta PALABRA en el post»; el disparo por DM no se activó (sección 2).
 3. Los DM y el WhatsApp los atiende el bot de ventas. Se le añadió la promo de Navidad, las fiestas y las respuestas a historias en `claude/bf-workshop` (commit 489f3de, sin merge): falta revisarlo y desplegarlo antes del 12-dic.
 4. Campus y certificado: los publicados en designmodelingacademy.com.
-5. 17-dic: MEMORIA en lugar de ESTRUCTURAS. 2-ene: DIPLOMADO con su campaña (la crea el flujo).
+5. 17-dic: MEMORIA en lugar de ESTRUCTURAS. ZAPATA queda solo en OpenReply (8-dic). 2-ene: DIPLOMADO con su campaña (la crea el flujo).
 6. El cuadro del horario de fiestas del 18-dic se queda como está.
 7. Los avisos diarios los ajustó ella: no se tocan.
+8. (8-dic) Aprobó todas las piezas y pidió el campus: varias veces por semana, sobre todo fines de semana y justo después de los cuadros que dan un recurso, sin los saludos de feriados.
 
 ## 7. Lo que puede fallar
 
