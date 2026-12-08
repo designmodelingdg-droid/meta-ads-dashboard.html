@@ -509,3 +509,9 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - Acero en pauta: USD 225 (confirmado por Dayana el 8-dic).
 - Los enlaces de pago los manda el **bot de Olympus**, no el bot de DMA (`dma-sales-assistant`). Dayana probó que el de Acero sale correcto. No cambiar precios ni enlaces en `claude_agent.py` por una diferencia con el anuncio sin preguntarle antes.
 - El brief del conector MCP para el bot se le mandó a Patricio por el grupo Soporte TECH/BOT el 8-dic (él lo carga).
+
+## Estilo «B-roll real arriba» (Dayana, 8-dic-2026: «eso es lo que estaba buscando»)
+- Referencia: reel de @weplash.ai (DgsnJO_J55u). Prueba aprobada: `prueba-broll` (Gabriel, «¿Tu perfil da 1,4 en Robot?»), 7 cortes a pantalla real de clases de Acero en Vimeo, 38 % del video, rótulo «CLASE REAL · …».
+- Regla: mostrar cosas reales, no hablar por hablar. Cuando Gabriel nombra algo, arriba sale el clip real de eso (clase de Vimeo, toma corta de Gabriel, o la fuente/captura de la noticia con crédito), 1,5-3 s, en la palabra exacta. Sirve para pauta y para contenido de valor.
+- Prueba A/B desde dic: unas piezas con Remotion como antes y otras con B-roll real; comparar comentarios, guardados y retención antes de fijar la regla.
+- Primera pieza con el estilo: historias + reel de Snaptrude (Gabriel graba 3 tomas; B-roll de las fuentes del artículo de AEC Magazine y de nuestras clases).
