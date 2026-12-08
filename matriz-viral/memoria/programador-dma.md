@@ -515,3 +515,9 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - Regla: mostrar cosas reales, no hablar por hablar. Cuando Gabriel nombra algo, arriba sale el clip real de eso (clase de Vimeo, toma corta de Gabriel, o la fuente/captura de la noticia con crédito), 1,5-3 s, en la palabra exacta. Sirve para pauta y para contenido de valor.
 - Prueba A/B desde dic: unas piezas con Remotion como antes y otras con B-roll real; comparar comentarios, guardados y retención antes de fijar la regla.
 - Primera pieza con el estilo: historias + reel de Snaptrude (Gabriel graba 3 tomas; B-roll de las fuentes del artículo de AEC Magazine y de nuestras clases).
+
+## Proyecto del mes (Dayana, 8-dic-2026: aprobado)
+- 2 posts al mes con proyectos reales de alumnos (permiso dado). Siempre se pone **de qué curso fue**, bien visible en portada y cierre («CURSO …»), porque varios alumnos hacen el mismo ejercicio.
+- Inventario privado: Google Sheet `1rD6kCfaVVd3QNzGekyrE5jPyu11bARi2hkZd8lminUM`; capturas en Drive «Proyecto del mes · capturas (privado)». Datos personales nunca en el repo.
+- Orden: 9-dic Daniel González (Robot, ACERO; IG 6b1874799baa60eecb32941b, FB 6b187484d8a2393af261e7d3) · después Raylin Cepeda (ETABS, MEMORIA) · luego Aurelio, Giovanni (mismo ejercicio: no seguidos) y Nathaly (Revit, NIVEL) · ene-feb: Albino, Juan Diego, Álvaro, Roberto.
+- Las campañas de OpenReply de ACERO/MEMORIA/NIVEL van por post: al publicar cada uno, correr `openreply-campanas.yml`.
