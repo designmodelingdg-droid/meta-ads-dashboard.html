@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-08",
  "ventana_series_dias": 30,
  "fuente": "OpenReply — base propia (Postgres), solo lectura",
  "nota_privacidad": "Solo agregados. No se lee `commenterName`, ni `commentText`, ni `accessToken`. Ningún dato personal sale de la base.",
@@ -208,6 +208,40 @@
    "lectura_clics": "2 clics limpios sobre 8 DM enviados (25%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
+   "id": "cmx7q5dj0000204kubke7j5zw",
+   "nombre": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+   "palabras": [
+    "ZAPATA",
+    "ZAPATAS",
+    "SAPATA"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18028819124944289",
+   "post_url": "https://www.instagram.com/reel/Dgc1_nMqETe/",
+   "creada": "2026-12-03T15:43:31.26",
+   "actualizada": "2026-12-03T15:43:31.26",
+   "cuenta": "design_modeling_dg",
+   "enviados": 7,
+   "fallidos": 18,
+   "entregados_sin_confirmar": 1,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-12-03T15:47:23.635",
+   "ultimo_envio": "2026-12-08T00:39:20.644",
+   "clics": 2,
+   "clics_limpios": 2,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 0.29,
+   "ctr": 0.2857,
+   "lectura_clics": "2 clics limpios sobre 7 DM enviados (29%). Son aperturas, no personas: la misma persona puede contar varias veces."
+  },
+  {
    "id": "cmwy3x3a7000004l0ayqjhnn3",
    "nombre": "UN SUELO SATURADO PIERDE RESISTENCIA ZAPATA",
    "palabras": [
@@ -240,40 +274,6 @@
    "clics_por_dm": 0.57,
    "ctr": 0.5714,
    "lectura_clics": "4 clics limpios sobre 7 DM enviados (57%). Son aperturas, no personas: la misma persona puede contar varias veces."
-  },
-  {
-   "id": "cmx7q5dj0000204kubke7j5zw",
-   "nombre": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
-   "palabras": [
-    "ZAPATA",
-    "ZAPATAS",
-    "SAPATA"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18028819124944289",
-   "post_url": "https://www.instagram.com/reel/Dgc1_nMqETe/",
-   "creada": "2026-12-03T15:43:31.26",
-   "actualizada": "2026-12-03T15:43:31.26",
-   "cuenta": "design_modeling_dg",
-   "enviados": 6,
-   "fallidos": 18,
-   "entregados_sin_confirmar": 1,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-12-03T15:47:23.635",
-   "ultimo_envio": "2026-12-06T05:12:52.511",
-   "clics": 2,
-   "clics_limpios": 2,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 0.33,
-   "ctr": 0.3333,
-   "lectura_clics": "2 clics limpios sobre 6 DM enviados (33%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmu5kuoa1000004l24jbpdqfo",
@@ -1405,6 +1405,17 @@
    "ultimo_envio": "2026-12-02T15:39:45.144"
   },
   {
+   "palabra": "ZAPATA",
+   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+   "campana_activa": true,
+   "enviados": 6,
+   "fallidos": 18,
+   "entregados_sin_confirmar": 1,
+   "saltados": 0,
+   "primer_envio": "2026-12-03T15:47:23.635",
+   "ultimo_envio": "2026-12-08T00:39:20.644"
+  },
+  {
    "palabra": "GUIA",
    "campana": "Guía Revit",
    "campana_activa": true,
@@ -1438,17 +1449,6 @@
    "ultimo_envio": "2026-10-03T09:47:09.764"
   },
   {
-   "palabra": "ZAPATA",
-   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
-   "campana_activa": true,
-   "enviados": 5,
-   "fallidos": 18,
-   "entregados_sin_confirmar": 1,
-   "saltados": 0,
-   "primer_envio": "2026-12-03T15:47:23.635",
-   "ultimo_envio": "2026-12-06T05:12:52.511"
-  },
-  {
    "palabra": "MEMORIA",
    "campana": "MEMORIA DE CÁLCULO",
    "campana_activa": true,
@@ -1460,17 +1460,6 @@
    "ultimo_envio": "2026-09-18T19:08:42.001"
   },
   {
-   "palabra": "ACERO",
-   "campana": "NAVE ACERO 5 VERIFICACIONES",
-   "campana_activa": true,
-   "enviados": 2,
-   "fallidos": 0,
-   "entregados_sin_confirmar": 0,
-   "saltados": 0,
-   "primer_envio": "2026-11-19T22:33:20.781",
-   "ultimo_envio": "2026-11-20T00:40:17.353"
-  },
-  {
    "palabra": "BIM",
    "campana": "CHECKLIST NAVISWORKS",
    "campana_activa": true,
@@ -1480,6 +1469,17 @@
    "saltados": 0,
    "primer_envio": "2026-09-17T15:29:00.203",
    "ultimo_envio": "2026-09-17T15:29:00.763"
+  },
+  {
+   "palabra": "ACERO",
+   "campana": "NAVE ACERO 5 VERIFICACIONES",
+   "campana_activa": true,
+   "enviados": 2,
+   "fallidos": 0,
+   "entregados_sin_confirmar": 0,
+   "saltados": 0,
+   "primer_envio": "2026-11-19T22:33:20.781",
+   "ultimo_envio": "2026-11-20T00:40:17.353"
   },
   {
    "palabra": "NIVEL",
@@ -2609,14 +2609,13 @@
   {
    "fecha": "2026-12-07",
    "enviados": 4
+  },
+  {
+   "fecha": "2026-12-08",
+   "enviados": 1
   }
  ],
  "seguidores": [
-  {
-   "cuenta": "design_modeling_dg",
-   "fecha": "2026-11-07",
-   "seguidores": 82040
-  },
   {
    "cuenta": "design_modeling_dg",
    "fecha": "2026-11-08",
@@ -2769,8 +2768,8 @@
   }
  ],
  "workflows_ghl": {
-  "generado": "2026-12-07",
-  "total": 163,
+  "generado": "2026-12-08",
+  "total": 164,
   "por_palabra": {
    "ZAPATA": {
     "publicados": [
@@ -2784,8 +2783,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 339,
-    "bot_nuevos_7d": 19
+    "bot_total": 340,
+    "bot_nuevos_7d": 20
    },
    "ACERO": {
     "publicados": [
@@ -2826,8 +2825,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 1011,
-    "bot_nuevos_7d": 42
+    "bot_total": 1012,
+    "bot_nuevos_7d": 41
    },
    "CHATGPT": {
     "publicados": [
@@ -2849,7 +2848,7 @@
     ],
     "en_borrador": [],
     "bot_total": 248,
-    "bot_nuevos_7d": 6
+    "bot_nuevos_7d": 5
    },
    "DYNAMO": {
     "publicados": [
@@ -2874,7 +2873,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-12-07T14:12Z"
+  "embudo_generado": "2026-12-08T02:44Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -2883,12 +2882,12 @@
    "montada_en_openreply": true,
    "campana_activa": true,
    "campanas": [
-    "UN SUELO SATURADO PIERDE RESISTENCIA ZAPATA",
     "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+    "UN SUELO SATURADO PIERDE RESISTENCIA ZAPATA",
     "TU ZAPATA NO FALLA POR ZAPATA"
    ],
-   "dms_enviados": 13,
-   "lectura": "Viva: 13 DM enviados."
+   "dms_enviados": 14,
+   "lectura": "Viva: 14 DM enviados."
   },
   {
    "palabra": "ACERO",
@@ -3184,8 +3183,8 @@
    "montada_en_openreply": true,
    "campana_activa": true,
    "campanas": [
-    "UN SUELO SATURADO PIERDE RESISTENCIA ZAPATA",
     "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+    "UN SUELO SATURADO PIERDE RESISTENCIA ZAPATA",
     "TU ZAPATA NO FALLA POR ZAPATA"
    ],
    "dms_enviados": 0,
@@ -3253,8 +3252,8 @@
    "montada_en_openreply": true,
    "campana_activa": true,
    "campanas": [
-    "UN SUELO SATURADO PIERDE RESISTENCIA ZAPATA",
     "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+    "UN SUELO SATURADO PIERDE RESISTENCIA ZAPATA",
     "TU ZAPATA NO FALLA POR ZAPATA"
    ],
    "dms_enviados": 1,

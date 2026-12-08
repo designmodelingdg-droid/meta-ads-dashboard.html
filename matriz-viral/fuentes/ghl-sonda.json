@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-07",
+  "generado": "2026-12-08",
   "location": "nkKbOarn5IwHeMv48uY9",
   "nota": "Sonda: comprueba QUE endpoints responden con nuestro token. No baja datos de negocio. Lo importante es si abren 'cursos · productos' y 'membresias': ahi vive el progreso de los alumnos, que Windsor NO expone.",
   "resultados": {
@@ -121,7 +121,7 @@
     "workflows": {
       "ok": true,
       "http": 200,
-      "registros": "163+",
+      "registros": "164+",
       "claves": [
         "traceId",
         "workflows"
@@ -131,7 +131,7 @@
     "etiquetas": {
       "ok": true,
       "http": 200,
-      "registros": "666+",
+      "registros": "668+",
       "claves": [
         "tags",
         "traceId"
@@ -184,7 +184,7 @@
     "pagos · transacciones": {
       "ok": true,
       "http": 200,
-      "registros": 495,
+      "registros": 496,
       "claves": [
         "data",
         "totalCount",
@@ -221,8 +221,20 @@
         "updatedAt",
         "version"
       ],
-      "total": 163,
+      "total": 164,
       "lista": [
+        {
+          "nombre": "✅ Bienvenida CAMPUS (1 vez)",
+          "estado": "published",
+          "actualizado": "2026-12-07",
+          "id": "df638c17-bf86-40e6-a572-cdca6b6908b6"
+        },
+        {
+          "nombre": "✅ Reportar Eventos de Acceso/Revocado de Productos",
+          "estado": "published",
+          "actualizado": "2026-12-07",
+          "id": "1e07eba3-fba6-4fe4-b297-9d1cea418a46"
+        },
         {
           "nombre": "✅ Acceso CAMPUS Diplomados + Máster",
           "estado": "published",
@@ -234,12 +246,6 @@
           "estado": "published",
           "actualizado": "2026-12-04",
           "id": "a30268a0-ca69-4527-9c0c-7b563fa03624"
-        },
-        {
-          "nombre": "✅ Reportar Eventos de Acceso/Revocado de Productos",
-          "estado": "published",
-          "actualizado": "2026-12-03",
-          "id": "1e07eba3-fba6-4fe4-b297-9d1cea418a46"
         },
         {
           "nombre": "✅ Seguimientos 1,2,3 y 4 Especialización Acero",
