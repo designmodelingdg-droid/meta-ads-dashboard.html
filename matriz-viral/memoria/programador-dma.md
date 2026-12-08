@@ -494,3 +494,9 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - No se tocaron las historias del 8 al 11-dic (borradores esperando los cuadros a mano de Dayana), salvo el campus añadido al final del 9 y del 11.
 - Aprendido: las llaves de idempotencia no aceptan espacios ni paréntesis (usar `testimonio-mark`, `clip-workshop`). Una página de revisión publicada desde otra ruta crea otra URL: republicar con `url` y `overwrite_unread`. Quedó una página duplicada sin uso (https://claude.ai/artifact/KDEE1KArCmb42nJEg7uMxH); no se borra sin que lo pidan.
 - Al volver Dayana (5-ene): revisar respuestas por día y alcance del primer cuadro contra el diagnóstico del 7-dic (0,6 respuestas/día, mediana 142).
+
+## Regla de imágenes en comunidades (Ester y Dayana, 8-dic-2026)
+
+Los mensajes a comunidades y grupos de WhatsApp de una campaña con pauta usan **el mismo arte de la pauta** (carpeta de Drive de la campaña, formato 1:1), para que todo tenga la misma armonía visual. Nada de imágenes propias distintas, y nunca la misma imagen en dos envíos de la misma campaña.
+- Navidad 2026: 10-dic → «Tenemos un regalo especial para ti» (Navidad1-1v2), 17-dic → «¿No sabes qué regalar?» (Navidad1-1v3). El 4-ene se queda con «Los jefes vuelven mañana» porque es el único que dice último día. Cambiado en `dma-sales-assistant/envios/comunidades-dic/` (commit 8936335, main).
+- Al armar la matriz del mes siguiente: si la pieza de comunidades es de una campaña pagada, tomar el arte de la carpeta de pauta antes de diseñar uno nuevo.
