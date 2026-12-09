@@ -564,3 +564,11 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - Aclaración de Dayana (9-dic): el contenido de proyectos va en el **mismo Instagram y en Facebook** (no solo LinkedIn), y su objetivo es **que nos contraten para proyectos**, no solo mostrar a los alumnos. Los posts y los cursos salen de **proyectos reales**, nunca inventados: decirlo en las piezas («esto sale de un proyecto real»).
 - Cada proyecto se publica **con su nombre y su país** tal como vengan en el material: los proyectos son internacionales y conviene que se vea que trabajamos para todos los países.
 - Presencia de la empresa: Design Modeling está abriendo una **LLC en Estados Unidos**; opera en **Ecuador**, y tiene empresas alternas en **Guatemala y Costa Rica**. Tenerlo en cuenta en textos de consultoría (p. ej. «Estados Unidos · Ecuador · Guatemala · Costa Rica»). No anunciar la LLC como constituida hasta que Dayana confirme que ya está abierta.
+
+## Imágenes con Nano Banana 3 (Dayana, 9-dic-2026)
+«A mí sí me gusta lo de Nanobanana 3… los posts que hagas a partir de ahora utiliza Nanobanana 3. Y los que se puedan mejorar, mejorarlos con Nanobanana 3, están mejor.»
+- Modelo: Higgsfield `nano_banana_3` (edición con la imagen original en `image_references`, 4:5, resolución 2k, thinking high). Prompt: conservar EXACTO todo el texto, números, logos (Design Modeling DG + Autodesk ATC) y paleta (navy #0D1E3A, naranja #E8893A, sin amarillo); mejorar fondo y materiales (fotográfico, premium, editorial).
+- Cuidado: el modelo inventa letra pequeña en documentos del fondo. Pedir que el fondo quede desenfocado / sin texto legible, y revisar cada imagen antes de subir (nada inventado que se pueda leer). Revisar que no duplique CTAs.
+- Primera prueba aprobada: portada «Te devolvieron la memoria» (12-dic).
+- Pendiente fijo: ir mejorando con NB3 las piezas de imagen ya programadas (de la más cercana a la más lejana) y todo post nuevo nace con NB3.
+- Recordatorio de lo que Dayana pidió guardar: todo lo que comente sobre proyectos, consultoría, países y LLC está en las secciones de arriba («Línea fija Proyectos DG»). El material de proyectos llega por Drive (exportado de su biblioteca de ChatGPT, que no se puede abrir desde aquí).
