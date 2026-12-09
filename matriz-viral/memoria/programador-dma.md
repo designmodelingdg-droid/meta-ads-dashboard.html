@@ -553,3 +553,11 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - Quedan huecos de feed sin pieza: 11, 14 (mañana), 18, 23 y 28-dic y 4-ene. Se llenan con piezas de valor del banco de reserva, no con venta.
 - 9-dic: los 4 videos largos del workshop (yt5 11-dic 15:00Z, yt4 15-dic 20:00Z, yt6 18-dic 15:00Z, yt7 22-dic 20:00Z) también van en Facebook y en LinkedIn (Academy 65456800 y DG 98810392), sin capítulos en el texto. Dayana: «eso también va en LinkedIn». LinkedIn estaba casi vacío hasta el 6-ene (solo el balance del 29-dic).
 - Proyectos de la consultoría (Dayana, 9-dic): su agente de ChatGPT le va a pasar el contenido de los proyectos de Design Modeling DG para publicarlos en las redes, etiquetando a la consultoría. Recomendación dada: en Instagram, la misma cuenta @design_modeling_dg con una línea «Proyectos DG»; en LinkedIn, la página DG como casa de los proyectos.
+
+## Línea fija «Proyectos DG»: academia + consultoría (Dayana, 9-dic-2026)
+«No solo quiero impulsar la academia, también me conviene conseguir clientes para la consultoría… lo que nosotros hacemos y lo que ofrecemos como consultora… metámoslo como contenido fijo de proyectos.»
+- Contenido fijo de **proyectos de la consultoría Design Modeling DG** (no de obra): lo que hacemos y ofrecemos como consultora. Mensaje: «enseñamos lo que hacemos en consultoría».
+- Doble objetivo: alumnos para la Academy **y clientes para la consultoría**. Cada pieza lleva lección técnica (sirve al alumno) y un cierre para posibles clientes («¿Tienes un proyecto…? Escríbenos»).
+- Dónde: Instagram en la misma cuenta @design_modeling_dg (no cuenta aparte por ahora), FB, Threads, TikTok, YouTube y sobre todo LinkedIn: página DG (98810392) como casa de los proyectos, con texto propio para clientes; la Academy (65456800) lo comparte con texto para alumnos. Collab en IG con el cliente si lo autoriza.
+- El material lo manda Dayana (su agente de ChatGPT le pasa el contenido de los proyectos). Se organiza en la matriz como pilar fijo (~1 por semana) y se usa para llenar huecos. Nada de nombres de clientes, planos ni cifras sin autorización del cliente.
+- 9-dic: el video MCP de hoy salió también en LinkedIn Academy (texto alumno) y LinkedIn DG (texto consultoría), 23:00Z.
