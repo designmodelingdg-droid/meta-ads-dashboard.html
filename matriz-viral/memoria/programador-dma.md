@@ -535,3 +535,9 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - Comunidades de GHL: se publica con create-post a las cuentas platform=community. El equipo usa 6 canales de anuncios (Autodesk, Cursos, Design Premium, Diplomados, Especializaciones, Máster OCT26) con communityPostDetails {title, notifyAllGroupMembers, postAsUser}.
 - Comunidades (WhatsApp y GHL) siempre activas con contenido interesante, no de venta: reels de Gabriel con novedades («esto es el futuro»), Proyecto del mes de alumnos, noticias del sector (Dayana, 9-dic-2026). Mismo texto en los 7 grupos de WhatsApp y en los 6 canales de GHL.
 - 9-dic-2026: los 7 posts de venta de Navidad del feed (IG + FB) quedaron en borrador. Los dos reels de venta (nav-feed-2 y nav-feed-3) pasaron a historias (12-dic 00:31Z y 18-dic 00:32Z). Los carruseles no se pasaron: su portada dice «desliza» y ya hay historias de Navidad esos días. NAVIDAD en OpenReply responde comentarios en cualquier post (matchAnyPost) pero no por DM.
+
+## Revisar los grupos de WhatsApp siempre (Dayana, 9-dic-2026)
+«Deberías siempre hacer un chequeito de lo que responden por los grupos… para que me diga si me dijeron algo, si me mencionaron… Más que todos los de workshop.»
+- Se leen los 16 grupos de `config.py` (dma-sales-assistant) con `get-messages` de GHL, sin tocar la cola de `enviar-grupo`. Los mensajes de miembros llegan como «👤 Nombre (+tel)».
+- Se le avisa a Dayana: menciones a ella, preguntas sin respuesta del equipo, palabras clave (MCP, CAMPUS, NIVEL, ACERO…) escritas en grupos, quejas, y temas de precios o accesos. Prioridad: grupos de workshop y comunidades.
+- Las respuestas en grupos siguen la regla de siempre: previa → huella → enviar, con su «sí» al texto exacto.
