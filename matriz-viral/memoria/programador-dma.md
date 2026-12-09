@@ -528,3 +528,8 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - 9-dic: la serie MEMORIA de ese día se pasó a borrador por pedido de Dayana (no borrada); ese día fue Snaptrude.
 - El firmador de subidas rechaza videos de ~58 MB (400): re-codificar a ~4 Mbps (≈37 MB para 77 s) antes de subir.
 - OpenReply: para encender o apagar una campaña, `PATCH /api/automations?id=<id>` con `{"isActive":true}` (el id va en la query, no en la ruta).
+
+## Feed: una pieza por hora y sin venta (Dayana, 9-dic-2026)
+- Nunca dos piezas de feed a la misma hora en la misma red: «uno le quita la importancia al otro». Antes de programar, listar el feed de ese día y dejar al menos unas horas entre piezas.
+- «Los posts de ventas no se deberían publicar en el feed»: la venta va en historias (y comunidades o correo). El feed queda para valor, prueba social y proyectos.
+- Comunidades de GHL: se publica con create-post a las cuentas platform=community. El equipo usa 6 canales de anuncios (Autodesk, Cursos, Design Premium, Diplomados, Especializaciones, Máster OCT26) con communityPostDetails {title, notifyAllGroupMembers, postAsUser}.
