@@ -146,6 +146,24 @@ def objetivos(ptoken):
         add("facebook", cr.get("effective_object_story_id"), nombre, "", "")
         add("instagram", cr.get("effective_instagram_media_id"), nombre,
             cr.get("instagram_permalink_url"), "")
+
+    # Publicaciones de anuncio de la página (dark posts). Los anuncios de
+    # creatividad dinámica o de varios formatos crean una publicación por
+    # variante, y effective_object_story_id solo apunta a una: los comentarios
+    # de las demás solo se ven por aquí (caso Carlos Macías, anuncio de Acero).
+    if ptoken:
+        desde_ads = int((AHORA - datetime.timedelta(days=150)).timestamp())
+        aposts, err = paginar(f"{PAGE_ID}/ads_posts", ptoken, tope=400, limit=100,
+                              since=desde_ads,
+                              fields="id,message,created_time,permalink_url,"
+                                     "comments.limit(0).summary(true)")
+        if err:
+            print("⚠️  Facebook /ads_posts:", err)
+        for p in aposts:
+            total = ((p.get("comments") or {}).get("summary") or {}).get("total_count", 0)
+            if total:
+                add("facebook", p["id"], "anuncio (publicación de variante)",
+                    p.get("permalink_url"), p.get("message"))
     return obj
 
 
