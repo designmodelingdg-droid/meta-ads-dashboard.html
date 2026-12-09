@@ -521,3 +521,9 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - Inventario privado: Google Sheet `1rD6kCfaVVd3QNzGekyrE5jPyu11bARi2hkZd8lminUM`; capturas en Drive «Proyecto del mes · capturas (privado)». Datos personales nunca en el repo.
 - Orden: 9-dic Daniel González (Robot, ACERO; IG 6b1874799baa60eecb32941b, FB 6b187484d8a2393af261e7d3) · después Raylin Cepeda (ETABS, MEMORIA) · luego Aurelio, Giovanni (mismo ejercicio: no seguidos) y Nathaly (Revit, NIVEL) · ene-feb: Albino, Juan Diego, Álvaro, Roberto.
 - Las campañas de OpenReply de ACERO/MEMORIA/NIVEL van por post: al publicar cada uno, correr `openreply-campanas.yml`.
+
+## Historias en serie: 24 h entre una y otra (Dayana, 9-dic-2026)
+- Cuando una serie tiene varias historias (p. ej. Snaptrude 1/2/3), cada una se programa **24 h después de la anterior**, cuando la previa ya caducó: «eso nos ayuda a tener la visualización». No se publican seguidas el mismo día.
+- Snaptrude quedó así: reel 10-dic 10:00 EC (IG+FB, portada en thumbnail); historias 10, 11 y 12-dic a las 12:30 EC.
+- El firmador de subidas rechaza videos de ~58 MB (400): re-codificar a ~4 Mbps (≈37 MB para 77 s) antes de subir.
+- OpenReply: para encender o apagar una campaña, `PATCH /api/automations?id=<id>` con `{"isActive":true}` (el id va en la query, no en la ruta).
