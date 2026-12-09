@@ -1,0 +1,6913 @@
+{
+"curso": "Diseño de Estructuras Mixtas, Madera, Hormigón y Acero Incluyendo Elementos y Cimentaciones",
+"modulos": [
+"Sesión introductoria · Presentación de la formación",
+"Sesión extra · Criterios antes de modelar",
+"Clase 1 · Material, secciones y primer modelo en madera",
+"Clase 2 · Modelado y cargas de la vivienda de madera",
+"Clase 3 · Retícula y predimensionado en hormigón",
+"Clase 4 · Columnas, vigas y losas de hormigón",
+"Clase 5 · Escaleras, volados y especies de madera",
+"Clase 6 · Secciones, vigas y entrepisos de madera",
+"Clase 7 · Cubierta de acero y sobrecargas",
+"Clase 8 · Combinaciones, análisis modal y espectro",
+"Clase 9 · Análisis sísmico dinámico",
+"Clase 10 · Torsión, modos y muros de corte",
+"Clase 11 · Derivas y diseño de columnas de hormigón",
+"Clase 12 · Diseño de vigas de hormigón y de madera",
+"Clase 13 · Acero y cimentaciones"
+],
+"lecciones": [
+{
+"n": 1,
+"orig": 1,
+"mod": 1,
+"t": "Mixto: modelo matemático, analítico y diseño",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión introductoria · Presentación de la formación",
+"tipo": "vivo",
+"segs": [
+[
+"890110392",
+2654.34,
+3023.03
+]
+],
+"dur": 368.7
+},
+{
+"n": 2,
+"orig": 1,
+"mod": 1,
+"t": "Mixto: manuales de ETABS para empezar",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión introductoria · Presentación de la formación",
+"tipo": "vivo",
+"segs": [
+[
+"890110392",
+3023.03,
+3099.19
+],
+[
+"890110392",
+3508.98,
+3668.93
+]
+],
+"dur": 236.1
+},
+{
+"n": 3,
+"orig": 1,
+"mod": 1,
+"t": "Mixto: la madera como protagonista del curso",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión introductoria · Presentación de la formación",
+"tipo": "vivo",
+"segs": [
+[
+"890110392",
+3668.93,
+3927.36
+]
+],
+"dur": 258.4
+},
+{
+"n": 4,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: criterios antes de abrir el programa",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+68.32,
+481.49
+]
+],
+"dur": 413.2
+},
+{
+"n": 5,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: criterio frente a manejo del programa",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+481.49,
+822.75
+]
+],
+"dur": 341.3
+},
+{
+"n": 6,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: versiones de ETABS y requisitos del equipo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+822.75,
+1174.19
+]
+],
+"dur": 351.4,
+"mute": [
+[
+0,
+215.88,
+216.36
+]
+]
+},
+{
+"n": 7,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: interfaz y recursos oficiales de ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+1174.19,
+1446.51
+]
+],
+"dur": 272.3
+},
+{
+"n": 8,
+"orig": 2,
+"mod": 1,
+"t": "Acero: documentación y códigos de diseño en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+1446.51,
+1752.49
+]
+],
+"dur": 306.0
+},
+{
+"n": 9,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: cargas, versiones y el proyecto real",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+1752.49,
+2093.69
+]
+],
+"dur": 341.2
+},
+{
+"n": 10,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: la vivienda de dos niveles del curso",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+2093.69,
+2377.81
+]
+],
+"dur": 284.1
+},
+{
+"n": 11,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: unidades y bases de datos de perfiles",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+2377.81,
+2845.58
+]
+],
+"dur": 467.8
+},
+{
+"n": 12,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: códigos de diseño y lectura del plano",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+2845.58,
+3131.65
+]
+],
+"dur": 286.1
+},
+{
+"n": 13,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: ejes y ubicación de columnas en el plano",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+3131.65,
+3559.31
+]
+],
+"dur": 427.7
+},
+{
+"n": 14,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: interpretar plantas y cortes",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+3559.31,
+3929.01
+]
+],
+"dur": 369.7
+},
+{
+"n": 15,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: distribución por niveles y cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+3929.01,
+4383.77
+]
+],
+"dur": 454.8
+},
+{
+"n": 16,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: alturas de entrepiso del arquitecto",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+4383.77,
+4776.71
+]
+],
+"dur": 392.9
+},
+{
+"n": 17,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: altura libre frente a altura estructural",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+4776.71,
+5095.65
+]
+],
+"dur": 318.9
+},
+{
+"n": 18,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: medir de eje a eje de losa",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+5095.65,
+5330.84
+],
+[
+"890111611",
+5352.04,
+5416.11
+]
+],
+"dur": 299.3
+},
+{
+"n": 19,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: niveles a modelar y croquis estructural",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+5416.11,
+5754.46
+]
+],
+"dur": 338.4
+},
+{
+"n": 20,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: croquis estructural y referencias",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+5754.46,
+6068.47
+]
+],
+"dur": 314.0
+},
+{
+"n": 21,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: las columnas como punto de partida",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+6068.47,
+6338.91
+]
+],
+"dur": 270.4
+},
+{
+"n": 22,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: del modelo digital al replanteo en obra",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+6338.91,
+6693.92
+]
+],
+"dur": 355.0
+},
+{
+"n": 23,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: continuidad de elementos estructurales",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+6693.92,
+6966.07
+]
+],
+"dur": 272.1
+},
+{
+"n": 24,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: continuidad y cambios en la arquitectura",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+6966.07,
+7291.91
+]
+],
+"dur": 325.8
+},
+{
+"n": 25,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: criterio antes que números",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+7291.91,
+7566.59
+]
+],
+"dur": 274.7
+},
+{
+"n": 26,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: rigidez según material y forma",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+7566.59,
+7765.83
+]
+],
+"dur": 199.2,
+"mute": [
+[
+0,
+157.99,
+158.59
+]
+]
+},
+{
+"n": 27,
+"orig": 2,
+"mod": 1,
+"t": "Mixto: regularidad y rigidez de la estructura",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Sesión extra · Criterios antes de modelar",
+"tipo": "vivo",
+"segs": [
+[
+"890111611",
+7765.83,
+8070.34
+]
+],
+"dur": 304.5,
+"mute": [
+[
+0,
+126.67,
+127.05
+]
+]
+},
+{
+"n": 28,
+"orig": 3,
+"mod": 1,
+"t": "Madera: criterio y herramienta, el 70/30 del curso",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+382.3,
+844.12
+]
+],
+"dur": 461.8
+},
+{
+"n": 29,
+"orig": 3,
+"mod": 1,
+"t": "Madera: ejemplo sencillo para conocer ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+844.12,
+1153.55
+]
+],
+"dur": 309.4
+},
+{
+"n": 30,
+"orig": 3,
+"mod": 1,
+"t": "Madera: cargas del ejemplo y nuevo modelo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+1153.55,
+1564.41
+]
+],
+"dur": 410.9
+},
+{
+"n": 31,
+"orig": 3,
+"mod": 1,
+"t": "Mixto: códigos de diseño y plantillas de inicio",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+1564.41,
+1998.5
+]
+],
+"dur": 434.1
+},
+{
+"n": 32,
+"orig": 3,
+"mod": 1,
+"t": "Mixto: plantilla de ejes en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+1998.5,
+2313.82
+]
+],
+"dur": 315.3
+},
+{
+"n": 33,
+"orig": 3,
+"mod": 1,
+"t": "Mixto: espaciamientos y separador decimal",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+2313.82,
+2716.92
+]
+],
+"dur": 403.1
+},
+{
+"n": 34,
+"orig": 3,
+"mod": 1,
+"t": "Mixto: niveles y ventanas de modelado",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+2716.92,
+3034.04
+]
+],
+"dur": 317.1
+},
+{
+"n": 35,
+"orig": 3,
+"mod": 1,
+"t": "Mixto: flujo de trabajo en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+3034.04,
+3326.68
+]
+],
+"dur": 292.6
+},
+{
+"n": 36,
+"orig": 3,
+"mod": 1,
+"t": "Mixto: vistas en planta y elevación",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+3326.68,
+3715.02
+]
+],
+"dur": 388.3
+},
+{
+"n": 37,
+"orig": 3,
+"mod": 1,
+"t": "Madera: definir el material del ejemplo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+3715.02,
+3992.44
+]
+],
+"dur": 277.4
+},
+{
+"n": 38,
+"orig": 3,
+"mod": 1,
+"t": "Madera: propiedades y unidades del material",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+3992.44,
+4383.66
+]
+],
+"dur": 391.2
+},
+{
+"n": 39,
+"orig": 3,
+"mod": 1,
+"t": "Madera: módulo de elasticidad y de corte",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+4383.66,
+4745.5
+]
+],
+"dur": 361.8
+},
+{
+"n": 40,
+"orig": 3,
+"mod": 1,
+"t": "Madera: predimensionado de secciones",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114107",
+4745.5,
+5069.87
+]
+],
+"dur": 324.4
+},
+{
+"n": 41,
+"orig": 4,
+"mod": 1,
+"t": "Madera: secciones con el Section Designer",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114796",
+130.97,
+598.45
+]
+],
+"dur": 467.5,
+"mute": [
+[
+0,
+18.01,
+18.63
+],
+[
+0,
+34.9,
+35.42
+],
+[
+0,
+38.4,
+39.04
+]
+]
+},
+{
+"n": 42,
+"orig": 4,
+"mod": 1,
+"t": "Madera: secciones de 8 y 6 pulgadas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114796",
+598.45,
+945.02
+]
+],
+"dur": 346.6
+},
+{
+"n": 43,
+"orig": 4,
+"mod": 1,
+"t": "Madera: modelar columnas y barras de herramientas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 1 · Material, secciones y primer modelo en madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114796",
+945.02,
+1203.87
+]
+],
+"dur": 258.8
+},
+{
+"n": 44,
+"orig": 5,
+"mod": 1,
+"t": "Madera: repaso y guardar el modelo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+85.56,
+430.88
+]
+],
+"dur": 345.3,
+"mute": [
+[
+0,
+138.2,
+141.76
+],
+[
+0,
+193.06,
+193.64
+],
+[
+0,
+201.36,
+202.0
+]
+]
+},
+{
+"n": 45,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: plano de trabajo y nodos analíticos",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+430.88,
+873.28
+]
+],
+"dur": 442.4
+},
+{
+"n": 46,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: referencias de dibujo y vista extruida",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+873.28,
+1194.0
+]
+],
+"dur": 320.7
+},
+{
+"n": 47,
+"orig": 5,
+"mod": 1,
+"t": "Madera: replicar columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+1194.0,
+1581.72
+]
+],
+"dur": 387.7
+},
+{
+"n": 48,
+"orig": 5,
+"mod": 1,
+"t": "Madera: copiar con desplazamientos en X e Y",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+1581.72,
+1874.48
+]
+],
+"dur": 292.8
+},
+{
+"n": 49,
+"orig": 5,
+"mod": 1,
+"t": "Madera: modelar las vigas del pórtico",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+1874.48,
+2198.98
+]
+],
+"dur": 324.5
+},
+{
+"n": 50,
+"orig": 5,
+"mod": 1,
+"t": "Madera: ver secciones por color",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+2198.98,
+2522.05
+]
+],
+"dur": 323.1
+},
+{
+"n": 51,
+"orig": 5,
+"mod": 1,
+"t": "Cimentaciones: restricciones en la base",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+2522.05,
+2978.75
+]
+],
+"dur": 456.7,
+"mute": [
+[
+0,
+100.43,
+102.57
+],
+[
+0,
+136.29,
+136.93
+]
+]
+},
+{
+"n": 52,
+"orig": 5,
+"mod": 1,
+"t": "Cimentaciones: empotramiento frente a apoyo simple",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+2978.75,
+3408.21
+]
+],
+"dur": 429.5,
+"mute": [
+[
+0,
+143.44,
+146.5
+]
+]
+},
+{
+"n": 53,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: losa como elemento de transferencia",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+3408.21,
+3781.94
+]
+],
+"dur": 373.7
+},
+{
+"n": 54,
+"orig": 5,
+"mod": 1,
+"t": "Madera: losa tipo membrana del ejemplo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+3781.94,
+4128.81
+]
+],
+"dur": 346.9,
+"mute": [
+[
+0,
+206.23,
+206.61
+],
+[
+0,
+254.24,
+254.76
+]
+]
+},
+{
+"n": 55,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: membrana, cáscara delgada y gruesa",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+4128.81,
+4572.73
+]
+],
+"dur": 443.9,
+"mute": [
+[
+0,
+108.41,
+109.85
+]
+]
+},
+{
+"n": 56,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: del modelo matemático a la fase analítica",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+4572.73,
+4914.63
+]
+],
+"dur": 341.9
+},
+{
+"n": 57,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: patrones y casos de carga",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+4914.63,
+5328.46
+]
+],
+"dur": 413.8,
+"mute": [
+[
+0,
+297.5,
+298.0
+],
+[
+0,
+300.84,
+301.54
+],
+[
+0,
+313.7,
+314.02
+]
+]
+},
+{
+"n": 58,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: peso propio, sobrecarga permanente y carga viva",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+5328.46,
+5749.28
+]
+],
+"dur": 420.8
+},
+{
+"n": 59,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: crear patrones de carga en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+5749.28,
+6171.81
+]
+],
+"dur": 422.5
+},
+{
+"n": 60,
+"orig": 5,
+"mod": 1,
+"t": "Madera: asignar cargas a la losa del ejemplo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+6171.81,
+6634.82
+]
+],
+"dur": 463.0,
+"mute": [
+[
+0,
+406.05,
+406.49
+]
+]
+},
+{
+"n": 61,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: combinaciones por LRFD y ASD",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+6634.82,
+6996.99
+]
+],
+"dur": 362.2,
+"mute": [
+[
+0,
+234.23,
+234.69
+],
+[
+0,
+237.67,
+238.87
+],
+[
+0,
+297.15,
+297.49
+]
+]
+},
+{
+"n": 62,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: tipos de combinación y factores",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+6996.99,
+7376.48
+]
+],
+"dur": 379.5
+},
+{
+"n": 63,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: combinaciones y espectro de respuesta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+7376.48,
+7738.97
+]
+],
+"dur": 362.5
+},
+{
+"n": 64,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: el sismo cambia según el país",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+7738.97,
+8056.69
+]
+],
+"dur": 317.7
+},
+{
+"n": 65,
+"orig": 5,
+"mod": 1,
+"t": "Mixto: espectros por norma y verificación de diseño",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+8056.69,
+8416.16
+]
+],
+"dur": 359.5
+},
+{
+"n": 66,
+"orig": 5,
+"mod": 1,
+"t": "Madera: esfuerzos últimos y correr el modelo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+8416.16,
+8807.05
+]
+],
+"dur": 390.9
+},
+{
+"n": 67,
+"orig": 5,
+"mod": 1,
+"t": "Madera: diagramas, reacciones y resistencia",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 2 · Modelado y cargas de la vivienda de madera",
+"tipo": "vivo",
+"segs": [
+[
+"890114936",
+8807.05,
+9059.31
+]
+],
+"dur": 252.3,
+"mute": [
+[
+0,
+49.73,
+50.67
+],
+[
+0,
+52.81,
+53.07
+]
+]
+},
+{
+"n": 68,
+"orig": 6,
+"mod": 1,
+"t": "Mixto: la vivienda de hormigón, madera y acero",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+134.57,
+596.94
+]
+],
+"dur": 462.4
+},
+{
+"n": 69,
+"orig": 6,
+"mod": 1,
+"t": "Mixto: bosquejo estructural de la vivienda",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+596.94,
+1013.13
+]
+],
+"dur": 416.2
+},
+{
+"n": 70,
+"orig": 6,
+"mod": 1,
+"t": "Mixto: ejes estructurales y distancias",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+1013.13,
+1410.1
+]
+],
+"dur": 397.0
+},
+{
+"n": 71,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: ejes y nuevo modelo del proyecto",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+1410.1,
+1841.02
+]
+],
+"dur": 430.9
+},
+{
+"n": 72,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: espaciamientos variables de ejes",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+1841.02,
+2121.18
+]
+],
+"dur": 280.2
+},
+{
+"n": 73,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: editar la retícula del proyecto",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+2121.18,
+2418.43
+]
+],
+"dur": 297.2
+},
+{
+"n": 74,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: alturas de piso del proyecto",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+2418.43,
+2873.41
+]
+],
+"dur": 455.0
+},
+{
+"n": 75,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: burbujas de ejes y archivo del proyecto",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+2873.41,
+3188.01
+]
+],
+"dur": 314.6,
+"mute": [
+[
+0,
+13.33,
+13.95
+],
+[
+0,
+14.77,
+15.25
+],
+[
+0,
+20.03,
+20.91
+],
+[
+0,
+26.27,
+27.13
+],
+[
+0,
+33.81,
+34.45
+],
+[
+0,
+55.23,
+55.91
+],
+[
+0,
+120.05,
+120.49
+],
+[
+0,
+273.4,
+273.96
+]
+]
+},
+{
+"n": 76,
+"orig": 6,
+"mod": 1,
+"t": "Mixto: materiales por nivel y rigidez",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+3188.01,
+3458.21
+]
+],
+"dur": 270.2
+},
+{
+"n": 77,
+"orig": 6,
+"mod": 1,
+"t": "Mixto: zonas críticas de la planta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+3458.21,
+3736.4
+]
+],
+"dur": 278.2,
+"mute": [
+[
+0,
+102.88,
+103.3
+]
+]
+},
+{
+"n": 78,
+"orig": 6,
+"mod": 1,
+"t": "Mixto: discontinuidades y muros de corte",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+3736.4,
+4089.29
+]
+],
+"dur": 352.9,
+"mute": [
+[
+0,
+84.72,
+85.06
+]
+]
+},
+{
+"n": 79,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: el hormigón armado y su módulo de elasticidad",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+4089.29,
+4494.87
+]
+],
+"dur": 405.6
+},
+{
+"n": 80,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: módulo de elasticidad y unidades",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+4494.87,
+4840.8
+]
+],
+"dur": 345.9
+},
+{
+"n": 81,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: definir el hormigón de 210",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+4840.8,
+5207.62
+]
+],
+"dur": 366.8,
+"mute": [
+[
+0,
+233.98,
+234.34
+]
+]
+},
+{
+"n": 82,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: acero de varillas A615 grado 60",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+5207.62,
+5662.9
+]
+],
+"dur": 455.3,
+"mute": [
+[
+0,
+37.16,
+37.64
+],
+[
+0,
+336.25,
+336.85
+],
+[
+0,
+443.84,
+444.18
+],
+[
+0,
+444.28,
+444.72
+]
+]
+},
+{
+"n": 83,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: predimensionado de columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+5662.9,
+6002.41
+]
+],
+"dur": 339.5,
+"mute": [
+[
+0,
+178.03,
+178.35
+]
+]
+},
+{
+"n": 84,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: carga de servicio y área de columna",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+6002.41,
+6408.45
+]
+],
+"dur": 406.0,
+"mute": [
+[
+0,
+145.45,
+146.07
+]
+]
+},
+{
+"n": 85,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: carga por área tributaria",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+6408.45,
+6774.17
+]
+],
+"dur": 365.7,
+"mute": [
+[
+0,
+222.49,
+222.97
+],
+[
+0,
+257.76,
+258.14
+]
+]
+},
+{
+"n": 86,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: área tributaria de la columna central",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+6774.17,
+7080.63
+]
+],
+"dur": 306.5
+},
+{
+"n": 87,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: sección mínima de columna sismorresistente",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+7080.63,
+7381.71
+]
+],
+"dur": 301.1
+},
+{
+"n": 88,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: columnas de 30 × 30 cm",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+7381.71,
+7812.69
+]
+],
+"dur": 431.0,
+"mute": [
+[
+0,
+200.27,
+200.73
+]
+]
+},
+{
+"n": 89,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: columnas esquineras y perimetrales",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+7812.69,
+8094.17
+]
+],
+"dur": 281.5,
+"mute": [
+[
+0,
+8.69,
+9.23
+],
+[
+0,
+97.12,
+98.0
+]
+]
+},
+{
+"n": 90,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: factor 0,45 y cuantía de columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+8094.17,
+8390.88
+]
+],
+"dur": 296.7
+},
+{
+"n": 91,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: cuantía mínima y máxima en columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+8390.88,
+8726.83
+]
+],
+"dur": 336.0
+},
+{
+"n": 92,
+"orig": 6,
+"mod": 1,
+"t": "Hormigón: número de varillas y sección de columna",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 3 · Retícula y predimensionado en hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890116929",
+8726.83,
+9056.57
+]
+],
+"dur": 329.7
+},
+{
+"n": 93,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: repaso del prediseño de columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+8.27,
+441.33
+]
+],
+"dur": 433.1
+},
+{
+"n": 94,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: limpiar secciones y crear la columna",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+441.33,
+766.18
+]
+],
+"dur": 324.8
+},
+{
+"n": 95,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: columna o viga en el diseño de ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+766.18,
+1113.3
+]
+],
+"dur": 347.1
+},
+{
+"n": 96,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: estribos y recubrimiento",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+1113.3,
+1406.91
+]
+],
+"dur": 293.6
+},
+{
+"n": 97,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: recubrimiento y varillas por cara",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+1406.91,
+1688.99
+]
+],
+"dur": 282.1,
+"mute": [
+[
+0,
+161.57,
+163.13
+]
+]
+},
+{
+"n": 98,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: diámetros de varillas en la columna",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+1688.99,
+2119.4
+]
+],
+"dur": 430.4,
+"mute": [
+[
+0,
+360.63,
+361.05
+],
+[
+0,
+396.39,
+396.83
+]
+]
+},
+{
+"n": 99,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: acero transversal según la NEC",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+2119.4,
+2469.16
+]
+],
+"dur": 349.8
+},
+{
+"n": 100,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: zona confinada y no confinada",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+2469.16,
+2757.62
+]
+],
+"dur": 288.5,
+"mute": [
+[
+0,
+17.4,
+17.92
+],
+[
+0,
+101.99,
+102.35
+],
+[
+0,
+183.2,
+183.56
+]
+]
+},
+{
+"n": 101,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: ganchos suplementarios",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+2757.62,
+3189.86
+]
+],
+"dur": 432.2,
+"mute": [
+[
+0,
+235.28,
+236.22
+],
+[
+0,
+285.0,
+285.44
+]
+]
+},
+{
+"n": 102,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: modelar las columnas del primer nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+3189.86,
+3614.92
+]
+],
+"dur": 425.1,
+"mute": [
+[
+0,
+58.02,
+59.34
+],
+[
+0,
+324.33,
+324.85
+]
+]
+},
+{
+"n": 103,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: predimensionado de vigas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+3614.92,
+4023.53
+]
+],
+"dur": 408.6
+},
+{
+"n": 104,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: altura de viga por luz",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+4023.53,
+4336.29
+]
+],
+"dur": 312.8
+},
+{
+"n": 105,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: altura y base mínima de vigas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+4336.29,
+4732.28
+]
+],
+"dur": 396.0,
+"mute": [
+[
+0,
+350.37,
+350.81
+]
+]
+},
+{
+"n": 106,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: vigas perimetrales de 25 × 30",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+4732.28,
+5016.62
+]
+],
+"dur": 284.3,
+"mute": [
+[
+0,
+3.42,
+4.36
+]
+]
+},
+{
+"n": 107,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: crear la sección de viga",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+5016.62,
+5327.8
+]
+],
+"dur": 311.2
+},
+{
+"n": 108,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: dibujar las vigas del primer nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+5327.8,
+5723.92
+]
+],
+"dur": 396.1
+},
+{
+"n": 109,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: viga de luz larga",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+5723.92,
+6156.41
+]
+],
+"dur": 432.5
+},
+{
+"n": 110,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: completar las vigas del primer nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+6156.41,
+6511.45
+]
+],
+"dur": 355.0,
+"mute": [
+[
+0,
+278.01,
+278.67
+],
+[
+0,
+288.79,
+289.33
+]
+]
+},
+{
+"n": 111,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: losa aligerada y su dirección",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+6511.45,
+6929.11
+]
+],
+"dur": 417.7,
+"mute": [
+[
+0,
+111.67,
+112.17
+]
+]
+},
+{
+"n": 112,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: altura de la losa aligerada",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+6929.11,
+7332.73
+]
+],
+"dur": 403.6
+},
+{
+"n": 113,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: nervios cada 50 cm y loseta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+7332.73,
+7723.96
+]
+],
+"dur": 391.2
+},
+{
+"n": 114,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: sección de losa y tipo de cáscara",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+7723.96,
+8170.21
+]
+],
+"dur": 446.2,
+"mute": [
+[
+0,
+131.94,
+132.68
+]
+]
+},
+{
+"n": 115,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: loseta de 5 cm y eje auxiliar",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+8170.21,
+8619.75
+]
+],
+"dur": 449.5
+},
+{
+"n": 116,
+"orig": 7,
+"mod": 1,
+"t": "Hormigón: nervios, volado y empotramiento",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 4 · Columnas, vigas y losas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"890119471",
+8619.75,
+9089.04
+]
+],
+"dur": 469.3
+},
+{
+"n": 117,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: escalera como elemento membrana",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+191.56,
+498.96
+]
+],
+"dur": 307.4,
+"mute": [
+[
+0,
+6.92,
+7.52
+]
+]
+},
+{
+"n": 118,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: la escalera en el análisis dinámico",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+498.96,
+776.85
+]
+],
+"dur": 277.9,
+"mute": [
+[
+0,
+263.55,
+263.97
+]
+]
+},
+{
+"n": 119,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: material nulo para la escalera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+776.85,
+1163.48
+]
+],
+"dur": 386.6,
+"mute": [
+[
+0,
+35.6,
+35.92
+]
+]
+},
+{
+"n": 120,
+"orig": 8,
+"mod": 1,
+"t": "Mixto: modelar la escalera y la mampostería",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+1163.48,
+1464.59
+]
+],
+"dur": 301.1,
+"mute": [
+[
+0,
+186.94,
+187.72
+],
+[
+0,
+261.93,
+262.85
+]
+]
+},
+{
+"n": 121,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: mampostería y descanso de la escalera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+1464.59,
+1810.95
+]
+],
+"dur": 346.4,
+"mute": [
+[
+0,
+146.09,
+146.81
+],
+[
+0,
+146.95,
+147.35
+],
+[
+0,
+151.85,
+152.51
+],
+[
+0,
+178.77,
+179.31
+],
+[
+0,
+181.91,
+183.73
+]
+]
+},
+{
+"n": 122,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: cotas del descanso",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+1810.95,
+2162.49
+]
+],
+"dur": 351.5,
+"mute": [
+[
+0,
+150.7,
+151.08
+]
+]
+},
+{
+"n": 123,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: rampas inclinadas de la escalera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+2162.49,
+2510.87
+]
+],
+"dur": 348.4,
+"mute": [
+[
+0,
+188.86,
+189.44
+]
+]
+},
+{
+"n": 124,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: nodos de la rampa de escalera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+2510.87,
+2905.77
+]
+],
+"dur": 394.9
+},
+{
+"n": 125,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: dibujar la rampa con cuatro puntos",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+2905.77,
+3264.06
+]
+],
+"dur": 358.3,
+"mute": [
+[
+0,
+39.63,
+40.17
+],
+[
+0,
+139.49,
+140.27
+],
+[
+0,
+155.49,
+156.19
+],
+[
+0,
+169.89,
+170.57
+],
+[
+0,
+210.37,
+210.67
+]
+]
+},
+{
+"n": 126,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: escalera completa y volado",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+3264.06,
+3639.68
+]
+],
+"dur": 375.6,
+"mute": [
+[
+0,
+52.42,
+52.93
+],
+[
+0,
+71.6,
+72.02
+]
+]
+},
+{
+"n": 127,
+"orig": 8,
+"mod": 1,
+"t": "Hormigón: modelar el volado y su loseta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+3639.68,
+4076.43
+]
+],
+"dur": 436.8
+},
+{
+"n": 128,
+"orig": 8,
+"mod": 1,
+"t": "Madera: del primer nivel al segundo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+4076.43,
+4379.5
+]
+],
+"dur": 303.1,
+"mute": [
+[
+0,
+11.22,
+11.7
+],
+[
+0,
+18.34,
+19.14
+],
+[
+0,
+94.79,
+95.25
+],
+[
+0,
+116.59,
+116.93
+],
+[
+0,
+135.46,
+136.3
+],
+[
+0,
+136.14,
+136.8
+],
+[
+0,
+206.06,
+208.96
+]
+]
+},
+{
+"n": 129,
+"orig": 8,
+"mod": 1,
+"t": "Madera: el manual del Grupo Andino",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+4379.5,
+4713.78
+]
+],
+"dur": 334.3
+},
+{
+"n": 130,
+"orig": 8,
+"mod": 1,
+"t": "Madera: grupos A, B y C",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+4713.78,
+5067.55
+]
+],
+"dur": 353.8,
+"mute": [
+[
+0,
+122.62,
+123.02
+],
+[
+0,
+153.9,
+154.34
+],
+[
+0,
+155.76,
+156.08
+]
+]
+},
+{
+"n": 131,
+"orig": 8,
+"mod": 1,
+"t": "Madera: fibras paralelas y perpendiculares",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+5067.55,
+5395.92
+]
+],
+"dur": 328.4,
+"mute": [
+[
+0,
+103.77,
+104.53
+]
+]
+},
+{
+"n": 132,
+"orig": 8,
+"mod": 1,
+"t": "Madera: especies y nombres científicos",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+5395.92,
+5600.01
+],
+[
+"893353466",
+6778.72,
+6896.86
+]
+],
+"dur": 322.2
+},
+{
+"n": 133,
+"orig": 8,
+"mod": 1,
+"t": "Madera: densidad por grupo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+6896.86,
+7229.44
+]
+],
+"dur": 332.6
+},
+{
+"n": 134,
+"orig": 8,
+"mod": 1,
+"t": "Madera: propiedades físico-mecánicas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+7229.44,
+7612.84
+]
+],
+"dur": 383.4,
+"mute": [
+[
+0,
+7.61,
+8.35
+],
+[
+0,
+79.27,
+79.65
+],
+[
+0,
+124.57,
+125.35
+],
+[
+0,
+196.29,
+196.69
+],
+[
+0,
+225.5,
+225.92
+],
+[
+0,
+227.7,
+228.1
+],
+[
+0,
+254.84,
+255.22
+]
+]
+},
+{
+"n": 135,
+"orig": 8,
+"mod": 1,
+"t": "Madera: parámetros para ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+7612.84,
+7902.9
+]
+],
+"dur": 290.1
+},
+{
+"n": 136,
+"orig": 8,
+"mod": 1,
+"t": "Madera: módulo de elasticidad y de corte",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+7902.9,
+8284.45
+]
+],
+"dur": 381.6,
+"mute": [
+[
+0,
+224.28,
+224.6
+],
+[
+0,
+242.98,
+243.92
+],
+[
+0,
+272.48,
+272.96
+],
+[
+0,
+294.74,
+295.34
+]
+]
+},
+{
+"n": 137,
+"orig": 8,
+"mod": 1,
+"t": "Madera: sección comercial frente a sección real",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+8284.45,
+8598.12
+]
+],
+"dur": 313.7,
+"mute": [
+[
+0,
+285.58,
+286.08
+]
+]
+},
+{
+"n": 138,
+"orig": 8,
+"mod": 1,
+"t": "Madera: tablas de secciones comerciales",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+8598.12,
+9064.78
+]
+],
+"dur": 466.7
+},
+{
+"n": 139,
+"orig": 8,
+"mod": 1,
+"t": "Madera: prediseño de la columna central",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+9064.78,
+9464.19
+]
+],
+"dur": 399.4
+},
+{
+"n": 140,
+"orig": 8,
+"mod": 1,
+"t": "Madera: columna de 14 × 14 cm",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+9464.19,
+9831.3
+]
+],
+"dur": 367.1,
+"mute": [
+[
+0,
+10.76,
+11.3
+],
+[
+0,
+91.97,
+92.51
+],
+[
+0,
+237.49,
+237.95
+]
+]
+},
+{
+"n": 141,
+"orig": 8,
+"mod": 1,
+"t": "Madera: 14 cm o 6 pulgadas en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 5 · Escaleras, volados y especies de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893353466",
+9831.3,
+10076.64
+]
+],
+"dur": 245.3,
+"mute": [
+[
+0,
+61.17,
+61.55
+]
+]
+},
+{
+"n": 142,
+"orig": 9,
+"mod": 1,
+"t": "Madera: sección de columna en el Section Designer",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+132.77,
+543.39
+]
+],
+"dur": 410.6
+},
+{
+"n": 143,
+"orig": 9,
+"mod": 1,
+"t": "Madera: columnas del segundo nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+543.39,
+847.64
+]
+],
+"dur": 304.2
+},
+{
+"n": 144,
+"orig": 9,
+"mod": 1,
+"t": "Madera: prediseño de la viga más larga",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+847.64,
+1300.9
+]
+],
+"dur": 453.3
+},
+{
+"n": 145,
+"orig": 9,
+"mod": 1,
+"t": "Madera: carga sobre la viga crítica",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+1300.9,
+1575.94
+]
+],
+"dur": 275.0
+},
+{
+"n": 146,
+"orig": 9,
+"mod": 1,
+"t": "Madera: área tributaria de la viga",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+1575.94,
+1970.77
+]
+],
+"dur": 394.8
+},
+{
+"n": 147,
+"orig": 9,
+"mod": 1,
+"t": "Madera: momentos aproximados wL²/12 y wL²/24",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+1970.77,
+2355.49
+]
+],
+"dur": 384.7
+},
+{
+"n": 148,
+"orig": 9,
+"mod": 1,
+"t": "Madera: momento máximo de diseño",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+2355.49,
+2700.87
+]
+],
+"dur": 345.4,
+"mute": [
+[
+0,
+7.5,
+9.42
+],
+[
+0,
+166.23,
+166.59
+],
+[
+0,
+185.8,
+186.48
+],
+[
+0,
+247.09,
+247.55
+],
+[
+0,
+248.05,
+248.85
+],
+[
+0,
+249.65,
+250.05
+],
+[
+0,
+261.47,
+262.29
+],
+[
+0,
+273.25,
+273.59
+]
+]
+},
+{
+"n": 149,
+"orig": 9,
+"mod": 1,
+"t": "Madera: esfuerzo de flexión y proporción h = 2b",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+2700.87,
+3065.25
+]
+],
+"dur": 364.4
+},
+{
+"n": 150,
+"orig": 9,
+"mod": 1,
+"t": "Madera: resistencia a tracción del grupo B",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+3065.25,
+3411.87
+]
+],
+"dur": 346.6
+},
+{
+"n": 151,
+"orig": 9,
+"mod": 1,
+"t": "Madera: la viga de 6,85 m, el punto crítico",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+3411.87,
+3702.69
+]
+],
+"dur": 290.8
+},
+{
+"n": 152,
+"orig": 9,
+"mod": 1,
+"t": "Madera: viga de 12 × 12 pulgadas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+3702.69,
+3989.19
+]
+],
+"dur": 286.5,
+"mute": [
+[
+0,
+7.43,
+7.69
+],
+[
+0,
+20.05,
+20.45
+]
+]
+},
+{
+"n": 153,
+"orig": 9,
+"mod": 1,
+"t": "Madera: conexión viga-columna",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+3989.19,
+4353.38
+]
+],
+"dur": 364.2,
+"mute": [
+[
+0,
+133.58,
+134.16
+]
+]
+},
+{
+"n": 154,
+"orig": 9,
+"mod": 1,
+"t": "Madera: práctica de vigas del segundo nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+4353.38,
+4631.55
+],
+[
+"893355794",
+4668.43,
+4671.12
+]
+],
+"dur": 280.9
+},
+{
+"n": 155,
+"orig": 9,
+"mod": 1,
+"t": "Madera: secciones comerciales de vigas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+4671.12,
+4995.49
+]
+],
+"dur": 324.4,
+"mute": [
+[
+0,
+272.89,
+273.43
+],
+[
+0,
+303.22,
+303.58
+],
+[
+0,
+304.24,
+304.66
+]
+]
+},
+{
+"n": 156,
+"orig": 9,
+"mod": 1,
+"t": "Madera: vigas que solo cargan su peso",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+4995.49,
+5458.27
+]
+],
+"dur": 462.8
+},
+{
+"n": 157,
+"orig": 9,
+"mod": 1,
+"t": "Madera: viguetas para el piso de madera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+5458.27,
+5826.91
+]
+],
+"dur": 368.6
+},
+{
+"n": 158,
+"orig": 9,
+"mod": 1,
+"t": "Madera: viguetas simplemente apoyadas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+5826.91,
+6254.94
+]
+],
+"dur": 428.0
+},
+{
+"n": 159,
+"orig": 9,
+"mod": 1,
+"t": "Madera: carga lineal de la vigueta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+6254.94,
+6618.96
+]
+],
+"dur": 364.0
+},
+{
+"n": 160,
+"orig": 9,
+"mod": 1,
+"t": "Madera: deflexión y dibujo de viguetas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+6618.96,
+7008.41
+]
+],
+"dur": 389.4,
+"mute": [
+[
+0,
+75.52,
+76.06
+],
+[
+0,
+171.92,
+172.84
+]
+]
+},
+{
+"n": 161,
+"orig": 9,
+"mod": 1,
+"t": "Madera: el piso de madera como superficie",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+7008.41,
+7452.89
+]
+],
+"dur": 444.5,
+"mute": [
+[
+0,
+21.34,
+21.76
+]
+]
+},
+{
+"n": 162,
+"orig": 9,
+"mod": 1,
+"t": "Madera: pisos de machimbre y rigidez",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+7452.89,
+7766.77
+]
+],
+"dur": 313.9,
+"mute": [
+[
+0,
+136.02,
+136.3
+]
+]
+},
+{
+"n": 163,
+"orig": 9,
+"mod": 1,
+"t": "Madera: losa de piso de madera en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+7766.77,
+8189.4
+]
+],
+"dur": 422.6,
+"mute": [
+[
+0,
+45.64,
+46.28
+],
+[
+0,
+136.38,
+136.84
+]
+]
+},
+{
+"n": 164,
+"orig": 9,
+"mod": 1,
+"t": "Madera: escalera del segundo nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+8189.4,
+8628.38
+]
+],
+"dur": 439.0
+},
+{
+"n": 165,
+"orig": 9,
+"mod": 1,
+"t": "Mixto: orden del modelo y cubierta de acero",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 6 · Secciones, vigas y entrepisos de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893355794",
+8628.38,
+8883.55
+]
+],
+"dur": 255.2
+},
+{
+"n": 166,
+"orig": 10,
+"mod": 1,
+"t": "Madera: completar losa y escalera del segundo nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+142.37,
+575.29
+]
+],
+"dur": 432.9
+},
+{
+"n": 167,
+"orig": 10,
+"mod": 1,
+"t": "Acero: corregir la escalera y material de la cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+575.29,
+1000.07
+]
+],
+"dur": 424.8
+},
+{
+"n": 168,
+"orig": 10,
+"mod": 1,
+"t": "Acero: acero A36 y perfiles tubulares",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+1000.07,
+1452.49
+]
+],
+"dur": 452.4
+},
+{
+"n": 169,
+"orig": 10,
+"mod": 1,
+"t": "Acero: cotas de la cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+1452.49,
+1843.7
+]
+],
+"dur": 391.2
+},
+{
+"n": 170,
+"orig": 10,
+"mod": 1,
+"t": "Acero: columnas de apoyo de la cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+1843.7,
+2201.34
+]
+],
+"dur": 357.6
+},
+{
+"n": 171,
+"orig": 10,
+"mod": 1,
+"t": "Acero: punto bajo y desagüe de la cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+2201.34,
+2504.33
+]
+],
+"dur": 303.0
+},
+{
+"n": 172,
+"orig": 10,
+"mod": 1,
+"t": "Acero: alturas de columnas y contorno de cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+2504.33,
+2881.29
+]
+],
+"dur": 377.0
+},
+{
+"n": 173,
+"orig": 10,
+"mod": 1,
+"t": "Acero: perfiles provisionales de la cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+2881.29,
+3259.75
+]
+],
+"dur": 378.5,
+"mute": [
+[
+0,
+147.6,
+148.24
+],
+[
+0,
+162.4,
+162.68
+]
+]
+},
+{
+"n": 174,
+"orig": 10,
+"mod": 1,
+"t": "Acero: correas cada 50 cm",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+3259.75,
+3639.53
+]
+],
+"dur": 379.8
+},
+{
+"n": 175,
+"orig": 10,
+"mod": 1,
+"t": "Acero: liberación de momentos en correas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+3639.53,
+3956.22
+]
+],
+"dur": 316.7
+},
+{
+"n": 176,
+"orig": 10,
+"mod": 1,
+"t": "Acero: dividir y unir vigas de cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+3956.22,
+4230.97
+]
+],
+"dur": 274.8
+},
+{
+"n": 177,
+"orig": 10,
+"mod": 1,
+"t": "Acero: tensores y volados de cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+4230.97,
+4551.99
+]
+],
+"dur": 321.0,
+"mute": [
+[
+0,
+116.55,
+117.53
+]
+]
+},
+{
+"n": 178,
+"orig": 10,
+"mod": 1,
+"t": "Acero: transferencia de cargas del techo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+4551.99,
+5003.2
+]
+],
+"dur": 451.2
+},
+{
+"n": 179,
+"orig": 10,
+"mod": 1,
+"t": "Mixto: del modelo matemático a la fase analítica",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+5003.2,
+5325.82
+]
+],
+"dur": 322.6,
+"mute": [
+[
+0,
+19.09,
+19.73
+],
+[
+0,
+32.8,
+33.12
+],
+[
+0,
+66.18,
+67.4
+]
+]
+},
+{
+"n": 180,
+"orig": 10,
+"mod": 1,
+"t": "Mixto: solicitaciones gravitatorias y peso propio",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+5325.82,
+5527.47
+]
+],
+"dur": 201.7
+},
+{
+"n": 181,
+"orig": 10,
+"mod": 1,
+"t": "Mixto: sobrecarga permanente",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358767",
+5527.47,
+5823.54
+]
+],
+"dur": 296.1
+},
+{
+"n": 182,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: estimar la carga por superficie",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+3.31,
+420.17
+]
+],
+"dur": 416.9
+},
+{
+"n": 183,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: peso de la tabiquería",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+420.17,
+851.01
+]
+],
+"dur": 430.8
+},
+{
+"n": 184,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: tabiquería como carga lineal o masa",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+851.01,
+1260.72
+]
+],
+"dur": 409.7,
+"mute": [
+[
+0,
+122.48,
+123.42
+]
+]
+},
+{
+"n": 185,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: sobrecarga de tabiques por metro cuadrado",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+1260.72,
+1644.53
+]
+],
+"dur": 383.8
+},
+{
+"n": 186,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: sobrecarga permanente total de 250 kg/m²",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+1644.53,
+2044.56
+]
+],
+"dur": 400.0
+},
+{
+"n": 187,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: patrones y sobrecarga en los pisos",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+2044.56,
+2366.68
+]
+],
+"dur": 322.1
+},
+{
+"n": 188,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: revisar cargas y carga viva de piso",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+2366.68,
+2767.13
+]
+],
+"dur": 400.5,
+"mute": [
+[
+0,
+162.52,
+163.2
+],
+[
+0,
+167.72,
+168.3
+]
+]
+},
+{
+"n": 189,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: carga viva según la norma",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+2767.13,
+3043.43
+]
+],
+"dur": 276.3
+},
+{
+"n": 190,
+"orig": 11,
+"mod": 1,
+"t": "Mixto: cargas de escaleras y cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 7 · Cubierta de acero y sobrecargas",
+"tipo": "vivo",
+"segs": [
+[
+"893358031",
+3043.43,
+3349.15
+]
+],
+"dur": 305.7,
+"mute": [
+[
+0,
+209.02,
+209.38
+],
+[
+0,
+251.1,
+251.7
+],
+[
+0,
+255.3,
+256.06
+]
+]
+},
+{
+"n": 191,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: sobrecarga de la escalera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+124.38,
+582.58
+]
+],
+"dur": 458.2
+},
+{
+"n": 192,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: carga viva de escalera y de cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+582.58,
+943.14
+]
+],
+"dur": 360.6
+},
+{
+"n": 193,
+"orig": 12,
+"mod": 1,
+"t": "Acero: sobrecarga y carga viva de techo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+943.14,
+1242.89
+]
+],
+"dur": 299.8
+},
+{
+"n": 194,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: casos de carga agrupados",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+1242.89,
+1706.13
+]
+],
+"dur": 463.2
+},
+{
+"n": 195,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: combinaciones de carga de la norma",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+1706.13,
+1987.38
+]
+],
+"dur": 281.2
+},
+{
+"n": 196,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: combinaciones gravitatorias en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+1987.38,
+2451.65
+]
+],
+"dur": 464.3
+},
+{
+"n": 197,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: últimas combinaciones y diafragma rígido",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+2451.65,
+2831.34
+]
+],
+"dur": 379.7
+},
+{
+"n": 198,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: diafragma rígido y centro de masa",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+2831.34,
+3282.04
+]
+],
+"dur": 450.7
+},
+{
+"n": 199,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: cuándo no hay diafragma rígido",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+3282.04,
+3671.55
+]
+],
+"dur": 389.5
+},
+{
+"n": 200,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: asignar diafragmas y norma NEC",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+3671.55,
+4086.85
+]
+],
+"dur": 415.3
+},
+{
+"n": 201,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: peso sísmico y fuente de masa",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+4086.85,
+4451.65
+]
+],
+"dur": 364.8
+},
+{
+"n": 202,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: fuente de masa e inicio del análisis modal",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+4451.65,
+4764.7
+]
+],
+"dur": 313.1,
+"mute": [
+[
+0,
+127.49,
+128.91
+]
+]
+},
+{
+"n": 203,
+"orig": 12,
+"mod": 1,
+"t": "Madera: análisis modal con un ejemplo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+4764.7,
+5202.23
+]
+],
+"dur": 437.5
+},
+{
+"n": 204,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: modos traslacionales frente a torsión",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+5202.23,
+5523.41
+]
+],
+"dur": 321.2
+},
+{
+"n": 205,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: periodo, masa y rigidez",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+5523.41,
+5909.21
+]
+],
+"dur": 385.8
+},
+{
+"n": 206,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: caso modal de 6 modos",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+5909.21,
+6318.95
+]
+],
+"dur": 409.7
+},
+{
+"n": 207,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: espectro de diseño de la NEC",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+6318.95,
+6598.28
+]
+],
+"dur": 279.3
+},
+{
+"n": 208,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: factor Z y tipo de suelo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+6598.28,
+6933.9
+]
+],
+"dur": 335.6
+},
+{
+"n": 209,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: periodos límite y factor de importancia",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+6933.9,
+7361.05
+],
+[
+"893360361",
+8243.74,
+8271.45
+]
+],
+"dur": 454.9
+},
+{
+"n": 210,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: estructura flexible frente a rígida",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+8271.45,
+8737.41
+]
+],
+"dur": 466.0
+},
+{
+"n": 211,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: nivel de desempeño y colapso",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+8737.41,
+9196.43
+]
+],
+"dur": 459.0
+},
+{
+"n": 212,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: espectro inelástico y factor R",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+9196.43,
+9541.95
+]
+],
+"dur": 345.5
+},
+{
+"n": 213,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: factor R para una vivienda mixta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+9541.95,
+9739.41
+]
+],
+"dur": 197.5
+},
+{
+"n": 214,
+"orig": 12,
+"mod": 1,
+"t": "Mixto: R ponderado igual a 6",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 8 · Combinaciones, análisis modal y espectro",
+"tipo": "vivo",
+"segs": [
+[
+"893360361",
+9739.41,
+10034.41
+]
+],
+"dur": 295.0
+},
+{
+"n": 215,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: repaso del análisis sísmico",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+7.9,
+477.81
+]
+],
+"dur": 469.9
+},
+{
+"n": 216,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: meseta del espectro y nivel de daño",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+477.81,
+832.6
+]
+],
+"dur": 354.8
+},
+{
+"n": 217,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: irregularidad en elevación",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+832.6,
+1229.5
+]
+],
+"dur": 396.9
+},
+{
+"n": 218,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: factores de configuración y R final",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+1229.5,
+1510.15
+]
+],
+"dur": 280.7
+},
+{
+"n": 219,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: espectro por país y amortiguamiento",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+1510.15,
+1936.66
+]
+],
+"dur": 426.5
+},
+{
+"n": 220,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: aceleración de diseño y análisis no lineal",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+1936.66,
+2396.92
+]
+],
+"dur": 460.3
+},
+{
+"n": 221,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: espectro listo y planos resistentes",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+2396.92,
+2793.34
+]
+],
+"dur": 396.4
+},
+{
+"n": 222,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: componentes del sismo y estudio de suelos",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+2793.34,
+3071.06
+]
+],
+"dur": 277.7
+},
+{
+"n": 223,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: caso de sismo dinámico en X",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+3071.06,
+3407.77
+]
+],
+"dur": 336.7
+},
+{
+"n": 224,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: combinación modal CQC",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+3407.77,
+3787.16
+]
+],
+"dur": 379.4
+},
+{
+"n": 225,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: excentricidad accidental del 5 %",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+3787.16,
+4116.77
+]
+],
+"dur": 329.6
+},
+{
+"n": 226,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: sismo dinámico en Y y regla 100-30",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+4116.77,
+4431.26
+]
+],
+"dur": 314.5,
+"mute": [
+[
+0,
+5.09,
+5.45
+],
+[
+0,
+53.17,
+53.53
+],
+[
+0,
+102.63,
+103.03
+]
+]
+},
+{
+"n": 227,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: combinación direccional según ASCE 7",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+4431.26,
+4763.76
+]
+],
+"dur": 332.5
+},
+{
+"n": 228,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: combinaciones sísmicas de la NEC",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+4763.76,
+5105.83
+]
+],
+"dur": 342.1
+},
+{
+"n": 229,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: ocho variantes por combinación sísmica",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+5105.83,
+5447.79
+]
+],
+"dur": 342.0
+},
+{
+"n": 230,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: crear las combinaciones sísmicas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+5447.79,
+5873.79
+]
+],
+"dur": 426.0,
+"mute": [
+[
+0,
+262.95,
+263.37
+]
+]
+},
+{
+"n": 231,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: cortante basal y fuerzas inerciales",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+5873.79,
+6180.56
+]
+],
+"dur": 306.8
+},
+{
+"n": 232,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: cortante dinámico frente al estático",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+6180.56,
+6517.43
+]
+],
+"dur": 336.9
+},
+{
+"n": 233,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: coeficiente basal y sismo estático",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+6517.43,
+6889.59
+]
+],
+"dur": 372.2
+},
+{
+"n": 234,
+"orig": 13,
+"mod": 1,
+"t": "Mixto: factor k y carga de lluvia en cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893363836",
+6889.59,
+7296.14
+]
+],
+"dur": 406.6
+},
+{
+"n": 235,
+"orig": 14,
+"mod": 1,
+"t": "Mixto: correr el modelo y leer el cortante",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893365689",
+3.18,
+469.85
+]
+],
+"dur": 466.7
+},
+{
+"n": 236,
+"orig": 14,
+"mod": 1,
+"t": "Mixto: cortante dinámico en X",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893365689",
+469.85,
+893.48
+]
+],
+"dur": 423.6,
+"mute": [
+[
+0,
+269.39,
+270.21
+]
+]
+},
+{
+"n": 237,
+"orig": 14,
+"mod": 1,
+"t": "Mixto: cortante dinámico frente al estático y escala",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893365689",
+893.48,
+1276.04
+]
+],
+"dur": 382.6
+},
+{
+"n": 238,
+"orig": 14,
+"mod": 1,
+"t": "Mixto: ajuste del factor de escala",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 9 · Análisis sísmico dinámico",
+"tipo": "vivo",
+"segs": [
+[
+"893365689",
+1276.04,
+1571.42
+]
+],
+"dur": 295.4
+},
+{
+"n": 239,
+"orig": 15,
+"mod": 1,
+"t": "Hormigón: corregir la escalera antes del análisis modal",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366055",
+67.75,
+412.6
+]
+],
+"dur": 344.9
+},
+{
+"n": 240,
+"orig": 15,
+"mod": 1,
+"t": "Hormigón: espesor equivalente de la escalera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366055",
+412.6,
+719.15
+]
+],
+"dur": 306.5
+},
+{
+"n": 241,
+"orig": 15,
+"mod": 1,
+"t": "Hormigón: escalera con rigidez y animación",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366055",
+719.15,
+961.18
+]
+],
+"dur": 242.0
+},
+{
+"n": 242,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: tabla de participación de masa en Excel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+16.18,
+370.82
+]
+],
+"dur": 354.6
+},
+{
+"n": 243,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: masa insuficiente y periodo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+370.82,
+681.97
+]
+],
+"dur": 311.2
+},
+{
+"n": 244,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: comportamiento torsional del modo 1",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+681.97,
+1142.17
+]
+],
+"dur": 460.2,
+"mute": [
+[
+0,
+232.33,
+233.19
+],
+[
+0,
+321.83,
+322.35
+]
+]
+},
+{
+"n": 245,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: la escalera genera torsión",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+1142.17,
+1417.07
+]
+],
+"dur": 274.9
+},
+{
+"n": 246,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: soluciones para controlar la torsión",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+1417.07,
+1773.93
+]
+],
+"dur": 356.9
+},
+{
+"n": 247,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: muros, diagonales y piso blando",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+1773.93,
+2190.8
+]
+],
+"dur": 416.9,
+"mute": [
+[
+0,
+6.35,
+6.79
+],
+[
+0,
+16.24,
+16.74
+],
+[
+0,
+79.96,
+80.34
+],
+[
+0,
+90.99,
+91.35
+],
+[
+0,
+217.46,
+217.76
+],
+[
+0,
+222.34,
+222.6
+],
+[
+0,
+352.14,
+352.56
+]
+]
+},
+{
+"n": 248,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: muros de 15 cm y un metro",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+2190.8,
+2618.81
+]
+],
+"dur": 428.0,
+"mute": [
+[
+0,
+177.55,
+179.11
+]
+]
+},
+{
+"n": 249,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: segunda iteración con muros",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+2618.81,
+3083.5
+]
+],
+"dur": 464.7
+},
+{
+"n": 250,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: muros en el extremo opuesto",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+3083.5,
+3371.16
+]
+],
+"dur": 287.7,
+"mute": [
+[
+0,
+103.39,
+103.79
+],
+[
+0,
+154.44,
+155.0
+]
+]
+},
+{
+"n": 251,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: muros en el segundo nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+3371.16,
+3802.38
+]
+],
+"dur": 431.2
+},
+{
+"n": 252,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: modo traslacional o rotacional",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+3802.38,
+4134.17
+]
+],
+"dur": 331.8
+},
+{
+"n": 253,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: rigidizar según la arquitectura",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+4134.17,
+4511.86
+]
+],
+"dur": 377.7
+},
+{
+"n": 254,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: modos necesarios y forma de la escalera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+4511.86,
+4807.03
+]
+],
+"dur": 295.2,
+"mute": [
+[
+0,
+55.98,
+56.3
+],
+[
+0,
+250.73,
+250.93
+]
+]
+},
+{
+"n": 255,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: aislar la escalera",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+4807.03,
+5108.3
+]
+],
+"dur": 301.3
+},
+{
+"n": 256,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: dónde cabe un muro",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+5108.3,
+5548.92
+]
+],
+"dur": 440.6
+},
+{
+"n": 257,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: iteración con muro en el eje A",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+5548.92,
+5881.2
+]
+],
+"dur": 332.3
+},
+{
+"n": 258,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: torsión máxima del 20 %",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+5881.2,
+6245.56
+]
+],
+"dur": 364.4
+},
+{
+"n": 259,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: muro en el eje B",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+6245.56,
+6554.21
+]
+],
+"dur": 308.6
+},
+{
+"n": 260,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: comparar opciones de muro",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+6554.21,
+6881.97
+]
+],
+"dur": 327.8
+},
+{
+"n": 261,
+"orig": 16,
+"mod": 1,
+"t": "Hormigón: muro en el segundo nivel y resultados",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+6881.97,
+7197.11
+]
+],
+"dur": 315.1
+},
+{
+"n": 262,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: menos es más en la rigidización",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+7197.11,
+7418.55
+]
+],
+"dur": 221.4,
+"mute": [
+[
+0,
+162.32,
+162.64
+],
+[
+0,
+174.88,
+175.34
+]
+]
+},
+{
+"n": 263,
+"orig": 16,
+"mod": 1,
+"t": "Mixto: número de modos por nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 10 · Torsión, modos y muros de corte",
+"tipo": "vivo",
+"segs": [
+[
+"893366533",
+7418.55,
+7696.03
+]
+],
+"dur": 277.5,
+"mute": [
+[
+0,
+102.32,
+102.66
+],
+[
+0,
+166.15,
+166.51
+]
+]
+},
+{
+"n": 264,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: continuidad del muro hasta arriba",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+66.16,
+349.55
+]
+],
+"dur": 283.4
+},
+{
+"n": 265,
+"orig": 17,
+"mod": 1,
+"t": "Mixto: límite de la rigidización con muros",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+349.55,
+794.53
+]
+],
+"dur": 445.0
+},
+{
+"n": 266,
+"orig": 17,
+"mod": 1,
+"t": "Mixto: solución modal definitiva",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+794.53,
+1242.75
+]
+],
+"dur": 448.2
+},
+{
+"n": 267,
+"orig": 17,
+"mod": 1,
+"t": "Mixto: deriva de piso",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+1242.75,
+1613.64
+]
+],
+"dur": 370.9
+},
+{
+"n": 268,
+"orig": 17,
+"mod": 1,
+"t": "Mixto: deriva elástica e inelástica",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+1613.64,
+1910.64
+]
+],
+"dur": 297.0
+},
+{
+"n": 269,
+"orig": 17,
+"mod": 1,
+"t": "Mixto: deriva inelástica según la NEC",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+1910.64,
+2341.62
+]
+],
+"dur": 431.0
+},
+{
+"n": 270,
+"orig": 17,
+"mod": 1,
+"t": "Mixto: revisar derivas en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+2341.62,
+2788.31
+]
+],
+"dur": 446.7,
+"mute": [
+[
+0,
+385.75,
+386.79
+],
+[
+0,
+433.25,
+433.63
+]
+]
+},
+{
+"n": 271,
+"orig": 17,
+"mod": 1,
+"t": "Mixto: deriva en Y que no cumple",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+2788.31,
+3165.31
+]
+],
+"dur": 377.0,
+"mute": [
+[
+0,
+141.48,
+142.2
+],
+[
+0,
+268.42,
+268.88
+],
+[
+0,
+270.8,
+271.28
+]
+]
+},
+{
+"n": 272,
+"orig": 17,
+"mod": 1,
+"t": "Mixto: elementos que resisten cada dirección",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+3165.31,
+3588.73
+]
+],
+"dur": 423.4,
+"mute": [
+[
+0,
+256.94,
+257.68
+],
+[
+0,
+307.9,
+308.78
+]
+]
+},
+{
+"n": 273,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: diseño a flexocompresión",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+3588.73,
+3926.2
+]
+],
+"dur": 337.5,
+"mute": [
+[
+0,
+20.68,
+21.04
+]
+]
+},
+{
+"n": 274,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: diagrama de interacción en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+3926.2,
+4379.57
+]
+],
+"dur": 453.4,
+"mute": [
+[
+0,
+176.55,
+178.37
+]
+]
+},
+{
+"n": 275,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: relación demanda-capacidad de columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+4379.57,
+4718.04
+]
+],
+"dur": 338.5
+},
+{
+"n": 276,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: columna crítica y combinación sísmica",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+4718.04,
+5014.62
+]
+],
+"dur": 296.6
+},
+{
+"n": 277,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: aplanar el diagrama de interacción",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+5014.62,
+5286.73
+]
+],
+"dur": 272.1
+},
+{
+"n": 278,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: diagrama de interacción en Excel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+5286.73,
+5641.54
+]
+],
+"dur": 354.8,
+"mute": [
+[
+0,
+10.95,
+11.47
+]
+]
+},
+{
+"n": 279,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: el punto de carga dentro de la curva",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+5641.54,
+6003.84
+]
+],
+"dur": 362.3,
+"mute": [
+[
+0,
+189.52,
+190.12
+]
+]
+},
+{
+"n": 280,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: signos y ejes locales en la columna",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+6003.84,
+6362.49
+]
+],
+"dur": 358.6
+},
+{
+"n": 281,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: comprobación manual frente a ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+6362.49,
+6824.65
+]
+],
+"dur": 462.2
+},
+{
+"n": 282,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: diseño a corte de columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+6824.65,
+7180.73
+]
+],
+"dur": 356.1
+},
+{
+"n": 283,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: cortantes y aporte del hormigón",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+7180.73,
+7513.85
+]
+],
+"dur": 333.1
+},
+{
+"n": 284,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: estribos de 10 mm en columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+7513.85,
+7968.01
+]
+],
+"dur": 454.2
+},
+{
+"n": 285,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: armado de columna y flexión en vigas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+7968.01,
+8400.06
+]
+],
+"dur": 432.0
+},
+{
+"n": 286,
+"orig": 17,
+"mod": 1,
+"t": "Hormigón: envolvente de momentos en vigas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 11 · Derivas y diseño de columnas de hormigón",
+"tipo": "vivo",
+"segs": [
+[
+"893369918",
+8400.06,
+8868.19
+]
+],
+"dur": 468.1
+},
+{
+"n": 287,
+"orig": 18,
+"mod": 1,
+"t": "Hormigón: diagramas de momento de la viga",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+136.84,
+183.72
+],
+[
+"893373319",
+244.04,
+581.23
+]
+],
+"dur": 384.1,
+"mute": [
+[
+0,
+46.29,
+46.88
+],
+[
+1,
+8.97,
+9.31
+]
+]
+},
+{
+"n": 288,
+"orig": 18,
+"mod": 1,
+"t": "Hormigón: del momento al área de acero",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+581.23,
+907.08
+]
+],
+"dur": 325.9
+},
+{
+"n": 289,
+"orig": 18,
+"mod": 1,
+"t": "Hormigón: acero mínimo y número de varillas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+907.08,
+1291.58
+]
+],
+"dur": 384.5
+},
+{
+"n": 290,
+"orig": 18,
+"mod": 1,
+"t": "Hormigón: elegir el diámetro de varilla",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+1291.58,
+1578.94
+]
+],
+"dur": 287.4
+},
+{
+"n": 291,
+"orig": 18,
+"mod": 1,
+"t": "Hormigón: corte en vigas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+1578.94,
+1942.0
+]
+],
+"dur": 363.1,
+"mute": [
+[
+0,
+79.43,
+79.95
+]
+]
+},
+{
+"n": 292,
+"orig": 18,
+"mod": 1,
+"t": "Hormigón: estribos en zona confinada",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+1942.0,
+2334.27
+]
+],
+"dur": 392.3
+},
+{
+"n": 293,
+"orig": 18,
+"mod": 1,
+"t": "Hormigón: estribos en zona no confinada",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+2334.27,
+2613.99
+]
+],
+"dur": 279.7
+},
+{
+"n": 294,
+"orig": 18,
+"mod": 1,
+"t": "Hormigón: cortante que cumple y cambio de sección",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+2613.99,
+3026.77
+]
+],
+"dur": 412.8
+},
+{
+"n": 295,
+"orig": 18,
+"mod": 1,
+"t": "Madera: diseño de columnas con hoja de cálculo",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+3026.77,
+3461.6
+]
+],
+"dur": 434.8,
+"mute": [
+[
+0,
+3.83,
+4.33
+],
+[
+0,
+384.09,
+384.41
+]
+]
+},
+{
+"n": 296,
+"orig": 18,
+"mod": 1,
+"t": "Madera: clasificación de columnas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+3461.6,
+3754.49
+]
+],
+"dur": 292.9
+},
+{
+"n": 297,
+"orig": 18,
+"mod": 1,
+"t": "Madera: columna corta, intermedia o larga",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+3754.49,
+4211.69
+]
+],
+"dur": 457.2
+},
+{
+"n": 298,
+"orig": 18,
+"mod": 1,
+"t": "Madera: carga crítica de Euler",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+4211.69,
+4510.36
+]
+],
+"dur": 298.7
+},
+{
+"n": 299,
+"orig": 18,
+"mod": 1,
+"t": "Madera: factor Km y combinación crítica",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+4510.36,
+4969.74
+]
+],
+"dur": 459.4
+},
+{
+"n": 300,
+"orig": 18,
+"mod": 1,
+"t": "Madera: demanda-capacidad a flexocompresión",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+4969.74,
+5331.41
+]
+],
+"dur": 361.7
+},
+{
+"n": 301,
+"orig": 18,
+"mod": 1,
+"t": "Madera: verificación a flexotracción",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+5331.41,
+5709.65
+]
+],
+"dur": 378.2,
+"mute": [
+[
+0,
+84.25,
+84.87
+],
+[
+0,
+281.66,
+282.02
+]
+]
+},
+{
+"n": 302,
+"orig": 18,
+"mod": 1,
+"t": "Madera: optimizar la sección de columna",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+5709.65,
+6149.24
+]
+],
+"dur": 439.6
+},
+{
+"n": 303,
+"orig": 18,
+"mod": 1,
+"t": "Madera: columna de 8 × 10 pulgadas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+6149.24,
+6439.66
+]
+],
+"dur": 290.4,
+"mute": [
+[
+0,
+166.07,
+166.55
+]
+]
+},
+{
+"n": 304,
+"orig": 18,
+"mod": 1,
+"t": "Madera: diseño de vigas a flexión",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+6439.66,
+6894.69
+]
+],
+"dur": 455.0
+},
+{
+"n": 305,
+"orig": 18,
+"mod": 1,
+"t": "Madera: esfuerzo de flexión frente a Fm",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893373319",
+6894.69,
+7245.56
+]
+],
+"dur": 350.9
+},
+{
+"n": 306,
+"orig": 19,
+"mod": 1,
+"t": "Madera: incrementar la sección o cortar la luz",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893375029",
+16.49,
+479.77
+]
+],
+"dur": 463.3,
+"mute": [
+[
+0,
+335.01,
+335.53
+],
+[
+0,
+447.2,
+447.64
+]
+]
+},
+{
+"n": 307,
+"orig": 19,
+"mod": 1,
+"t": "Madera: corte en vigas principales y viguetas",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893375029",
+479.77,
+737.9
+]
+],
+"dur": 258.1
+},
+{
+"n": 308,
+"orig": 19,
+"mod": 1,
+"t": "Madera: cortante en el eje 2",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 12 · Diseño de vigas de hormigón y de madera",
+"tipo": "vivo",
+"segs": [
+[
+"893375029",
+737.9,
+961.25
+]
+],
+"dur": 223.4
+},
+{
+"n": 309,
+"orig": 20,
+"mod": 1,
+"t": "Acero: deflexión diferida y pórtico OMF",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+66.77,
+487.29
+]
+],
+"dur": 420.5
+},
+{
+"n": 310,
+"orig": 20,
+"mod": 1,
+"t": "Acero: optimizar perfiles de la cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+487.29,
+870.23
+]
+],
+"dur": 382.9
+},
+{
+"n": 311,
+"orig": 20,
+"mod": 1,
+"t": "Acero: arriostramientos y ángulos",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+870.23,
+1319.63
+]
+],
+"dur": 449.4
+},
+{
+"n": 312,
+"orig": 20,
+"mod": 1,
+"t": "Acero: carga axial frente a capacidad",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+1319.63,
+1625.83
+]
+],
+"dur": 306.2
+},
+{
+"n": 313,
+"orig": 20,
+"mod": 1,
+"t": "Acero: momento último frente a nominal",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+1625.83,
+1940.33
+]
+],
+"dur": 314.5
+},
+{
+"n": 314,
+"orig": 20,
+"mod": 1,
+"t": "Acero: flexión mayor y menor y peso de la cubierta",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+1940.33,
+2282.75
+]
+],
+"dur": 342.4
+},
+{
+"n": 315,
+"orig": 20,
+"mod": 1,
+"t": "Acero: peso de los perfiles por nivel",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+2282.75,
+2578.34
+]
+],
+"dur": 295.6,
+"mute": [
+[
+0,
+267.09,
+267.49
+]
+]
+},
+{
+"n": 316,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: el estudio de suelos",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+2578.34,
+2854.06
+]
+],
+"dur": 275.7,
+"mute": [
+[
+0,
+10.98,
+11.56
+]
+]
+},
+{
+"n": 317,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: capacidad admisible y desplante",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+2854.06,
+3178.95
+]
+],
+"dur": 324.9
+},
+{
+"n": 318,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: reacciones y espesor de zapata",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+3178.95,
+3572.78
+]
+],
+"dur": 393.8
+},
+{
+"n": 319,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: área y lado de la zapata",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+3572.78,
+3851.29
+]
+],
+"dur": 278.5
+},
+{
+"n": 320,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: nivel de desplante en ETABS",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+3851.29,
+4265.5
+]
+],
+"dur": 414.2
+},
+{
+"n": 321,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: pedestal y vértices de la zapata",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+4265.5,
+4541.16
+]
+],
+"dur": 275.7,
+"mute": [
+[
+0,
+217.86,
+218.26
+]
+]
+},
+{
+"n": 322,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: zapata como elemento shell",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+4541.16,
+4817.66
+]
+],
+"dur": 276.5
+},
+{
+"n": 323,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: coeficiente de balasto",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+4817.66,
+5226.41
+]
+],
+"dur": 408.8,
+"mute": [
+[
+0,
+198.54,
+198.9
+],
+[
+0,
+358.58,
+360.0
+]
+]
+},
+{
+"n": 324,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: asignar el balasto a la zapata",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+5226.41,
+5635.4
+]
+],
+"dur": 409.0,
+"mute": [
+[
+0,
+220.62,
+221.0
+]
+]
+},
+{
+"n": 325,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: presiones bajo la zapata",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+5635.4,
+5948.14
+]
+],
+"dur": 312.7
+},
+{
+"n": 326,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: asentamientos y cortante",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+5948.14,
+6320.39
+]
+],
+"dur": 372.2
+},
+{
+"n": 327,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: corte y punzonamiento",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+6320.39,
+6726.88
+]
+],
+"dur": 406.5,
+"mute": [
+[
+0,
+309.37,
+309.89
+]
+]
+},
+{
+"n": 328,
+"orig": 20,
+"mod": 1,
+"t": "Cimentaciones: acero de la zapata",
+"instr": "Ing. Gabriel Pantoja",
+"clase": "Clase 13 · Acero y cimentaciones",
+"tipo": "vivo",
+"segs": [
+[
+"893375310",
+6726.88,
+7082.83
+]
+],
+"dur": 355.9
+}
+],
+"prompt": "ETABS, SAP2000, madera estructural, hormigón armado, acero estructural, estructura mixta, cimentaciones, zapata, pedestal, NEC, ACI 318, ASCE 7, AISC, NDS, grupo B, machimbre, viguetas, Section Designer, espectro de diseño, deriva, muro de corte, diafragma rígido, sobrecarga permanente, pórtico OMF, Ing. Gabriel Pantoja.",
+"fix": [
+[
+"(?i)sesi[oó]n(es)? de refuerzo",
+"sesión complementaria"
+],
+[
+"(?i)\\bacero de refuerzo\\b",
+"armado de acero"
+],
+[
+"\\bDMA\\b",
+""
+],
+[
+"(?i)\\b(e|i|l|el\\s)?(itax|itacs|itac|itas|intax|litax|litas|litarts|lita|elitas|elitax|elita|littex|ictrax|ptax)\\b",
+"ETABS"
+],
+[
+"(?i)\\bass\\s?-?\\s?7\\b",
+"ASCE 7"
+],
+[
+"(?i)coláxo|colaxo|coláxio",
+"colapso"
+],
+[
+"(?i)sítmic|címic|síspic|sísnic|cívic",
+"sísmic"
+],
+[
+"(?i)larguigides|largigidez|larguigidez|ergigides",
+"la rigidez"
+],
+[
+"(?i)argostramiento|arguestramiento|argestramiento",
+"arriostramiento"
+],
+[
+"(?i)\\bflejes\\b",
+"estribos"
+],
+[
+"(?i)desarbollo|desargollo|desargoio",
+"desarrollo"
+],
+[
+"(?i)guazate|huazzat|guasap",
+"WhatsApp"
+],
+[
+"(?i)design modeling|designmoduli",
+"Design Modeling"
+],
+[
+"(?i)\\b(e\\s?-?\\s?tax|kitacs|ictacs|histas|itach|élitas|élita)\\b",
+"ETABS"
+],
+[
+"(?i)\\bel (sac|sat)\\b",
+"el SAP2000"
+],
+[
+"(?i)\\b(vigidez|erguigidez|ergigidez|argigidez|erguidez|erigidez|reglidez|herbicidez|vigidel|arguilla|ergidez|erguide|erigidio|origidez|herguidez)\\b",
+"rigidez"
+],
+[
+"(?i)\\bloza(s)?\\b",
+"losa\\1"
+],
+[
+"(?i)\\blozeta\\b",
+"loseta"
+],
+[
+"(?i)\\b(diaprograma|diafranma|diastrograma|diafrano|diastromo|diapros|atranma)s?\\b",
+"diafragma"
+],
+[
+"(?i)cíblic|sítnic|sístic",
+"sísmic"
+],
+[
+"(?i)\\b(asc|ass|asi)\\s?-?\\s?7(\\s?-?\\s?22)?\\b",
+"ASCE 7-22"
+],
+[
+"(?i)\\b(así|asi|acid)\\s?3\\s?18",
+"ACI 318"
+],
+[
+"(?i)\\bNSR\\s?-\\s?10\\b",
+"NSR-10"
+],
+[
+"(?i)\\bpargafón\\b",
+"párrafo"
+],
+[
+"(?i)\\bcolunas?\\b",
+"columna"
+],
+[
+"(?i)\\bcolumbas\\b",
+"columnas"
+],
+[
+"(?i)\\bliga(s)?\\b",
+"viga\\1"
+],
+[
+"\\b(Carlos|Alejandra|Roberto|William|Willy|Andrés|Aníbal|Anibal|Eduardo|Francisco|Cristian|Christian|Enrique|Nicolás|Casanova|Quiroga|Alejandro|Amaris|Saúl|Marisol|César|Liza|Byron|Bairon|Bailon|Bustillos?|Wilhelm|Mario|Cuellar|Aurelio|Villamariz|Murillo|Pedro|Norma|Taví|Wang|Alexander|López|Pinoga|Iroga)\\b[,.]?\\s?",
+""
+],
+[
+"(?i)\\bmachimbr[ea]\\b",
+"machimbre"
+],
+[
+"(?i)\\b(nec|n\\.e\\.c\\.)\\b",
+"NEC"
+],
+[
+"(?i)\\bsection designer\\b",
+"Section Designer"
+],
+[
+"(?i)\\bbilletas?\\b",
+"vigueta"
+],
+[
+"(?i)\\bliguetas?\\b",
+"vigueta"
+]
+],
+"post": false,
+"priv": true
+}
