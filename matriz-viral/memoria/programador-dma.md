@@ -541,3 +541,11 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - Se leen los 16 grupos de `config.py` (dma-sales-assistant) con `get-messages` de GHL, sin tocar la cola de `enviar-grupo`. Los mensajes de miembros llegan como «👤 Nombre (+tel)».
 - Se le avisa a Dayana: menciones a ella, preguntas sin respuesta del equipo, palabras clave (MCP, CAMPUS, NIVEL, ACERO…) escritas en grupos, quejas, y temas de precios o accesos. Prioridad: grupos de workshop y comunidades.
 - Las respuestas en grupos siguen la regla de siempre: previa → huella → enviar, con su «sí» al texto exacto.
+
+## Todo sale en todas las redes y se le busca hueco (Dayana, 9-dic-2026)
+«Cada cosa que yo te mande a hacer, la idea es que se publique en todos lados. Y que lo organices y le busques huequitos en la matriz.»
+- Cada pieza de feed (reel, carrusel, post) se programa en **IG, FB, Threads, TikTok y YouTube** (LinkedIn cuando encaja). Antes de dar algo por programado, listar con `get-posts` las cinco cuentas y comprobar que está en todas.
+- Fallo del 9-dic: el reel MCP «Conectar la IA a Revit no es difícil» estaba solo en IG, TikTok y YouTube; Snaptrude y «pestaña MCP» del 10-dic también tenían redes faltantes. Se completaron.
+- Copy por red: IG «Comenta PALABRA»; FB enlace directo; Threads sin palabra ni enlace; TikTok con palabra; YouTube enlace + #Shorts + título en youtubePostDetails. Los reels llevan portada en media[0].thumbnail.
+- Cuando Dayana pide algo nuevo, se le busca un hueco libre en la matriz (sin chocar con otra pieza de feed a la misma hora) en vez de amontonarlo.
+- 9-dic: el carrusel de venta «40 cursos de la promo de Navidad» (nav-40-cursos) se publicó en el feed a la misma hora que el Proyecto del mes. Se borró de las 5 redes con delete-post por pedido de Dayana («me baja mucho el alcance»).
