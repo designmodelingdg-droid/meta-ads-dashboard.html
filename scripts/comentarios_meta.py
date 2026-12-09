@@ -155,19 +155,16 @@ def objetivos(ptoken):
         desde_ads = int((AHORA - datetime.timedelta(days=150)).timestamp())
         aposts, err = paginar(f"{PAGE_ID}/ads_posts", ptoken, tope=400, limit=100,
                               since=desde_ads,
-                              fields="id,message,created_time,permalink_url,"
-                                     "comments.limit(0).summary(true)")
+                              fields="id,message,created_time,permalink_url")
         if err:
             print("⚠️  Facebook /ads_posts:", err)
-        antes, con_coment = len(obj), 0
+        antes = len(obj)
+        # El resumen de comentarios no viene en este edge: se revisan todas.
         for p in aposts:
-            total = ((p.get("comments") or {}).get("summary") or {}).get("total_count", 0)
-            if total:
-                con_coment += 1
-                add("facebook", p["id"], "anuncio (publicación de variante)",
-                    p.get("permalink_url"), p.get("message"))
-        print(f"Publicaciones de anuncio de la página: {len(aposts)} · con comentarios: "
-              f"{con_coment} · nuevas para revisar: {len(obj) - antes}")
+            add("facebook", p["id"], "anuncio (publicación de variante)",
+                p.get("permalink_url"), p.get("message"))
+        print(f"Publicaciones de anuncio de la página: {len(aposts)} · "
+              f"nuevas para revisar (no las veía el anuncio): {len(obj) - antes}")
     return obj
 
 
