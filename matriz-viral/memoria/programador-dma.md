@@ -600,3 +600,8 @@ Carpeta privada de Dayana (no compartir ni hacer pública): `00_Portafolio` (bro
   «Pestaña MCP» 10-dic → 11-dic 18:00 · «Más pernos» 12-dic → 18-dic 18:00 · «Botón de Revit» 16-dic → 4-ene · «Sin conexión» (s8) 17-dic → 7-ene · «Excel en Revit» 19-dic → 8-ene · «¿Modelas acero?» 20-dic → 9-ene · «Claude + NonicaTab» (s4) 21-dic → 10-ene · «¿Y las uniones?» 2-ene → 11-ene (las de enero a las 10:00).
 - Resultado: del 10-dic al 11-ene, un post de feed por día en IG, sin días con dos.
 - Antes de programar algo nuevo: listar el feed de IG de ese día; si ya hay uno, buscar el siguiente día libre (y si no hay, después del último día programado).
+
+## LinkedIn: que las imágenes se vean completas (Dayana, 10-dic-2026)
+- Problema: el post del workshop del 1-dic (4 imágenes cuadradas de 1200×1200) salió en la cuadrícula de LinkedIn recortado: la primera imagen se corta por los lados («DELO REAL DE REVIT»).
+- Regla: en LinkedIn, **un post con varias imágenes va como documento (PDF deslizable)**, con `linkedinPostDetails: {postAsPdf: true, pdfTitle: "…"}` en create-post/edit-post. Así cada lámina se ve entera (funcionó el 9-dic con la cuantía de columnas). Con una sola imagen: 1200×1200 o 1080×1350, con el texto lejos de los bordes. Los videos no tienen este problema.
+- 10-dic: el balance del 29-dic (LinkedIn Academy, 6b08fbf69355530b76c243fb, 3 imágenes) se pasó a documento con el título «2026 en Design Modeling Academy: cierre de año». Era el único post con varias imágenes que quedaba programado en LinkedIn.
