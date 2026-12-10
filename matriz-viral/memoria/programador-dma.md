@@ -593,3 +593,10 @@ Carpeta privada de Dayana (no compartir ni hacer pública): `00_Portafolio` (bro
 - Regla: las historias que anuncian un post salen **el mismo día que ese post y después de él**. Antes de programar historias, comprobar con `get-posts` que el post ya está ese día en el feed.
 - 10-dic: Snaptrude queda a las 15:00Z en IG, FB, Threads, TikTok y YouTube; se sumó LinkedIn Academy (6b19ede1f0197b6d5c45f7fd) y DG (6b19ede17d537a0d93eb47c1), con texto de alumno y de cliente.
 - Mensaje 3 a Gabriel (10-dic 00:07Z, huella c82e9737a008b994): confirmar m² de los proyectos, país del Packaging Building y un clip de ¡Ya Está! de menos de 10 MB en 01_Consultoria.
+
+## Un solo post de feed por día en Instagram (Dayana, 10-dic-2026)
+«Trata de sacar solo un post por día en Instagram, a menos que yo te diga… sacar 2 o 3 posts en un día es demasiado.» Lo que sobre se corre a enero (después del 6-ene no había nada programado), sin perder piezas.
+- 10-dic: se reordenó el feed. Las 8 piezas que compartían día pasaron, en las 5 redes (IG, FB, Threads, TikTok, YouTube), a días libres:
+  «Pestaña MCP» 10-dic → 11-dic 18:00 · «Más pernos» 12-dic → 18-dic 18:00 · «Botón de Revit» 16-dic → 4-ene · «Sin conexión» (s8) 17-dic → 7-ene · «Excel en Revit» 19-dic → 8-ene · «¿Modelas acero?» 20-dic → 9-ene · «Claude + NonicaTab» (s4) 21-dic → 10-ene · «¿Y las uniones?» 2-ene → 11-ene (las de enero a las 10:00).
+- Resultado: del 10-dic al 11-ene, un post de feed por día en IG, sin días con dos.
+- Antes de programar algo nuevo: listar el feed de IG de ese día; si ya hay uno, buscar el siguiente día libre (y si no hay, después del último día programado).
