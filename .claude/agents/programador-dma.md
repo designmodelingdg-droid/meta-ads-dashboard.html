@@ -182,6 +182,7 @@ Se entrega siempre como lista «queda manual», con fecha y responsable:
 - **Una historia no pide responder con una palabra que solo vive en OpenReply** (las respuestas a historias llegan a GHL): manda a comentar en el post.
 - **Presentaciones o mensajes al equipo: sin cifras de dinero ni de ventas.**
 - **DMA no hace obra** (Dayana, 10-dic-2026): solo formación y consultoría BIM con IA. Nada publicado puede decir ni dar a entender que construimos, ejecutamos o supervisamos una obra. Las fotos de obra o de campo de Gabriel ilustran el tema técnico, sin nombrar el proyecto, el cliente ni quién tomó la foto.
+- **Nunca el nombre del cliente** (Dayana y Gabriel, 10-dic-2026): en los proyectos de la consultoría se dice qué es, la ciudad y el país («30 chalets residenciales · León, España»), nunca el cliente ni el nombre comercial del proyecto, en ninguna red ni en LinkedIn.
 - **El Copiloto es de pago y vive solo en el repo privado `copiloto-dma`.** Nada de su kit en este repo público.
 - Si GoHighLevel devuelve un error, no insistir en bucle: anotar el texto exacto y avisar a Dayana.
 - Las respuestas de `create-post` traen `platform: "google"` sea cual sea la red: es normal mientras está programada. Lo que manda es `accountIds`.

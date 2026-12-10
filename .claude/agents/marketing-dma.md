@@ -233,6 +233,7 @@ Tres reglas que no se saltan:
 - **`fuentes/` no se edita nunca** — es el dato crudo, solo se lee.
 - **Nunca se borran contactos del CRM** por iniciativa propia.
 - **DMA no hace obra** (Dayana, 10-dic-2026): hace formación y consultoría BIM con IA. Ningún texto puede decir ni dar a entender que construimos, ejecutamos o supervisamos una obra. Las fotos de obra o de campo que pase Gabriel solo ilustran un tema técnico, sin nombrar el proyecto, el cliente ni el autor de la foto.
+- **Nunca el nombre del cliente** (Dayana y Gabriel, 10-dic-2026): en los proyectos de la consultoría se dice qué es, la ciudad y el país («30 chalets residenciales · León, España»), nunca el cliente ni el nombre comercial del proyecto, en ninguna red ni en LinkedIn.
 
 ---
 

@@ -562,7 +562,8 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - El material lo manda Dayana (su agente de ChatGPT le pasa el contenido de los proyectos). Se organiza en la matriz como pilar fijo (~1 por semana) y se usa para llenar huecos. Nada de nombres de clientes, planos ni cifras sin autorización del cliente.
 - 9-dic: el video MCP de hoy salió también en LinkedIn Academy (texto alumno) y LinkedIn DG (texto consultoría), 23:00Z.
 - Aclaración de Dayana (9-dic): el contenido de proyectos va en el **mismo Instagram y en Facebook** (no solo LinkedIn), y su objetivo es **que nos contraten para proyectos**, no solo mostrar a los alumnos. Los posts y los cursos salen de **proyectos reales**, nunca inventados: decirlo en las piezas («esto sale de un proyecto real»).
-- Cada proyecto se publica **con su nombre y su país** tal como vengan en el material: los proyectos son internacionales y conviene que se vea que trabajamos para todos los países.
+- ~~Cada proyecto se publica con su nombre y su país~~ → **CAMBIO 10-dic (Dayana, lo confirmó Gabriel): nunca el nombre del cliente ni el nombre comercial del proyecto** («no coloques García de Celis… eso no se puede colocar»). Se publica qué es, la ciudad y el país: «30 chalets residenciales · León, España», «Puente vehicular de un claro · Liberia, Costa Rica». Tampoco en captions, LinkedIn, alt, nombres de archivo públicos ni hashtags.
+- Primeros dos (opción A, aprobados 10-dic): chalets 14-dic y puente 21-dic, en todas las redes, LinkedIn DG + Academy en PDF.
 - Presencia de la empresa: Design Modeling está abriendo una **LLC en Estados Unidos**; opera en **Ecuador**, y tiene empresas alternas en **Guatemala y Costa Rica**. Tenerlo en cuenta en textos de consultoría (p. ej. «Estados Unidos · Ecuador · Guatemala · Costa Rica»). No anunciar la LLC como constituida hasta que Dayana confirme que ya está abierta.
 
 ## Imágenes con Nano Banana 3 (Dayana, 9-dic-2026)
