@@ -27,6 +27,15 @@ on:
       horas:
         description: "Mirar posts de las últimas N horas"
         default: "36"
+      posts:
+        description: "Solo estos posts (códigos cortos separados por coma). Opcional."
+        default: ""
+      forzar:
+        description: "CODIGO=PALABRA separados por coma, para posts que no piden la palabra en el caption. Opcional."
+        default: ""
+      limite:
+        description: "Cuántos posts recientes leer"
+        default: "12"
 
 permissions:
   contents: read
@@ -49,6 +58,8 @@ jobs:
         env:
           OPENREPLY_API_KEY: ${{ secrets.OPENREPLY_API_KEY }}
         run: |
-          args="--horas ${{ inputs.horas || '36' }}"
+          args="--horas ${{ inputs.horas || '36' }} --limite ${{ inputs.limite || '12' }}"
+          if [ -n "${{ inputs.posts }}" ]; then args="$args --posts ${{ inputs.posts }}"; fi
+          if [ -n "${{ inputs.forzar }}" ]; then args="$args --forzar ${{ inputs.forzar }}"; fi
           if [ "${{ inputs.previa }}" = "true" ]; then args="$args --dry-run"; fi
           python3 scripts/openreply_auto_campanas.py $args

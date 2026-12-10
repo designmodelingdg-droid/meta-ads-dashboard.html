@@ -133,7 +133,12 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="Muestra qué haría sin crear nada")
     ap.add_argument("--horas", type=int, default=36, help="Mirar solo posts de las últimas N horas")
     ap.add_argument("--limite", type=int, default=12, help="Cuántos posts recientes pedir")
+    ap.add_argument("--posts", default="", help="Solo estos posts (códigos cortos separados por coma, p. ej. DdJ35DuD7Rk). Ignora la ventana de horas.")
+    ap.add_argument("--forzar", default="", help="CODIGO=PALABRA separados por coma: usa esa palabra aunque el caption no la pida (p. ej. un post antiguo que se va a pautar).")
     args = ap.parse_args()
+    solo = {c.strip() for c in args.posts.split(",") if c.strip()}
+    forzar = dict(x.split("=", 1) for x in args.forzar.split(",") if "=" in x)
+    solo |= set(forzar)
 
     conf = json.loads(CONFIG.read_text(encoding="utf-8"))
     palabras = conf["palabras"]
@@ -158,12 +163,18 @@ def main() -> int:
         except ValueError:
             fecha = None
         etiqueta = f"{(ts or '')[:16]} {post.get('permalink')}"
-        if fecha and fecha < desde:
+        codigo = (post.get("permalink") or "").rstrip("/").rsplit("/", 1)[-1]
+        if solo:
+            if codigo not in solo:
+                continue
+        elif fecha and fecha < desde:
             continue
         if post["id"] in con_campana:
             print(f"· ya tiene campaña      {etiqueta}")
             continue
         palabra, halladas = palabra_del_caption(post.get("caption") or "", palabras)
+        if codigo in forzar and forzar[codigo].upper() in palabras:
+            palabra = forzar[codigo].upper()
         if not palabra:
             motivo = "sin palabra configurada" if not halladas else f"menciona {halladas} pero no pide comentarla, o pide varias"
             print(f"· {motivo:22s} {etiqueta}")
