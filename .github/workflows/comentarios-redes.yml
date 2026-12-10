@@ -20,7 +20,7 @@ on:
       modo:
         description: "listar (no publica) o responder"
         type: choice
-        options: [listar, responder]
+        options: [listar, responder, publicaciones, comentar]
         default: listar
       dias:
         description: "Ventana en días"

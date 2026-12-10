@@ -11,6 +11,12 @@ por push) o de las variables IN_MODO, IN_DIAS, IN_REDES e IN_RESP.
   modo=responder  publica las respuestas de la orden ({"red", "ref", "texto"}).
                   Antes de cada una comprueba que el comentario siga sin
                   respuesta nuestra, así que no duplica.
+  modo=publicaciones  (LinkedIn) no publica: lista las últimas publicaciones de
+                  cada página tal como están en LinkedIn (también las que no se
+                  hicieron desde GHL), con su urn, fecha y número de comentarios.
+  modo=comentar   (LinkedIn) deja el primer comentario de la página en un post:
+                  {"red":"linkedin","ref":{"org":"65456800","post":"urn:li:..."},"texto":"..."}.
+                  Si la página ya comentó ese post, no lo repite.
 
 Nunca imprime tokens. Los tokens de TikTok y LinkedIn viven cifrados en
 matriz-viral/<red>/token.enc; si se renuevan, el flujo guarda el archivo.
@@ -245,6 +251,33 @@ class LinkedIn:
     def clave(ref):
         return ref.get("comment")
 
+    def publicaciones(self, dias):
+        for oid, nombre in ORGS.items():
+            org = f"urn:li:organization:{oid}"
+            r = self.api(f"/posts?author={self.q(org)}&q=author&count=50&sortBy=CREATED")
+            posts = r.get("elements") or []
+            print(f"LinkedIn · {nombre}: {len(posts)} publicaciones | {r.get('_http')} {str(r.get('message') or '')[:160]}")
+            for p in posts:
+                ts = int(p.get("publishedAt") or p.get("createdAt") or 0) / 1000
+                if ts and AHORA - ts > dias * 86400:
+                    continue
+                cs = self.hilo(p.get("id"))
+                nuestros = sum(1 for c in cs if c.get("actor") == org and not c.get("parentComment"))
+                txt = (p.get("commentary") or "").replace("\n", " ")
+                cont = p.get("content") or {}
+                tipo = ",".join(sorted(cont.keys())) or "texto"
+                print(f"· {fecha(ts) if ts else 's/f'} | {p.get('lifecycleState')} | {tipo} | coment {len(cs)} (página {nuestros})")
+                print(f"    «{txt[:220]}»")
+                print("    ref: " + json.dumps(dict(org=oid, post=p.get("id")), ensure_ascii=False))
+
+    def comentar(self, ref, texto):
+        org = f"urn:li:organization:{ref['org']}"
+        if any(c.get("actor") == org and not c.get("parentComment") for c in self.hilo(ref["post"])):
+            return False, "la página ya tiene un comentario en este post; no se repite"
+        r = self.api(f"/socialActions/{self.q(ref['post'])}/comments", "POST", cuerpo={
+            "actor": org, "object": ref["post"], "message": {"text": texto[:1250]}})
+        return r.get("_http") in (200, 201), f"{r.get('_http')} · {str(r.get('message') or '')[:200]}"
+
 
 # ───────────────────────────── YouTube ─────────────────────────────
 class YouTube:
@@ -323,6 +356,23 @@ def main():
     api = {"tiktok": TikTok, "linkedin": LinkedIn, "youtube": YouTube}[RED]()
     if modo == "listar":
         mostrar(api.pendientes(dias)); return
+    if modo == "publicaciones":
+        if hasattr(api, "publicaciones"):
+            api.publicaciones(dias)
+        else:
+            print(f"{RED}: el modo publicaciones solo existe para LinkedIn.")
+        return
+    if modo == "comentar":
+        mias = [r for r in respuestas if r.get("red") == RED and r.get("texto") and r.get("ref")]
+        if not hasattr(api, "comentar") or not mias:
+            print(f"{RED}: nada que comentar."); return
+        hechas = 0
+        for r in mias:
+            ok, nota = api.comentar(r["ref"], r["texto"])
+            hechas += ok
+            print(f"  {'COMENTADO' if ok else 'NO'} {r['ref'].get('post')} · {nota}"); time.sleep(2)
+        print(f"Comentados {hechas} de {len(mias)} en {RED}")
+        return
     mias = [r for r in respuestas if r.get("red") == RED and r.get("texto") and r.get("ref")]
     if not mias:
         print(f"{RED}: la orden no trae respuestas para esta red."); return
