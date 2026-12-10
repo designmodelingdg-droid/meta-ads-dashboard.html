@@ -280,6 +280,14 @@ class LinkedIn:
 
     def comentar(self, ref, texto):
         org = f"urn:li:organization:{ref['org']}"
+        if not ref.get("post") and ref.get("buscar"):
+            # el post se busca por un trozo de su texto (para posts que se acaban de publicar desde GHL)
+            r = self.api(f"/posts?author={self.q(org)}&q=author&count=20&sortBy=CREATED")
+            hall = [p for p in (r.get("elements") or []) if ref["buscar"].lower() in (p.get("commentary") or "").lower()]
+            if not hall:
+                return False, f"no se encontró en la página un post con «{ref['buscar']}» (¿aún no se publica?)"
+            ref = dict(ref, post=hall[0]["id"])
+            print(f"  encontrado {ref['post']}")
         if any(c.get("actor") == org and not c.get("parentComment") for c in self.hilo(ref["post"])):
             return False, "la página ya tiene un comentario en este post; no se repite"
         r = self.api(f"/socialActions/{self.q(ref['post'])}/comments", "POST", cuerpo={
