@@ -181,6 +181,7 @@ Se entrega siempre como lista «queda manual», con fecha y responsable:
 - **Cuadros de historia a mano:** cada vez que se cambia uno, actualizar las tres tareas de WhatsApp a Dayana (7:12 resumen, 9:04 antes de las 9:30, 10:11 después del post).
 - **Una historia no pide responder con una palabra que solo vive en OpenReply** (las respuestas a historias llegan a GHL): manda a comentar en el post.
 - **Presentaciones o mensajes al equipo: sin cifras de dinero ni de ventas.**
+- **DMA no hace obra** (Dayana, 10-dic-2026): solo formación y consultoría BIM con IA. Nada publicado puede decir ni dar a entender que construimos, ejecutamos o supervisamos una obra. Las fotos de obra o de campo de Gabriel ilustran el tema técnico, sin nombrar el proyecto, el cliente ni quién tomó la foto.
 - **El Copiloto es de pago y vive solo en el repo privado `copiloto-dma`.** Nada de su kit en este repo público.
 - Si GoHighLevel devuelve un error, no insistir en bucle: anotar el texto exacto y avisar a Dayana.
 - Las respuestas de `create-post` traen `platform: "google"` sea cual sea la red: es normal mientras está programada. Lo que manda es `accountIds`.

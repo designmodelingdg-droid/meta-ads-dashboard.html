@@ -232,6 +232,7 @@ Tres reglas que no se saltan:
 - Solo cuentas y videos **públicos**.
 - **`fuentes/` no se edita nunca** — es el dato crudo, solo se lee.
 - **Nunca se borran contactos del CRM** por iniciativa propia.
+- **DMA no hace obra** (Dayana, 10-dic-2026): hace formación y consultoría BIM con IA. Ningún texto puede decir ni dar a entender que construimos, ejecutamos o supervisamos una obra. Las fotos de obra o de campo que pase Gabriel solo ilustran un tema técnico, sin nombrar el proyecto, el cliente ni el autor de la foto.
 
 ---
 
