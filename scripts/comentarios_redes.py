@@ -17,6 +17,8 @@ por push) o de las variables IN_MODO, IN_DIAS, IN_REDES e IN_RESP.
   modo=comentar   (LinkedIn) deja el primer comentario de la página en un post:
                   {"red":"linkedin","ref":{"org":"65456800","post":"urn:li:..."},"texto":"..."}.
                   Si la página ya comentó ese post, no lo repite.
+  modo=borrar     (LinkedIn) borra SOLO los posts de la orden ({"red":"linkedin","ref":{"org","post"}}),
+                  siempre con el visto bueno de Dayana. Antes imprime el texto de cada uno.
 
 Nunca imprime tokens. Los tokens de TikTok y LinkedIn viven cifrados en
 matriz-viral/<red>/token.enc; si se renuevan, el flujo guarda el archivo.
@@ -270,6 +272,12 @@ class LinkedIn:
                 print(f"    «{txt[:220]}»")
                 print("    ref: " + json.dumps(dict(org=oid, post=p.get("id")), ensure_ascii=False))
 
+    def borrar(self, ref):
+        r = self.api(f"/posts/{self.q(ref['post'])}")
+        print(f"  a borrar: «{str(r.get('commentary') or '')[:160]}»")
+        d = self.api(f"/posts/{self.q(ref['post'])}", "DELETE")
+        return d.get("_http") in (200, 204), f"{d.get('_http')} · {str(d.get('message') or '')[:200]}"
+
     def comentar(self, ref, texto):
         org = f"urn:li:organization:{ref['org']}"
         if any(c.get("actor") == org and not c.get("parentComment") for c in self.hilo(ref["post"])):
@@ -361,6 +369,14 @@ def main():
             api.publicaciones(dias)
         else:
             print(f"{RED}: el modo publicaciones solo existe para LinkedIn.")
+        return
+    if modo == "borrar":
+        mias = [r for r in respuestas if r.get("red") == RED and r.get("ref", {}).get("post")]
+        if not hasattr(api, "borrar") or not mias:
+            print(f"{RED}: nada que borrar."); return
+        for r in mias:
+            ok, nota = api.borrar(r["ref"])
+            print(f"  {'BORRADO' if ok else 'NO BORRADO'} {r['ref']['post']} · {nota}"); time.sleep(2)
         return
     if modo == "comentar":
         mias = [r for r in respuestas if r.get("red") == RED and r.get("texto") and r.get("ref")]
