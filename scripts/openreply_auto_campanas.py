@@ -171,7 +171,26 @@ def main() -> int:
                 break
             posts += mas
             cur, vueltas = _cursor(r), vueltas + 1
-        print(f"posts leídos con paginación: {len(posts)} · faltan: {sorted(solo - codigos()) or 'ninguno'}")
+        faltan = solo - codigos()
+        tok = os.environ.get("META_TOKEN", "").strip()
+        if faltan and tok:
+            # OpenReply solo devuelve los últimos 50 posts: los antiguos se buscan en la Graph API.
+            import urllib.parse
+            ig = os.environ.get("META_IG_ID", "17841404048578200")
+            url = f"https://graph.facebook.com/v20.0/{ig}/media?" + urllib.parse.urlencode(
+                {"fields": "id,caption,timestamp,permalink", "limit": 50, "access_token": tok})
+            for _ in range(20):
+                with urllib.request.urlopen(url, timeout=60) as r:
+                    g = json.loads(r.read().decode())
+                for m in g.get("data", []):
+                    c = (m.get("permalink") or "").rstrip("/").rsplit("/", 1)[-1]
+                    if c in faltan:
+                        posts.append(m)
+                        faltan.discard(c)
+                url = (g.get("paging") or {}).get("next")
+                if not faltan or not url:
+                    break
+        print(f"posts leídos: {len(posts)} · faltan: {sorted(solo - codigos()) or 'ninguno'}")
 
     autos_resp = api("GET", "/api/automations")
     a = autos_resp.get("data")
