@@ -1,19 +1,18 @@
 {
-  "generado": "2026-12-08",
+  "generado": "2026-12-10",
   "ventana": {
-    "desde": "2026-11-08",
-    "hasta": "2026-12-07"
+    "desde": "2026-11-10",
+    "hasta": "2026-12-09"
   },
   "nota": "Ingresos REALMENTE cobrados. Es la unica fuente que no opina: el CRM puede tener oportunidades marcadas ganadas que no se cobraron, y las reservas de $100 del Master no son venta completa.",
   "fuentes": {
     "stripe": {
-      "cobros": 21,
-      "neto": 14272.88
+      "cobros": 20,
+      "neto": 14611.88
     },
     "paypal": {
-      "cobros": 13,
-      "neto": 2364.61
+      "error": "login HTTP 401"
     }
   },
-  "total_neto": 16637.49
+  "total_neto": 14611.88
 }
