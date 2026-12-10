@@ -636,3 +636,8 @@ Carpeta privada de Dayana (no compartir ni hacer pública): `00_Portafolio` (bro
 - Posts en colaboración con alumnos: el 10-dic se le pidió a Gabriel el usuario de IG de Daniel González, Raylin Cepeda, Aurelio, Giovanni, Nathaly y los estudiantes de la UEES.
 - Pauta de los 6 mejores posts (sep–dic), pedida a Fabián el 11-dic, presupuesto pequeño, promocionando el mismo post: 1% de acero (DdJ35DuD7Rk), fórmula del acero (Dd_wdCUjAmx), plano 2D→Revit (DdML72JCTFv, TUTORIAL), simbología de niveles (DeubXmFlIDE), zapata que se levanta (Dgc1_nMqETe, ZAPATA), 6 uniones de viga de acero (DgfZ8IrJ5tC, ACERO).
 - La API de workflows de GHL no está habilitada para la cuenta (403): no se puede leer el disparador de un workflow. Para posts antiguos sin campaña, `openreply-campanas.yml` acepta `posts` y `forzar` (CODIGO=PALABRA) y busca el post en la Graph API.
+
+## 10-dic-2026 · Dato técnico «¿Cada cuánto va un estribo?» (ACERO) + reel MCP movido
+- Estribos, vie 11-dic (aprobado por Dayana): IG 6b1b149d49e430f7c0e8739d y Threads 6b1b14ae0274d79f985e25f9 a las 15:00Z; FB 6b1b14af1d32a30d1ab17241, TikTok 6b1b14cd40c2619b0ca6bfa8 y YouTube Short 6b1b14cfcaaf89636c78f7de a las 17:00Z; LinkedIn Academy 6b1b14d148ea466ae4a9d666 y DG 6b1b14d248ea466ae4a9d83a a las 18:00Z con primer comentario (guía ACERO). FB/YT/LI no van a las 15:00Z porque ahí sale el video largo yt5.
+- Reel «La pestaña MCP en Revit» (IG 6b08fcec…, FB 6b19cf51…, Threads 6b19cf53…, TikTok 6b10acd2…, YT 6b08fce4…) pasó de 11-dic 23:00Z a mar 12-ene-2027 15:00Z.
+- Pendiente: al publicarse el IG, correr openreply-campanas.yml con el shortcode nuevo y forzar ACERO.
