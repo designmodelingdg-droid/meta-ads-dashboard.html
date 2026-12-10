@@ -146,6 +146,32 @@ def main() -> int:
     posts_resp = api("GET", f"/api/instagram/posts?limit={args.limite}")
     data = posts_resp.get("data")
     posts = data if isinstance(data, list) else (data.get("posts") or data.get("media") or [])
+    # Paginación: hace falta para llegar a posts antiguos (--posts).
+    def _cursor(resp):
+        d = resp.get("data")
+        for fuente in (resp, d if isinstance(d, dict) else {}):
+            for k in ("nextCursor", "next_cursor", "cursor", "after"):
+                if fuente.get(k):
+                    return fuente[k]
+            pg = fuente.get("paging") or fuente.get("pagination") or {}
+            if isinstance(pg, dict):
+                c = pg.get("nextCursor") or pg.get("next_cursor") or (pg.get("cursors") or {}).get("after")
+                if c:
+                    return c
+        return None
+    if solo:
+        print("claves de la respuesta:", list(posts_resp), list(data) if isinstance(data, dict) else "lista")
+        cur, vueltas = _cursor(posts_resp), 0
+        codigos = lambda: {(p.get("permalink") or "").rstrip("/").rsplit("/", 1)[-1] for p in posts}
+        while cur and vueltas < 20 and not solo <= codigos():
+            r = api("GET", f"/api/instagram/posts?limit={args.limite}&after={cur}")
+            d = r.get("data")
+            mas = d if isinstance(d, list) else (d.get("posts") or d.get("media") or [])
+            if not mas:
+                break
+            posts += mas
+            cur, vueltas = _cursor(r), vueltas + 1
+        print(f"posts leídos con paginación: {len(posts)} · faltan: {sorted(solo - codigos()) or 'ninguno'}")
 
     autos_resp = api("GET", "/api/automations")
     a = autos_resp.get("data")
