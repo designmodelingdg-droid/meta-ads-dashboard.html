@@ -587,3 +587,9 @@ Carpeta privada de Dayana (no compartir ni hacer pública): `00_Portafolio` (bro
 - **Formato pedido por Dayana (9-dic):** cada proyecto se cuenta como el brochure, con descripción: qué se hizo, qué se logró, la envergadura (m², disciplinas, entregables) y el software, no solo «hicimos este proyecto». **Un proyecto por semana** y «algo chévere». Al final, un **post recap** con todos los proyectos del año. Los 5 históricos con captura real no se programan sueltos todavía: primero llegan las capturas de Gabriel y se monta la línea completa.
 - Logros y cifras: solo los que estén en el brochure/Doc o los que confirme Gabriel. Los m² del brochure son «superficie declarada, no recalculada»: confirmarlos antes de usarlos.
 - 9-dic 23:21Z: enviado a Gabriel (con «sí») el pedido de 1–2 resultados reales por proyecto junto con las capturas.
+
+## Historias y post del mismo tema, el mismo día (Dayana, 9-dic-2026)
+- Fallo del 9-dic: las historias de Snaptrude (9:15, 9:48 y 9:50) salieron el 9-dic, pero el reel de Snaptrude estaba programado para el 10-dic a las 10:00. Ese día el feed llevó el reel del workshop «Conectar la IA a Revit no es difícil» (programado desde el 27-nov en la matriz). Dayana: «no tocaba… hoy subiste todo mal».
+- Regla: las historias que anuncian un post salen **el mismo día que ese post y después de él**. Antes de programar historias, comprobar con `get-posts` que el post ya está ese día en el feed.
+- 10-dic: Snaptrude queda a las 15:00Z en IG, FB, Threads, TikTok y YouTube; se sumó LinkedIn Academy (6b19ede1f0197b6d5c45f7fd) y DG (6b19ede17d537a0d93eb47c1), con texto de alumno y de cliente.
+- Mensaje 3 a Gabriel (10-dic 00:07Z, huella c82e9737a008b994): confirmar m² de los proyectos, país del Packaging Building y un clip de ¡Ya Está! de menos de 10 MB en 01_Consultoria.
