@@ -641,3 +641,8 @@ Carpeta privada de Dayana (no compartir ni hacer pública): `00_Portafolio` (bro
 - Estribos, vie 11-dic (aprobado por Dayana): IG 6b1b149d49e430f7c0e8739d y Threads 6b1b14ae0274d79f985e25f9 a las 15:00Z; FB 6b1b14af1d32a30d1ab17241, TikTok 6b1b14cd40c2619b0ca6bfa8 y YouTube Short 6b1b14cfcaaf89636c78f7de a las 17:00Z; LinkedIn Academy 6b1b14d148ea466ae4a9d666 y DG 6b1b14d248ea466ae4a9d83a a las 18:00Z con primer comentario (guía ACERO). FB/YT/LI no van a las 15:00Z porque ahí sale el video largo yt5.
 - Reel «La pestaña MCP en Revit» (IG 6b08fcec…, FB 6b19cf51…, Threads 6b19cf53…, TikTok 6b10acd2…, YT 6b08fce4…) pasó de 11-dic 23:00Z a mar 12-ene-2027 15:00Z.
 - Pendiente: al publicarse el IG, correr openreply-campanas.yml con el shortcode nuevo y forzar ACERO.
+
+## Copiloto: prueba rápida de Gabriel (10-dic-2026)
+- Fallo: a Gabriel solo se le mandó la lista de grabaciones, no cómo conectar el Copiloto. El protocolo largo de Drive apuntaba al kit en el repo público (ya no está ahí).
+- Arreglo: kit `Copiloto-DMA-kit-v1-2026-12-10.zip` (commit 503dff5 de copiloto-dma, sin `prueba/respuestas`) y Doc «Copiloto · Prueba rápida de Gabriel (AutoCAD y Revit con MCP)» en Drive «12. DICIEMBRE 2026». AutoCAD con la skill instalar-copiloto; Revit con rvt-mcp v2.5.2 (`install.ps1 -Client none` + `claude mcp add -s project revit … --read-only --disable-send-code`), saltando el paso R0 para la prueba rápida.
+- Enviado por WhatsApp a Gabriel con «sí» de Dayana (21:58Z, huella 372adb75772e6652). Pendiente: que mande capturas, nombre y SHA-256 del zip de rvt-mcp (para fijar `revit/versiones.json`) y las grabaciones.
