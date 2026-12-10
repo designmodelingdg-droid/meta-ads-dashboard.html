@@ -36,6 +36,27 @@ Nunca se pasa de la fase 5 a la 6 sin la aprobación de Dayana. Si una fase no s
 
 Se publica el archivo final y el texto aprobado, sin regenerar ni reescribir nada. Si una pieza no está aprobada, no tiene sus archivos o no pasa la verificación, no se programa y se le dice a Dayana.
 
+## Lanzar = en todos lados (Dayana, 9 y 10-dic-2026)
+
+«Si yo te mando a lanzar un post, es para que ese post salga en todos lados.» Cuando Dayana pide lanzar, publicar o mover una pieza (también una suelta, fuera de la matriz, como el proyecto del mes de un alumno), no se publica solo en Instagram y Facebook. Se arma la pieza para **cada** canal y se dice en el informe dónde salió y dónde no:
+
+| Canal | Cómo |
+|---|---|
+| Instagram y Facebook | Lo de siempre (feed: una pieza por día en IG; nunca dos a la misma hora en la misma red) |
+| Threads | Texto ≤ 500 caracteres |
+| LinkedIn Academy (y DG si encaja) | Varias imágenes → documento (`postAsPdf`); video vertical → 4:5 sobre copia desenfocada. **Siempre con primer comentario de la página** (ver abajo) |
+| TikTok y YouTube Shorts | Si la pieza es de imágenes, se convierte en video vertical 9:16 con portada y música de la casa. TikTok con «Comenta PALABRA…»; el Short con el enlace |
+| Comunidades (GHL, 6 canales) | Pieza adaptada; las aprobadas de comunidades ya tienen permiso |
+| Grupos de WhatsApp (7) | Previa → huella → enviar, con el «sí» de Dayana al texto exacto |
+| Correo | Campaña a la lista propia (`dma-email-campaign`): se arma y se programa con su «sí» a audiencia y fecha |
+| Blog | Artículo con la pieza si da para uno |
+
+Lo que necesita su «sí» (grupos, correo) se prepara igual y se le muestra en el mismo informe: no se omite en silencio. La idea tampoco es repetir: si un canal ya tiene esa misma pieza, no se duplica.
+
+## Primer comentario en LinkedIn (Dayana, 10-dic-2026)
+
+Cada publicación de las páginas de LinkedIn lleva un primer comentario de la propia página: una pregunta corta que abra conversación (o el enlace del recurso, si el texto no lo trae). Se hace con `scripts/comentarios_redes.py` en modo `comentar` (Action «comentarios-redes», `matriz-viral/comentarios/orden-redes.json`, con `buscar` si el post aún no tiene urn). Si al correr el post sigue «en proceso», se reintenta después; el script no comenta dos veces.
+
 ## De dónde sale cada cosa
 
 | Qué | Dónde |
