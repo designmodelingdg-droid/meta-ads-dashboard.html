@@ -146,6 +146,25 @@ def objetivos(ptoken):
         add("facebook", cr.get("effective_object_story_id"), nombre, "", "")
         add("instagram", cr.get("effective_instagram_media_id"), nombre,
             cr.get("instagram_permalink_url"), "")
+
+    # Publicaciones de anuncio de la página (dark posts). Los anuncios de
+    # creatividad dinámica o de varios formatos crean una publicación por
+    # variante, y effective_object_story_id solo apunta a una: los comentarios
+    # de las demás solo se ven por aquí (caso Carlos Macías, anuncio de Acero).
+    if ptoken:
+        desde_ads = int((AHORA - datetime.timedelta(days=150)).timestamp())
+        aposts, err = paginar(f"{PAGE_ID}/ads_posts", ptoken, tope=400, limit=100,
+                              since=desde_ads,
+                              fields="id,message,created_time,permalink_url")
+        if err:
+            print("⚠️  Facebook /ads_posts:", err)
+        antes = len(obj)
+        # El resumen de comentarios no viene en este edge: se revisan todas.
+        for p in aposts:
+            add("facebook", p["id"], "anuncio (publicación de variante)",
+                p.get("permalink_url"), p.get("message"))
+        print(f"Publicaciones de anuncio de la página: {len(aposts)} · "
+              f"nuevas para revisar (no las veía el anuncio): {len(obj) - antes}")
     return obj
 
 
@@ -215,6 +234,10 @@ def listar():
             p.update({"origen": o["origen"], "publicacion": o["pub"], "enlace": o["enlace"],
                       "pub_id": o["id"]})
         todos += pend
+    unicos = {}
+    for p in todos:                    # la misma publicación puede llegar por dos vías
+        unicos.setdefault(p["comment_id"], p)
+    todos = list(unicos.values())
     todos.sort(key=lambda p: p["fecha"], reverse=True)
     print(f"\nComentarios sin respuesta nuestra: {len(todos)}")
     for p in todos:

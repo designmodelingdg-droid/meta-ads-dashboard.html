@@ -36,6 +36,27 @@ Nunca se pasa de la fase 5 a la 6 sin la aprobación de Dayana. Si una fase no s
 
 Se publica el archivo final y el texto aprobado, sin regenerar ni reescribir nada. Si una pieza no está aprobada, no tiene sus archivos o no pasa la verificación, no se programa y se le dice a Dayana.
 
+## Lanzar = en todos lados (Dayana, 9 y 10-dic-2026)
+
+«Si yo te mando a lanzar un post, es para que ese post salga en todos lados.» Cuando Dayana pide lanzar, publicar o mover una pieza (también una suelta, fuera de la matriz, como el proyecto del mes de un alumno), no se publica solo en Instagram y Facebook. Se arma la pieza para **cada** canal y se dice en el informe dónde salió y dónde no:
+
+| Canal | Cómo |
+|---|---|
+| Instagram y Facebook | Lo de siempre (feed: una pieza por día en IG; nunca dos a la misma hora en la misma red) |
+| Threads | Texto ≤ 500 caracteres |
+| LinkedIn Academy (y DG si encaja) | Varias imágenes → documento (`postAsPdf`); video vertical → 4:5 sobre copia desenfocada. **Siempre con primer comentario de la página** (ver abajo) |
+| TikTok y YouTube Shorts | Si la pieza es de imágenes, se convierte en video vertical 9:16 con portada y música de la casa. TikTok con «Comenta PALABRA…»; el Short con el enlace |
+| Comunidades (GHL, 6 canales) | Pieza adaptada; las aprobadas de comunidades ya tienen permiso |
+| Grupos de WhatsApp (7) | Previa → huella → enviar, con el «sí» de Dayana al texto exacto |
+| Correo | Campaña a la lista propia (`dma-email-campaign`): se arma y se programa con su «sí» a audiencia y fecha |
+| Blog | Artículo con la pieza si da para uno |
+
+Lo que necesita su «sí» (grupos, correo) se prepara igual y se le muestra en el mismo informe: no se omite en silencio. La idea tampoco es repetir: si un canal ya tiene esa misma pieza, no se duplica.
+
+## Primer comentario en LinkedIn (Dayana, 10-dic-2026)
+
+Cada publicación de las páginas de LinkedIn lleva un primer comentario de la propia página: una pregunta corta que abra conversación (o el enlace del recurso, si el texto no lo trae). Se hace con `scripts/comentarios_redes.py` en modo `comentar` (Action «comentarios-redes», `matriz-viral/comentarios/orden-redes.json`, con `buscar` si el post aún no tiene urn). Si al correr el post sigue «en proceso», se reintenta después; el script no comenta dos veces.
+
 ## De dónde sale cada cosa
 
 | Qué | Dónde |
@@ -63,6 +84,7 @@ Carpeta de trabajo: una carpeta del scratchpad, que se pasa a los scripts en `PR
 9. **Comprobar los enlaces.** Cada URL de `media` tiene que responder 200 antes de programar.
 10. **Ejecutar la cola.** Por cada archivo de `cola/`, una llamada a `execute_operation` con sus cuatro campos tal cual (`operationId`, `idempotencyKey`, `reason`, `params`). Para muchas publicaciones, repartir la cola entre subagentes con la instrucción de copiar al pie de la letra y no llamar a ninguna otra operación. La `idempotencyKey` evita duplicados si algo se repite: no se cambia nunca.
 11. **Verificar.** `get-posts` con `type: scheduled` y el rango de fechas (`limit` y `skip` van como texto, no como número). La respuesta se guarda sola en un archivo por su tamaño: pasárselo a `python3 -I scripts/programador/verificar.py <archivo>`. Tiene que dar todas coincidentes, ninguna faltante, ninguna diferencia y ninguna fuera del plan.
+11b. **Revisar las reglas.** `python3 scripts/revisar_programacion.py <archivos de get-posts>` (todas las redes, del día de hoy al último día programado). Tiene que salir sin R1, R2, R3, R4, R5, R7 ni R8. Cada línea de R6 se lee a mano: si el texto habla de un evento («cerramos», «termina», «últimas horas», una fecha), la fecha de salida tiene que ser la del evento confirmada por Dayana. Si algo falla, se corrige antes de darlo por programado.
 12. **Anotar lo hecho.** Guardar las llaves ejecutadas en `<PROG_DIR>/hechos.json`; `plan.py` no las vuelve a poner en cola.
 
 Empezar siempre por una semana, mostrarle a Dayana lo programado y esperar su visto bueno antes de soltar el resto del mes.
@@ -160,7 +182,13 @@ Se entrega siempre como lista «queda manual», con fecha y responsable:
 - **Cuadros de historia a mano:** cada vez que se cambia uno, actualizar las tres tareas de WhatsApp a Dayana (7:12 resumen, 9:04 antes de las 9:30, 10:11 después del post).
 - **Una historia no pide responder con una palabra que solo vive en OpenReply** (las respuestas a historias llegan a GHL): manda a comentar en el post.
 - **Presentaciones o mensajes al equipo: sin cifras de dinero ni de ventas.**
+- **DMA no hace obra** (Dayana, 10-dic-2026): solo formación y consultoría BIM con IA. Nada publicado puede decir ni dar a entender que construimos, ejecutamos o supervisamos una obra. Las fotos de obra o de campo de Gabriel ilustran el tema técnico, sin nombrar el proyecto, el cliente ni quién tomó la foto.
+- **Nunca el nombre del cliente** (Dayana y Gabriel, 10-dic-2026): en los proyectos de la consultoría se dice qué es, la ciudad y el país («30 chalets residenciales · León, España»), nunca el cliente ni el nombre comercial del proyecto, en ninguna red ni en LinkedIn.
+- **Nunca la palabra «real»** (Dayana, 10-dic-2026): ni «proyecto real», «fotos reales», «modelo real» ni «caso real» en captions, imágenes, videos, primeros comentarios, WhatsApp ni títulos. «Todos son proyectos reales, nosotros no sacamos proyectos inventados»: decirlo hace pensar que afirmamos algo que es mentira. Se dice «Proyecto DG», «nuestros proyectos», «desde nuestra consultoría» o solo qué es. Antes de programar, buscar `real` en el texto y en las imágenes. Excepción: las citas textuales de alumnos no se tocan.
 - **El Copiloto es de pago y vive solo en el repo privado `copiloto-dma`.** Nada de su kit en este repo público.
+- **Fechas de eventos** (fallo del 10-dic-2026: el cierre del seminario UEES salió un día antes). Un post que anuncia o cierra algo (seminario, curso, workshop, lanzamiento, promo) sale el día que pasa, confirmado con Dayana en el chat; si ella no dio la fecha, se pregunta antes de programar. Si Dayana dice «espera», «todavía no» o «después» sobre cualquier pieza, se para en el momento y se le confirma cuál se detuvo; si no está claro cuál, se detienen todas las candidatas que salgan en las próximas 24 h y se pregunta.
+- **Borrar en GoHighLevel no borra en la red.** `delete-post` quita la pieza del planificador, pero si ya salió, sigue publicada en Instagram, Facebook, Threads y LinkedIn. Lo publicado lo borra Dayana a mano; después se comprueba con curl que ya no está.
+- **Revisión automática dos veces al día** (7:41 y 14:41 de Ecuador, tarea programada «Revisión de la programación»): corre `revisar_programacion.py` sobre los próximos 3 días y corrige lo que rompe una regla. Ver la memoria, sección «Revisión de la programación».
 - Si GoHighLevel devuelve un error, no insistir en bucle: anotar el texto exacto y avisar a Dayana.
 - Las respuestas de `create-post` traen `platform: "google"` sea cual sea la red: es normal mientras está programada. Lo que manda es `accountIds`.
 - Después de que salga el primer video largo de YouTube del mes, abrirlo y comprobar que tomó la portada. Si no, ponerla con la API de YouTube.

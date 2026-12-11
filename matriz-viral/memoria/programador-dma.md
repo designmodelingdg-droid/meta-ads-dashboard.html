@@ -222,7 +222,7 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - Enlaces comprobados ese día, todos en 200. El temario de Acero es el PDF de Drive que ya manda el bot de ventas y se abre sin iniciar sesión.
 
 **Por decidir (Dayana)**
-- ZAPATA: la regla dice que solo la contesta GoHighLevel, pero está en la configuración del flujo y OpenReply le creó campaña en Instagram el 24 y el 26-nov (una con 3 mensajes fallidos). El reel del 2-dic recibirá otra. O se quita ZAPATA de la configuración y se apagan esas dos, o se deja OpenReply en Instagram y GoHighLevel solo en Facebook.
+- ZAPATA: la regla dice que solo la contesta GoHighLevel, pero está en la configuración del flujo y OpenReply le creó campaña en Instagram el 24 y el 26-nov (una con 3 mensajes fallidos). El reel del 2-dic recibirá otra. O se quita ZAPATA de la configuración y se apagan esas dos, o se deja OpenReply en Instagram y GoHighLevel solo en Facebook. **Decidido por Dayana el 8-dic: ZAPATA solo en OpenReply.** Las historias cierran con «Comenta ZAPATA en el post de hoy». El workflow de comentario de ZAPATA en GoHighLevel sigue publicado: apagarlo es cosa de Dayana.
 - ACERO, COTIZA y TEMARIO tienen además un workflow de comentario publicado en GoHighLevel. Al montarlas en OpenReply hay que apagar su disparador de Instagram allí. Dayana los apaga a mano (27-nov: «pásame un recordatorio y apagamos las de GHL»); la tarea diaria de OpenReply le recuerda por WhatsApp el 1-dic (TEMARIO y ACERO) y el 11-dic (COTIZA), y repite al día siguiente si no ha confirmado.
 - ESTRUCTURAS (historia del 17-dic): automatizarla o dejarla a una persona.
 - BIM y DIPLOMADO: confirmar que van atadas a su publicación y no a «cualquier publicación».
@@ -479,3 +479,179 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - Diagnóstico con `fuentes/historias/historias.json`: las respuestas por día pasaron de 7,8 (sep) a 0,6 (dic 1-6), y la mediana del alcance del primer cuadro, de 309 a 142. Los días con 10 respuestas o más fueron secuencias de problema que cerraban con «Responde PALABRA» y un recurso gratis (MEMORIA 29-sep: 27 respuestas). Los cuadros que solo comparten un post («Hoy en el feed», «Ya vieron…») sacaron 1 respuesta en 8.
 - Propuesta: 3 momentos al día (8:30 pregunta con números, 12:30 respuesta y producto por dentro, 19:30 venta o prueba social con palabra), venta fuerte solo 2 días por semana y nunca un resultado de votación inventado. Plan en `matriz/historias-vacaciones-dic.md` y `.json`, con el destino de los 18 cuadros que ya están programados (ninguno se borra).
 - Bloquea: confirmar qué palabras contesta el workflow «Palabras Claves en Historias IG» de GHL. Si se aprueba, se cambia la hora de las historias (hoy 9:00) en la sección 5.
+
+## 7-dic (tarde) · Historias de vacaciones aprobadas y producidas
+- Dayana aprobó la estructura (8:30 pregunta, 12:30 respuesta y producto por dentro, 19:30 venta o prueba social; fines de semana 9:30 y feriados 10:30) y el calendario: revisa el miércoles 9, se programa la primera semana el jueves 10 y el resto el viernes 11. Plan en `matriz/historias-vacaciones-dic.md` y `.json`; 55 piezas nuevas en `entregables/historias-vacaciones/` y en la página https://claude.ai/artifact/VtZF6bbnVfBS6KfW1eG4u8.
+- **Palabras en historias: «Comenta PALABRA en el post», que contesta OpenReply.** Dayana pidió campañas de «cualquier publicación» con disparo por DM, pero en el código de OpenReply (`processMessage`) un DM lo contestan TODAS las campañas encendidas con esa palabra y disparo por DM, la palabra se busca dentro de cualquier mensaje (no solo sola) y el bot de ventas de GHL ya contesta todos los DM de Instagram. Habría doble respuesta y recursos metidos en conversaciones de venta. No se activó.
+- Las respuestas a historias (números, palabras sueltas) las contesta el bot de ventas: se le añadió la promo de Navidad, las fiestas y el mapa palabra → enlace del recurso en `dma-sales-assistant`, rama `claude/bf-workshop` (commit 489f3de, sin merge ni despliegue).
+- DIPLOMADO entra en `scripts/openreply_campanas_config.json`: el flujo le crea la campaña al post del 2-ene.
+- Campus y certificado: imágenes publicadas en designmodelingacademy.com (`/images/campus/*.webp`, `/images/certificados/certificado-design-modeling.webp`); el certificado se muestra recortado, sin firmas ni QR.
+
+## 8-dic · Historias de vacaciones programadas (12-dic al 4-ene) y campus
+- Dayana aprobó todas las piezas («ya las vi, están todos chéveres») y pidió sumar el **campus** como cuadro fijo: CAMPUS-A, B y C (videos con capturas reales de campus.designmodelingacademy.com y música), mínimo 3 por semana, más en días sin post y fines de semana, justo después de un cuadro que da recurso, nunca en los saludos del 24, 25, 31-dic ni 1-ene. Cierre: «Respóndeme CAMPUS y te mando el enlace» o «entra desde el enlace de nuestro perfil». CAMPUS lo contesta el bot de ventas (commit 622249d en `dma-sales-assistant`, rama `claude/bf-workshop`, sin desplegar).
+- Todas las palabras de las historias pasaron a «Comenta PALABRA en el post de hoy» (OpenReply). No se encendió el disparo por DM en ninguna campaña: habría doble respuesta con el bot de ventas.
+- Programado en GHL: 176 operaciones sin fallos (140 creadas y 36 cambios de hora o imagen a las 18 que ya estaban), una idempotencyKey por llamada (`vac26-<fecha>-<pieza>-<hhmm>-<red>`). Verificado con `get-posts`: 172 de 172 entre el 12-dic y el 4-ene (86 Instagram, 86 Facebook), más el campus del 9 y 11-dic a las 19:30 (4 publicaciones). Registro: `matriz/historias-vacaciones-dic-programado.json`.
+- No se tocaron las historias del 8 al 11-dic (borradores esperando los cuadros a mano de Dayana), salvo el campus añadido al final del 9 y del 11.
+- Aprendido: las llaves de idempotencia no aceptan espacios ni paréntesis (usar `testimonio-mark`, `clip-workshop`). Una página de revisión publicada desde otra ruta crea otra URL: republicar con `url` y `overwrite_unread`. Quedó una página duplicada sin uso (https://claude.ai/artifact/KDEE1KArCmb42nJEg7uMxH); no se borra sin que lo pidan.
+- Al volver Dayana (5-ene): revisar respuestas por día y alcance del primer cuadro contra el diagnóstico del 7-dic (0,6 respuestas/día, mediana 142).
+
+## Regla de imágenes en comunidades (Ester y Dayana, 8-dic-2026)
+
+Los mensajes a comunidades y grupos de WhatsApp de una campaña con pauta usan **el mismo arte de la pauta** (carpeta de Drive de la campaña, formato 1:1), para que todo tenga la misma armonía visual. Nada de imágenes propias distintas, y nunca la misma imagen en dos envíos de la misma campaña.
+- Navidad 2026: 10-dic → «Tenemos un regalo especial para ti» (Navidad1-1v2), 17-dic → «¿No sabes qué regalar?» (Navidad1-1v3). El 4-ene se queda con «Los jefes vuelven mañana» porque es el único que dice último día. Cambiado en `dma-sales-assistant/envios/comunidades-dic/` (commit 8936335, main).
+- Al armar la matriz del mes siguiente: si la pieza de comunidades es de una campaña pagada, tomar el arte de la carpeta de pauta antes de diseñar uno nuevo.
+
+## Regla de portadas en reels (Dayana, 8-dic-2026)
+
+Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].thumbnail` (JPEG público ≤ 2 MB, el fotograma 0 del video, que es la portada de marca). Sin ese campo Instagram elige un cuadro cualquiera y Dayana tiene que ajustar la vista previa a mano. GHL la guarda en el `thumbnail` del post. El 8-dic se agregó a los 19 reels programados del 9-dic al 5-ene que no la tenían (verificado: texto, hora y cuentas sin cambios). Los carruseles no la necesitan: su vista previa es la primera imagen.
+
+## Precios y enlaces de pago (Dayana, 8-dic-2026)
+- Acero en pauta: USD 225 (confirmado por Dayana el 8-dic).
+- Los enlaces de pago los manda el **bot de Olympus**, no el bot de DMA (`dma-sales-assistant`). Dayana probó que el de Acero sale correcto. No cambiar precios ni enlaces en `claude_agent.py` por una diferencia con el anuncio sin preguntarle antes.
+- El brief del conector MCP para el bot se le mandó a Patricio por el grupo Soporte TECH/BOT el 8-dic (él lo carga).
+
+## Estilo «B-roll real arriba» (Dayana, 8-dic-2026: «eso es lo que estaba buscando»)
+- Referencia: reel de @weplash.ai (DgsnJO_J55u). Prueba aprobada: `prueba-broll` (Gabriel, «¿Tu perfil da 1,4 en Robot?»), 7 cortes a pantalla real de clases de Acero en Vimeo, 38 % del video, rótulo «CLASE REAL · …».
+- Regla: mostrar cosas reales, no hablar por hablar. Cuando Gabriel nombra algo, arriba sale el clip real de eso (clase de Vimeo, toma corta de Gabriel, o la fuente/captura de la noticia con crédito), 1,5-3 s, en la palabra exacta. Sirve para pauta y para contenido de valor.
+- Prueba A/B desde dic: unas piezas con Remotion como antes y otras con B-roll real; comparar comentarios, guardados y retención antes de fijar la regla.
+- Primera pieza con el estilo: historias + reel de Snaptrude (Gabriel graba 3 tomas; B-roll de las fuentes del artículo de AEC Magazine y de nuestras clases).
+
+## Proyecto del mes (Dayana, 8-dic-2026: aprobado)
+- 2 posts al mes con proyectos reales de alumnos (permiso dado). Siempre se pone **de qué curso fue**, bien visible en portada y cierre («CURSO …»), porque varios alumnos hacen el mismo ejercicio.
+- Inventario privado: Google Sheet `1rD6kCfaVVd3QNzGekyrE5jPyu11bARi2hkZd8lminUM`; capturas en Drive «Proyecto del mes · capturas (privado)». Datos personales nunca en el repo.
+- Orden: 9-dic Daniel González (Robot, ACERO; IG 6b1874799baa60eecb32941b, FB 6b187484d8a2393af261e7d3) · después Raylin Cepeda (ETABS, MEMORIA) · luego Aurelio, Giovanni (mismo ejercicio: no seguidos) y Nathaly (Revit, NIVEL) · ene-feb: Albino, Juan Diego, Álvaro, Roberto.
+- Las campañas de OpenReply de ACERO/MEMORIA/NIVEL van por post: al publicar cada uno, correr `openreply-campanas.yml`.
+
+## Historias: paquetes por día, 24 h entre paquetes (Dayana, 9-dic-2026)
+- Las historias de un mismo tema salen **juntas, el mismo día, una tras otra** (p. ej. Snaptrude 1, 2 y 3 seguidas a las 9:15, 9:48 y 9:50 del 9-dic).
+- Las **24 h** son **entre paquetes**: el paquete siguiente sale cuando ya caducó el anterior («después en 24 horas las siguientes, después de publicar estas 3»). No repartir las historias de un mismo paquete en días distintos.
+- 9-dic: la serie MEMORIA de ese día se pasó a borrador por pedido de Dayana (no borrada); ese día fue Snaptrude.
+- El firmador de subidas rechaza videos de ~58 MB (400): re-codificar a ~4 Mbps (≈37 MB para 77 s) antes de subir.
+- OpenReply: para encender o apagar una campaña, `PATCH /api/automations?id=<id>` con `{"isActive":true}` (el id va en la query, no en la ruta).
+
+## Feed: una pieza por hora y sin venta (Dayana, 9-dic-2026)
+- Nunca dos piezas de feed a la misma hora en la misma red: «uno le quita la importancia al otro». Antes de programar, listar el feed de ese día y dejar al menos unas horas entre piezas.
+- «Los posts de ventas no se deberían publicar en el feed»: la venta va en historias (y comunidades o correo). El feed queda para valor, prueba social y proyectos.
+- Comunidades de GHL: se publica con create-post a las cuentas platform=community. El equipo usa 6 canales de anuncios (Autodesk, Cursos, Design Premium, Diplomados, Especializaciones, Máster OCT26) con communityPostDetails {title, notifyAllGroupMembers, postAsUser}.
+- Comunidades (WhatsApp y GHL) siempre activas con contenido interesante, no de venta: reels de Gabriel con novedades («esto es el futuro»), Proyecto del mes de alumnos, noticias del sector (Dayana, 9-dic-2026). Mismo texto en los 7 grupos de WhatsApp y en los 6 canales de GHL.
+- 9-dic-2026: los 7 posts de venta de Navidad del feed (IG + FB) quedaron en borrador. Los dos reels de venta (nav-feed-2 y nav-feed-3) pasaron a historias (12-dic 00:31Z y 18-dic 00:32Z). Los carruseles no se pasaron: su portada dice «desliza» y ya hay historias de Navidad esos días. NAVIDAD en OpenReply responde comentarios en cualquier post (matchAnyPost) pero no por DM.
+
+## Revisar los grupos de WhatsApp siempre (Dayana, 9-dic-2026)
+«Deberías siempre hacer un chequeito de lo que responden por los grupos… para que me diga si me dijeron algo, si me mencionaron… Más que todos los de workshop.»
+- Se leen los 16 grupos de `config.py` (dma-sales-assistant) con `get-messages` de GHL, sin tocar la cola de `enviar-grupo`. Los mensajes de miembros llegan como «👤 Nombre (+tel)».
+- Se le avisa a Dayana: menciones a ella, preguntas sin respuesta del equipo, palabras clave (MCP, CAMPUS, NIVEL, ACERO…) escritas en grupos, quejas, y temas de precios o accesos. Prioridad: grupos de workshop y comunidades.
+- Las respuestas en grupos siguen la regla de siempre: previa → huella → enviar, con su «sí» al texto exacto.
+
+## Todo sale en todas las redes y se le busca hueco (Dayana, 9-dic-2026)
+«Cada cosa que yo te mande a hacer, la idea es que se publique en todos lados. Y que lo organices y le busques huequitos en la matriz.»
+- Cada pieza de feed (reel, carrusel, post) se programa en **IG, FB, Threads, TikTok y YouTube** (LinkedIn cuando encaja). Antes de dar algo por programado, listar con `get-posts` las cinco cuentas y comprobar que está en todas.
+- Fallo del 9-dic: el reel MCP «Conectar la IA a Revit no es difícil» estaba solo en IG, TikTok y YouTube; Snaptrude y «pestaña MCP» del 10-dic también tenían redes faltantes. Se completaron.
+- Copy por red: IG «Comenta PALABRA»; FB enlace directo; Threads sin palabra ni enlace; TikTok con palabra; YouTube enlace + #Shorts + título en youtubePostDetails. Los reels llevan portada en media[0].thumbnail.
+- Cuando Dayana pide algo nuevo, se le busca un hueco libre en la matriz (sin chocar con otra pieza de feed a la misma hora) en vez de amontonarlo.
+- 9-dic: el carrusel de venta «40 cursos de la promo de Navidad» (nav-40-cursos) se publicó en el feed a la misma hora que el Proyecto del mes. Se borró de las 5 redes con delete-post por pedido de Dayana («me baja mucho el alcance»).
+- Revisión del 9-dic (10-dic → 6-ene): 22 publicaciones de venta de Navidad que seguían en el feed de Threads, TikTok y YouTube (y el fragmento de clase 2 del 28-dic también en IG y FB) pasaron a borrador. Se completaron FB y Threads de los reels del 14, 17 y 21-dic. Los videos largos de YouTube del 15 y 22-dic pasaron a las 20:00Z para no chocar con el short de las 15:00Z.
+- Quedan huecos de feed sin pieza: 11, 14 (mañana), 18, 23 y 28-dic y 4-ene. Se llenan con piezas de valor del banco de reserva, no con venta.
+- 9-dic: los 4 videos largos del workshop (yt5 11-dic 15:00Z, yt4 15-dic 20:00Z, yt6 18-dic 15:00Z, yt7 22-dic 20:00Z) también van en Facebook y en LinkedIn (Academy 65456800 y DG 98810392), sin capítulos en el texto. Dayana: «eso también va en LinkedIn». LinkedIn estaba casi vacío hasta el 6-ene (solo el balance del 29-dic).
+- Proyectos de la consultoría (Dayana, 9-dic): su agente de ChatGPT le va a pasar el contenido de los proyectos de Design Modeling DG para publicarlos en las redes, etiquetando a la consultoría. Recomendación dada: en Instagram, la misma cuenta @design_modeling_dg con una línea «Proyectos DG»; en LinkedIn, la página DG como casa de los proyectos.
+
+## Línea fija «Proyectos DG»: academia + consultoría (Dayana, 9-dic-2026)
+«No solo quiero impulsar la academia, también me conviene conseguir clientes para la consultoría… lo que nosotros hacemos y lo que ofrecemos como consultora… metámoslo como contenido fijo de proyectos.»
+- Contenido fijo de **proyectos de la consultoría Design Modeling DG** (no de obra): lo que hacemos y ofrecemos como consultora. Mensaje: «enseñamos lo que hacemos en consultoría».
+- Doble objetivo: alumnos para la Academy **y clientes para la consultoría**. Cada pieza lleva lección técnica (sirve al alumno) y un cierre para posibles clientes («¿Tienes un proyecto…? Escríbenos»).
+- Dónde: Instagram en la misma cuenta @design_modeling_dg (no cuenta aparte por ahora), FB, Threads, TikTok, YouTube y sobre todo LinkedIn: página DG (98810392) como casa de los proyectos, con texto propio para clientes; la Academy (65456800) lo comparte con texto para alumnos. Collab en IG con el cliente si lo autoriza.
+- El material lo manda Dayana (su agente de ChatGPT le pasa el contenido de los proyectos). Se organiza en la matriz como pilar fijo (~1 por semana) y se usa para llenar huecos. Nada de nombres de clientes, planos ni cifras sin autorización del cliente.
+- 9-dic: el video MCP de hoy salió también en LinkedIn Academy (texto alumno) y LinkedIn DG (texto consultoría), 23:00Z.
+- Aclaración de Dayana (9-dic): el contenido de proyectos va en el **mismo Instagram y en Facebook** (no solo LinkedIn), y su objetivo es **que nos contraten para proyectos**, no solo mostrar a los alumnos. Los posts y los cursos salen de **proyectos reales**, nunca inventados: decirlo en las piezas («esto sale de un proyecto real»).
+- ~~Cada proyecto se publica con su nombre y su país~~ → **CAMBIO 10-dic (Dayana, lo confirmó Gabriel): nunca el nombre del cliente ni el nombre comercial del proyecto** («no coloques García de Celis… eso no se puede colocar»). Se publica qué es, la ciudad y el país: «30 chalets residenciales · León, España», «Puente vehicular de un claro · Liberia, Costa Rica». Tampoco en captions, LinkedIn, alt, nombres de archivo públicos ni hashtags.
+- **CAMBIO 10-dic (Dayana): nunca la palabra «real»** («No puedes decir que es proyecto real, todos son proyectos reales… la gente va a pensar que estamos afirmando algo que es mentira»). Prohibido en captions, imágenes, videos, primeros comentarios, WhatsApp y títulos de PDF de LinkedIn. Se dice «Proyecto DG», «nuestros proyectos», «desde nuestra consultoría».
+  - Hecho el 10-dic: 14 posts de Proyectos DG reeditados (chalets 14-dic y puente 21-dic, con imágenes y videos nuevos sin «real», pdfTitle «Proyecto DG: …»), más 12 posts programados del 18-dic, 20-dic, 29-dic y 4-ene («modelo real», «nivel BIM real»), y el primer comentario de la UEES.
+  - Excepción: las citas de alumnos van tal como las dijeron, aunque digan «real» (Dayana, 10-dic: «como la dijo él para que sea verdad»). Por eso los posts del 3-ene quedan con «…aplicable al trabajo real».
+  - WhatsApp a los 7 grupos programado (send_later): chalets el 14-dic 11:00 Ecuador y puente el 21-dic 17:00 Ecuador, con «Desde nuestra consultoría: …».
+- Primeros dos (opción A, aprobados 10-dic): chalets 14-dic y puente 21-dic, en todas las redes, LinkedIn DG + Academy en PDF.
+- Presencia de la empresa: Design Modeling está abriendo una **LLC en Estados Unidos**; opera en **Ecuador**, y tiene empresas alternas en **Guatemala y Costa Rica**. Tenerlo en cuenta en textos de consultoría (p. ej. «Estados Unidos · Ecuador · Guatemala · Costa Rica»). No anunciar la LLC como constituida hasta que Dayana confirme que ya está abierta.
+
+## Imágenes con Nano Banana 3 (Dayana, 9-dic-2026)
+«A mí sí me gusta lo de Nanobanana 3… los posts que hagas a partir de ahora utiliza Nanobanana 3. Y los que se puedan mejorar, mejorarlos con Nanobanana 3, están mejor.»
+- Modelo: Higgsfield `nano_banana_3` (edición con la imagen original en `image_references`, 4:5, resolución 2k, thinking high). Prompt: conservar EXACTO todo el texto, números, logos (Design Modeling DG + Autodesk ATC) y paleta (navy #0D1E3A, naranja #E8893A, sin amarillo); mejorar fondo y materiales (fotográfico, premium, editorial).
+- Cuidado: el modelo inventa letra pequeña en documentos del fondo. Pedir que el fondo quede desenfocado / sin texto legible, y revisar cada imagen antes de subir (nada inventado que se pueda leer). Revisar que no duplique CTAs.
+- Primera prueba aprobada: portada «Te devolvieron la memoria» (12-dic).
+- Pendiente fijo: ir mejorando con NB3 las piezas de imagen ya programadas (de la más cercana a la más lejana) y todo post nuevo nace con NB3.
+- Recordatorio de lo que Dayana pidió guardar: todo lo que comente sobre proyectos, consultoría, países y LLC está en las secciones de arriba («Línea fija Proyectos DG»). El material de proyectos llega por Drive (exportado de su biblioteca de ChatGPT, que no se puede abrir desde aquí).
+
+## Material de proyectos en Drive: qué es real y qué es IA (revisado el 9-dic-2026)
+Carpeta privada de Dayana (no compartir ni hacer pública): `00_Portafolio` (brochure PDF de 19 págs., Markdown, Google Doc «Portafolio editorial… Contexto para Claude»), `01_Consultoria` (12 imágenes + video de entrega ¡Ya Está!) y `02_Academy` (Tutor IA vertical/horizontal, Gabriel cuadrado, lámina ruta 4D–7D).
+- **Las 8 láminas de los proyectos recientes son ilustraciones IA** que imitan capturas de Revit/Robot y fotos de obra (Ya Está, García de Celis, Piscinas CR, Casa Guambi, WoodLAB, Grupo AG, Cubipods, Eco Terra). El brochure lo dice («Visualización referencial generada con IA; no es captura del modelo original»). Hasta la «referencia aportada» de Cubipods tiene rasgos de IA (listado repetido, «ESCELERA», «Pasarite»). No publicarlas como el modelo real del cliente.
+- La lámina IA de ¡Ya Está! contradice los datos: dice «uso mixto, apartamentos, 2023–2024, Finalizado» y foto de obra con grúa; el real es planta de producción y almacenamiento de alimentos, Guatemala, 2025–2026, modelos entregados el 27-oct-2026 (obra no terminada). No usarla.
+- **Material real disponible:** capturas de modelo de 6 proyectos históricos (brochure págs. 15–17: C.C. Oaxaca México, Bloques Gemelos Rep. Dominicana, McDonald's/implantaciones Guatemala, Terminal Caluma Ecuador, PATSY Guatemala, Packaging Building); el video de entrega de ¡Ya Está! (38 MB; el propio Doc pide permiso del cliente antes de subir un fragmento); videos de Academy (Tutor IA, Gabriel).
+- Reglas del Doc: no presentar ilustración IA como material de obra ni propuestas como proyectos ejecutados; «entregado» ≠ obra terminada; confirmar nombre, logos, cifras (m²) y permiso del cliente; Campbell y Vida Amor solo anonimizados; Marbol Green Plaza es propuesta de concurso, Boonker es propuesta (no caso de éxito).
+- Prioridad sugerida en el Doc: 1) ¡Ya Está! con clip real revisado; 2) Reel Tutor IA; 3) Cubipods o Eco Terra con capturas autorizadas; 4) familias paramétricas (Grupo AG + demo genérica).
+- Lo que falta pedir: capturas reales del modelo (2–3 por proyecto reciente) a Gabriel, y permiso de los clientes para nombre y video.
+- **Decisiones de Dayana (9-dic, noche):** 1) Para los 8 proyectos recientes se le piden a Gabriel 2–3 capturas reales del modelo por proyecto; las láminas IA no se publican. Mientras, salen primero los 6 históricos con captura real. 2) **Hay permiso para publicar los nombres de todos los clientes** (LC Constructora, Grupo AG, Cubipods, García de Celis, Eco Terra, McDonald's). 3) **Hay permiso para usar el video real de entrega de ¡Ya Está!** (reel de 20–30 s, sin datos sensibles).
+- Formato aprobado de prueba: portada NB3 sobre la captura real (chip «PROYECTOS DG», nombre en Bebas, pin + país en naranja, alcance en una línea, pie «Design Modeling DG · Consultoría BIM»). Primera: C.C. Oaxaca, México.
+- 9-dic, 23:00Z aprox.: enviado por WhatsApp a Gabriel (con «sí» de Dayana) el pedido de 2–3 capturas reales por proyecto reciente, a dejar en `01_Consultoria`.
+- **Formato pedido por Dayana (9-dic):** cada proyecto se cuenta como el brochure, con descripción: qué se hizo, qué se logró, la envergadura (m², disciplinas, entregables) y el software, no solo «hicimos este proyecto». **Un proyecto por semana** y «algo chévere». Al final, un **post recap** con todos los proyectos del año. Los 5 históricos con captura real no se programan sueltos todavía: primero llegan las capturas de Gabriel y se monta la línea completa.
+- Logros y cifras: solo los que estén en el brochure/Doc o los que confirme Gabriel. Los m² del brochure son «superficie declarada, no recalculada»: confirmarlos antes de usarlos.
+- 9-dic 23:21Z: enviado a Gabriel (con «sí») el pedido de 1–2 resultados reales por proyecto junto con las capturas.
+
+## Historias y post del mismo tema, el mismo día (Dayana, 9-dic-2026)
+- Fallo del 9-dic: las historias de Snaptrude (9:15, 9:48 y 9:50) salieron el 9-dic, pero el reel de Snaptrude estaba programado para el 10-dic a las 10:00. Ese día el feed llevó el reel del workshop «Conectar la IA a Revit no es difícil» (programado desde el 27-nov en la matriz). Dayana: «no tocaba… hoy subiste todo mal».
+- Regla: las historias que anuncian un post salen **el mismo día que ese post y después de él**. Antes de programar historias, comprobar con `get-posts` que el post ya está ese día en el feed.
+- 10-dic: Snaptrude queda a las 15:00Z en IG, FB, Threads, TikTok y YouTube; se sumó LinkedIn Academy (6b19ede1f0197b6d5c45f7fd) y DG (6b19ede17d537a0d93eb47c1), con texto de alumno y de cliente.
+- Mensaje 3 a Gabriel (10-dic 00:07Z, huella c82e9737a008b994): confirmar m² de los proyectos, país del Packaging Building y un clip de ¡Ya Está! de menos de 10 MB en 01_Consultoria.
+
+## Un solo post de feed por día en Instagram (Dayana, 10-dic-2026)
+«Trata de sacar solo un post por día en Instagram, a menos que yo te diga… sacar 2 o 3 posts en un día es demasiado.» Lo que sobre se corre a enero (después del 6-ene no había nada programado), sin perder piezas.
+- 10-dic: se reordenó el feed. Las 8 piezas que compartían día pasaron, en las 5 redes (IG, FB, Threads, TikTok, YouTube), a días libres:
+  «Pestaña MCP» 10-dic → 11-dic 18:00 · «Más pernos» 12-dic → 18-dic 18:00 · «Botón de Revit» 16-dic → 4-ene · «Sin conexión» (s8) 17-dic → 7-ene · «Excel en Revit» 19-dic → 8-ene · «¿Modelas acero?» 20-dic → 9-ene · «Claude + NonicaTab» (s4) 21-dic → 10-ene · «¿Y las uniones?» 2-ene → 11-ene (las de enero a las 10:00).
+- Resultado: del 10-dic al 11-ene, un post de feed por día en IG, sin días con dos.
+- Antes de programar algo nuevo: listar el feed de IG de ese día; si ya hay uno, buscar el siguiente día libre (y si no hay, después del último día programado).
+
+## LinkedIn: que las imágenes se vean completas (Dayana, 10-dic-2026)
+- Problema: el post del workshop del 1-dic (4 imágenes cuadradas de 1200×1200) salió en la cuadrícula de LinkedIn recortado: la primera imagen se corta por los lados («DELO REAL DE REVIT»).
+- Regla: en LinkedIn, **un post con varias imágenes va como documento (PDF deslizable)**, con `linkedinPostDetails: {postAsPdf: true, pdfTitle: "…"}` en create-post/edit-post. Así cada lámina se ve entera (funcionó el 9-dic con la cuantía de columnas). Con una sola imagen: 1200×1200 o 1080×1350, con el texto lejos de los bordes. Los videos no tienen este problema.
+- 10-dic: el balance del 29-dic (LinkedIn Academy, 6b08fbf69355530b76c243fb, 3 imágenes) se pasó a documento con el título «2026 en Design Modeling Academy: cierre de año». Era el único post con varias imágenes que quedaba programado en LinkedIn.
+- Revisión de todo lo programado en LinkedIn (10-dic): los 4 videos largos del workshop (11, 15, 18 y 22-dic) son 1920×1080 y se ven completos. El reel de Snaptrude era 9:16 y LinkedIn lo recorta en el feed: se hizo una versión 1080×1350 (el video completo al centro y el mismo video desenfocado de fondo) y se cambió en los dos posts de LinkedIn del 10-dic. Regla: **los reels verticales van a LinkedIn en 4:5 con este relleno**, nunca en 9:16.
+
+## No repetir contenido (Dayana, 10-dic-2026)
+- Regla: «la idea no es repetir las cosas». Antes de proponer o programar una pieza, se mira si el tema ya se hizo (matriz, histórico, historias viejas de Gabriel). Si ya se hizo, no entra.
+- Caso: el reel selfie de Gabriel «ChatGPT / firma» (`dic-selfie-chatgpt-firma-reel`, 10-dic, CTA MEMORIA) se descarta: no se grabó y repite un post y una historia que ya existen. No se reprograma.
+- Historias del 11-dic: el cuadro 1 ya no anuncia el carrusel de honorarios. Ahora es solo el gancho («Ganaste el proyecto. Perdiste plata en la tercera revisión. 💸 / Cotizaste 2 revisiones… y vas por la 6. ¿Te suena? 👇»), en IG 6b08fbc1d08ef427e35fe236 y FB 6b08fbc9b58e3812b840d947, 9:00.
+- El anuncio del carrusel pasa al domingo 13 a las 10:15, después del post (10:00): portada del carrusel + «Ya está en nuestro perfil 👉 @design_modeling_dg». IG 6b1ab9d652e8672e4cc3cce7, FB 6b1ab9d75fccdc01739a3156. Regla de siempre: la historia que anuncia un post sale el mismo día y después del post.
+
+## Lanzar = en todos lados y primer comentario en LinkedIn (Dayana, 10-dic-2026)
+
+- Dayana lo pidió dos días seguidos: cuando manda a lanzar un post, sale en **todas** las redes (IG, FB, Threads, LinkedIn, TikTok, YouTube) y además en comunidades, grupos de WhatsApp, correo y blog. Lo que requiere su «sí» (grupos, correo) se prepara y se le muestra; no se omite. Regla escrita en `.claude/agents/programador-dma.md`, sección «Lanzar = en todos lados».
+- El proyecto del mes de diciembre (Daniel González, acero en Robot) solo había salido en IG y FB el 9-dic. El 10-dic a las 21:00Z se programó en LinkedIn Academy (PDF, 6b1abadf80639b38bb2dfb93), Threads (6b1abae148ea466ae42cf6bb), TikTok (6b1ac0555feef8264a53d10d, con ACERO) y YouTube Short (6b1ac05550ede85a4064ca93). El video 9:16 son las 5 láminas sobre fondo desenfocado, 18 s, música `musica_energica.py 3.5 6 4`, cortes en el compás: https://d2ol7oe51mr4n9.cloudfront.net/user_3DHYHNPN9mWRQrSP8pMrjtnrcPd/7bd0c3c7-dc57-4d5a-9e45-a3d38a61813d.mp4
+- Cada post de las páginas de LinkedIn lleva primer comentario de la página (pregunta que abra conversación). Hecho el 10-dic en el reel MCP de las dos páginas; Snaptrude seguía «en proceso» en LinkedIn y se reintenta.
+
+**Proyectos DG programados (10-dic, opción A aprobada por Dayana, sin nombre de cliente)**
+- Chalets «30 chalets residenciales · León, España»: lun 14-dic. IG `6b1ae537c35806f57fe22bf6`, FB `6b1ae56c23fb6847e334d1ff`, Threads `6b1ae56e67a6a68685f0c7ca` a las 15:00Z (el reel del día va a las 23:00Z); TikTok `6b1ae56f1d32a30d1a6bd56c` y Short `6b1ae56f184cbcde98c97a9e` 17:00Z; LinkedIn DG `6b1ae5705fccdc0173dd734f` y Academy `6b1ae5718fd6ad1c015d3249` 20:00Z en PDF con primer comentario (DG → dgdesignmodeling.com; Academy → designmodelingacademy.com/es/).
+- Puente «Puente vehicular de un claro · Liberia, Costa Rica»: lun 21-dic. IG `6b1ae5af50ede85a409a7371`, FB `6b1ae5b14f02f618315831d5`, Threads `6b1ae5b24f02f61831583482` a las 21:00Z (el carrusel del día va a las 15:00Z); TikTok `6b1ae5b3d46301465b9d7668` y Short `6b1ae5b4ce5be7cfc8cb4b2e` 22:00Z; LinkedIn DG `6b1ae5b550ede85a409a7ad0` y Academy `6b1ae5b60274d79f9819f2dd` 15:00Z en PDF.
+- Archivos de trabajo en el scratchpad `proj-dg/` (gen.py, vid/, prog/). Videos TikTok/Short hechos con `carrusel_a_video.py` (Bebas en lugar de Oswald, que no estaba en la máquina), música de la casa, −13,9 LUFS. CTA sin palabra: «Escríbenos por DM» (IG/TikTok) y dgdesignmodeling.com (FB/YouTube).
+
+## Seguidores y pauta de los mejores posts (Dayana, 10-dic-2026)
+- Seguidores (serie diaria de OpenReply): 82.208 el 16-nov → 82.110 el 10-dic. Seguidores nuevos desde posts del feed: sep 316 · oct 207 · nov 6 · dic 0. Guardados oct 5.989 → nov 523; compartidos 1.724 → 102.
+- Lo que trae seguidores es el dato técnico guardable (1% de acero 185, fórmula del acero 177, plano 2D→Revit 127). Desde ahora: **un dato técnico guardable por semana en el feed**; la venta va en historias, no en el feed.
+- Bio nueva puesta por Dayana el 10-dic (nombre con «Revit, BIM e IA para ingenieros»). Portadas de destacadas en `matriz-viral/entregables/destacadas/` (Gratis, Sobre nosotros, Comunidad, Alumnos).
+- Posts en colaboración con alumnos: el 10-dic se le pidió a Gabriel el usuario de IG de Daniel González, Raylin Cepeda, Aurelio, Giovanni, Nathaly y los estudiantes de la UEES.
+- Pauta de los 6 mejores posts (sep–dic), pedida a Fabián el 11-dic, presupuesto pequeño, promocionando el mismo post: 1% de acero (DdJ35DuD7Rk), fórmula del acero (Dd_wdCUjAmx), plano 2D→Revit (DdML72JCTFv, TUTORIAL), simbología de niveles (DeubXmFlIDE), zapata que se levanta (Dgc1_nMqETe, ZAPATA), 6 uniones de viga de acero (DgfZ8IrJ5tC, ACERO).
+- La API de workflows de GHL no está habilitada para la cuenta (403): no se puede leer el disparador de un workflow. Para posts antiguos sin campaña, `openreply-campanas.yml` acepta `posts` y `forzar` (CODIGO=PALABRA) y busca el post en la Graph API.
+
+## 10-dic-2026 · Dato técnico «¿Cada cuánto va un estribo?» (ACERO) + reel MCP movido
+- Estribos, vie 11-dic (aprobado por Dayana): IG 6b1b149d49e430f7c0e8739d y Threads 6b1b14ae0274d79f985e25f9 a las 15:00Z; FB 6b1b14af1d32a30d1ab17241, TikTok 6b1b14cd40c2619b0ca6bfa8 y YouTube Short 6b1b14cfcaaf89636c78f7de a las 17:00Z; LinkedIn Academy 6b1b14d148ea466ae4a9d666 y DG 6b1b14d248ea466ae4a9d83a a las 18:00Z con primer comentario (guía ACERO). FB/YT/LI no van a las 15:00Z porque ahí sale el video largo yt5.
+- Reel «La pestaña MCP en Revit» (IG 6b08fcec…, FB 6b19cf51…, Threads 6b19cf53…, TikTok 6b10acd2…, YT 6b08fce4…) pasó de 11-dic 23:00Z a mar 12-ene-2027 15:00Z.
+- Pendiente: al publicarse el IG, correr openreply-campanas.yml con el shortcode nuevo y forzar ACERO.
+
+## Copiloto: prueba rápida de Gabriel (10-dic-2026)
+- Fallo: a Gabriel solo se le mandó la lista de grabaciones, no cómo conectar el Copiloto. El protocolo largo de Drive apuntaba al kit en el repo público (ya no está ahí).
+- Arreglo: kit `Copiloto-DMA-kit-v1-2026-12-10.zip` (commit 503dff5 de copiloto-dma, sin `prueba/respuestas`) y Doc «Copiloto · Prueba rápida de Gabriel (AutoCAD y Revit con MCP)» en Drive «12. DICIEMBRE 2026». AutoCAD con la skill instalar-copiloto; Revit con rvt-mcp v2.5.2 (`install.ps1 -Client none` + `claude mcp add -s project revit … --read-only --disable-send-code`), saltando el paso R0 para la prueba rápida.
+- Enviado por WhatsApp a Gabriel con «sí» de Dayana (21:58Z, huella 372adb75772e6652). Pendiente: que mande capturas, nombre y SHA-256 del zip de rvt-mcp (para fijar `revit/versiones.json`) y las grabaciones.
+
+## Revisión de la programación (Dayana, 10-dic-2026: «pon un agente a revisar para que no vuelva a pasar»)
+- **Qué pasó el 10-dic:** el cierre del seminario UEES salió el 10-dic a las 17:00 (LinkedIn Academy y DG, FB, Threads e historia) cuando el curso terminaba el 11-dic. A las 13:28 Dayana escribió «espérate que termine el curso mañana» y se entendió que hablaba de otro post. Se reprogramó para el 11-dic con una historia nueva que sí explica el cierre. Las publicaciones de LinkedIn y Threads del 10-dic siguieron en línea después de borrarlas en GHL: las borra Dayana a mano.
+- **Ajustes del mismo día** (revisión completa de lo programado hasta el 14-ene):
+  - LinkedIn 11-dic tenía 3 por página: el video del workshop «paso a paso» (6b19d235f0197b6d5c2ac0c0) pasó al jue 17-dic 10:00, que estaba libre. Quedan el dato de estribos (13:00) y el cierre UEES (17:00).
+  - Instagram 14-dic tenía 2 de feed: el reel del GPT (6b08fc75d08ef427e3606d03) pasó al 13-ene 10:00. En las demás redes sigue el 14-dic.
+  - Instagram 21-dic tenía 2 de feed: el carrusel de ChatGPT se queda (lo anuncian las historias R-08 de ese día) y el IG del puente (6b1ae5af50ede85a409a7371) pasó al 14-ene 10:00. En las demás redes sigue el 21-dic.
+- **El revisor:** `scripts/revisar_programacion.py` (reglas R1–R8 en su cabecera). Lee los archivos de `get-posts` y lista lo que rompe una regla. Solo lee.
+- **La tarea programada «Revisión de la programación»** corre a las 7:41 y 14:41 de Ecuador en esta sesión: baja lo programado de los próximos 3 días en las 7 cuentas, corre el revisor y además mira si algo de las últimas 24 h falló al publicar. Puede mover de hora o de día una pieza para cumplir R1/R2/R3 (nunca borrar, nunca adelantar, nunca cambiar el texto) y lo verifica con `get-posts`. Lo de texto o fecha (R4–R6) no lo cambia: lo retrasa solo si sale en menos de 3 h y es claramente un error, y se lo dice a Dayana. Si no hay nada, no escribe.
