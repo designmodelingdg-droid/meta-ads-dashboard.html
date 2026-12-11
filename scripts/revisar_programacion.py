@@ -19,6 +19,8 @@ Reglas (de Dayana):
       de salida (así salió antes de tiempo el cierre del UEES el 10-dic-2026).
   R7  El mismo texto dos veces en la misma red en menos de 30 días.
   R8  (--media) Cada imagen o video responde 200.
+  R9  TikTok: el video tiene que estar en la biblioteca de GHL (files.leadconnectorhq.com);
+      con otro dominio TikTok lo rechaza («couldn't verify the domain»).
 """
 import json, re, sys, datetime, collections, urllib.request
 
@@ -130,6 +132,13 @@ def revisar(filas, media=False):
         ids = {x['id'] for x in fs}
         if len(ids) > 1 and (fs[-1]['t'] - fs[0]['t']) < datetime.timedelta(days=30):
             fallas['R7 · mismo texto repetido en la misma red'].append(' | '.join(corto(x) for x in fs))
+    # R9
+    for f in filas:
+        if f['red'] == 'TikTok':
+            for m in f['media']:
+                u = m.get('url') or ''
+                if u and 'files.leadconnectorhq.com' not in u:
+                    fallas['R9 · TikTok con video fuera de la biblioteca de GHL'].append(corto(f) + '  ← ' + u.split('/')[2])
     # R8
     if media:
         urls = {m.get('url') for f in filas for m in f['media'] if m.get('url')}
@@ -157,4 +166,4 @@ if __name__ == '__main__':
         print(f"\n{regla} ({len(fallas[regla])})")
         for x in fallas[regla]:
             print('  -', x)
-    sys.exit(1 if any(k[:2] in ('R1', 'R2', 'R3', 'R4', 'R5', 'R7', 'R8') for k in fallas) else 0)
+    sys.exit(1 if any(k[:2] in ('R1', 'R2', 'R3', 'R4', 'R5', 'R7', 'R8', 'R9') for k in fallas) else 0)
