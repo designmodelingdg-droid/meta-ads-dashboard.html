@@ -31,6 +31,13 @@ ORGS = {"65456800": "Design Modeling Academy", "98810392": "Design Modeling DG"}
 
 
 TODOS = False   # "todos": true en la orden → listar también los que ya tienen respuesta nuestra (p. ej. la automática de GHL)
+AUTOMATICAS = ("envíanos un mensaje en whatsapp", "envianos un mensaje en whatsapp")
+
+
+def es_automatica(texto):
+    """True si el texto es la respuesta automática de GoHighLevel, que no lleva el recurso."""
+    t = (texto or "").lower()
+    return any(a in t for a in AUTOMATICAS)
 
 
 def orden():
@@ -147,7 +154,9 @@ class TikTok:
             for c in cs:
                 hijos = c.get("reply_list") or []
                 propio = c.get("owner") is True
-                respondido = any(h.get("owner") is True for h in hijos)
+                # La respuesta automática de GoHighLevel («Envíanos un mensaje en WhatsApp…») no entrega nada:
+                # no cuenta como respuesta nuestra (12-dic: dejó sin enlace dos MCP y un ZAPATA).
+                respondido = any(h.get("owner") is True and not es_automatica(h.get("text")) for h in hijos)
                 if propio or (respondido and not TODOS) or c.get("parent_comment_id") not in (None, "", "0", 0, c.get("comment_id")):
                     continue
                 if AHORA - int(c.get("create_time") or 0) > dias * 86400:
