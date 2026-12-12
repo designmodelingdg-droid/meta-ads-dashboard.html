@@ -127,8 +127,8 @@ P = {
                    extra="<p class='sub'>Comenta <b class='a'>NIVEL</b> en el reel y te mando el test.</p>"),
  # 21-dic · conexión
  'P-08': pregunta('Conectaste la IA a Revit, le pediste que modelara y no hizo nada. ¿Por qué?', ['Está mal instalada', 'La conexión solo lee', 'Revit no deja'], RH + 'balanza-ia-ingenieria.jpg'),
- 'R-08': respuesta('La 2: solo lee', 'La que mostramos en vivo (ChatGPT + pyRevit + un MCP de código abierto) consulta el modelo: no crea, no mueve, no borra. Ojo: el conector oficial de Autodesk para Revit 2027.2 ya tiene una versión que sí edita.', RH + 'balanza-ia-ingenieria.jpg',
-                   extra="<p class='sub'>Comenta <b class='a'>GUIA</b> en el carrusel de hoy y te mando la guía Revit + IA.</p>"),
+ 'R-08': respuesta('La 2: solo lee', 'Con esa conexión, la IA consulta el modelo: no lo modifica. Con Claude y el conector correcto sí modela: hoy en el reel armó ejes, columnas, niveles y muros desde un plano de AutoCAD.', RH + 'balanza-ia-ingenieria.jpg',
+                   extra="<p class='sub'>Comenta <b class='a'>MCP</b> en el reel de hoy y te llega gratis el conector.</p>"),
  # 22-dic · Revit vs BIM
  'R-09': respuesta('Revit ≠ BIM', 'Revit es el programa. BIM es saber qué información lleva cada elemento, quién la usa y cuándo se entrega.', BR + 'revit/revit-13-planos.jpg'),
  # 23-dic · qué curso
