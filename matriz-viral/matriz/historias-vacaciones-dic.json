@@ -302,7 +302,7 @@
    "fecha": "2026-12-16",
    "dia": "mié",
    "tipo": "VENTA FUERTE (Navidad)",
-   "feed_del_dia": "carrusel conector MCP (MCP) · 18:00 tutorial t1",
+   "feed_del_dia": "dic-que-es-mcp-reel",
    "cuadros": [
     {
      "hora_ecuador": "08:30",
@@ -316,40 +316,6 @@
      "ghl": null,
      "hora_utc": "2026-12-16T13:30:00Z",
      "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
-    },
-    {
-     "hora_ecuador": "12:30",
-     "momento": "Mediodía · respuesta / por dentro",
-     "origen": "existente",
-     "pieza": "g-1216-mcp1",
-     "visual": "Ya programado",
-     "texto": "¿Tu IA te dice con qué método revisó tu plano? Ya está en nuestro perfil 👉 @design_modeling_dg",
-     "palabra": null,
-     "accion_ghl": "edit-post: 15:15Z → 17:30Z",
-     "ghl": "g-1216-mcp1",
-     "hora_utc": "2026-12-16T17:30:00Z",
-     "contesta": null,
-     "ghl_ids": {
-      "ig": "6b08fcdd49a8c818eece8e23",
-      "fb": "6b08fce8aefb7f28ae3840db"
-     }
-    },
-    {
-     "hora_ecuador": "12:31",
-     "momento": "Mediodía · respuesta / por dentro",
-     "origen": "existente",
-     "pieza": "g-1216-mcp3",
-     "visual": "Ya programado",
-     "texto": "Comenta MCP en el carrusel y te mando el enlace para pedir el conector gratis.",
-     "palabra": "MCP",
-     "accion_ghl": "edit-post: 15:45Z → 17:31Z",
-     "ghl": "g-1216-mcp3",
-     "hora_utc": "2026-12-16T17:31:00Z",
-     "contesta": "OpenReply, comentando en el carrusel (cualquier publicación; se enciende el 15-dic)",
-     "ghl_ids": {
-      "ig": "6b08fcf29355530b76c32704",
-      "fb": "6b08fcfc6f47c196589f29a4"
-     }
     },
     {
      "hora_ecuador": "19:30",
@@ -368,7 +334,8 @@
       "fb": "6b0f2fbbc2da902654ddd67d"
      }
     }
-   ]
+   ],
+   "pendiente_dia": "Cuando el reel «¿Qué es un MCP?» esté editado: sumar 1-2 historias que lo anuncien (Comenta MCP)."
   },
   {
    "fecha": "2026-12-17",
@@ -587,7 +554,7 @@
    "fecha": "2026-12-20",
    "dia": "dom",
    "tipo": "fin de semana",
-   "feed_del_dia": "reel «3 niveles a la misma altura» (NIVEL) · 18:00 Acero orgánico 2",
+   "feed_del_dia": "dic-conector-mcp-carrusel",
    "cuadros": [
     {
      "hora_ecuador": "09:30",
@@ -600,7 +567,8 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-20T14:30:00Z",
-     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30"
+     "contesta": "Respuesta a la historia: llega como DM y la contesta el bot de ventas (propuesta en dma-sales-assistant); la respuesta del día sale a las 12:30",
+     "estado": "BORRADOR en GHL (12-dic): hablaba del reel de niveles, que pasó al banco de reserva"
     },
     {
      "hora_ecuador": "19:30",
@@ -613,7 +581,8 @@
      "accion_ghl": null,
      "ghl": null,
      "hora_utc": "2026-12-21T00:30:00Z",
-     "contesta": "OpenReply, comentando en el post del día (la campaña por publicación la crea el flujo)"
+     "contesta": "OpenReply, comentando en el post del día (la campaña por publicación la crea el flujo)",
+     "estado": "BORRADOR en GHL (12-dic): hablaba del reel de niveles, que pasó al banco de reserva"
     },
     {
      "hora_ecuador": "19:31",
@@ -640,6 +609,42 @@
      "ghl": null,
      "hora_utc": "2026-12-21T00:32:00Z",
      "contesta": null
+    },
+    {
+     "hora_ecuador": "12:30",
+     "momento": "Mediodía · respuesta / por dentro",
+     "origen": "existente",
+     "pieza": "g-1216-mcp1",
+     "visual": "Ya programado",
+     "texto": "¿Tu IA te dice con qué método revisó tu plano? Ya está en nuestro perfil 👉 @design_modeling_dg",
+     "palabra": null,
+     "accion_ghl": "edit-post: 15:15Z → 17:30Z",
+     "ghl": "g-1216-mcp1",
+     "hora_utc": "2026-12-16T17:30:00Z",
+     "contesta": null,
+     "ghl_ids": {
+      "ig": "6b08fcdd49a8c818eece8e23",
+      "fb": "6b08fce8aefb7f28ae3840db"
+     },
+     "corregido": "12-dic: pasa del mié 16 al dom 20 con el carrusel (17:30Z y 17:31Z), aprobado por Dayana"
+    },
+    {
+     "hora_ecuador": "12:31",
+     "momento": "Mediodía · respuesta / por dentro",
+     "origen": "existente",
+     "pieza": "g-1216-mcp3",
+     "visual": "Ya programado",
+     "texto": "Comenta MCP en el carrusel y te mando el enlace para pedir el conector gratis.",
+     "palabra": "MCP",
+     "accion_ghl": "edit-post: 15:45Z → 17:31Z",
+     "ghl": "g-1216-mcp3",
+     "hora_utc": "2026-12-16T17:31:00Z",
+     "contesta": "OpenReply, comentando en el carrusel (cualquier publicación; se enciende el 15-dic)",
+     "ghl_ids": {
+      "ig": "6b08fcf29355530b76c32704",
+      "fb": "6b08fcfc6f47c196589f29a4"
+     },
+     "corregido": "12-dic: pasa del mié 16 al dom 20 con el carrusel (17:30Z y 17:31Z), aprobado por Dayana"
     }
    ]
   },
