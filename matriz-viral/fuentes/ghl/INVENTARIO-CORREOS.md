@@ -1,6 +1,6 @@
 # Inventario de correos — GoHighLevel
 
-Generado el 2026-12-10.
+Generado el 2026-12-12.
 
 **303 plantillas** en **48 carpetas**. 303 con contenido descargado, 0 fallidas, 0 sin enlace de vista previa.
 
@@ -1712,46 +1712,32 @@ designmodelingacademy.com
 
 - **id:** `6ae4ac0096c503e784cf08a9`
 - **tipo:** html
-- **actualizada:** 2026-10-30T15:36:27.654Z
+- **actualizada:** 2026-12-10T18:08:41.673Z
 - **Cuerpo:**
 
 ```
-Marketing -> Correos -> Plantillas -> Code Editor (Ctrl+A, Ctrl+V)
--->
 Antes de la llamada, revisa el temario y anota tus dudas.
 Tu cita est&aacute; agendada
-Gracias por
-agendar tu cita para el Diplomado BIM
-Listo
-{{contact.first_name}} &#128075;
-Gracias por agendar
-tu cita para el Diplomado Universitario Internacional BIM .
+Gracias por agendar tu cita para el Diplomado BIM
+Listo {{contact.first_name}} &#128075;
+Gracias por agendar tu cita para el Diplomado Universitario Internacional BIM .
 Tu cita
 {{appointment.only_start_date}} &middot; {{appointment.only_start_time}}
-En la llamada,
-nuestro asesor {{appointment.user.name}} te explica c&oacute;mo
-funciona el programa y resolvemos tus dudas.
-&#128204; Antes de la cita: revisa el temario del
-diplomado que te interesa y anota tus preguntas. As&iacute; aprovechamos al m&aacute;ximo tu
-espacio.
-Elige el temario de
-tu diplomado
+En la llamada, nuestro asesor {{appointment.user.name}} te explica c&oacute;mo funciona el programa y resolvemos tus dudas.
+&#128204; Antes de la cita: revisa el temario del diplomado que te interesa y anota tus preguntas. As&iacute; aprovechamos al m&aacute;ximo tu espacio.
+Elige el temario de tu diplomado
 Diplomado BIM &middot; Estructuras
 Edificaciones de Acero Estructural y Hormig&oacute;n Armado
 Ver el temario
 Diplomado BIM &middot; Arquitectura
-Modelado
-y Renderizado de Proyectos Arquitect&oacute;nicos
+Modelado y Renderizado de Proyectos Arquitect&oacute;nicos
 Ver el temario
 &iquest;Tienes problemas con tu cita?
-Si
-necesitas reprogramar o algo no te funciona, escr&iacute;benos y lo resolvemos.
+Si necesitas reprogramar o algo no te funciona, escr&iacute;benos y lo resolvemos.
 Escribir por WhatsApp
-Un
-saludo,
+Un saludo,
 Equipo Design Modeling
-Design Modeling DG
-&middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
 designmodelingacademy.com
 {{unsubscribe_url}}
 ```
@@ -1760,43 +1746,29 @@ designmodelingacademy.com
 
 - **id:** `6ae4acb680bccb24ecc5794b`
 - **tipo:** html
-- **actualizada:** 2026-10-30T15:42:56.456Z
+- **actualizada:** 2026-12-10T18:08:07.072Z
 - **Cuerpo:**
 
 ```
-Marketing -> Correos -> Plantillas -> Code Editor (Ctrl+A, Ctrl+V)
--->
 Tu espacio estaba reservado. Elige un nuevo horario aquí.
 Diplomado BIM
 &iquest;Reagendamos tu cita?
-Hola,
-{{contact.first_name}}
-Espero que todo
-est&eacute; bien.
-Hoy ten&iacute;amos
-tu espacio reservado para explicarte el
-Diplomado Universitario Internacional BIM , pero no pudimos
-conectar. Entiendo que surgen imprevistos.
-Las citas gratuitas
-con asesor son limitadas cada semana, as&iacute; que quiero ayudarte a reagendar pronto. Elige el
-d&iacute;a y la hora en que puedas asistir con seguridad:
+Hola, {{contact.first_name}}
+Espero que todo est&eacute; bien.
+Hoy ten&iacute;amos tu espacio reservado para explicarte el Diplomado Universitario Internacional BIM , pero no pudimos conectar. Entiendo que surgen imprevistos.
+Las citas gratuitas con asesor son limitadas cada semana, as&iacute; que quiero ayudarte a reagendar pronto. Elige el d&iacute;a y la hora en que puedas asistir con seguridad:
 Reagendar mi cita &#8594;
-Cita gratuita con un asesor
-acad&eacute;mico
-Mientras tanto,
-revisa el temario
+Cita gratuita con un asesor acad&eacute;mico
+Mientras tanto, revisa el temario
 Diplomado BIM &middot; Estructuras
 Edificaciones de Acero Estructural y Hormig&oacute;n Armado
 Ver el temario
 Diplomado BIM &middot; Arquitectura
-Modelado
-y Renderizado de Proyectos Arquitect&oacute;nicos
+Modelado y Renderizado de Proyectos Arquitect&oacute;nicos
 Ver el temario
-Quedo a tu
-disposici&oacute;n,
+Quedo a tu disposici&oacute;n,
 Ing. Gabriel Pantoja
-Design Modeling DG
-&middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
 designmodelingacademy.com
 {{unsubscribe_url}}
 ```
@@ -1805,55 +1777,41 @@ designmodelingacademy.com
 
 - **id:** `6ae4ac38c1b5e7ddc0824284`
 - **tipo:** html
-- **actualizada:** 2026-10-30T15:43:52.496Z
+- **actualizada:** 2026-12-10T18:09:30.327Z
 - **Cuerpo:**
 
 ```
-Marketing -> Correos -> Plantillas -> Code Editor (Ctrl+A, Ctrl+V)
--->
 Te dejamos el temario para que lo revises con calma.
 Diplomado BIM &middot; Gracias por asistir
-Gracias por
-tu tiempo
+Gracias por tu tiempo
 {{contact.first_name}} &#128075;
-Gracias por asistir
-a la cita del Diplomado Universitario Internacional BIM . Como
-vimos en la llamada, te dejamos el temario para que lo tengas a mano y lo revises con calma.
-Revisa el temario de
-tu diplomado
+Gracias por asistir a la cita del Diplomado Universitario Internacional BIM . Como vimos en la llamada, te dejamos el temario para que lo tengas a mano y lo revises con calma.
+Revisa el temario de tu diplomado
 Diplomado BIM &middot; Estructuras
 Edificaciones de Acero Estructural y Hormig&oacute;n Armado
 Ver el temario
 Diplomado BIM &middot; Arquitectura
-Modelado
-y Renderizado de Proyectos Arquitect&oacute;nicos
+Modelado y Renderizado de Proyectos Arquitect&oacute;nicos
 Ver el temario
 Lo que obtienes al terminar
 Titulaci&oacute;n con respaldo internacional
 Autodesk
-Uno por
-m&oacute;dulo
+Uno por m&oacute;dulo
 Design Modeling
 Al finalizar
-Doctrina
-Qualitas
+Doctrina Qualitas
 Al finalizar
-Sabal
-University
+Sabal University
 Estados Unidos
-Univ. de las
-Naciones
+Univ. de las Naciones
 M&eacute;xico
-&#128179; Recuerda: puedes pagar el diplomado en
-2 cuotas de USD 250 .
+&#128179; Recuerda: puedes pagar el diplomado en 2 cuotas de USD 250 .
 &iquest;Qu&eacute; te pareci&oacute; lo que vimos?
 Cualquier duda, escr&iacute;benos y la revisamos contigo.
 Escribir por WhatsApp
-Un
-saludo,
+Un saludo,
 Equipo Design Modeling
-Design Modeling DG
-&middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
 designmodelingacademy.com
 {{unsubscribe_url}}
 ```
@@ -3115,14 +3073,10 @@ designmodelingacademy.com
 
 - **id:** `6ab56dea9fea638c084bd4b9`
 - **tipo:** html
-- **actualizada:** 2026-11-10T16:08:17.120Z
+- **actualizada:** 2026-12-10T18:10:20.518Z
 - **Cuerpo:**
 
 ```
-Emails -> Templates -> Code Editor (Ctrl+A, Ctrl+V)
-Imagenes por URL del CDN de GHL (sin base64).
-Merge tags: {{contact.first_name}} y {{unsubscribe_url}}
--->
 Resuelve tus dudas de c&aacute;lculo y modelado a cualquier hora, sin costo extra.
 Nueva actualizaci&oacute;n
 Tu Diplomado BIM en Estructuras ahora viene con Tutor IA
@@ -8806,13 +8760,10 @@ designmodelingacademy.com
 
 - **id:** `6a7e0b72a9bd3238fcd3bb01`
 - **tipo:** html
-- **actualizada:** 2026-09-03T19:43:45.583Z
+- **actualizada:** 2026-12-10T18:13:08.103Z
 - **Cuerpo:**
 
 ```
-Emails -> Templates -> Code Editor (Ctrl+A, Ctrl+V)
-Imagenes embebidas en base64. Merge tags: {{contact.first_name}} y {{unsubscribe_url}}
--->
 Revit Architecture, AutoCAD y Unreal Engine 5. Descarga el temario completo.
 Diplomado universitario internacional
 Modelado y Renderizado de Proyectos Arquitect&oacute;nicos
@@ -8843,16 +8794,12 @@ Sabal University
 Estados Unidos
 Univ. de las Naciones
 Equivalencia acad&eacute;mica
-Al completar cada curso obtienes certificaciones oficiales de
-Autodesk , y al final un certificado de Doctrinas Qualitas
-y Design Modeling Academy &mdash; esto porque somos Centro de Entrenamiento Autorizado de la marca.
-Adem&aacute;s, recibes diplomas de t&iacute;tulo propio de Sabal University
-y Universidad de las Naciones , con reconocimiento internacional (incluyendo Estados Unidos). &#9989;
+Al completar cada curso obtienes certificaciones oficiales de Autodesk , y al final un certificado de Doctrinas Qualitas y Design Modeling Academy &mdash; esto porque somos Centro de Entrenamiento Autorizado de la marca.
+Adem&aacute;s, recibes diplomas de t&iacute;tulo propio de Sabal University y Universidad de las Naciones , con reconocimiento internacional (incluyendo Estados Unidos). &#9989;
 &iquest;Tienes dudas antes de inscribirte?
 Escr&iacute;benos por WhatsApp y un asesor acad&eacute;mico te responde directamente.
 Hablar por WhatsApp
-Tambi&eacute;n puedes
-ver el diplomado completo en nuestra web
+Tambi&eacute;n puedes ver el diplomado completo en nuestra web
 Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
 designmodelingacademy.com
 {{unsubscribe_url}}
@@ -8918,13 +8865,10 @@ designmodelingacademy.com
 
 - **id:** `6a7e0a741cdd6301731ba7c9`
 - **tipo:** html
-- **actualizada:** 2026-09-03T19:43:55.848Z
+- **actualizada:** 2026-12-10T18:11:12.932Z
 - **Cuerpo:**
 
 ```
-Emails -> Templates -> Code Editor (Ctrl+A, Ctrl+V)
-Imagenes embebidas en base64. Merge tags: {{contact.first_name}} y {{unsubscribe_url}}
--->
 9 modulos, 600 horas y titulos propios universitarios. Descarga el temario completo.
 Diplomado universitario internacional
 Edificaciones de Acero Estructural y Hormig&oacute;n Armado
@@ -8955,16 +8899,12 @@ Sabal University
 Estados Unidos
 Univ. de las Naciones
 Equivalencia acad&eacute;mica
-Al completar cada curso obtienes certificaciones oficiales de
-Autodesk , y al final un certificado de Doctrinas Qualitas
-y Design Modeling Academy &mdash; esto porque somos Centro de Entrenamiento Autorizado de la marca.
-Adem&aacute;s, recibes diplomas de t&iacute;tulo propio de Sabal University
-y Universidad de las Naciones , con reconocimiento internacional (incluyendo Estados Unidos). &#9989;
+Al completar cada curso obtienes certificaciones oficiales de Autodesk , y al final un certificado de Doctrinas Qualitas y Design Modeling Academy &mdash; esto porque somos Centro de Entrenamiento Autorizado de la marca.
+Adem&aacute;s, recibes diplomas de t&iacute;tulo propio de Sabal University y Universidad de las Naciones , con reconocimiento internacional (incluyendo Estados Unidos). &#9989;
 &iquest;Tienes dudas antes de inscribirte?
 Escr&iacute;benos por WhatsApp y un asesor acad&eacute;mico te responde directamente.
 Hablar por WhatsApp
-Tambi&eacute;n puedes
-ver el diplomado completo en nuestra web
+Tambi&eacute;n puedes ver el diplomado completo en nuestra web
 Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
 designmodelingacademy.com
 {{unsubscribe_url}}
