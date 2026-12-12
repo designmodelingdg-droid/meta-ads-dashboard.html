@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08",
+  "generado": "2026-12-12",
   "location": "nkKbOarn5IwHeMv48uY9",
   "nota": "Sonda: comprueba QUE endpoints responden con nuestro token. No baja datos de negocio. Lo importante es si abren 'cursos · productos' y 'membresias': ahi vive el progreso de los alumnos, que Windsor NO expone.",
   "resultados": {
@@ -70,7 +70,7 @@
     "calendarios": {
       "ok": true,
       "http": 200,
-      "registros": "10+",
+      "registros": "4+",
       "claves": [
         "calendars",
         "traceId"
@@ -121,7 +121,7 @@
     "workflows": {
       "ok": true,
       "http": 200,
-      "registros": "164+",
+      "registros": "109+",
       "claves": [
         "traceId",
         "workflows"
@@ -131,7 +131,7 @@
     "etiquetas": {
       "ok": true,
       "http": 200,
-      "registros": "668+",
+      "registros": "669+",
       "claves": [
         "tags",
         "traceId"
@@ -141,7 +141,7 @@
     "campos propios": {
       "ok": true,
       "http": 200,
-      "registros": "118+",
+      "registros": "63+",
       "claves": [
         "customFields",
         "traceId"
@@ -162,7 +162,7 @@
     "pagos · órdenes": {
       "ok": true,
       "http": 200,
-      "registros": 227,
+      "registros": 229,
       "claves": [
         "data",
         "totalCount",
@@ -184,7 +184,7 @@
     "pagos · transacciones": {
       "ok": true,
       "http": 200,
-      "registros": 496,
+      "registros": 500,
       "claves": [
         "data",
         "totalCount",
@@ -194,17 +194,17 @@
     },
     "v1 · contactos": {
       "ok": false,
-      "http": 503,
-      "detalle": "no healthy upstream",
-      "lectura": null,
+      "http": 401,
+      "detalle": "{\"msg\":\"Api key is invalid.\"}",
+      "lectura": "el token no autentica aquí",
       "bloqueo_cloudflare": false,
       "ruta": "/contacts/?limit=1"
     },
     "v1 · pipelines": {
       "ok": false,
-      "http": 503,
-      "detalle": "no healthy upstream",
-      "lectura": null,
+      "http": 401,
+      "detalle": "{\"msg\":\"Api key is invalid.\"}",
+      "lectura": "el token no autentica aquí",
       "bloqueo_cloudflare": false,
       "ruta": "/pipelines/"
     }
@@ -221,13 +221,241 @@
         "updatedAt",
         "version"
       ],
-      "total": 164,
+      "total": 109,
       "lista": [
+        {
+          "nombre": "✅ Goteo para Oferta PROMO NAVIDAD",
+          "estado": "draft",
+          "actualizado": "2026-12-11",
+          "id": "cc91f373-4d82-4789-85c8-b30938a40458"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 1 TEMARIO",
+          "estado": "draft",
+          "actualizado": "2026-12-11",
+          "id": "475cbc2b-779b-4edb-9052-7d0ae463222d"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 2 REVISIÓN",
+          "estado": "draft",
+          "actualizado": "2026-12-11",
+          "id": "d0a6180f-b9aa-46b8-8a10-0ff3cda947e3"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 3 DIAGNOSTICO",
+          "estado": "draft",
+          "actualizado": "2026-12-11",
+          "id": "6569fdf2-d786-464a-bd26-fb9cb3b4ac83"
+        },
+        {
+          "nombre": "✅ Seguimiento Master 4 CITA",
+          "estado": "draft",
+          "actualizado": "2026-12-11",
+          "id": "07e2f9f4-8591-491c-ae98-72fc53846160"
+        },
+        {
+          "nombre": "✅ Seguimientos 1,2,3 y 4 Especialización Acero",
+          "estado": "draft",
+          "actualizado": "2026-12-11",
+          "id": "87fe06b9-861b-4226-8b97-f79aa95c7109"
+        },
+        {
+          "nombre": "✅ Acceso CAMPUS Diplomados + Máster",
+          "estado": "published",
+          "actualizado": "2026-12-10",
+          "id": "ab429e6a-fd8b-44a9-9006-ff43e1b3145d"
+        },
+        {
+          "nombre": "✅ Lead Agenda Directa + Manual Máster BIM+IA",
+          "estado": "published",
+          "actualizado": "2026-12-10",
+          "id": "64c7187b-38f7-41c2-824d-6ee0501c74df"
+        },
+        {
+          "nombre": "✅ Acceso a LEADMAGNETS Gratis",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "99aa6ccd-ef8c-4ced-9092-ac7bbd7f4e97"
+        },
+        {
+          "nombre": "✅ CORREOS (MQL) - Nutrición para Generación de Interés",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "8b6f7d28-6bc8-4d94-a0ec-151e95f372c2"
+        },
+        {
+          "nombre": "✅ CORREOS (Mal Encaje) - Nutrición para Generación de Interés",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "39817267-11fa-42b0-9ff6-a1c1d259f94a"
+        },
+        {
+          "nombre": "✅ CORREOS (Oportunidad) - Nutrición para Generación de Interés",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "7fb17ca8-3e9c-4640-b432-02b63dcd1abe"
+        },
+        {
+          "nombre": "✅ CORREOS (Sin Calificar) - Nutrición para Generación de Interés",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "88395dcf-fde2-4502-95a4-3a54bf6ca9b7"
+        },
+        {
+          "nombre": "✅ Recontacto y Remarketing General",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "8e89ef5a-0439-4bd8-a6c8-50ecffcadd27"
+        },
+        {
+          "nombre": "✅ Seguimiento Clientes Cursos + Fríos",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "54c0001d-7beb-4116-badc-d79e1472888e"
+        },
+        {
+          "nombre": "✅ Seguimiento Dynamo Script → Máster BIM+IA",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "c1bfedaf-423a-4eea-a586-3b303da32959"
+        },
+        {
+          "nombre": "✅ Seguimiento Guia BIM → Especialización en ACERO",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "10e876a2-f970-43e9-9864-b721b2b21cb8"
+        },
+        {
+          "nombre": "✅ Seguimiento Memoria de Calculo → Especialización en ACERO",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "dc56e6b2-5690-4bcd-90ca-20bfaa7b535a"
+        },
+        {
+          "nombre": "✅ Seguimiento Nutrición (Clientes de Cursos y Suscripciones)",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "3790a2f1-088c-49d6-81c2-f0894b6b4c59"
+        },
+        {
+          "nombre": "✅ Seguimiento Revit+GPT → Máster BIM+IA",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "58e9a50c-d678-4cf7-a9ff-7afa0558ba76"
+        },
+        {
+          "nombre": "✅ Seguimiento Test de Nivel → Máster BIM+IA",
+          "estado": "published",
+          "actualizado": "2026-12-09",
+          "id": "dfe45377-bcf8-4bb3-b163-5d11b7ee0153"
+        },
+        {
+          "nombre": "ACCESO CURSOS LMS",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "95e839ad-2cb0-4ed9-8a7a-2f5c935f7a87"
+        },
+        {
+          "nombre": "AVISO NUEVA PLATAFORMA - EMAIL",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "e306e55c-68c4-430a-84ff-0f5a2ba5cf4f"
+        },
+        {
+          "nombre": "AVISO NUEVA PLATAFORMA - SMS GOTEO",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "a1320f3b-10e6-471c-aa54-65ea745b3439"
+        },
+        {
+          "nombre": "CAMPUS DMA · Aviso al equipo: canje de recompensa",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "77c9cd35-1416-43c5-b71f-86841b4db703"
+        },
+        {
+          "nombre": "CAMPUS DMA · Aviso al equipo: logro para certificar",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "a228400e-e38c-46e0-b93c-aa357af97ce2"
+        },
+        {
+          "nombre": "CAMPUS DMA · Curso del mes (3 días gratis)",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "b6933323-7bdf-404d-bf1e-31c956f8dd1d"
+        },
+        {
+          "nombre": "CAMPUS DMA · Curso del mes: abrir automático (día 1)",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "bc545df3-cf6d-4ce8-a650-0ad60d5b171b"
+        },
+        {
+          "nombre": "CAMPUS DMA · Racha: reiniciar recordatorio",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "1b1c2027-ca39-4aa1-af5c-93aafb04b614"
+        },
+        {
+          "nombre": "CAMPUS DMA · Recordatorio de racha (SMS)",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "4e265fa3-183a-40a9-8a7c-21f4409576f4"
+        },
+        {
+          "nombre": "[PIXEL] ALIMENTAR PIXEL CON BBDD",
+          "estado": "published",
+          "actualizado": "2026-12-08",
+          "id": "fea45972-afd7-4bb5-9f71-9bb04f2905a4"
+        },
+        {
+          "nombre": "✅ Acceso CAMPUS Especializaciones BIM paquete",
+          "estado": "published",
+          "actualizado": "2026-12-08",
+          "id": "9a03f489-b237-48fc-94ad-091d805dbfbd"
+        },
         {
           "nombre": "✅ Bienvenida CAMPUS (1 vez)",
           "estado": "published",
-          "actualizado": "2026-12-07",
+          "actualizado": "2026-12-08",
           "id": "df638c17-bf86-40e6-a572-cdca6b6908b6"
+        },
+        {
+          "nombre": "✅ Facturas Mensuales Clientes Master BIM + IA",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "f82b8625-799f-46db-93c4-7cd780e41261"
+        },
+        {
+          "nombre": "✅ Lead Ads x WhatsApp SMS",
+          "estado": "published",
+          "actualizado": "2026-12-08",
+          "id": "fbbb4bec-482e-47d7-97c6-2f6ee8cdc3f4"
+        },
+        {
+          "nombre": "✅ Master BIM+IA Seguimiento 5 Correos",
+          "estado": "published",
+          "actualizado": "2026-12-08",
+          "id": "7cbfa1ff-d910-4a4e-84b9-8a80fc0fa00e"
+        },
+        {
+          "nombre": "✅ Notificación Pagos Recurrentes de Master",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "f9364f89-3a58-41a8-879d-a573275891a5"
+        },
+        {
+          "nombre": "✅ Reunión No show + Reagendamiento",
+          "estado": "published",
+          "actualizado": "2026-12-08",
+          "id": "499ade5c-ad39-4458-8aaf-38c0bfb829fd"
+        },
+        {
+          "nombre": "✅Reservas de cupo Máster BIM+IA",
+          "estado": "draft",
+          "actualizado": "2026-12-08",
+          "id": "55c66602-76a3-4802-8d62-de8f71fade7e"
         },
         {
           "nombre": "✅ Reportar Eventos de Acceso/Revocado de Productos",
@@ -236,22 +464,10 @@
           "id": "1e07eba3-fba6-4fe4-b297-9d1cea418a46"
         },
         {
-          "nombre": "✅ Acceso CAMPUS Diplomados + Máster",
-          "estado": "published",
-          "actualizado": "2026-12-04",
-          "id": "ab429e6a-fd8b-44a9-9006-ff43e1b3145d"
-        },
-        {
           "nombre": "✅ Comentario NAVIDAD - Promo Navidad",
           "estado": "published",
           "actualizado": "2026-12-04",
           "id": "a30268a0-ca69-4527-9c0c-7b563fa03624"
-        },
-        {
-          "nombre": "✅ Seguimientos 1,2,3 y 4 Especialización Acero",
-          "estado": "published",
-          "actualizado": "2026-12-03",
-          "id": "87fe06b9-861b-4226-8b97-f79aa95c7109"
         },
         {
           "nombre": "✅ Acceso CAMPUS Curso 70% NAVIDAD (1)",
@@ -284,30 +500,6 @@
           "id": "b53d8eea-69a7-499f-b1f0-579453019769"
         },
         {
-          "nombre": "✅ Seguimiento Master 1 TEMARIO",
-          "estado": "published",
-          "actualizado": "2026-12-02",
-          "id": "475cbc2b-779b-4edb-9052-7d0ae463222d"
-        },
-        {
-          "nombre": "✅ Seguimiento Master 2 REVISIÓN",
-          "estado": "published",
-          "actualizado": "2026-12-02",
-          "id": "d0a6180f-b9aa-46b8-8a10-0ff3cda947e3"
-        },
-        {
-          "nombre": "✅ Seguimiento Master 3 DIAGNOSTICO",
-          "estado": "published",
-          "actualizado": "2026-12-02",
-          "id": "6569fdf2-d786-464a-bd26-fb9cb3b4ac83"
-        },
-        {
-          "nombre": "✅ Seguimiento Master 4 CITA",
-          "estado": "published",
-          "actualizado": "2026-12-02",
-          "id": "07e2f9f4-8591-491c-ae98-72fc53846160"
-        },
-        {
           "nombre": "✅ Acceso CAMPUS Curso Colección Autodesk+IA",
           "estado": "published",
           "actualizado": "2026-12-01",
@@ -318,12 +510,6 @@
           "estado": "published",
           "actualizado": "2026-12-01",
           "id": "0e573a72-937b-46d7-8c33-1e1cfaca47f7"
-        },
-        {
-          "nombre": "✅ Acceso CAMPUS Especializaciones BIM paquete",
-          "estado": "published",
-          "actualizado": "2026-12-01",
-          "id": "9a03f489-b237-48fc-94ad-091d805dbfbd"
         },
         {
           "nombre": "✅ Comentario ACERO - Verificación de Acero",
@@ -360,18 +546,6 @@
           "estado": "draft",
           "actualizado": "2026-11-30",
           "id": "1239b4c0-cdfc-4fab-a84b-f4e05874a9ea"
-        },
-        {
-          "nombre": "ACCESO CURSOS LMS",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "95e839ad-2cb0-4ed9-8a7a-2f5c935f7a87"
-        },
-        {
-          "nombre": "AVISO NUEVA PLATAFORMA - EMAIL",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "e306e55c-68c4-430a-84ff-0f5a2ba5cf4f"
         },
         {
           "nombre": "GHL CONTACTOS WHATSAPP",
@@ -428,12 +602,6 @@
           "id": "d560a076-b1a6-48a4-a940-6498f05516c2"
         },
         {
-          "nombre": "[PIXEL] ALIMENTAR PIXEL CON BBDD",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "fea45972-afd7-4bb5-9f71-9bb04f2905a4"
-        },
-        {
           "nombre": "✅ (SMS) FACEBOOK FORM DIPLOMADO",
           "estado": "published",
           "actualizado": "2026-11-19",
@@ -468,12 +636,6 @@
           "estado": "published",
           "actualizado": "2026-11-19",
           "id": "1a970dc0-2cd5-40bb-b0ad-612b23fabd7d"
-        },
-        {
-          "nombre": "✅ Acceso a LEADMAGNETS Gratis",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "99aa6ccd-ef8c-4ced-9092-ac7bbd7f4e97"
         },
         {
           "nombre": "✅ Acceso y Descarga PDF Recursos Gratis",
@@ -554,24 +716,6 @@
           "id": "11af208b-7646-422d-bccb-0781efd58f24"
         },
         {
-          "nombre": "✅ Facturas Mensuales Clientes Master BIM + IA",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "f82b8625-799f-46db-93c4-7cd780e41261"
-        },
-        {
-          "nombre": "✅ Lead Ads x WhatsApp SMS",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "fbbb4bec-482e-47d7-97c6-2f6ee8cdc3f4"
-        },
-        {
-          "nombre": "✅ Lead Agenda Directa + Manual Máster BIM+IA",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "64c7187b-38f7-41c2-824d-6ee0501c74df"
-        },
-        {
           "nombre": "✅ Lead Calificados + Notificación",
           "estado": "published",
           "actualizado": "2026-11-19",
@@ -588,12 +732,6 @@
           "estado": "published",
           "actualizado": "2026-11-19",
           "id": "141c4d85-d7e3-4a50-84b4-5c9e31d20a3a"
-        },
-        {
-          "nombre": "✅ Notificación Pagos Recurrentes de Master",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "f9364f89-3a58-41a8-879d-a573275891a5"
         },
         {
           "nombre": "✅ Pago Exitoso General",
@@ -614,12 +752,6 @@
           "id": "537e4dc4-7c0d-4617-8b4c-7c31b8153e7d"
         },
         {
-          "nombre": "✅ Reunión No show + Reagendamiento",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "499ade5c-ad39-4458-8aaf-38c0bfb829fd"
-        },
-        {
           "nombre": "✅ Seguimiento Correo + No Calificado (Cursos)",
           "estado": "published",
           "actualizado": "2026-11-19",
@@ -636,12 +768,6 @@
           "estado": "published",
           "actualizado": "2026-11-19",
           "id": "64825a8f-f256-403d-bdf1-f4d1ff1880a7"
-        },
-        {
-          "nombre": "✅ Seguimiento Test de Nivel → Máster BIM+IA",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "dfe45377-bcf8-4bb3-b163-5d11b7ee0153"
         },
         {
           "nombre": "✅ Seguimiento Zapatas → Especialización en ACERO",
@@ -672,12 +798,6 @@
           "estado": "published",
           "actualizado": "2026-11-19",
           "id": "46aed067-3e9a-4d3b-b16c-33840c5f2ae9"
-        },
-        {
-          "nombre": "✅Reservas de cupo Máster BIM+IA",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "55c66602-76a3-4802-8d62-de8f71fade7e"
         },
         {
           "nombre": "(SMS) FACEBOOK FORM MASTER",
@@ -722,48 +842,6 @@
           "id": "58c109cf-ef91-4f1c-8ec5-cf4cd43081b1"
         },
         {
-          "nombre": "CAMPUS DMA · Aviso al equipo: canje de recompensa",
-          "estado": "draft",
-          "actualizado": "2026-11-13",
-          "id": "77c9cd35-1416-43c5-b71f-86841b4db703"
-        },
-        {
-          "nombre": "CAMPUS DMA · Aviso al equipo: logro para certificar",
-          "estado": "draft",
-          "actualizado": "2026-11-13",
-          "id": "a228400e-e38c-46e0-b93c-aa357af97ce2"
-        },
-        {
-          "nombre": "CAMPUS DMA · Curso del mes (3 días gratis)",
-          "estado": "draft",
-          "actualizado": "2026-11-13",
-          "id": "b6933323-7bdf-404d-bf1e-31c956f8dd1d"
-        },
-        {
-          "nombre": "CAMPUS DMA · Racha: reiniciar recordatorio",
-          "estado": "draft",
-          "actualizado": "2026-11-13",
-          "id": "1b1c2027-ca39-4aa1-af5c-93aafb04b614"
-        },
-        {
-          "nombre": "CAMPUS DMA · Recordatorio de racha (SMS)",
-          "estado": "draft",
-          "actualizado": "2026-11-13",
-          "id": "4e265fa3-183a-40a9-8a7c-21f4409576f4"
-        },
-        {
-          "nombre": "CAMPUS DMA · Curso del mes: abrir automático (día 1)",
-          "estado": "draft",
-          "actualizado": "2026-11-07",
-          "id": "bc545df3-cf6d-4ce8-a650-0ad60d5b171b"
-        },
-        {
-          "nombre": "🤖 Sofía IA - Llamada leads Máster calificados (noche/mañana)",
-          "estado": "draft",
-          "actualizado": "2026-10-26",
-          "id": "61751a0c-462a-4f40-bcdb-ebbfde71fefe"
-        },
-        {
           "nombre": "Comentario Facebook/TikTok - GENERICO (rutea por palabra BIM/IA)",
           "estado": "draft",
           "actualizado": "2026-10-15",
@@ -782,144 +860,6 @@
           "id": "7f8592df-3ccf-4c3d-952b-170c48ce5c17"
         },
         {
-          "nombre": "⛔ CORREOS (Sin Calificar) - Nutrición para Generación de Interés",
-          "estado": "draft",
-          "actualizado": "2026-09-30",
-          "id": "88395dcf-fde2-4502-95a4-3a54bf6ca9b7"
-        },
-        {
-          "nombre": "⛔ Seguimientos Nutrición WHATSAPP - Generación de interés",
-          "estado": "draft",
-          "actualizado": "2026-09-30",
-          "id": "e28da80c-e2aa-4a31-a44a-dc9052027bd6"
-        },
-        {
-          "nombre": "⛔ AGENTE IA MASTER WHATSAPP",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "6a64ae42-0608-4ea9-8034-3e6b5180766a"
-        },
-        {
-          "nombre": "⛔ Curso Pago y Acceso",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "c204bd97-ad57-474f-8fbe-2beb656a0424"
-        },
-        {
-          "nombre": "⛔ Instagram AppLevel",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "db25e3d4-6622-40ae-bb5d-c1bc05b189a7"
-        },
-        {
-          "nombre": "⛔ Invitación Workshop Microcredenciales NFT",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "351f6994-4eb3-48aa-833f-23c7c2ed90cd"
-        },
-        {
-          "nombre": "⛔ Lanzamiento Marketing 04-25 Recordatorios",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "87870d74-bb61-4ccc-a4a3-aa4f0bf5862f"
-        },
-        {
-          "nombre": "⛔ Lanzamiento Máster BIM (p2)+ IA 09-25 Recordatorios",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "b6113ae6-9dc9-4c6f-ab76-698921601d3f"
-        },
-        {
-          "nombre": "⛔ Lanzamiento Máster BIM + IA 07-25 Recordatorios",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "f4745e99-9544-40c2-93d5-a45a58e6bbce"
-        },
-        {
-          "nombre": "⛔ SEGUIMIENTO CLIENTES CURSO",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "78392448-1330-4a9c-889c-b40a8b88598a"
-        },
-        {
-          "nombre": "⛔ SEGUIMIENTO CLIENTES EN FRÍO",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "0a66520c-0b06-4afa-b9d8-620aed14883f"
-        },
-        {
-          "nombre": "⛔ Seguimiento POSTVENTA Diplomado",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "8fc99d30-4674-4ea7-98aa-45b438a794d2"
-        },
-        {
-          "nombre": "⛔ Seguimientos WhatsApp API - Workshop",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "0b46536f-3cd4-4740-9498-b3f896b6daa4"
-        },
-        {
-          "nombre": "⛔ Test2- Seguimientos WhatsApp API - Workshop",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "547e7e0d-9ab9-4c40-88c0-ecafcdb04477"
-        },
-        {
-          "nombre": "⛔ Webinar Certificados 02-25 Comentarios FB",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "b411bc78-4a3a-4b0b-8f3c-7adbab7fd88b"
-        },
-        {
-          "nombre": "⛔ Webinar Certificados 02-25 Comentarios IG",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "95434308-7ccf-4558-9b9c-01468f21099c"
-        },
-        {
-          "nombre": "⛔ Webinar Certificados 02-25 Recordatorios",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "160304c7-e273-48eb-84aa-09144a82c2cb"
-        },
-        {
-          "nombre": "⛔ WhatsApp Lead Assignment",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "3fd1398a-717d-4f49-b1de-aa73f0279e8e"
-        },
-        {
-          "nombre": "⛔ Workshop 02-03 Recordatorios + Oferta",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "bb958416-7c67-45e0-8473-dbc400a1c8d1"
-        },
-        {
-          "nombre": "⛔ Workshop Errores BIM 05-25 Recordatorios",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "5b3f3526-58f0-4c35-b656-49fd9e2264ee"
-        },
-        {
-          "nombre": "⛔ Workshop Máster BIM (p3)+ IA 10-25 Recordatorios",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "30c05b6b-c4c5-477e-807d-90183c0815b2"
-        },
-        {
-          "nombre": "⛔ Workshop Máster BIM (p4)+ IA 10-25 Recordatorios",
-          "estado": "draft",
-          "actualizado": "2026-09-29",
-          "id": "3d442e62-a0ce-43e9-b612-c1007621cc1e"
-        },
-        {
-          "nombre": "AVISO NUEVA PLATAFORMA - SMS GOTEO",
-          "estado": "draft",
-          "actualizado": "2026-09-28",
-          "id": "a1320f3b-10e6-471c-aa54-65ea745b3439"
-        },
-        {
           "nombre": "✅ Acceso GHL Cursos 3 Paquete Autodesk",
           "estado": "draft",
           "actualizado": "2026-09-28",
@@ -932,280 +872,10 @@
           "id": "5a1e0f72-aa4c-43f7-931a-40efa8588f21"
         },
         {
-          "nombre": "Etiquetas Ventana 24 horas - WhatsApp API",
-          "estado": "draft",
-          "actualizado": "2026-09-02",
-          "id": "f3609760-3d3b-4183-a0e2-d2c315a19de1"
-        },
-        {
-          "nombre": "Lead Ads x WhatsApp API",
-          "estado": "draft",
-          "actualizado": "2026-09-02",
-          "id": "6c133f65-5de7-4d66-a895-d388c3ab8ca1"
-        },
-        {
           "nombre": "🟢Founder Circle · Formulario",
           "estado": "draft",
           "actualizado": "2026-09-02",
           "id": "72246db9-92de-4d9a-8fbe-87b753228543"
-        },
-        {
-          "nombre": "⛔ AGENTE IA WHATSAPP",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "dade52c7-3ab9-4d49-9c74-c6e8ec42d3c8"
-        },
-        {
-          "nombre": "⛔ Agendamiendo Asesorias de Inscritos General",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "25e73ef2-f59a-44e2-9455-9ea5b80bea35"
-        },
-        {
-          "nombre": "⛔ Agente IA Claude",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "73f1d991-926c-4b89-b635-55913c2d1a8b"
-        },
-        {
-          "nombre": "⛔ Avisos a Inscritos Diplomado (Nueva Comunidad)",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "b31b5a20-55ec-4247-bfc3-8e707838fec8"
-        },
-        {
-          "nombre": "⛔ CORREOS (MQL) - Nutrición para Generación de Interés",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "8b6f7d28-6bc8-4d94-a0ec-151e95f372c2"
-        },
-        {
-          "nombre": "⛔ CORREOS (Oportunidad) - Nutrición para Generación de Interés",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "7fb17ca8-3e9c-4640-b432-02b63dcd1abe"
-        },
-        {
-          "nombre": "⛔ Encuestas inscritos Diplomado",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "6c8aaa43-d800-4369-a933-b66ac40a6691"
-        },
-        {
-          "nombre": "⛔ Leads Adds SMS",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "742485ff-54ec-447f-a610-9ec927dfe65d"
-        },
-        {
-          "nombre": "⛔ Leads Adds WhatsApp",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "55450fad-70c5-4dbb-b202-2c4c72da91df"
-        },
-        {
-          "nombre": "⛔ Reactivación - Perdidos 2026",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "36ee0511-cb37-44ad-ac5c-834fdf5e7e40"
-        },
-        {
-          "nombre": "⛔ Reactivación - Perdidos marzo 2026",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "b7324c35-9da1-4fc9-ae8b-ee21382235ec"
-        },
-        {
-          "nombre": "⛔ Recontacar clientes 2025",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "7f8e3885-15c1-41fb-864a-44ccbdcafd1a"
-        },
-        {
-          "nombre": "⛔ Recontacar clientes Especializaciones",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "19f3b533-0127-44d6-8c8b-7a1db03280ef"
-        },
-        {
-          "nombre": "⛔ Recontacar clientes Promo Navideña - Especializaciones",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "c3538a33-0e41-4a6a-bf0d-04b825ea0229"
-        },
-        {
-          "nombre": "⛔ Recontacto - Interesados Curso Lowcost (2025)",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "64cb259c-67a7-4a92-8780-339025b8a9ee"
-        },
-        {
-          "nombre": "⛔ Recontacto - Oferta Paquete IA 12 cursos 2026",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "6a32d17d-9ca6-43f1-a1d0-7c64019a0eb3"
-        },
-        {
-          "nombre": "⛔ Remarketing Especializaciones 30%",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "e92d8991-1e8c-47ba-9a95-aa302b9e7934"
-        },
-        {
-          "nombre": "⛔ Seguimiento POSTVENTA Cursos",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "1f8717a7-b76a-45b7-a2c3-8748222d12f0"
-        },
-        {
-          "nombre": "⛔ Seguimientos Nutrición CORREOS - Acceso a Módulo 1 Diplomado",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "2d7a17a7-c4cd-4956-be5a-a7952e4973ff"
-        },
-        {
-          "nombre": "⛔ Seguimientos Nutrición WHATSAPP - Acceso a Módulo 1 Diplomado",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "cb491f18-65ca-4f93-b4d7-f9172b9bdd3a"
-        },
-        {
-          "nombre": "⛔ Soporte Técnico",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "81b4757b-4d5f-4d71-9a79-95d7c079b6f8"
-        },
-        {
-          "nombre": "⛔ WHATSAPP",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "8415d85e-c88c-49cb-9a1f-045e08cfd4be"
-        },
-        {
-          "nombre": "⛔CORREOS (Mal Encaje) - Nutrición para Generación de Interés",
-          "estado": "draft",
-          "actualizado": "2026-09-01",
-          "id": "39817267-11fa-42b0-9ff6-a1c1d259f94a"
-        },
-        {
-          "nombre": "[OLYMPUS] INSCRITO -> PURCHASE META",
-          "estado": "draft",
-          "actualizado": "2026-08-07",
-          "id": "7afd9c85-c5ff-4e1c-8d12-3da37a936f81"
-        },
-        {
-          "nombre": "Master BIM+IA Seguimiento 5 Correos",
-          "estado": "draft",
-          "actualizado": "2026-07-17",
-          "id": "7cbfa1ff-d910-4a4e-84b9-8a80fc0fa00e"
-        },
-        {
-          "nombre": "Oportunidad Futura + Seguimiento",
-          "estado": "draft",
-          "actualizado": "2026-07-17",
-          "id": "132d8292-d517-454c-bd09-bdc80484bde3"
-        },
-        {
-          "nombre": "⛔ DESCARGA GUÍA (trigger link)",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "310ea6fe-bbd3-4811-9377-71dcd7f45f8d"
-        },
-        {
-          "nombre": "⛔ Detener la IA",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "d3fe2bbb-732c-4b58-953b-45311c6e7ca3"
-        },
-        {
-          "nombre": "⛔ ENVÍO DE CORREOS ELECTRÓNICOS",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "e4f80a6b-efc6-4d98-b57d-08003f795fad"
-        },
-        {
-          "nombre": "⛔ INSCRITO CURSOS",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "3c8ad125-17be-4c80-82dc-288f8162c9e4"
-        },
-        {
-          "nombre": "⛔ Invitación Lanzamiento Master BIM + IA",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "70c4c1d3-7af2-427b-9d0f-2171d1eeda3f"
-        },
-        {
-          "nombre": "⛔ Respuesta Bot de IA - Applevel",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "0fdd28f3-befe-4922-bb43-161f3a7ddf50"
-        },
-        {
-          "nombre": "⛔ SEGUIMIENTO 180 DÍAS",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "d897c813-b0be-4c27-af5f-0b5181933dec"
-        },
-        {
-          "nombre": "⛔ UPSELL ESPECIALIZACIONES",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "8f836217-9179-4be4-b46a-3b8f4235a5eb"
-        },
-        {
-          "nombre": "⛔ Workshop 27-01 Recordatorios + Oferta",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "1f7943cf-70da-415c-838b-393a4c783dfc"
-        },
-        {
-          "nombre": "⛔ Workshop NFT Mayo 2026 (confirmación, recordatorios y seguimientos)",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "1712c306-52b5-4599-98fc-341e642f74a7"
-        },
-        {
-          "nombre": "⛔UPSELL DIPLOMADO",
-          "estado": "draft",
-          "actualizado": "2026-07-03",
-          "id": "7a5bbaf0-970b-4aad-8f7c-9f74b54a640e"
-        },
-        {
-          "nombre": "[OLYMPUS] Sales Agent SOMBRA · webhook (NO publicar sin OK)",
-          "estado": "draft",
-          "actualizado": "2026-06-25",
-          "id": "651b038d-037e-4668-957f-7588b1df817a"
-        },
-        {
-          "nombre": "👉 1.- V1 PROCESO DE CALIFICACIÓN DE FORMULARIO",
-          "estado": "draft",
-          "actualizado": "2026-04-10",
-          "id": "49b21f2f-d063-4da2-8075-baaee0915847"
-        },
-        {
-          "nombre": "👉 4.- CALIFICACIÓN - ESPECIALIDADES",
-          "estado": "draft",
-          "actualizado": "2026-04-10",
-          "id": "e563512f-4862-400b-9337-d19ececb064d"
-        },
-        {
-          "nombre": "andy - CALIFICACIÓN 100-60-20%",
-          "estado": "draft",
-          "actualizado": "2026-04-09",
-          "id": "3ca7d6ae-1089-46f6-873a-fe40950af625"
-        },
-        {
-          "nombre": "INFLECT- RECORDATORIO AGENDAMIENTO",
-          "estado": "draft",
-          "actualizado": "2026-01-23",
-          "id": "23ef3279-3b91-4fdc-afed-a41686834b03"
-        },
-        {
-          "nombre": "test",
-          "estado": "draft",
-          "actualizado": "2026-01-23",
-          "id": "85981a2c-b373-431c-89df-64297ff7b89f"
         }
       ]
     },
@@ -1252,17 +922,17 @@
       },
       "lista v1": {
         "ok": false,
-        "http": 503,
-        "detalle": "no healthy upstream",
-        "lectura": null,
+        "http": 401,
+        "detalle": "{\"msg\":\"Api key is invalid.\"}",
+        "lectura": "el token no autentica aquí",
         "bloqueo_cloudflare": false,
         "ruta": "/workflows/"
       },
       "detalle v1": {
         "ok": false,
-        "http": 503,
-        "detalle": "no healthy upstream",
-        "lectura": null,
+        "http": 404,
+        "detalle": "{\"msg\":\"Not found\"}",
+        "lectura": "la ruta no existe en la API (no es cuestión de permisos)",
         "bloqueo_cloudflare": false,
         "ruta": "/workflows/9d19091c-0736-47b5-801a-76ac64ff0736"
       }
