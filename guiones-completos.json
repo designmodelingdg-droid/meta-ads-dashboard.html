@@ -1,7 +1,7 @@
 {
  "generado": "2026-09-30",
  "nota": "Contenido COMPLETO de cada pieza (hook, slides palabra por palabra con su dirección visual, guion de reel segundo a segundo, caption, CTA por red y copy de pauta). La app debe leer ESTE archivo para generar el post correcto sin inventar. Incluye las 3 secuencias de VENTA de historias (jueves), cuyo frame de cierre pide responder con una palabra clave para que lo recoja el bot en vez de depender de responder a mano.",
- "total": 351,
+ "total": 352,
  "piezas": [
   {
    "id": "jul-mito-render-ia",
@@ -20261,6 +20261,96 @@
      "que": "Aprobado y programado el 16-dic a las 10:00 en Instagram, Facebook y Threads. En Facebook el CTA pasa a enlace directo a la landing."
     }
    ]
+  },
+  {
+   "id": "dic-copiloto-mcp-reel",
+   "grupo": "GRUPO 1 · Feed",
+   "formato": "reel",
+   "formato_detalle": "REEL 23 s, 1080×1920 (motion con capturas de la prueba del Copiloto) · LinkedIn en 4:5 sobre copia desenfocada",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "tiktok",
+    "youtube",
+    "linkedin"
+   ],
+   "red_principal": "instagram",
+   "fecha": "2026-12-21T15:00:00Z",
+   "fecha_iso": "2026-12-21",
+   "fecha_etiqueta": "Lun 21 dic",
+   "hora_ecuador": "10:00",
+   "semana": "Semana 4 (21-27 dic) · fiestas",
+   "producto": "Conector MCP gratis → Copiloto DMA (llega pronto)",
+   "audiencia": "Ingeniero o arquitecto que modela en Revit desde planos de AutoCAD",
+   "estado": "PROGRAMADO (12-dic) en IG, FB y Threads 10:00; TikTok y YouTube Short 12:00; LinkedIn Academy 13:00 (hora de Ecuador)",
+   "eje": "NÚCLEO-IA",
+   "pilar": "Copiloto DMA (Claude + Revit con MCP)",
+   "tipo": "solucion",
+   "intencion_dic": "solucion",
+   "titulo": "Claude modela en Revit desde un plano de AutoCAD",
+   "hook": "Conectamos Claude a Revit y le dimos un plano de AutoCAD.",
+   "caption": "Conectamos Claude a Revit y le dimos un plano de AutoCAD.\n\nEn la prueba armó 7 ejes y 12 columnas, sacó los 5 niveles del corte y levantó 5 muros (37,29 m). Tú apruebas el plan una vez y Claude lo monta. Lo que entrega es una propuesta: tú revisas y firmas.\n\nComenta MCP y te llega gratis el conector con las guías de nuestro método.\nEl Copiloto que modela en Revit llega muy pronto.\n\n#revit #autocad #bim #ia #claude",
+   "cta": {
+    "instagram": "Comenta MCP",
+    "facebook": "Enlace directo al conector",
+    "threads": "Enlace directo al conector",
+    "tiktok": "Comenta MCP (se responde con el enlace)",
+    "youtube": "Enlace en la descripción",
+    "linkedin": "Enlace en el primer comentario"
+   },
+   "cta_por_red": {
+    "instagram": "Comenta MCP",
+    "facebook": "Enlace directo al conector",
+    "threads": "Enlace directo al conector",
+    "tiktok": "Comenta MCP (se responde con el enlace)",
+    "youtube": "Enlace en la descripción",
+    "linkedin": "Enlace en el primer comentario"
+   },
+   "embudo": {
+    "palabra": "MCP",
+    "lead_magnet": "Conector MCP gratis con las guías del método DMA",
+    "enlace": "https://mcp.dgdesignmodeling.com/conector",
+    "canal_dm": "OpenReply (campaña MCP desde el 15-dic)",
+    "producto_destino": "Copiloto DMA"
+   },
+   "slides": [],
+   "guion_reel": [
+    {
+     "n": 1,
+     "texto": "Portada: PROBAMOS EL COPILOTO DMA · CLAUDE MODELA EN REVIT · desde un plano de AutoCAD"
+    },
+    {
+     "n": 2,
+     "texto": "Del plano: 7 ejes y 12 columnas"
+    },
+    {
+     "n": 3,
+     "texto": "Del corte sacó los 5 niveles"
+    },
+    {
+     "n": 4,
+     "texto": "Levantó 5 muros (37,29 m)"
+    },
+    {
+     "n": 5,
+     "texto": "Tú apruebas el plan una vez; lo que entrega es una propuesta que tú revisas y firmas. Comenta MCP."
+    }
+   ],
+   "video_archivo": "copiloto-mcp-reel-v3.mp4",
+   "notas_produccion": "Remotion (scratchpad reelmcp). Final v3: 23 s, −13,5 LUFS. Versión 4:5 para LinkedIn sobre copia desenfocada. Portada = fotograma 0, recorte 3:4 comprobado. Video de TikTok copiado a la biblioteca de GHL con copiar_a_ghl.py.",
+   "fuentes_tecnicas": [
+    "Prueba interna del Copiloto (dic-2026): 7 ejes, 12 columnas, 5 niveles del corte, 5 muros de 37,29 m en total."
+   ],
+   "pregunta_cierre": "¿Qué parte de tu modelado le dejarías primero: ejes, niveles o muros? (LinkedIn)",
+   "por_que_funciona": "Dato concreto y verificable de la prueba (no promesa), con el ingeniero que aprueba y firma. Palabra viva MCP con lead magnet gratis.",
+   "cambios": [
+    {
+     "fecha": "2026-12-12",
+     "aprobado_por": "Dayana (chat: «Si programa entonces para el 21 en todas las redes así como me comentas»)",
+     "que": "Reemplaza al carrusel dic-ws-clip-conexion-reel (pasa al banco de reserva) en IG, FB y Threads; también reemplaza su clip en TikTok y YouTube Short y suma LinkedIn Academy."
+    }
+   ]
   }
  ],
  "historias_rutina": {
@@ -20320,5 +20410,5 @@
    "⭐ ALUMNOS — testimonios y casos."
   ]
  },
- "nota_octubre": "28-sep-2026: se suman las piezas de octubre (1-2 oct del G1, lanzamiento del Tutor IA del Diplomado y carruseles/reels «acusación» que graba Gabriel). Cada una trae fecha, fecha_iso, estado y origen (el fichero de la matriz de donde sale). 29-sep-2026: se suman 16 piezas de los ángulos ganadores (8 de feed para Máster y Acero con el reparto 50/20/30, y 8 anuncios de Meta), origen angulos-ganadores-octubre.json. 30-sep-2026: se suma el lanzamiento del Cotizador de Honorarios (palabra COTIZA): reel Mar 13, historias Mar 13 y carrusel Jue 15, origen leadmagnet-cotiza-octubre.json. Historias diarias de octubre (oct-hist-MMDD, 18 jornadas; venta los jueves 15, 22 y 29). Feed extra (dato de deriva NEC-SE-DS, carrusel ACERO pandeo lateral-torsional) y 3 blogs de sábado (17, 24, 31). Comunidades (11), LinkedIn en 3 cuentas (12) y correos semanales a la lista propia (4). Historia del creador (Jue 8), estructura del carrusel de referencia de Juan Lombana. 5-oct-2026: el reel del tutor del Mié 7 queda aplazado (no se grabó) y en su lugar sale «Una IA no sabe cuándo no sabe» (oct-ia-no-sabe-reel, CTA GUIA), que no se promociona en historias; historias del Mar 6 y Mié 7 sin mención al reel; todas las historias a 4 frames como máximo. 6-oct-2026: Daniela viaja y no se graban videos nuevos hasta que vuelva. Testimonio de Acero al Mar 13 y reel de COTIZA al Mié 28 (intercambio), reel del ranking al Vie 23, post de clases grabadas al Mié 14 (Instagram y Facebook). Las historias de la semana 1 se corren un día (el Lun 5 no se subieron) y las del 13, 14, 23, 27 y 28 se ajustan a lo que de verdad sale ese día. 8-oct-2026: el Lun 19 sale el carrusel del workshop «Antes / ahora: Revit con IA» (oct-workshop-antes-ahora-carrusel, formato del post de AECODE del 7-oct, CTA WORKSHOP); el carrusel del ranking pasa a reserva y las historias del Lun 19 promocionan el workshop. 8-oct: 3 clips de clases reales de Vimeo para los sábados 10, 17 y 24 Matriz de noviembre 2026 fix público Máster reels adaptados de @lexmrbim 4 videos de valor pendientes de octubre (Drive de Dayana, 30-oct) 4 clips del workshop IA conectada a Revit (17-nov), borrador Matriz dic-2026/ene-2027 26-nov: 6 reels nuevos de diciembre (replan tras el rechazo de las re-ediciones). Campaña de Navidad en correo, comunidades, blog y LinkedIn (26-nov) 1-dic: propuesta por aprobar del carrusel «Comenta MCP» (conector MCP)"
+ "nota_octubre": "28-sep-2026: se suman las piezas de octubre (1-2 oct del G1, lanzamiento del Tutor IA del Diplomado y carruseles/reels «acusación» que graba Gabriel). Cada una trae fecha, fecha_iso, estado y origen (el fichero de la matriz de donde sale). 29-sep-2026: se suman 16 piezas de los ángulos ganadores (8 de feed para Máster y Acero con el reparto 50/20/30, y 8 anuncios de Meta), origen angulos-ganadores-octubre.json. 30-sep-2026: se suma el lanzamiento del Cotizador de Honorarios (palabra COTIZA): reel Mar 13, historias Mar 13 y carrusel Jue 15, origen leadmagnet-cotiza-octubre.json. Historias diarias de octubre (oct-hist-MMDD, 18 jornadas; venta los jueves 15, 22 y 29). Feed extra (dato de deriva NEC-SE-DS, carrusel ACERO pandeo lateral-torsional) y 3 blogs de sábado (17, 24, 31). Comunidades (11), LinkedIn en 3 cuentas (12) y correos semanales a la lista propia (4). Historia del creador (Jue 8), estructura del carrusel de referencia de Juan Lombana. 5-oct-2026: el reel del tutor del Mié 7 queda aplazado (no se grabó) y en su lugar sale «Una IA no sabe cuándo no sabe» (oct-ia-no-sabe-reel, CTA GUIA), que no se promociona en historias; historias del Mar 6 y Mié 7 sin mención al reel; todas las historias a 4 frames como máximo. 6-oct-2026: Daniela viaja y no se graban videos nuevos hasta que vuelva. Testimonio de Acero al Mar 13 y reel de COTIZA al Mié 28 (intercambio), reel del ranking al Vie 23, post de clases grabadas al Mié 14 (Instagram y Facebook). Las historias de la semana 1 se corren un día (el Lun 5 no se subieron) y las del 13, 14, 23, 27 y 28 se ajustan a lo que de verdad sale ese día. 8-oct-2026: el Lun 19 sale el carrusel del workshop «Antes / ahora: Revit con IA» (oct-workshop-antes-ahora-carrusel, formato del post de AECODE del 7-oct, CTA WORKSHOP); el carrusel del ranking pasa a reserva y las historias del Lun 19 promocionan el workshop. 8-oct: 3 clips de clases reales de Vimeo para los sábados 10, 17 y 24 Matriz de noviembre 2026 fix público Máster reels adaptados de @lexmrbim 4 videos de valor pendientes de octubre (Drive de Dayana, 30-oct) 4 clips del workshop IA conectada a Revit (17-nov), borrador Matriz dic-2026/ene-2027 26-nov: 6 reels nuevos de diciembre (replan tras el rechazo de las re-ediciones). Campaña de Navidad en correo, comunidades, blog y LinkedIn (26-nov) 1-dic: propuesta por aprobar del carrusel «Comenta MCP» (conector MCP) 12-dic: reel del Copiloto (MCP) para el 21-dic"
 }
