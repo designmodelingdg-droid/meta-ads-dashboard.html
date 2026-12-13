@@ -11,3 +11,5 @@ Formato:
 ## No funciona
 
 ## Por probar
+
+- 2026-12-13 · Dayana: cuando el tema es un concepto nuevo para el público (p. ej. MCP), el gancho dice qué es («¿Qué es un MCP?») aunque `gancho.mjs` le dé menos puntaje. Un gancho de «Mito: …» se puede leer al revés y confunde. El puntaje ordena borradores; la claridad manda.
