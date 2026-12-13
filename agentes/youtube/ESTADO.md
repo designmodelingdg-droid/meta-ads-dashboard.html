@@ -35,3 +35,4 @@ propósito, por la decisión de Dayana de ir sin guardia:
 - 2026-12-13 · `sumar_piezas.py` queda en «ask» en `settings.json`: escribe en `guiones-completos.json`.
 
 - 13-dic · Dayana: Acero se queda en $225 (pauta y correo); colores = los del manual de marca (BRAND-KIT-DMA.md), y en video la paleta de video ya aprobada. Resuelto.
+- 13-dic · Action «YouTube · canal» (accion=videos) corrida con la API oficial: `matriz-viral/fuentes/youtube/videos.json` trae los últimos 50 videos (31-oct al 13-dic) con fecha confirmada, vistas, me gusta y comentarios. Canal: 15.100 suscriptores, 1.051 videos, 21,58 M vistas. Usar ese archivo como fuente de fechas y cifras; para más videos, correr la Action con un N mayor.
