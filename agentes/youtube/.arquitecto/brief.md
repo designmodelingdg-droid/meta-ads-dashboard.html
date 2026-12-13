@@ -1,5 +1,5 @@
 # Brief · agente de YouTube de Design Modeling Academy (DMA)
-Fase: entrevista · Actualizado: 2026-12-13 · Tipo: exprés
+Fase: entregado · Actualizado: 2026-12-13 · Tipo: exprés
 
 Exprés sin preguntas: Dayana (jefa de marketing) dio el «sí» por adelantado. Todo sale de los archivos del repo; lo
 que no estaba escrito va en «Supuse esto» o como `[FALTA: …]`.
@@ -50,4 +50,4 @@ que no estaba escrito va en «Supuse esto» o como `[FALTA: …]`.
 - Ninguno. Variable prevista: YOUTUBE_API_KEY (vacía en env.example). El repo ya tiene la Action «YouTube · canal» (`.github/workflows/youtube.yml` + `scripts/youtube_api.py`, OAuth del canal en secretos de GitHub).
 
 ## Revisión
-- (pendiente)
+- 2026-12-13 · la misma sesión, sin subagentes · NO PASA solo en los puntos 11 y 12 de la lista (guardia, yt-dlp, WebFetch y videos.csv con datos), a propósito por la decisión de Dayana de ir sin guardia; el resto PASA. Detalle en ESTADO.md.
