@@ -33,3 +33,5 @@ propósito, por la decisión de Dayana de ir sin guardia:
 - 2026-12-13 · El agente se armó con la entrevista de YouTube Architect (`.arquitecto/brief.md`), en modo exprés.
 - 2026-12-13 · Sin guardia (Dayana): el agente puede ver todo lo de YouTube. Se mantiene: no publicar, mandar ni gastar sin su «sí», y no pedir ni imprimir llaves.
 - 2026-12-13 · `sumar_piezas.py` queda en «ask» en `settings.json`: escribe en `guiones-completos.json`.
+
+- 13-dic · Dayana: Acero se queda en $225 (pauta y correo); colores = los del manual de marca (BRAND-KIT-DMA.md), y en video la paleta de video ya aprobada. Resuelto.

@@ -43,3 +43,5 @@ Fase: entregado · Actualizado: 2026-12-13 · Tipo: exprés
 
 ## Revisión
 - 2026-12-13 · la misma sesión, sin subagentes (lista de agents/revisor.md) · vuelta 1 NO PASA (memoria/voz.md:25, «DMA» parecía un campo sin rellenar) · vuelta 2 PASA. Pendientes en ESTADO.md.
+
+- 13-dic · Dayana: Acero se queda en $225 (pauta y correo); colores = los del manual de marca (BRAND-KIT-DMA.md), y en video la paleta de video ya aprobada. Resuelto.

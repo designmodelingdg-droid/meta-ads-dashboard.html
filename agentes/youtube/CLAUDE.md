@@ -121,7 +121,9 @@ repo (`../../`).
   que corre, aunque sea sin argumentos (no tiene `--help`): no lo lances para probar.
 - **Clases de Vimeo = material de shorts.** Las clases grabadas en Vimeo se cortan con la skill de usuario
   `clips-clases-vimeo`; los tramos que proponga la skill `shorts` llevan el id de la pieza de la matriz.
-- **Marca en miniaturas y gráficos:** navy #0D1E3A, cobre #D78631, naranja #E8893A; Bebas Neue (titulares) y
+- **Marca en miniaturas y gráficos:** la del manual (`matriz-viral/BRAND-KIT-DMA.md`): navy #003e5c, naranja #ca7520,
+  naranja claro #e8a04a (Dayana, 13-dic: «los de la marca de siempre»); en los videos, la paleta de video aprobada
+  (navy #0D1E3A, cobre #D78631, naranja #E8893A). Bebas Neue (titulares) y
   Montserrat (texto). 16:9, caras y texto en el 70 % central.
 
 ## Conectores

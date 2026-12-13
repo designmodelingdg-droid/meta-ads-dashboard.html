@@ -51,3 +51,5 @@ que no estaba escrito va en «Supuse esto» o como `[FALTA: …]`.
 
 ## Revisión
 - 2026-12-13 · la misma sesión, sin subagentes · NO PASA solo en los puntos 11 y 12 de la lista (guardia, yt-dlp, WebFetch y videos.csv con datos), a propósito por la decisión de Dayana de ir sin guardia; el resto PASA. Detalle en ESTADO.md.
+
+- 13-dic · Dayana: Acero se queda en $225 (pauta y correo); colores = los del manual de marca (BRAND-KIT-DMA.md), y en video la paleta de video ya aprobada. Resuelto.

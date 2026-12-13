@@ -30,4 +30,4 @@ Pilares:
 - Objeciones y testimonios: tiempo, dinero sin precio, certificado honesto, cursos que no sirvieron, y citas textuales de alumnos.
 
 ## Colores para láminas
-navy #0D1E3A · cobre #D78631 · naranja #E8893A · tipografías Bebas Neue (titulares) + Montserrat (texto)
+Manual de marca (`matriz-viral/BRAND-KIT-DMA.md`, Dayana 13-dic: «los de la marca de siempre»): navy #003e5c · navy profundo #001e30 · naranja #ca7520 · naranja claro #e8a04a. En los reels y videos se usa la paleta de video ya aprobada (navy #0D1E3A · cobre #D78631 · naranja #E8893A). Tipografías Bebas Neue (titulares) + Montserrat (texto)

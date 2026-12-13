@@ -29,3 +29,5 @@ Estado: agente instalado el 2026-12-13, sin guardia y conectado a la matriz del 
 - 2026-12-13 · El agente se armó con la entrevista de Instagram Architect (`.arquitecto/brief.md`), modo exprés, con el «sí» de Dayana dado de antemano.
 - 2026-12-13 · Sin guardia (Dayana: necesita ver todo de Instagram, YouTube y demás). Se mantiene: nada se publica, manda, programa ni gasta sin su «sí», y nunca se piden ni se imprimen llaves.
 - 2026-12-13 · La programación va por GoHighLevel con `programador-dma`; este agente no programa.
+
+- 13-dic · Dayana: Acero se queda en $225 (pauta y correo); colores = los del manual de marca (BRAND-KIT-DMA.md), y en video la paleta de video ya aprobada. Resuelto.

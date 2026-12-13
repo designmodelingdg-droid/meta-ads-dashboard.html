@@ -178,7 +178,7 @@ Meta por defecto: **$10,000** (confirmar con Dayana si cambia). Construirla
 sobre la base real del mes que cierra, por producto (Máster y Acero), con:
 cierres necesarios, ritmo semanal, mezcla de entrada, y leads disponibles según
 la pauta. Diapositiva de CLOSER y SETTER en dos columnas con metas semanales
-concretas. Regla del ticket de Acero: defender $199.99, promo $100 solo como
+concretas. Regla del ticket de Acero: defender $225, promo $100 solo como
 rescate.
 
 ## 7. La presentación (Gamma)

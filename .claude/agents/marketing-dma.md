@@ -227,7 +227,7 @@ Tres reglas que no se saltan:
 
 - **El precio del Máster ($2.699,99) no entra en ningún contenido, DM, anuncio
   ni app.** El Máster no se cotiza por chat: el objetivo de cualquier pieza sobre
-  él es **generar conversación**. El precio de ACERO ($499,99 → $199,99) sí puede
+  él es **generar conversación**. El precio de ACERO ($225) sí puede
   ir en correo a lista propia y en DM.
 - Solo cuentas y videos **públicos**.
 - **`fuentes/` no se edita nunca** — es el dato crudo, solo se lee.
@@ -297,7 +297,7 @@ Cosas que ya costaron una corrida. No repetirlas:
   conversación, nunca por precio en contenido. Su diferenciador real son las
   microcredenciales avaladas por Silicon Valley Futures Institute y la DMA
   Engineering Suite — ninguna Especialización las tiene.
-- **Producto de entrada:** Especialización ACERO — $499,99 → $199,99, 4 meses,
+- **Producto de entrada:** Especialización ACERO — $225, 4 meses,
   110-130 h, 100 % asincrónico, 4 certificaciones Autodesk. La cohorte **abre
   todos los meses**: la urgencia se juega con **cupos**, nunca con fecha límite.
 - **Prueba social:** página de testimonios y de acreditaciones. Se usan como
