@@ -1,0 +1,74 @@
+{
+  "mejor": "¿Ratio de 1,4? No subas el perfil: revisa los apoyos.",
+  "veredicto_mejor": "listo",
+  "umbral_listo": 72,
+  "pesos": {
+    "claridad": 15,
+    "concreto": 25,
+    "tension": 20,
+    "arranque": 15,
+    "destinatario": 10,
+    "curiosidad": 15
+  },
+  "ganchos": [
+    {
+      "texto": "¿Ratio de 1,4? No subas el perfil: revisa los apoyos.",
+      "puntaje": 79,
+      "veredicto": "listo",
+      "silabas": 22,
+      "senales": {
+        "claridad": 7.6,
+        "concreto": 7,
+        "tension": 5.8,
+        "arranque": 10,
+        "destinatario": 10,
+        "curiosidad": 9
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "pregunta-directa",
+      "senal_mas_baja": "tension",
+      "sugerencia": "Di qué se pierde, qué salió mal o qué va contra lo que se cree. Un «pero» o dos puntos ayudan al giro."
+    },
+    {
+      "texto": "Ratio de 1,4: 3 cosas antes de subir el perfil.",
+      "puntaje": 78,
+      "veredicto": "listo",
+      "silabas": 20,
+      "senales": {
+        "claridad": 8.8,
+        "concreto": 8.7,
+        "tension": 7.4,
+        "arranque": 10,
+        "destinatario": 4,
+        "curiosidad": 6
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "advertencia",
+      "senal_mas_baja": "destinatario",
+      "sugerencia": "Háblale a alguien («tu», «te») o cuéntalo en primera persona con lo que te pasó."
+    }
+  ],
+  "orden_patrones": [
+    "cifra-al-frente",
+    "antes-despues",
+    "cuenta-corta",
+    "error-propio",
+    "error-ajeno",
+    "por-poco",
+    "contra-consejo",
+    "mito",
+    "postura",
+    "en-medio",
+    "dialogo",
+    "objeto",
+    "pregunta-directa",
+    "pregunta-de-cliente",
+    "adivina",
+    "atajo",
+    "plantilla",
+    "advertencia"
+  ],
+  "avisos": []
+}

@@ -1,0 +1,95 @@
+{
+  "mejor": "Deja de subir el perfil por un ratio de 1,4: revisa primero los apoyos de tu modelo en Robot.",
+  "veredicto_mejor": "pulir",
+  "umbral_listo": 72,
+  "pesos": {
+    "claridad": 15,
+    "concreto": 25,
+    "tension": 20,
+    "arranque": 15,
+    "destinatario": 10,
+    "curiosidad": 15
+  },
+  "ganchos": [
+    {
+      "texto": "Deja de subir el perfil por un ratio de 1,4: revisa primero los apoyos de tu modelo en Robot.",
+      "puntaje": 71,
+      "veredicto": "pulir",
+      "silabas": 37,
+      "senales": {
+        "claridad": 0,
+        "concreto": 8.7,
+        "tension": 7.4,
+        "arranque": 10,
+        "destinatario": 10,
+        "curiosidad": 6
+      },
+      "rotas": [
+        "claridad"
+      ],
+      "frenos": [],
+      "patron": "contra-consejo",
+      "senal_mas_baja": "claridad",
+      "sugerencia": "Déjalo entre 8 y 18 sílabas: una idea y su dato. Corta subordinadas («que… que…»)."
+    },
+    {
+      "texto": "Tu modelo en Robot da ratios de 1,4… y no sabes si es la sección o los apoyos.",
+      "puntaje": 65,
+      "veredicto": "pulir",
+      "silabas": 31,
+      "senales": {
+        "claridad": 2.2,
+        "concreto": 8.7,
+        "tension": 3,
+        "arranque": 8.3,
+        "destinatario": 10,
+        "curiosidad": 7.5
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "otro",
+      "senal_mas_baja": "claridad",
+      "sugerencia": "Déjalo entre 8 y 18 sílabas: una idea y su dato. Corta subordinadas («que… que…»)."
+    },
+    {
+      "texto": "3 cosas del modelo que revisas antes de culpar a la sección por un ratio de 1,4.",
+      "puntaje": 63,
+      "veredicto": "pulir",
+      "silabas": 31,
+      "senales": {
+        "claridad": 2.2,
+        "concreto": 8.7,
+        "tension": 6.7,
+        "arranque": 10,
+        "destinatario": 4,
+        "curiosidad": 4
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "advertencia",
+      "senal_mas_baja": "claridad",
+      "sugerencia": "Déjalo entre 8 y 18 sílabas: una idea y su dato. Corta subordinadas («que… que…»)."
+    }
+  ],
+  "orden_patrones": [
+    "cifra-al-frente",
+    "antes-despues",
+    "cuenta-corta",
+    "error-propio",
+    "error-ajeno",
+    "por-poco",
+    "contra-consejo",
+    "mito",
+    "postura",
+    "en-medio",
+    "dialogo",
+    "objeto",
+    "pregunta-directa",
+    "pregunta-de-cliente",
+    "adivina",
+    "atajo",
+    "plantilla",
+    "advertencia"
+  ],
+  "avisos": []
+}
