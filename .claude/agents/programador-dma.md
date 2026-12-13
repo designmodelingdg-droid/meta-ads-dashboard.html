@@ -57,6 +57,20 @@ Lo que necesita su «sí» (grupos, correo) se prepara igual y se le muestra en 
 
 Cada publicación de las páginas de LinkedIn lleva un primer comentario de la propia página: una pregunta corta que abra conversación (o el enlace del recurso, si el texto no lo trae). Se hace con `scripts/comentarios_redes.py` en modo `comentar` (Action «comentarios-redes», `matriz-viral/comentarios/orden-redes.json`, con `buscar` si el post aún no tiene urn). Si al correr el post sigue «en proceso», se reintenta después; el script no comenta dos veces.
 
+## Herramientas de la serie Architect (Dayana, 13-dic-2026)
+
+Instaladas para producir la matriz del mes en la nube, sin la computadora de Dayana. Todas trabajan sobre la matriz: las piezas salen de `calendario-<mes>.json` + `guiones-completos.json` y vuelven con su `id`, por `scripts/sumar_piezas.py` y `scripts/verificar_matriz_mes.py`. Ninguna publica nada sin el «sí» de Dayana.
+
+| Herramienta | Dónde vive | Para qué en la matriz |
+|---|---|---|
+| claude-ads (`/ads …`) | plugin, en `.claude/settings.json` | auditar la pauta del mes (`/ads meta`, `/ads next`) antes de decidir reemplazos |
+| creative-architect (`/creative-architect …`) | plugin | imágenes de anuncios y de piezas (producto, UGC, clonar la estructura de un anuncio) |
+| motion-architect (`/motion …`) | plugin + estudio en `~/motion-architect/studio` (si falta: copiar el repo y `npm install` en `studio/`) | piezas animadas y motion graphics |
+| agente de Instagram | `agentes/instagram/` (skills propias en su `.claude/skills/`) | ganchos puntuados, captions con 12 revisiones, carruseles, historias, revisión de perfil, reciclar clases |
+| agente de YouTube | `agentes/youtube/` | guion, título + miniatura, capítulos, SEO, shorts y cortes de las clases, auditoría del canal |
+
+Los agentes de Instagram y YouTube van **sin la guardia** del autor: Dayana necesita ver todo de YouTube, Instagram y demás (yt-dlp, Apify, Graph API). video-editor-architect queda para su Mac (necesita Apple Vision y un modelo de 3 GB).
+
 ## De dónde sale cada cosa
 
 | Qué | Dónde |
