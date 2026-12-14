@@ -108,6 +108,9 @@ Estas ya no se discuten cada semana. Salieron de medir.
 
 ## Historial
 
+### 14-dic-2026 · Revisión semanal (7–13 dic)
+12 piezas y 7 comentarios (0,6 por pieza contra 14,3 la semana anterior). No salieron los dos reels animados de estructuras del plan (10 y 12-dic) y entraron 8 piezas fuera de plan. La promo de Navidad en el feed: 0 comentarios. Lección: una pieza al día y la del plan; el reel animado de estructuras con palabra es el que abre conversaciones.
+
 ### 7-dic-2026 · Revisión semanal (30 nov – 6 dic)
 
 **Los dos reels animados se llevan la semana:** «Esta zapata se está levantando de un lado…» (mié 2) sacó 8.080 vistas, 81 comentarios y 167 guardados, y «6 formas de unir una viga de acero a una columna» (jue 3), 5.719, 45 y 115. Son el 93 % de los comentarios y el 78 % de los guardados de la semana, en la primera semana del formato animado sin grabar. Las otras 8 piezas suman 10 comentarios: las 4 imágenes (autodiagnóstico, testimonio, cuantía y «Tu año en Revit»), 3 con 9.920 vistas, aunque los guiones cerraban con pregunta; y lo de NÚCLEO-IA, 0. Corrige la lección del 30-nov: el dolor de MEMORIA en una tabla de norma sacó 3, no 161; lo que ganó aquel día fue el recurso. Salió todo el plan (6 de 6, más la chuleta 4 y los shorts s1 y s5) y una pieza fuera del plan. La semana supera a noviembre en la media (13,6 comentarios por pieza contra 11,9), pero la mediana es 0. → recomendaciones #37, #38 y #39.
