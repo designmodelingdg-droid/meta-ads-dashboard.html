@@ -536,6 +536,9 @@ Todo reel o video que se programe en GoHighLevel lleva su portada en `media[0].t
 - Comunidades (WhatsApp y GHL) siempre activas con contenido interesante, no de venta: reels de Gabriel con novedades («esto es el futuro»), Proyecto del mes de alumnos, noticias del sector (Dayana, 9-dic-2026). Mismo texto en los 7 grupos de WhatsApp y en los 6 canales de GHL.
 - 9-dic-2026: los 7 posts de venta de Navidad del feed (IG + FB) quedaron en borrador. Los dos reels de venta (nav-feed-2 y nav-feed-3) pasaron a historias (12-dic 00:31Z y 18-dic 00:32Z). Los carruseles no se pasaron: su portada dice «desliza» y ya hay historias de Navidad esos días. NAVIDAD en OpenReply responde comentarios en cualquier post (matchAnyPost) pero no por DM.
 
+## Grupos de WhatsApp: una sola cosa por día (Dayana, 14-dic-2026)
+«Es una sola cosa por día, acuérdate.» A los 7 grupos sale como máximo UN mensaje nuestro por día (comunidades de la matriz, proyecto del mes, consultoría, promo…). Antes de cualquier envío a grupos se mira en GHL (comunidad 1, k0rXP4jfsl9vBs9d8RCe) si hoy ya salió algo; si salió, se pasa al siguiente día libre. *De dónde sale:* el 14-dic salió el video de Daniel con la promo de Navidad y la tarea de los chalets de León quiso mandar otro mensaje el mismo día.
+
 ## Revisar los grupos de WhatsApp siempre (Dayana, 9-dic-2026)
 «Deberías siempre hacer un chequeito de lo que responden por los grupos… para que me diga si me dijeron algo, si me mencionaron… Más que todos los de workshop.»
 - Se leen los 16 grupos de `config.py` (dma-sales-assistant) con `get-messages` de GHL, sin tocar la cola de `enviar-grupo`. Los mensajes de miembros llegan como «👤 Nombre (+tel)».
