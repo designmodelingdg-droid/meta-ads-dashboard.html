@@ -294,7 +294,39 @@ def responder():
     print(f"\nRespondidos {ok} de {len(lista)}")
 
 
+# ── privado: mensaje privado a quien comentó (respuesta privada de Meta) ────
+# Meta permite UNA respuesta privada por comentario y solo en los 7 días
+# siguientes al comentario. Va por el Messenger de la página (Facebook) o por
+# el Direct de @design_modeling_dg (Instagram), con el token de la página.
+def privado():
+    crudo = os.environ.get("RESPUESTAS") or "[]"
+    try:
+        lista = json.loads(crudo)
+    except ValueError as e:
+        sys.exit(f"RESPUESTAS no es JSON válido: {e}")
+    ptoken = token_pagina()
+    if not ptoken:
+        sys.exit("Sin token de página: no se puede mandar mensajes privados")
+    ok = 0
+    for r in lista:
+        red, cid, texto = r.get("red"), r.get("comment_id"), (r.get("texto") or "").strip()
+        if red not in ("instagram", "facebook") or not cid or not texto:
+            print("✖ Entrada incompleta, se salta:", json.dumps(r, ensure_ascii=False)[:120])
+            continue
+        emisor = IG_ID if red == "instagram" else PAGE_ID
+        d = _req(f"{emisor}/messages", "POST", ptoken,
+                 recipient=json.dumps({"comment_id": cid}),
+                 message=json.dumps({"text": texto}, ensure_ascii=False))
+        if "error" in d:
+            print("✖", red, cid, "→", d["error"], "(código", d.get("code"), ")")
+        else:
+            ok += 1
+            print("✔", red, cid, "→ mensaje privado", d.get("message_id") or d.get("id"))
+        time.sleep(2)
+    print(f"\nMensajes privados enviados {ok} de {len(lista)}")
+
+
 if __name__ == "__main__":
     if not TOKEN:
         sys.exit("Falta META_TOKEN")
-    responder() if MODO == "responder" else listar()
+    {"responder": responder, "privado": privado}.get(MODO, listar)()
