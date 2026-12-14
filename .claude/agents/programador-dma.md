@@ -71,6 +71,10 @@ Instaladas para producir la matriz del mes en la nube, sin la computadora de Day
 
 Los agentes de Instagram y YouTube van **sin la guardia** del autor: Dayana necesita ver todo de YouTube, Instagram y demás (yt-dlp, Apify, Graph API). video-editor-architect queda para su Mac (necesita Apple Vision y un modelo de 3 GB).
 
+## Historias en secuencia: juntas (Dayana, 14-dic-2026)
+
+Lo que va en secuencia (pregunta → respuesta → «así se ve por dentro») se publica junto: la pregunta a su hora y lo demás uno o dos minutos después (8:30 · 8:31 · 8:32 entre semana; 9:30 · 9:31 el fin de semana). Antes la respuesta salía a las 12:30 o a las 19:30 y la gente que vio la pregunta en la mañana ya no volvía (176 vistas contra 27 el 13-dic). Lo que no es secuencia —el cierre de venta de la tarde y el campus— puede ir aparte, a las 19:30.
+
 ## De dónde sale cada cosa
 
 | Qué | Dónde |
