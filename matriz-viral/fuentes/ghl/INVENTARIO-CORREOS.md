@@ -1,6 +1,6 @@
 # Inventario de correos — GoHighLevel
 
-Generado el 2026-12-14.
+Generado el 2026-12-15.
 
 **303 plantillas** en **48 carpetas**. 303 con contenido descargado, 0 fallidas, 0 sin enlace de vista previa.
 
