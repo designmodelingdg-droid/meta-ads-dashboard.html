@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copiloto DMA</title>
+<meta name="description" content="Claude trabajando dentro de tu Revit y tu AutoCAD. Te lo instala el Ing. Gabriel Pantoja en una sesión de 1 hora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;700;800;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#003e5c; --navy:#001e30; --naranja:#ca7520; --naranja-osc:#9a5512;
+  --papel:#f7f5f0; --linea:#e3ded3; --tinta:#14212b; --gris:#4d5a63; --blanco:#fff;
+  --r:14px; --sombra:0 18px 40px -18px rgba(0,30,48,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btn,.marca,.precio{font-family:Overpass,system-ui,sans-serif}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+section{padding:88px 0}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.12;font-weight:800;color:var(--navy);letter-spacing:-.01em;max-width:20ch}
+.lead{color:var(--gris);font-size:18px;max-width:58ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;text-decoration:none;font-weight:800;font-size:17px;padding:16px 26px;border-radius:999px;transition:transform .2s ease,background-color .2s ease;box-shadow:0 10px 24px -12px rgba(0,30,48,.6)}
+.btn:hover{transform:translateY(-2px);background:var(--azul)}
+.btn:focus-visible{outline:3px solid var(--naranja);outline-offset:3px}
+.btn svg{width:18px;height:18px}
+.link{font-weight:700;color:var(--azul);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--naranja);text-decoration-thickness:2px}
+
+/* barra */
+.barra{position:sticky;top:0;z-index:10;background:rgba(247,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.barra .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.marca{font-weight:900;color:var(--navy);font-size:18px;letter-spacing:.02em}
+.marca span{color:var(--naranja-osc)}
+.barra .btn{padding:10px 18px;font-size:15px}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,60px);line-height:1.04;font-weight:900;color:var(--navy);letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--naranja-osc)}
+.hero p{font-size:19px;color:var(--gris);margin:20px 0 30px;max-width:36ch}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.logos{display:flex;gap:14px;align-items:center;margin-top:34px;color:var(--gris);font-size:14px;font-weight:700}
+.logos b{font-family:Overpass,system-ui,sans-serif;color:var(--navy);background:#fff;border:1px solid var(--linea);padding:6px 12px;border-radius:8px}
+.pantalla{border-radius:var(--r);overflow:hidden;box-shadow:var(--sombra);border:1px solid var(--linea);background:#fff}
+
+/* a mano */
+.amano{background:#fff;border-block:1px solid var(--linea)}
+.amano .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.tachado{list-style:none;margin-top:6px}
+.tachado li{padding:18px 0;border-bottom:1px solid var(--linea);font-size:19px;font-weight:600;display:flex;gap:14px;align-items:baseline}
+.tachado li::before{content:"";flex:0 0 10px;height:10px;border-radius:2px;background:var(--naranja);transform:translateY(-2px)}
+.giro{margin-top:26px;font-size:20px;font-weight:700;color:var(--navy)}
+
+/* pico: demo */
+.pico{background:var(--navy);color:#fff;padding:120px 0 128px}
+.pico h2{color:#fff;max-width:24ch}
+.pico .lead{color:#c9d6de}
+.video{margin-top:44px;border-radius:18px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);border:1px solid rgba(255,255,255,.12);background:#000}
+.video video{width:100%;aspect-ratio:16/9;background:#000}
+
+/* que hace: zigzag */
+.zig{display:grid;gap:72px;margin-top:56px}
+.fila{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+.fila:nth-child(even){grid-template-columns:1fr 1.2fr}
+.fila:nth-child(even) .pantalla{order:2}
+.fila h3{font-size:26px;line-height:1.2;font-weight:800;color:var(--navy);margin-bottom:10px}
+.fila p{color:var(--gris)}
+.fila ul{margin:14px 0 0 18px;color:var(--gris)}
+.fila li{margin:6px 0}
+
+/* honestidad */
+.no{background:#fff;border:1px solid var(--linea);border-left:5px solid var(--naranja);border-radius:var(--r);padding:28px 30px;margin-top:72px;display:grid;grid-template-columns:auto 1fr;gap:10px 28px}
+.no h3{font-size:20px;font-weight:800;color:var(--navy);grid-column:1/-1}
+.no ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;grid-column:1/-1}
+.no li{color:var(--gris)}
+.no li b{display:block;color:var(--tinta)}
+
+/* oferta */
+.oferta .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.incluye{list-style:none;margin-top:26px}
+.incluye li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--linea)}
+.incluye svg{width:22px;height:22px;color:var(--naranja-osc);margin-top:3px}
+.incluye b{color:var(--navy)}
+.tarjeta{background:#fff;border-radius:20px;box-shadow:var(--sombra);border:1px solid var(--linea);padding:36px;position:sticky;top:92px}
+.tarjeta .etq{font-family:Overpass,system-ui,sans-serif;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--naranja-osc)}
+.precio{font-size:56px;font-weight:900;color:var(--navy);line-height:1;margin-top:10px}
+.precio small{font-size:20px;font-weight:700;color:var(--gris)}
+.mensual{margin-top:10px;color:var(--gris)}
+.mensual b{color:var(--navy)}
+.tarjeta .btn{width:100%;justify-content:center;margin-top:26px;font-size:18px;padding:18px}
+.garantia{margin-top:22px;padding-top:20px;border-top:1px dashed var(--linea);font-size:15px;color:var(--gris)}
+.garantia b{color:var(--navy)}
+.cubre{margin-top:18px;font-size:15px;color:var(--gris)}
+.cubre summary{cursor:pointer;font-weight:700;color:var(--azul)}
+.cubre ul{margin:10px 0 0 18px}
+
+/* gabriel */
+.gabriel{background:#fff;border-block:1px solid var(--linea)}
+.gabriel .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.gabriel img{border-radius:var(--r);box-shadow:var(--sombra);aspect-ratio:4/5;object-fit:cover;width:100%}
+.pasos{list-style:none;margin-top:28px;counter-reset:p}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:12px 0}
+.pasos li::before{content:counter(p);font-family:Overpass,system-ui,sans-serif;font-weight:900;font-size:18px;color:#fff;background:var(--azul);width:36px;height:36px;border-radius:50%;display:grid;place-items:center}
+.pasos b{color:var(--navy)}
+.horario{margin-top:16px;font-size:15px;color:var(--gris)}
+
+/* requisitos */
+.req{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:40px;border-top:2px solid var(--navy)}
+.req div{padding:22px 20px 22px 0}
+.req div+div{padding-left:20px;border-left:1px solid var(--linea)}
+.req b{font-family:Overpass,system-ui,sans-serif;font-size:18px;color:var(--navy);display:block;margin-bottom:6px}
+.req p{color:var(--gris);font-size:15px}
+.aviso{margin-top:22px;color:var(--gris)}
+
+/* faq */
+.faq{max-width:760px}
+.faq details{border-bottom:1px solid var(--linea)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-family:Overpass,system-ui,sans-serif;font-weight:800;font-size:19px;color:var(--navy);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:26px;color:var(--naranja-osc);transition:transform .2s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 20px;color:var(--gris)}
+
+/* cierre */
+.cierre{background:var(--navy);color:#fff;text-align:left}
+.cierre .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+.cierre h2{color:#fff;max-width:18ch}
+.cierre p{color:#c9d6de;margin-top:12px}
+.cierre .btn{background:#fff;color:var(--navy)}
+.cierre .btn:hover{background:#f0e6d8}
+.cierre .wa{display:block;margin-top:16px;color:#c9d6de;font-size:15px}
+footer{background:var(--navy);color:#8fa3b0;font-size:14px;padding:26px 0 40px;border-top:1px solid rgba(255,255,255,.1)}
+
+@media (max-width:900px){
+  section{padding:64px 0}
+  .hero{padding:32px 0 56px}
+  .hero .wrap,.amano .wrap,.fila,.fila:nth-child(even),.oferta .wrap,.gabriel .wrap{grid-template-columns:1fr;gap:28px}
+  .fila:nth-child(even) .pantalla{order:0}
+  .hero p{font-size:18px}
+  .pico{padding:72px 0 80px}
+  .no ul{grid-template-columns:1fr}
+  .tarjeta{position:static;padding:28px}
+  .req{grid-template-columns:1fr 1fr}
+  .req div,.req div+div{padding:18px 12px 18px 0;border-left:0;border-bottom:1px solid var(--linea)}
+  .gabriel img{max-width:360px;aspect-ratio:1/1}
+  .barra .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="barra">
+  <div class="wrap">
+    <div class="marca">COPILOTO <span>DMA</span></div>
+    <a class="btn js-comprar" href="#comprar">Quiero mi Copiloto</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Claude trabajando <em>dentro</em> de tu Revit y tu AutoCAD.</h1>
+      <p>Te lo dejamos instalado en una sesión de 1 hora con el Ing. Gabriel Pantoja.</p>
+      <div class="acciones">
+        <a class="btn" href="#comprar">Quiero mi Copiloto
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link" href="#demo">Ver el demo</a>
+      </div>
+      <div class="logos" aria-label="Programas compatibles"><b>Revit</b><b>AutoCAD</b><b>Claude</b></div>
+    </div>
+    <div class="pantalla">
+      <img src="img/revit-cubierta.jpg" width="974" height="962" alt="Claude crea la cubierta de una casa en Revit y la muestra en la vista 3D">
+    </div>
+  </div>
+</section>
+
+<section class="amano">
+  <div class="wrap">
+    <div>
+      <h2>Lo que hoy te come la tarde, hecho a mano.</h2>
+      <p class="giro">Con el Copiloto se lo pides a Claude en español, y lo hace dentro de tu programa.</p>
+    </div>
+    <ul class="tachado">
+      <li>Contar columnas, muros y puertas elemento por elemento.</li>
+      <li>Revisar parámetros uno por uno para encontrar el que está mal.</li>
+      <li>Armar tablas de puertas y ventanas para el plano.</li>
+      <li>Pasar a AutoCAD las zapatas que ya calculaste, con cotas y cuadro.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="pico" id="demo">
+  <div class="wrap">
+    <h2>Míralo modelar una casa en Revit y dibujar 12 zapatas en AutoCAD.</h2>
+    <p class="lead">Grabado en la PC de Gabriel, con el mismo Copiloto que te instalamos.</p>
+    <div class="video">
+      <video controls preload="none" playsinline poster="img/demo-poster.jpg">
+        <source src="img/demo-copiloto.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Qué hace en tu proyecto.</h2>
+    <div class="zig">
+      <div class="fila">
+        <div class="pantalla"><img src="img/revit-puertas-ventanas.jpg" width="1394" height="1002" alt="Casa en Revit con puertas y ventanas colocadas por Claude" loading="lazy"></div>
+        <div>
+          <h3>Modela en Revit lo repetitivo.</h3>
+          <p>Ejes, columnas, muros, losas, puertas, ventanas y cubierta, con las medidas que tú le das.</p>
+        </div>
+      </div>
+      <div class="fila">
+        <div class="pantalla"><img src="img/autocad-cuadro.jpg" width="1600" height="846" alt="Claude revisa el plano y resume cuántas zapatas, cotas y etiquetas hay" loading="lazy"></div>
+        <div>
+          <h3>Lee y audita tu modelo o tu plano.</h3>
+          <ul>
+            <li>Cuenta elementos y saca tablas de información.</li>
+            <li>Revisa parámetros y encuentra inconsistencias.</li>
+            <li>En AutoCAD lee capas, bloques, ejes y medidas.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="fila">
+        <div class="pantalla"><img src="img/autocad-zapatas.jpg" width="1238" height="974" alt="Zapatas dibujadas por Claude en AutoCAD sobre sus ejes" loading="lazy"></div>
+        <div>
+          <h3>Dibuja en AutoCAD desde tu tabla.</h3>
+          <p>Le pasas la tabla de zapatas que calculaste y las dibuja en su eje, con sus cotas y el cuadro de zapatas.</p>
+        </div>
+      </div>
+      <div class="fila">
+        <div class="pantalla"><img src="img/plan-permiso.jpg" width="1600" height="883" alt="Claude pide permiso antes de ejecutar el plan en Revit" loading="lazy"></div>
+        <div>
+          <h3>Antes de tocar nada, te muestra el plan.</h3>
+          <p>Te dice qué va a hacer, paso a paso, y espera tu «sí». Siempre trabaja en una copia de tu archivo, nunca en el original.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="no">
+      <h3>Lo que no hace, para que lo sepas antes de comprar</h3>
+      <ul>
+        <li><b>No calcula ni dimensiona.</b>El cálculo y el criterio son tuyos. Claude dibuja lo que tú ya calculaste.</li>
+        <li><b>No firma planos.</b>Lo que entrega es una propuesta que tú revisas.</li>
+        <li><b>No funciona en versiones LT.</b>Autodesk no deja conectar programas externos a Revit LT ni a AutoCAD LT.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="oferta" id="comprar">
+  <div class="wrap">
+    <div>
+      <h2>Qué incluye.</h2>
+      <ul class="incluye">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Instalación en tu PC con el Ing. Gabriel Pantoja.</b> Una sesión de 1 hora por Zoom, en Revit y en AutoCAD.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>Nuestras guías y skills de método.</b> Revisión de planos, auditoría de modelos, documentación, flujo estructural y coordinación BIM.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>7 días de soporte por WhatsApp</b> después de la instalación, de 10:00 a 16:00 (hora de Ecuador).</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span><b>El curso «Conecta la IA a tu Revit».</b> Para que entiendas cómo funciona y lo uses solo.</span></li>
+      </ul>
+    </div>
+    <aside class="tarjeta" aria-label="Precio">
+      <div class="etq">Copiloto DMA · Revit y AutoCAD</div>
+      <div class="precio">USD 226 <small>pago inicial</small></div>
+      <p class="mensual">Desde el segundo mes, <b>USD 19 al mes</b>. Lo cancelas cuando quieras.</p>
+      <a class="btn js-comprar" href="#comprar">Quiero mi Copiloto
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="garantia"><b>Garantía.</b> Si al terminar la sesión no quedó funcionando, te damos otra sesión gratis. Si tampoco funciona, te devolvemos el 100 % de tu dinero.</p>
+      <details class="cubre">
+        <summary>Qué cubre la mensualidad</summary>
+        <ul>
+          <li>Actualizar el conector cuando cambie Revit, AutoCAD o el MCP.</li>
+          <li>Las skills nuevas que vayamos sacando.</li>
+          <li>El canal de soporte.</li>
+          <li>20 % de descuento en nuestros cursos de criterio técnico.</li>
+        </ul>
+        <p style="margin-top:8px">No incluye sesiones en vivo. Si cancelas, lo instalado sigue funcionando, sin actualizaciones ni skills nuevas.</p>
+      </details>
+    </aside>
+  </div>
+</section>
+
+<section class="gabriel">
+  <div class="wrap">
+    <img src="img/gabriel.jpg" width="900" height="1200" alt="El Ing. Gabriel Pantoja en su escritorio, con Revit abierto en la pantalla" loading="lazy">
+    <div>
+      <h2>Te lo instala Gabriel, en tu PC.</h2>
+      <p class="lead">No te mandamos un manual. Gabriel se conecta contigo por Zoom, lo deja funcionando en tu Revit y tu AutoCAD, y lo prueban juntos con tu proyecto.</p>
+      <ol class="pasos">
+        <li><span><b>Pagas</b> y te llega un correo con tu acceso al curso y el enlace para agendar.</span></li>
+        <li><span><b>Agendas</b> tu sesión de instalación de 1 hora.</span></li>
+        <li><span><b>Lo instalan juntos</b> y lo pruebas en tu propio archivo.</span></li>
+        <li><span><b>Tienes 7 días de soporte</b> por WhatsApp para lo que salga.</span></li>
+      </ol>
+      <p class="horario">Horarios de instalación, hora de Ecuador: martes a jueves de 10:30 a 17:00, viernes de 10:00 a 14:00.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Antes de comprar, revisa tu equipo.</h2>
+    <div class="req">
+      <div><b>Revit o AutoCAD completo</b><p>Revit de 2022 a 2027, o AutoCAD completo. No sirven las versiones LT.</p></div>
+      <div><b>Windows 10 u 11</b><p>No funciona en Mac.</p></div>
+      <div><b>Cuenta de Claude de pago</b><p>Pro o Max. La contratas tú en claude.ai; no está incluida.</p></div>
+      <div><b>Internet y Zoom</b><p>Para la sesión de instalación.</p></div>
+    </div>
+    <p class="aviso">Si usas Mac o una versión LT, escríbenos y te lo decimos con honestidad: el Copiloto no va a funcionar en tu equipo y no te lo vendemos.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap faq">
+    <h2>Preguntas frecuentes.</h2>
+    <div style="margin-top:28px">
+      <details><summary>¿La IA me va a reemplazar?</summary><p>No. Hace lo repetitivo. El criterio, el cálculo y la firma siguen siendo del ingeniero.</p></details>
+      <details><summary>¿Es seguro para mis proyectos?</summary><p>Claude trabaja siempre en una copia del archivo y te pide aprobar el plan antes de hacer cambios. Tus archivos se quedan en tu PC.</p></details>
+      <details><summary>¿Funciona con ChatGPT?</summary><p>El Copiloto funciona con Claude, la inteligencia artificial de Anthropic.</p></details>
+      <details><summary>¿Necesito saber programar?</summary><p>No. Gabriel te deja todo instalado y tú le hablas a Claude en español.</p></details>
+      <details><summary>¿Y si no me funciona?</summary><p>Tienes 7 días de soporte. Si al terminar la sesión no quedó funcionando, te damos otra sesión gratis; si tampoco funciona, te devolvemos el 100 %. La garantía se pide por WhatsApp dentro de los 7 días siguientes a la sesión.</p></details>
+      <details><summary>¿Qué no cubre la garantía?</summary><p>Errores de Claude en un resultado (para eso está tu revisión), licencias de Autodesk, la suscripción de Claude y sus límites de uso, cambios en tu PC después de la sesión (eso lo atiende el soporte) y arrepentirse cuando ya quedó funcionando.</p></details>
+      <details><summary>¿Puedo cancelar la mensualidad?</summary><p>Sí, cuando quieras. Lo instalado sigue funcionando, sin actualizaciones ni skills nuevas.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="wrap">
+    <div>
+      <h2>Deja a Claude lo repetitivo. Tú te quedas con el criterio.</h2>
+      <p>USD 226 de pago inicial y USD 19 al mes desde el segundo mes.</p>
+    </div>
+    <div>
+      <a class="btn js-comprar" href="#comprar">Quiero mi Copiloto
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="wa js-wa" href="#">¿Tienes dudas? Escríbenos por WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Design Modeling DG · Copiloto DMA. Claude es un producto de Anthropic. Revit y AutoCAD son marcas de Autodesk.</div></footer>
+
+<script>
+/* Un solo lugar para cambiar el destino del pago.
+   Cuando esté la página de pago de GoHighLevel, pega su enlace en PAGO. */
+var PAGO = "";
+var WA = "https://wa.me/593984372010?text=" + encodeURIComponent("Hola, quiero comprar el Copiloto DMA para Revit y AutoCAD");
+var WA_DUDAS = "https://wa.me/593984372010?text=" + encodeURIComponent("Hola, tengo una pregunta sobre el Copiloto DMA");
+document.querySelectorAll('.js-comprar').forEach(function(a){
+  a.href = PAGO || WA; if(!PAGO){a.target="_blank";a.rel="noopener";}
+});
+document.querySelectorAll('.js-wa').forEach(function(a){a.href=WA_DUDAS;a.target="_blank";a.rel="noopener";});
+</script>
+</body>
+</html>
