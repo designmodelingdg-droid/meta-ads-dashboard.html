@@ -15,7 +15,6 @@ h1,h2,h3,.k{font-family:Overpass,system-ui,sans-serif}
 .portada h1{font-size:40pt;line-height:1.02;font-weight:900;margin-top:26mm;max-width:15ch}
 .portada h1 em{font-style:normal;color:#e8a04a}
 .portada p.sub{font-size:15pt;color:#c9d6de;margin-top:8mm;max-width:30ch}
-.portada img{position:absolute;left:18mm;right:18mm;bottom:40mm;width:174mm;border-radius:4mm;box-shadow:0 10mm 20mm -8mm rgba(0,0,0,.6)}
 .portada .chips{position:absolute;left:18mm;bottom:22mm;display:flex;gap:3mm}
 .chips b{font-family:Overpass;font-size:10pt;background:#fff;color:#001e30;padding:1.5mm 4mm;border-radius:2mm}
 .portada .pie{color:#8fa3b0;border-color:rgba(255,255,255,.15)}
@@ -54,15 +53,30 @@ h3{font-size:13pt;font-weight:800;color:#001e30;margin-bottom:1.5mm}
 .cta .wa{font-family:Overpass;font-weight:800;background:#001e30;color:#fff;padding:3mm 6mm;border-radius:20mm;font-size:11pt;white-space:nowrap}
 .faq h3{font-size:11.5pt;margin-top:3.5mm}
 .faq p{font-size:10pt;color:#4d5a63}
+
+.logo-dma{position:absolute;top:14mm;left:18mm;background:#fff;border-radius:3mm;padding:3mm 5mm}
+.logo-dma img{height:12mm;width:auto;display:block}
+.portada h1{margin-top:28mm;font-size:36pt}
+.portada .hero-img{position:absolute;left:18mm;right:18mm;bottom:62mm;width:174mm;height:100mm;object-fit:cover;object-position:center 40%;border-radius:4mm;box-shadow:0 10mm 20mm -8mm rgba(0,0,0,.6)}
+.portada .chips{position:absolute;left:18mm;bottom:50mm;display:flex;gap:3mm}
+.avales{position:absolute;left:0;right:0;bottom:0;background:#fff;padding:5mm 12mm 6mm;text-align:center}
+.avales .t{font-family:Overpass;font-weight:800;font-size:8pt;letter-spacing:.22em;color:#9a5512;text-transform:uppercase;margin-bottom:3mm}
+.avales .fila{display:flex;align-items:center;justify-content:space-between;gap:4mm}
+.avales .fila img{height:11mm;width:auto;max-width:30mm;object-fit:contain;position:static;box-shadow:none;border-radius:0}
+.avales .fila img:nth-child(1),.avales .fila img:nth-child(2){height:7.5mm}
+.avales.pag-fin{position:static;background:#fff;border:1px solid #e3ded3;border-radius:3mm;margin-top:7mm;padding:4mm 6mm}
+.pie .pie-logo{height:5mm;vertical-align:middle}
+.portada .pie{display:none}
 </style></head><body>
 
 <section class="pag portada">
-  <div class="marca">COPILOTO <span style="color:#e8a04a">DMA</span></div>
+  <div class="logo-dma"><img src="img/logos/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling DG"></div>
+  <div class="marca" style="position:absolute;top:18mm;right:18mm">COPILOTO <span style="color:#e8a04a">DMA</span></div>
   <h1>Claude trabajando <em>dentro</em> de tu Revit y tu AutoCAD.</h1>
   <p class="sub">Te lo dejamos instalado en una sesión de 1 hora con el Ing. Gabriel Pantoja.</p>
-  <img src="img/revit-puertas-ventanas.jpg" alt="">
+  <img class="hero-img" src="img/revit-puertas-ventanas.jpg" alt="">
   <div class="chips"><b>Revit</b><b>AutoCAD</b><b>Claude</b></div>
-  <div class="pie"><span>Design Modeling DG</span><span>Ficha del producto · 2026</span></div>
+  <div class="avales"><div class="t">Respaldado por</div><div class="fila"><img src="img/logos/6a04d173601d54df8246caa4.png" alt=""><img src="img/logos/6a04d1738c6475e185dfddb1.png" alt=""><img src="img/logos/6a04d2928c6475e185e02739.png" alt=""><img src="img/logos/6a04d1f0f7d455340c70e652.png" alt=""><img src="img/logos/6a04d23b51d5d92ddcacf917.png" alt=""><img src="img/logos/6a04d23b601d54df8246fbf8.webp" alt=""><img src="img/logos/6a04d23b601d54df8246fbf7.png" alt=""><img src="img/logos/6a04d23b8c6475e185e00d3e.png" alt=""></div></div>
 </section>
 
 <section class="pag">
@@ -79,7 +93,7 @@ h3{font-size:13pt;font-weight:800;color:#001e30;margin-bottom:1.5mm}
     <li><b>No firma planos.</b>Entrega una propuesta que tú revisas.</li>
     <li><b>No funciona en versiones LT.</b>Autodesk no lo permite.</li>
   </ul></div>
-  <div class="pie"><span>Copiloto DMA</span><span>2</span></div>
+  <div class="pie"><span><img class="pie-logo" src="img/logos/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling DG"> · Copiloto DMA</span><span>2</span></div>
 </section>
 
 <section class="pag">
@@ -102,7 +116,7 @@ h3{font-size:13pt;font-weight:800;color:#001e30;margin-bottom:1.5mm}
     <div><b>Cuenta de Claude de pago</b><p>Pro o Max. La contratas tú en claude.ai; no está incluida.</p></div>
     <div><b>Internet y Zoom</b><p>Para la sesión de instalación.</p></div>
   </div>
-  <div class="pie"><span>Copiloto DMA</span><span>3</span></div>
+  <div class="pie"><span><img class="pie-logo" src="img/logos/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling DG"> · Copiloto DMA</span><span>3</span></div>
 </section>
 
 <section class="pag">
@@ -124,7 +138,8 @@ h3{font-size:13pt;font-weight:800;color:#001e30;margin-bottom:1.5mm}
     <h3>¿Funciona con ChatGPT?</h3><p>El Copiloto funciona con Claude, la inteligencia artificial de Anthropic.</p>
     <h3>¿Qué no cubre la garantía?</h3><p>Errores de Claude en un resultado (para eso está tu revisión), licencias de Autodesk, la suscripción de Claude, cambios en tu PC después de la sesión y arrepentirse cuando ya quedó funcionando.</p>
   </div>
+  <div class="avales pag-fin"><div class="t">Respaldado por</div><div class="fila"><img src="img/logos/6a04d173601d54df8246caa4.png" alt=""><img src="img/logos/6a04d1738c6475e185dfddb1.png" alt=""><img src="img/logos/6a04d2928c6475e185e02739.png" alt=""><img src="img/logos/6a04d1f0f7d455340c70e652.png" alt=""><img src="img/logos/6a04d23b51d5d92ddcacf917.png" alt=""><img src="img/logos/6a04d23b601d54df8246fbf8.webp" alt=""><img src="img/logos/6a04d23b601d54df8246fbf7.png" alt=""><img src="img/logos/6a04d23b8c6475e185e00d3e.png" alt=""></div></div>
   <div class="cta"><div class="k">¿Listo para instalarlo? Escríbenos y te enviamos el enlace de pago.</div><span class="wa">WhatsApp +593 98 437 2010</span></div>
-  <div class="pie"><span>Design Modeling DG · Claude es un producto de Anthropic. Revit y AutoCAD son marcas de Autodesk.</span><span>4</span></div>
+  <div class="pie"><span><img class="pie-logo" src="img/logos/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling DG"> · Claude es un producto de Anthropic. Revit y AutoCAD son marcas de Autodesk.</span><span>4</span></div>
 </section>
 </body></html>
