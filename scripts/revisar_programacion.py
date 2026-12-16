@@ -95,7 +95,10 @@ def revisar(filas, media=False):
         if f['red'] == 'Instagram' and f['historia']:
             previos = [x for x in filas if x['dia'] == f['dia'] and not x['historia'] and x['red'] in ('Instagram', 'Facebook', 'Threads', 'LinkedIn Academy')
                        and datetime.timedelta(0) <= f['t'] - x['t'] <= datetime.timedelta(minutes=15)]
-            if f['t'].minute % 5 == 0 and f['t'].minute not in (0, 30) and not previos:
+            # Una historia que sigue a otra historia (la tanda diaria de 10:15) no anuncia un post.
+            en_tanda = any(x is not f and x['red'] == f['red'] and x['historia'] and x['dia'] == f['dia']
+                           and datetime.timedelta(0) < f['t'] - x['t'] <= datetime.timedelta(minutes=5) for x in filas)
+            if f['t'].minute % 5 == 0 and f['t'].minute not in (0, 30) and not previos and not en_tanda:
                 fallas['R3 · historia de anuncio sin su post justo antes'].append(corto(f))
     # R4, R5, R6
     vistos_txt = set()
