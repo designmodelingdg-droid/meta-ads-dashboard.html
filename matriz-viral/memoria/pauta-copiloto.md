@@ -62,7 +62,23 @@ Por qué se eligió cada conjunto que sigue vivo (1–15 dic):
   - volver de una al presupuesto anterior y aceptar 3–5 días algo más caros.
 - Los anuncios de una misma cuenta no se encarecen entre sí: en cada subasta Meta elige uno solo por cuenta. El Copiloto y Navidad comparten público, pero eso solo reparte la entrega.
 
-## 5. Lo que falta del Copiloto (al 15-dic)
+## 5. Lo que falta del Copiloto (actualizado el 15-dic, 20:30)
+
+Hecho, según Dayana el 15-dic: suscripción de la prueba cancelada; sin registro de compra duplicado; la oferta no aparece en el Campus (lo vuelve a mirar ella).
+
+Abierto:
+- **Términos y condiciones:** los revisa Dayana. Para ella son muy importantes.
+- **Cómo encontrar y escribir a los compradores** aunque no exista la etapa «INSCRITO COPILOTO»:
+  - La etapa solo sirve para ordenar el pipeline. Para escribirles hace falta una **etiqueta**.
+  - Propuesta: que la automatización del Copiloto agregue la etiqueta `copiloto-comprador` al contacto (lo hace el Claude del PC; la API de workflows da 403).
+  - Con esa etiqueta se arma una lista inteligente y se les manda WhatsApp o correo en bloque.
+  - Mientras tanto, se los encuentra en el pipeline: oportunidades «Copiloto DMA» en estado ganada.
+- **Cuando Gabriel termine los videos** (16 y 17-dic):
+  - Dayana avisa;
+  - se editan y se suben al curso en GHL;
+  - se hace una imagen de pauta nueva, «Comienza tu 2027 aprendiendo IA con Revit y Claude», y entra como anuncio nuevo del Copiloto.
+
+Lista anterior, del 15-dic a las 20:15:
 
 1. Gabriel graba el 16-dic (MCP 1–5 y L1–3) y el 17-dic (L4–L8). Después hay que editar y subir las lecciones al curso «Conecta la IA a tu Revit» en GHL. Hasta entonces, quien compre recibe el Copiloto y el curso llega cuando esté subido.
 2. Cosas manuales de GHL (Dayana o el Claude del PC):
