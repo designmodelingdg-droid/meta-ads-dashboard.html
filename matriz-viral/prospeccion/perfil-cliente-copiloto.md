@@ -22,3 +22,8 @@ Aquí no se guarda ningún lead: el repo es público. Las listas viven fuera (se
 **Prueba 2 (Quito, búsqueda corregida):** estudio de arquitectura · ingeniería estructural · oficina de ingeniería civil · cálculo estructural · arquitectos. Solo cuentan los que tienen web propia.
 
 **Pendiente de Dayana:** quién llama y en qué horario, y desde qué número (WhatsApp Business aparte, nunca el de ventas del bot).
+
+**Canal (Dayana, 16-dic):** WhatsApp, enviado a mano desde un WhatsApp Business aparte, de 3 a 4 por día. Los números fijos se llaman. Primer mensaje sin precio:
+> Hola, buen día. Soy Dayana, de Design Modeling DG, centro de formación autorizado por Autodesk aquí en Ecuador. {Lo que vimos de verdad en su ficha o su web}, y por eso les escribo: estamos instalando en oficinas de ingeniería y arquitectura una IA conectada directamente a Revit y AutoCAD. Se le pide en palabras que revise o arme el modelo (ejes, niveles, columnas, muros) y lo hace sobre el archivo real. ¿Les puedo mandar un video de 1 minuto para que vean cómo funciona?
+
+Si responden que sí, se les manda el video demo. Si preguntan el precio, se les da el de la landing y se les dice que hace falta licencia original.
