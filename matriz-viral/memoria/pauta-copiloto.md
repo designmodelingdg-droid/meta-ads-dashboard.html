@@ -1,0 +1,89 @@
+# Memoria de la pauta de diciembre 2026 · Copiloto + Navidad
+
+Lo lee el agente `pauta-diaria` antes de cada revisión, y cualquier sesión que toque la pauta.
+Repositorio público: aquí no van llaves, teléfonos, correos, ingresos ni datos de alumnos.
+Lo que deje de ser cierto se corrige aquí. Cada revisión diaria agrega una línea en la «Bitácora» del final.
+
+Cuenta: «Design Modeling DG – cuenta publicitaria», act_1159622151150228, USD, hora de Ecuador.
+Conector: Higgsfield `meta_ads_read` / `meta_ads_write` (presupuestos en centavos). Píxel 1753436978583321.
+
+---
+
+## 1. Qué decidió Dayana el 15-dic-2026 (vigente)
+
+- **Mandan el Copiloto y Navidad.** Máster y Acero quedan **encendidos al mínimo posible, no apagados**. Ella lo corrigió explícitamente: «no te dije que apagaras a 0 WhatsApp, te dije que lo dejaras al mínimo igual que el máster».
+- Hay que gastar menos: no se sube el gasto total sin su OK.
+- Acero formulario: pausado. Campaña de lead magnets: pausada desde el 11-dic (no se toca).
+- Navidad termina sola el 5-ene-2027 23:59.
+
+## 2. Estado de la cuenta al cerrar el 15-dic (20:15 Ecuador)
+
+| Campaña | Id | Conjuntos activos | $/día |
+|---|---|---|---|
+| 🧪[16DIC] COPILOTO DMA · landing vs WhatsApp | 120254367451550246 | WhatsApp 120254367453830246 ($6) · Landing «inicio de pago» 120254367664420246 ($4) | 10.00 |
+| 🎄[04DIC] NAVIDAD CURSOS $46.50 - VENTAS | 120254168618520246 | landing 120254168619330246 ($4) | 4.00 |
+| [11DIC] TEST NAVIDAD · landing vs WhatsApp | 120254304583100246 | WhatsApp Video A 120254304587750246 ($8; landing 120254304586790246 pausada) | 8.00 |
+| 🟡 [29SEPT] ACERO - WSP SMS | 120252973388030246 | solo MX 120252973388090246 ($2.01, el mínimo de WhatsApp); EC 120252973388070246 pausado | 2.01 |
+| 🔴] MÁSTER · FORM CALIFICACIÓN NUEVO | 120253437018630246 | solo EC/MX 120253437018360246 ($1); Resto 120253773935040246 y «1v2 largo» 120254234014370246 pausados | 1.00 |
+
+**Total: $25.01/día.** Del 16-dic al 5-ene (21 días) ≈ **$525**. Si el Copiloto se apaga al terminar la prueba de 7 días, ≈ **$385**.
+Gastado del 5 al 15-dic (11 días, Meta): **$463.92**.
+Ahorro posible extra si hace falta: Navidad WhatsApp volvió a $8 el 15-dic (antes $4); bajarlo a $4 ahorra ~$84 hasta el 5-ene.
+
+Por qué se eligió cada conjunto que sigue vivo (1–15 dic):
+- Acero MX: 160 conversaciones por $83 (≈ $0.52). EC: 148 por $90 (≈ $0.61).
+- Máster EC/MX: 58 leads por $166 (≈ $2.86). Fue el de más volumen. El «Resto» tuvo la única compra del mes (25 leads por $74). Si Dayana prefiere ese, se cambia.
+
+## 3. Copiloto: cómo está montada la prueba
+
+- Objetivo de ventas, presupuesto por conjunto (ABO).
+- Públicos semilla (con Advantage+ encendido):
+  - PP-LM-ACERO 120252803363220246
+  - PP-LM-MASTER 120252803370510246
+  - PP-INTERACCIÓN IG 90 d 120252803348210246 (sumado el 15-dic)
+- Países: US, MX, PA, CL, EC, GT, CR, SV, HN. Edad 23–65.
+- **WhatsApp** (CONVERSATIONS): 5 anuncios (videos A, B, C, D y una imagen), con un mensaje inicial prellenado por anuncio. Aprobados el 15-dic.
+- **Landing, conjunto nuevo** 120254367664420246: optimiza a InitiateCheckout, porque Meta no deja cambiar el evento de un conjunto ya publicado. Tiene los mismos 5 creativos: anuncios 120254367666070246, …666210246, …666330246, …666470246 y …666590246. Estaban en revisión el 15-dic.
+- El conjunto de landing viejo (120254367454080246, optimizado a Purchase) quedó **pausado** sin haber gastado nada. No se borró.
+- Los eventos están en la página: InitiateCheckout en /copiloto-dma-pago y Purchase en /copiloto-dma-gracias.
+- Los anuncios de landing llevan UTM con utm_campaign=copiloto-test.
+
+**Reglas de la prueba (7 días, del 16 al 22-dic):**
+- **No se toca nada en las primeras 72 h.**
+- **Día 4 (19-dic):** se pausa un anuncio si gastó ≥ $4 y tiene CTR < 0,8 %, o si cada conversación sale a más de $2,50. Si la frecuencia pasa de 3, se cambian los creativos.
+- **Día 7 (22-dic):** con 1 venta o más la prueba se pagó, y se sigue con los ganadores. Sin ventas pero con conversaciones baratas, se revisa el bot o la landing antes de culpar al anuncio. Si no hay ni ventas ni conversaciones, se apaga y se le avisa a Dayana.
+- **Cuánto se espera:** WhatsApp a $0,60–1 por conversación da unas 40–60 conversaciones en 7 días. Con que el bot cierre el 2 %, sale 1 venta y la prueba se paga sola.
+
+## 4. Aprendizaje (lo que se le dijo a Dayana)
+
+- Bajar el Máster de $18 a $1 y el Acero de $12 a $2 es un cambio grande y esos conjuntos vuelven a la fase de aprendizaje. El historial del píxel y de los anuncios no se pierde.
+- En enero hay dos caminos:
+  - subir de a poco, un 20–30 % cada 2–3 días;
+  - volver de una al presupuesto anterior y aceptar 3–5 días algo más caros.
+- Los anuncios de una misma cuenta no se encarecen entre sí: en cada subasta Meta elige uno solo por cuenta. El Copiloto y Navidad comparten público, pero eso solo reparte la entrega.
+
+## 5. Lo que falta del Copiloto (al 15-dic)
+
+1. Gabriel graba el 16-dic (MCP 1–5 y L1–3) y el 17-dic (L4–L8). Después hay que editar y subir las lecciones al curso «Conecta la IA a tu Revit» en GHL. Hasta entonces, quien compre recibe el Copiloto y el curso llega cuando esté subido.
+2. Cosas manuales de GHL (Dayana o el Claude del PC):
+   - cancelar la suscripción de la compra de prueba;
+   - crear la etapa «INSCRITO COPILOTO» y apuntar ahí la automatización;
+   - comprobar que la oferta interna no salga en el catálogo del Campus;
+   - poner los términos igual que en Naves PRO;
+   - en la primera venta real, mirar que la oportunidad quede «ganada» y no «abandonada»;
+   - revisar que los workflows OLYMPUS y PIXEL no manden un Purchase duplicado.
+3. Probar una vez desde un celular que el bot conteste bien el mensaje prellenado de un anuncio del Copiloto.
+4. Meta: que aprueben los 5 anuncios nuevos de la landing; revisar el día 4 (19-dic) y decidir el día 7 (22-dic).
+
+---
+
+## Bitácora
+
+- **15-dic-2026:**
+  - Se encendió el Copiloto.
+  - Se pausó Acero formulario.
+  - Acero WhatsApp se apagó por error y se volvió a encender al mínimo (solo MX, $2.01).
+  - Máster quedó en un solo conjunto a $1.
+  - Se sumó el público de Instagram de 90 días al Copiloto.
+  - La landing del Copiloto pasó a un conjunto nuevo optimizado a «inicio de pago».
+  - Se creó la revisión diaria de pauta.
