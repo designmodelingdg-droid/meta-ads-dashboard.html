@@ -682,3 +682,12 @@ Carpeta privada de Dayana (no compartir ni hacer pública): `00_Portafolio` (bro
 - Error corregido: el reel «¿Qué es un MCP?» publicado el 16-dic (v5) era la versión de pauta (cierre de WhatsApp), no la orgánica («comenta la palabra MCP»). Versión orgánica con música a 0,10 hecha como v6 (`reel-que-es-un-mcp-v6-organico.mp4`, en la carpeta de trabajo). Regla: antes de programar un orgánico, escuchar el cierre; si termina en WhatsApp es la de pauta.
 - Con el pedido de Dayana, el reel del Copiloto («Conectamos Claude a Revit y le dimos un plano de AutoCAD») pasó del lun 21-dic al **vie 18-dic**: 18:00 EC en IG, FB, Threads, TikTok y YouTube, y 16:00 EC en LinkedIn Academy. El reel de Acero «Más pernos por si acaso», que estaba el viernes, pasó al **lun 21-dic**: 10:00 EC en IG, FB y Threads, y 12:00 EC en TikTok y YouTube. Se usó `edit-post` con el cuerpo completo; sin `accountIds`, `type` y `media` da 422 y `thumbnail` no se acepta (la portada se mantiene sola).
 - Pauta: el mismo reel con un cierre de pauta («Te lo instalamos · COPILOTO · en tu Revit y tu AutoCAD, con una sesión 1 a 1 con el Ing. Gabriel Pantoja · Escríbenos por WhatsApp»), sin precio. Se creó como «Video E» en la campaña del Copiloto, en los conjuntos WHATSAPP y LANDING IC (los dos encendidos), con el mismo presupuesto. En Meta ya no se acepta `standard_enhancements`: las mejoras se desactivan una por una.
+
+## Conector MCP en WhatsApp (16-dic-2026)
+
+- El bot mandaba `https://mcp.dgdesignmodeling.com/mcp` y en el celular se abre un error. Al bot se le pasa
+  `https://mcp.dgdesignmodeling.com/conector` (página con la dirección y los pasos). La dirección `/mcp` solo se
+  pega dentro de Claude o ChatGPT.
+- Además, el servidor ya lleva a `/conector/gracias` a quien abre `/mcp` en el navegador (commit 7d412c9).
+- Vercel ya no despliega solo los push de esta rama (el último automático fue del 10-dic). Se publica con
+  `create_deployment` (gitSource de la rama y el sha) y se comprueba con curl en el dominio.
