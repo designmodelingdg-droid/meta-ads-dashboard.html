@@ -78,6 +78,9 @@ Abierto:
   - se editan y se suben al curso en GHL;
   - se hace una imagen de pauta nueva, «Comienza tu 2027 aprendiendo IA con Revit y Claude», y entra como anuncio nuevo del Copiloto.
 
+- **Ajustar el bot:** el 15-dic un interesado del Copiloto dijo que su AutoCAD es pirata. El bot le contestó bien que no se instala, pero un minuto después le escribió «Te corrijo: sí te lo podemos instalar». Hay que agregar una regla: sin licencia original no se vende ni se instala. Ya se le aclaró por WhatsApp, con su OK.
+- **16-dic:** dos alumnos esperan su acceso al nuevo Campus (Máster y soporte de contraseña). Se les prometió por WhatsApp que quedaba listo mañana.
+
 Lista anterior, del 15-dic a las 20:15:
 
 1. Gabriel graba el 16-dic (MCP 1–5 y L1–3) y el 17-dic (L4–L8). Después hay que editar y subir las lecciones al curso «Conecta la IA a tu Revit» en GHL. Hasta entonces, quien compre recibe el Copiloto y el curso llega cuando esté subido.
