@@ -22,8 +22,12 @@ TOPE_MAX = 1.00
 def http(url, data=None, method=None):
     req = urllib.request.Request(url, data=json.dumps(data).encode() if data is not None else None,
                                  method=method, headers={"Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return json.loads(r.read().decode() or "{}")
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        print(f"Apify HTTP {e.code}: {e.read().decode()[:400]}")
+        raise SystemExit(1)
 
 
 def gasto_mes():
@@ -61,8 +65,8 @@ def main():
         "locationQuery": p["lugar"],
         "maxCrawledPlacesPerSearch": n,
         "language": "es",
-        "scrapeContacts": False, "scrapePlaceDetailPage": False, "scrapeReviewsPersonalData": False,
-        "maxReviews": 0, "maxImages": 0, "maxQuestions": 0,
+        "scrapeContacts": False,
+        "maxReviews": 0, "maxImages": 0,
         "skipClosedPlaces": True,
     }
     tope_items = n * len(p["busquedas"])
