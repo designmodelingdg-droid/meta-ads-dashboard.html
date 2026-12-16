@@ -73,7 +73,7 @@ Hecho el 16-dic por el Claude del PC (Dayana lo confirmó):
 - Automatización «✅ Acceso Copiloto DMA» publicada: etiquetas `acceso-copiloto-dma` y `copiloto-comprador`, acceso al curso, oportunidad en OLYMPUS CURSOS LOWCOST › INSCRITO COPILOTO (226, ganada), correo de bienvenida y aviso a Gabriel y Dayana.
 - Etapa «INSCRITO COPILOTO» creada (quedó al final; Dayana la arrastra junto a INSCRITO OTRO).
 - Compra de prueba OK; el contacto lleva la etiqueta `prueba-copiloto`. Su oportunidad de 226 ganada **no es venta**: hay que borrarla o excluirla del cierre de mes.
-- «Comentario ZAPATA» pasó a borrador. COTIZA sigue publicada: decide Dayana si se borra solo el disparador de Instagram (OpenReply ya contesta COTIZA en IG).
+- «Comentario ZAPATA» pasó a borrador. COTIZA: Dayana borró solo el disparador de Instagram (16-dic); Facebook y TikTok siguen. OpenReply contesta COTIZA en IG.
 - Como la compra ya llega con valor, más adelante se podría optimizar por compras; se decide con los datos del 19 y 22-dic.
 
 Abierto:
