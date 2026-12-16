@@ -26,7 +26,9 @@ Conector: Higgsfield `meta_ads_read` / `meta_ads_write` (presupuestos en centavo
 | 🟡 [29SEPT] ACERO - WSP SMS | 120252973388030246 | solo MX 120252973388090246 ($2.01, el mínimo de WhatsApp); EC 120252973388070246 pausado | 2.01 |
 | 🔴] MÁSTER · FORM CALIFICACIÓN NUEVO | 120253437018630246 | solo EC/MX 120253437018360246 ($1); Resto 120253773935040246 y «1v2 largo» 120254234014370246 pausados | 1.00 |
 
-**Total: $25.01/día.** Del 16-dic al 5-ene (21 días) ≈ **$525**. Si el Copiloto se apaga al terminar la prueba de 7 días, ≈ **$385**.
+| [11DIC] LEAD MAGNETS · 6 posts (tráfico al perfil) | 120254310593750246 | ADVTG+ 120254310595840246 ($2), 6 posts que más funcionaron; encendida el 15-dic con OK de Dayana, termina sola el 18-dic 23:59 | 2.00 |
+
+**Total: $27.01/día hasta el 18-dic, después $25.01/día.** (La campaña de lead magnets la armó Fabián el 11-dic pero quedó en pausa sin gastar.) Del 16-dic al 5-ene (21 días) ≈ **$525**. Si el Copiloto se apaga al terminar la prueba de 7 días, ≈ **$385**.
 Gastado del 5 al 15-dic (11 días, Meta): **$463.92**.
 Ahorro posible extra si hace falta: Navidad WhatsApp volvió a $8 el 15-dic (antes $4); bajarlo a $4 ahorra ~$84 hasta el 5-ene.
 
