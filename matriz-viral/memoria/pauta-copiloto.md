@@ -108,3 +108,9 @@ Lista anterior, del 15-dic a las 20:15:
   - Se sumó el público de Instagram de 90 días al Copiloto.
   - La landing del Copiloto pasó a un conjunto nuevo optimizado a «inicio de pago».
   - Se creó la revisión diaria de pauta.
+- **16-dic-2026 (parte diario 1):**
+  - Sin cambios (Copiloto dentro de las primeras 72 h).
+  - Ayer el gasto total salió $40.49 porque los recortes se hicieron de noche; hoy ya corre con los presupuestos nuevos.
+  - Copiloto: 5 conversaciones de WhatsApp ayer con $1.10; hoy en la mañana, 14 visitas a la landing con $2.08 (el mejor es Video B zapatas).
+  - Los 5 anuncios de landing «inicio de pago» y los 6 de lead magnets ya están aprobados y activos.
+  - En el conjunto de WhatsApp, Video C y la imagen casi no reciben entrega todavía (Meta reparte solo); se mira el 19-dic.
