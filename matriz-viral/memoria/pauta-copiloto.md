@@ -64,9 +64,17 @@ Por qué se eligió cada conjunto que sigue vivo (1–15 dic):
   - volver de una al presupuesto anterior y aceptar 3–5 días algo más caros.
 - Los anuncios de una misma cuenta no se encarecen entre sí: en cada subasta Meta elige uno solo por cuenta. El Copiloto y Navidad comparten público, pero eso solo reparte la entrega.
 
-## 5. Lo que falta del Copiloto (actualizado el 15-dic, 20:30)
+## 5. Lo que falta del Copiloto (actualizado el 16-dic)
 
 Hecho, según Dayana el 15-dic: suscripción de la prueba cancelada; sin registro de compra duplicado; la oferta no aparece en el Campus (lo vuelve a mirar ella).
+
+Hecho el 16-dic por el Claude del PC (Dayana lo confirmó):
+- Embudo «Copiloto DMA · Pago» listo: landing, pago y gracias con píxel y pago en vivo; «Pago iniciado» y «Compra» con valor 226.
+- Automatización «✅ Acceso Copiloto DMA» publicada: etiquetas `acceso-copiloto-dma` y `copiloto-comprador`, acceso al curso, oportunidad en OLYMPUS CURSOS LOWCOST › INSCRITO COPILOTO (226, ganada), correo de bienvenida y aviso a Gabriel y Dayana.
+- Etapa «INSCRITO COPILOTO» creada (quedó al final; Dayana la arrastra junto a INSCRITO OTRO).
+- Compra de prueba OK; el contacto lleva la etiqueta `prueba-copiloto`. Su oportunidad de 226 ganada **no es venta**: hay que borrarla o excluirla del cierre de mes.
+- «Comentario ZAPATA» pasó a borrador. COTIZA sigue publicada: decide Dayana si se borra solo el disparador de Instagram (OpenReply ya contesta COTIZA en IG).
+- Como la compra ya llega con valor, más adelante se podría optimizar por compras; se decide con los datos del 19 y 22-dic.
 
 Abierto:
 - **Términos y condiciones:** los revisa Dayana. Para ella son muy importantes.
