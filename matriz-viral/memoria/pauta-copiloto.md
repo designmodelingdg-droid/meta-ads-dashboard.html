@@ -78,6 +78,11 @@ Hecho el 16-dic por el Claude del PC (Dayana lo confirmó):
 
 - 16-dic: el anuncio «COP · Video D · Revit en 1 hora · WHATSAPP» (120254367567860246) abría el chat con «Hola, quiero agendar la instalación del Copiloto», y el bot preguntaba si ya había pagado. Se le puso un creativo nuevo (1516095697119241) que abre con «Hola, quiero ver si el Copiloto funciona en mi Revit o AutoCAD». El texto del anuncio no cambió. Los otros 4 ya decían «quiero información del Copiloto…».
 
+- Decisiones de Dayana del 16-dic sobre el documento «Cómo mantener viva la conversación por WhatsApp»:
+  - **No se abren campañas optimizadas a «Leads» por ahora.** Primero se ve cómo va el Copiloto; la próxima campaña sí se monta así.
+  - **Hasta que el equipo vuelva de vacaciones, en cada conversación escribe solo el bot.**
+  - El saludo automático de Acero (video + «¿Tienes 5 minutos?») se cambia por el temario + una pregunta de opción. Lo hace el Claude del PC, porque la API no deja editar workflows.
+
 Abierto:
 - **Términos y condiciones:** los revisa Dayana. Para ella son muy importantes.
 - **Cómo encontrar y escribir a los compradores** aunque no exista la etapa «INSCRITO COPILOTO»:
