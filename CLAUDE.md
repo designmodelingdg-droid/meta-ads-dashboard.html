@@ -10,6 +10,22 @@ Regla general: **lo mecánico lo hace un programa; lo que pide criterio lo hace 
 hacer a mano una de estas tareas, se corre la herramienta y se lee solo su resumen. No hace falta
 leer el código. Ninguna sobrescribe ni borra originales.
 
+### Seguir el hilo (lo primero)
+
+- **Al empezar el día y antes de contestar cualquier pregunta sobre una pieza**, corre
+  `python3 herramientas/tablero.py`. Dice qué está hecho y sin programar, qué tiene versión de pauta y no está
+  en ninguna campaña, qué está en revisión y qué recordatorio se acerca. Lo que salga se le dice a Dayana sin
+  esperar a que pregunte.
+- **Cada pieza que se hace o se cambia se anota en `matriz-viral/memoria/piezas.json`**: sus versiones
+  (orgánico y pauta), dónde está programada y en qué campaña va. Si no está ahí, se pierde.
+  - Origen: el 16-dic-2026 el reel motion del Copiloto estaba hecho y no estaba programado ni en pauta, y
+    nadie lo dijo.
+- **Antes de programar o subir a pauta un video**, corre
+  `python3 herramientas/revisar_cierre.py VIDEO.mp4 --uso organico|pauta`. El orgánico tiene que pedir comentar
+  la palabra; la pauta tiene que mandar a WhatsApp. Si se para, se cambia de versión. Si el video no tiene voz,
+  mira `-cierre.jpg`.
+  - Origen: el 16-dic-2026 se publicó en orgánico la versión de pauta del reel «¿Qué es un MCP?».
+
 ### Video e imagen
 
 - **Antes de entregar o programar cualquier video**, corre

@@ -1,0 +1,85 @@
+{
+  "nota": "Tablero de piezas en curso. Lo lee herramientas/tablero.py. Cada pieza hecha o cambiada se anota aquí con su estado en orgánico y en pauta. Sin precios, ingresos, teléfonos ni correos: el repositorio es público.",
+  "piezas": [
+    {
+      "id": "reel-que-es-un-mcp",
+      "nombre": "Reel «¿Qué es un MCP?» (Gabriel a cámara)",
+      "versiones": {"organico": "v6 (cierra «comenta MCP», música 0.10)", "pauta": "v5 (cierra con WhatsApp del Copiloto)"},
+      "organico": {"estado": "publicado", "fecha": "2026-12-16", "redes": ["ig", "fb", "threads", "tiktok", "yt", "linkedin"], "nota": "Salió la v5 de pauta por error. Dayana decidió dejarlo así."},
+      "pauta": {"estado": "no va"},
+      "pendientes": []
+    },
+    {
+      "id": "reel-copiloto-motion",
+      "nombre": "Reel motion «Conectamos Claude a Revit y le dimos un plano de AutoCAD»",
+      "versiones": {"organico": "v4 (comenta MCP + «ya disponible»), 4x5-v4 para LinkedIn", "pauta": "pauta-v2 (te lo instalamos + WhatsApp)"},
+      "organico": {"estado": "programado", "fecha": "2026-12-18", "redes": ["ig", "fb", "threads", "tiktok", "yt", "linkedin"]},
+      "pauta": {"estado": "en revisión", "anuncios": "Video E en la campaña del Copiloto (WhatsApp y landing IC)", "desde": "2026-12-16"},
+      "pendientes": [
+        "Confirmar que Meta aprobó el Video E",
+        "TikTok aún tiene el video viejo («muy pronto»): Dayana debe subir la v4 a la biblioteca de GHL"
+      ]
+    },
+    {
+      "id": "pautas-copiloto-a-d",
+      "nombre": "Pautas del Copiloto A (columnas), B (zapatas), C (la IA no firma), D (Revit en 1 hora) e Imagen",
+      "organico": {"estado": "no va"},
+      "pauta": {"estado": "activa", "anuncios": "campaña del Copiloto", "desde": "2026-12-16"},
+      "pendientes": ["Corte del día 4: 19-dic", "Decisión de la campaña: 22-dic"]
+    },
+    {
+      "id": "demo-copiloto",
+      "nombre": "Demo del Copiloto (vertical 9:16 y YouTube 16:9)",
+      "versiones": {"organico": "vertical para historias y WhatsApp; horizontal para YouTube", "pauta": "la misma, cierra «escríbenos por WhatsApp»"},
+      "organico": {"estado": "uso directo", "nota": "Se manda a empresas por WhatsApp, de tú a tú, cuando responden."},
+      "pauta": {"estado": "no va"},
+      "pendientes": []
+    },
+    {
+      "id": "reel-acero-pernos",
+      "nombre": "Reel Acero «Más pernos por si acaso»",
+      "organico": {"estado": "programado", "fecha": "2026-12-21", "redes": ["ig", "fb", "threads", "tiktok", "yt"], "nota": "Se movió del 18 al 21 para dejarle el viernes al Copiloto."},
+      "pauta": {"estado": "no va"},
+      "pendientes": ["Revisar el audio antes de que salga (tarea programada 18-dic)"]
+    },
+    {
+      "id": "video-mcp-gratis",
+      "nombre": "Video «El MCP es gratis»",
+      "organico": {"estado": "enviado", "fecha": "2026-12-16", "redes": ["linkedin", "comunidades", "grupos de WhatsApp"]},
+      "pauta": {"estado": "no va"},
+      "pendientes": []
+    },
+    {
+      "id": "video-daniel",
+      "nombre": "Video de Daniel",
+      "organico": {"estado": "a medias", "nota": "Falta TikTok y YouTube, más correo, blog y comunidades."},
+      "pauta": {"estado": "no va"},
+      "pendientes": ["Programar en TikTok y YouTube", "Correo, blog y comunidades"]
+    },
+    {
+      "id": "post-universidades-curso",
+      "nombre": "Post del curso con la universidad",
+      "organico": {"estado": "sin hacer"},
+      "pauta": {"estado": "no va"},
+      "pendientes": ["Hacer y programar el post"]
+    },
+    {
+      "id": "post-proyectos-uees",
+      "nombre": "Post proyectos de estudiantes del seminario UEES + Proyecto del mes",
+      "organico": {"estado": "sin hacer"},
+      "pauta": {"estado": "no va"},
+      "pendientes": ["Hacer y programar el post"]
+    },
+    {
+      "id": "convenios-universidades-ecuador",
+      "nombre": "Correos para ofrecer convenio a universidades de Ecuador",
+      "organico": {"estado": "recordatorio", "fecha": "2027-01-05"},
+      "pauta": {"estado": "no va"},
+      "pendientes": [
+        "Investigar universidades de todo Ecuador (empezar por Quito) con carreras de ingeniería civil y arquitectura",
+        "Conseguir correos de admisiones y convenios solo de sus sitios oficiales",
+        "Escribir y programar los correos: Doctrina Qualitas, ATC de Autodesk, programas y certificaciones de IA, convenio ya hecho con la UEES"
+      ]
+    }
+  ]
+}
