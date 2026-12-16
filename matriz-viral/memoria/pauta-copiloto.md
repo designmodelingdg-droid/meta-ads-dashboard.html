@@ -76,6 +76,8 @@ Hecho el 16-dic por el Claude del PC (Dayana lo confirmó):
 - «Comentario ZAPATA» pasó a borrador. COTIZA: Dayana borró solo el disparador de Instagram (16-dic); Facebook y TikTok siguen. OpenReply contesta COTIZA en IG.
 - Como la compra ya llega con valor, más adelante se podría optimizar por compras; se decide con los datos del 19 y 22-dic.
 
+- 16-dic: el anuncio «COP · Video D · Revit en 1 hora · WHATSAPP» (120254367567860246) abría el chat con «Hola, quiero agendar la instalación del Copiloto», y el bot preguntaba si ya había pagado. Se le puso un creativo nuevo (1516095697119241) que abre con «Hola, quiero ver si el Copiloto funciona en mi Revit o AutoCAD». El texto del anuncio no cambió. Los otros 4 ya decían «quiero información del Copiloto…».
+
 Abierto:
 - **Términos y condiciones:** los revisa Dayana. Para ella son muy importantes.
 - **Cómo encontrar y escribir a los compradores** aunque no exista la etapa «INSCRITO COPILOTO»:
