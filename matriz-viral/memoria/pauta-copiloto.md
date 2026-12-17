@@ -90,7 +90,7 @@ Abierto:
   - Propuesta: que la automatización del Copiloto agregue la etiqueta `copiloto-comprador` al contacto (lo hace el Claude del PC; la API de workflows da 403).
   - Con esa etiqueta se arma una lista inteligente y se les manda WhatsApp o correo en bloque.
   - Mientras tanto, se los encuentra en el pipeline: oportunidades «Copiloto DMA» en estado ganada.
-- **Cuando Gabriel termine los videos** (16 y 17-dic):
+- **Cuando Gabriel termine los videos** (todos el miércoles 23-dic; antes eran el 16 y 17-dic, se movió porque Gabriel se enfermó):
   - Dayana avisa;
   - se editan y se suben al curso en GHL;
   - se hace una imagen de pauta nueva, «Comienza tu 2027 aprendiendo IA con Revit y Claude», y entra como anuncio nuevo del Copiloto.
@@ -100,7 +100,7 @@ Abierto:
 
 Lista anterior, del 15-dic a las 20:15:
 
-1. Gabriel graba el 16-dic (MCP 1–5 y L1–3) y el 17-dic (L4–L8). Después hay que editar y subir las lecciones al curso «Conecta la IA a tu Revit» en GHL. Hasta entonces, quien compre recibe el Copiloto y el curso llega cuando esté subido.
+1. Gabriel graba todo el curso (MCP 1–5 y L1–L8) el miércoles 23-dic (Dayana, 17-dic: se enfermó; antes era 16 y 17-dic). Después hay que editar y subir las lecciones al curso «Conecta la IA a tu Revit» en GHL. Hasta entonces, quien compre recibe el Copiloto y el curso llega cuando esté subido.
 2. Cosas manuales de GHL (Dayana o el Claude del PC):
    - cancelar la suscripción de la compra de prueba;
    - crear la etapa «INSCRITO COPILOTO» y apuntar ahí la automatización;
