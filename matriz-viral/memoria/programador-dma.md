@@ -691,3 +691,5 @@ Carpeta privada de Dayana (no compartir ni hacer pública): `00_Portafolio` (bro
 - Además, el servidor ya lleva a `/conector/gracias` a quien abre `/mcp` en el navegador (commit 7d412c9).
 - Vercel ya no despliega solo los push de esta rama (el último automático fue del 10-dic). Se publica con
   `create_deployment` (gitSource de la rama y el sha) y se comprueba con curl en el dominio.
+
+- 17-dic-2026: Dayana confirma que el 16-dic apagó en GoHighLevel el disparador de comentarios de COTIZA y el workflow «✅ Comentario ZAPATA - Calculadora de Zapatas». COTIZA y ZAPATA quedan solo en OpenReply; el recordatorio se quitó de la tarea diaria.
