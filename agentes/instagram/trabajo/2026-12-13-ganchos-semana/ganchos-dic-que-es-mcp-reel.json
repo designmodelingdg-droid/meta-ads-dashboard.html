@@ -1,0 +1,93 @@
+{
+  "mejor": "Mito: la IA ya ve tu modelo de Revit. Sin un conector, te responde de memoria.",
+  "veredicto_mejor": "listo",
+  "umbral_listo": 72,
+  "pesos": {
+    "claridad": 15,
+    "concreto": 25,
+    "tension": 20,
+    "arranque": 15,
+    "destinatario": 10,
+    "curiosidad": 15
+  },
+  "ganchos": [
+    {
+      "texto": "Mito: la IA ya ve tu modelo de Revit. Sin un conector, te responde de memoria.",
+      "puntaje": 77,
+      "veredicto": "listo",
+      "silabas": 26,
+      "senales": {
+        "claridad": 5.2,
+        "concreto": 7,
+        "tension": 8.6,
+        "arranque": 10,
+        "destinatario": 10,
+        "curiosidad": 6
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "mito",
+      "senal_mas_baja": "claridad",
+      "sugerencia": "Déjalo entre 8 y 18 sílabas: una idea y su dato. Corta subordinadas («que… que…»)."
+    },
+    {
+      "texto": "¿Por qué la IA te responde de memoria cuando le preguntas por tu modelo de Revit?",
+      "puntaje": 69,
+      "veredicto": "pulir",
+      "silabas": 26,
+      "senales": {
+        "claridad": 5.2,
+        "concreto": 7,
+        "tension": 3,
+        "arranque": 10,
+        "destinatario": 10,
+        "curiosidad": 8.5
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "pregunta-directa",
+      "senal_mas_baja": "tension",
+      "sugerencia": "Di qué se pierde, qué salió mal o qué va contra lo que se cree. Un «pero» o dos puntos ayudan al giro."
+    },
+    {
+      "texto": "Le preguntas a la IA por tu proyecto y te responde de memoria. No ve tu modelo.",
+      "puntaje": 42,
+      "veredicto": "rehacer",
+      "silabas": 27,
+      "senales": {
+        "claridad": 4.6,
+        "concreto": 3,
+        "tension": 3,
+        "arranque": 3.5,
+        "destinatario": 10,
+        "curiosidad": 4
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "otro",
+      "senal_mas_baja": "concreto",
+      "sugerencia": "Pon un número, un nombre o una cantidad real: «3 clientes», «12,500 pesos», «en 2 semanas»."
+    }
+  ],
+  "orden_patrones": [
+    "cifra-al-frente",
+    "antes-despues",
+    "cuenta-corta",
+    "error-propio",
+    "error-ajeno",
+    "por-poco",
+    "contra-consejo",
+    "mito",
+    "postura",
+    "en-medio",
+    "dialogo",
+    "objeto",
+    "pregunta-directa",
+    "pregunta-de-cliente",
+    "adivina",
+    "atajo",
+    "plantilla",
+    "advertencia"
+  ],
+  "avisos": []
+}

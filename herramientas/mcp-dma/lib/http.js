@@ -42,6 +42,13 @@ function errorJsonRpc(res, status, mensaje) {
 export async function manejarMcp(req, res) {
   cors(res);
   if (req.method === 'OPTIONS') { res.statusCode = 204; res.end(); return; }
+  if (req.method === 'GET' && /text\/html/.test(req.headers.accept || '')) {
+    // Alguien abrió la dirección en el navegador (p. ej. desde WhatsApp): se le lleva a la página con los pasos.
+    res.statusCode = 302;
+    res.setHeader('Location', '/conector/gracias');
+    res.end();
+    return;
+  }
   if (req.method !== 'POST') {
     // Sin estado: no hay flujo SSE que abrir con GET ni sesión que cerrar con DELETE.
     res.setHeader('Allow', 'POST, OPTIONS');

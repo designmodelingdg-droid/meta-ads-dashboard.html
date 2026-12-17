@@ -1,0 +1,27 @@
+name: Prospección Google Maps (Apify)
+
+# Corre cuando cambia matriz-viral/pedidos/apify-maps.json. Tope duro de gasto
+# en el pedido (máximo $1). No guarda leads en el repo (es público).
+
+on:
+  push:
+    paths:
+      - matriz-viral/pedidos/apify-maps.json
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apify-maps-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python3 scripts/apify_maps.py matriz-viral/pedidos/apify-maps.json

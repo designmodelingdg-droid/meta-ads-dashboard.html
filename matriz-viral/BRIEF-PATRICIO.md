@@ -944,3 +944,42 @@ Medianas: 2.200 vistas, 0 comentarios y 5 guardados (noviembre: 1.685 / 2 / 5). 
 - **Sáb 12-dic, `dic-combinaciones-no-se-mezclan`:** que vuelva a ser reel animado de pizarra, su formato antes del cambio del 30-nov. Es un problema de estructuras con MEMORIA, como los dos ganadores. Hay 5 días para animarlo; si no llega, mejor que salga como imagen antes que dejar el día vacío.
 - **Sáb 19-dic, `dic-deflexiones-l360-carrusel` (ACERO):** pasarlo de carrusel a reel animado isométrico, como el de las 6 uniones, con el reto en forma de número («¿con qué límite revisas tú: 1, 2 o 3?»). Hay 12 días.
 - Mirar el mar 8-dic (`dic-revit-3-origenes-vinculo-reel`): es el primer reel animado sobre un tema BIM y no de estructuras. Si conversa, el formato sirve para el Máster; si sale en cero como el resto de NÚCLEO-IA, el problema es el tema y no el formato.
+
+## Actualización 2026-12-14 · semana 7–13 dic: 12 piezas, 7 comentarios — se cambió el plan y salieron sin reel animado
+
+Datos: Graph API (Action «Métricas semanales» lanzada hoy 14-dic), publicaciones de GHL, embudos de GHL de 7 días. Las piezas tienen entre 1 y 7 días; la del 12-dic (Copiloto) y la del 13-dic, menos de 48 h. Facebook: la API solo da vistas de video (3–5 por reel) y no de imágenes. Fechas en hora de Ecuador.
+
+| Periodo | Piezas | Vistas/pieza IG | Comentarios/pieza | Guardados/pieza |
+|---|---|---|---|---|
+| Noviembre (referencia) | 38 | 2.804 | 11,1 | 13,8 |
+| 30 nov – 6 dic | 10 | 3.137 | 14,3 | 38,1 |
+| **7 – 13 dic** | **12** | **1.374** | **0,6** | **5,3** |
+
+| Fecha | Pieza | Formato | Vistas IG | Coment. | Guard. | ¿Del plan? |
+|---|---|---|---|---|---|---|
+| Vie 11 | «¿Cada cuánto va un estribo en una columna?» ACI 318-19 | post | **2.888** | 2 IG + 2 FB | **18** | No (el plan era nav-que-incluye) |
+| Mié 9 | Proyecto del mes: Daniel, edificio de acero | post | 2.260 | 2 | 7 | No |
+| Mar 8 | Revit: 3 orígenes del vínculo (NIVEL) | reel animado | 2.226 | 0 | 17 | Sí |
+| Dom 13 | Honorarios: «perdiste plata en la tercera ronda» (COTIZA) | carrusel | 2.129 | **3** | 8 | Sí |
+| Sáb 12 | «Te devolvieron la memoria…» (MEMORIA) | post | 2.108 | 0 | 2 | No: mismo texto del 5-dic; el plan era el reel de combinaciones |
+| Mié 9 | Los 40 cursos de la promo (NAVIDAD) | carrusel | 1.167 | 0 | 2 | Sí |
+| Jue 10 | Noticia Snaptrude | reel | 948 | 0 | 9 | No (el plan era dic-selfie-chatgpt-firma, MEMORIA) |
+| Lun 7 | ChatGPT + pyRevit | reel | 711 | 0 | 0 | No (2.º reel del día) |
+| Lun 7 | «En enero te van a pedir…» lanzamiento Navidad | reel | 674 | 0 | 0 | Sí |
+| Mar 8 (19:08) | «Me voy de vacaciones» humor Navidad | reel | 665 | 0 | 0 | No |
+| Mié 9 (18:10) | IA + Revit 3 pasos (pieza de noviembre) | reel | 555 | 0 | 0 | No |
+| Sáb 12 | Copiloto: Claude + Revit (MCP) | reel | 156 | 0 | 1 | No (adelantado) |
+
+**Lecciones**
+1. **Sin reel animado de estructuras, no hay comentarios.** La semana pasada la zapata y las uniones sacaron 134 de 143 comentarios. Esta semana no salió ninguno de los dos reels animados de estructuras del plan (selfie-ChatGPT-firma del 10 y combinaciones del 12, los dos con MEMORIA); las combinaciones salieron solo en TikTok, donde sí pidieron «Memoria». Resultado: 7 comentarios en Instagram (y 2 en Facebook) en 12 piezas. Confirma la lección 1 del 7-dic por la vía contraria.
+2. **Publicar más no da más.** Se publicaron 12 piezas en 7 días (dos el lun 7 y cuatro el mié 9 contando la noche del mar 8). Los 5 reels que entraron fuera de plan (ChatGPT+pyRevit, humor de vacaciones, IA+Revit de noviembre, Snaptrude y Copiloto) promedian 607 vistas y 0 comentarios. Las dos imágenes fuera de plan sí rindieron (estribos y Daniel), porque son un dato de cálculo y un alumno. La regla de una pieza de feed al día existe por esto.
+3. **La promo de Navidad no conversa en el feed.** Lanzamiento, 40 cursos y humor de vacaciones: 2.506 vistas y 0 comentarios entre los tres, y 0 ventas en la semana. Lo único que pidió algo y lo obtuvo fue la pieza técnica con palabra (honorarios, estribos). La venta tiene que entrar por la conversación que abren las piezas técnicas (el DM) y por los grupos, no por posts de oferta.
+4. **NIVEL sigue llenando el bot (49 contactos nuevos en 7 días, 4 accesos)** sin que el feed lo pida: viene de pauta o historias, no del orgánico. ACERO 2 accesos, ZAPATA 3 al bot, MEMORIA 1, COTIZA 0 (el carrusel tiene menos de 24 h).
+5. **Repetir una pieza no rinde.** «Te devolvieron la memoria» salió el 5-dic (3.600 vistas, 3 comentarios) y otra vez el 12-dic: 2.108 y 0.
+
+**Plan contra lo publicado (feed, grupo 1):** de las 7 piezas del plan salieron 4 en su día (lanzamiento, Revit orígenes, 40 cursos, honorarios). No salieron 3: selfie-ChatGPT-firma (10), nav-que-incluye (11) y combinaciones (12, solo TikTok). En su lugar y además salieron 8 piezas fuera de plan. No es falta de producción: es que se cambió el plan al programar.
+
+**Propuesta (solo propuesta: el calendario no se ha tocado)**
+- Del 15 al 20-dic, una sola pieza de feed por día y la del plan: ratios Robot (ACERO, reel), qué es MCP, objeción del Máster, regala Navidad, deflexiones L/360 (ACERO) y conector MCP.
+- Reponer **combinaciones (MEMORIA)** en Instagram y Facebook en una fecha libre de enero: en TikTok ya pidió la palabra.
+- Sigue en pie pasar **deflexiones L/360 (sáb 19-dic)** a reel animado isométrico, como las 6 uniones.

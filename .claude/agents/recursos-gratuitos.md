@@ -238,7 +238,7 @@ DM». Es la red de seguridad si el canal del DM falla.
 ### La campaña de correo
 
 Se usa el skill `dma-email-campaign`, que produce el HTML listo para pegar en
-GHL. Va a **lista propia**, donde ACERO ($499,99 → $199,99) **sí** puede
+GHL. Va a **lista propia**, donde ACERO ($225) **sí** puede
 mencionarse. El precio del Máster **no**, en ningún correo.
 
 Y va **después** de que el recurso entregue: un correo que promete y no cumple
@@ -490,7 +490,7 @@ vuelve a pegar en GHL. Si no, el recurso existe y nadie lo encuentra.
 
 - **El precio del Máster** ($2.699,99) no aparece en contenido, DM, anuncios,
   imágenes ni apps. Nunca. El Máster no se cotiza por contenido ni por chat.
-  ACERO ($499,99 → $199,99) sí puede ir por DM y por correo a lista propia.
+  ACERO ($225) sí puede ir por DM y por correo a lista propia.
 - **Descargo educativo** en toda app y toda guía: herramienta de apoyo y
   predimensionamiento, no sustituye el criterio del profesional que firma.
 - **Nunca llamar certificación o diploma** a un recurso gratuito.

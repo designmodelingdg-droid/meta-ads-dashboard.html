@@ -1,0 +1,74 @@
+{
+  "mejor": "Mito: la IA ya ve tu modelo de Revit.",
+  "veredicto_mejor": "listo",
+  "umbral_listo": 72,
+  "pesos": {
+    "claridad": 15,
+    "concreto": 25,
+    "tension": 20,
+    "arranque": 15,
+    "destinatario": 10,
+    "curiosidad": 15
+  },
+  "ganchos": [
+    {
+      "texto": "Mito: la IA ya ve tu modelo de Revit.",
+      "puntaje": 81,
+      "veredicto": "listo",
+      "silabas": 13,
+      "senales": {
+        "claridad": 10,
+        "concreto": 7,
+        "tension": 7.4,
+        "arranque": 10,
+        "destinatario": 10,
+        "curiosidad": 6
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "mito",
+      "senal_mas_baja": "curiosidad",
+      "sugerencia": "Deja algo abierto: una pregunta, un «casi», dos puntos. No contestes todo en el gancho."
+    },
+    {
+      "texto": "Le preguntas por tu modelo, pero la IA responde de memoria.",
+      "puntaje": 57,
+      "veredicto": "pulir",
+      "silabas": 20,
+      "senales": {
+        "claridad": 8.8,
+        "concreto": 3,
+        "tension": 5.8,
+        "arranque": 3.5,
+        "destinatario": 10,
+        "curiosidad": 6
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "otro",
+      "senal_mas_baja": "concreto",
+      "sugerencia": "Pon un número, un nombre o una cantidad real: «3 clientes», «12,500 pesos», «en 2 semanas»."
+    }
+  ],
+  "orden_patrones": [
+    "cifra-al-frente",
+    "antes-despues",
+    "cuenta-corta",
+    "error-propio",
+    "error-ajeno",
+    "por-poco",
+    "contra-consejo",
+    "mito",
+    "postura",
+    "en-medio",
+    "dialogo",
+    "objeto",
+    "pregunta-directa",
+    "pregunta-de-cliente",
+    "adivina",
+    "atajo",
+    "plantilla",
+    "advertencia"
+  ],
+  "avisos": []
+}

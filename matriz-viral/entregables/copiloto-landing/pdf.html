@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Copiloto DMA · Ficha del producto</title>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@700;800;900&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,system-ui,sans-serif;color:#14212b;font-size:11.5pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3,.k{font-family:Overpass,system-ui,sans-serif}
+.pag{width:210mm;height:297mm;padding:18mm 18mm 14mm;position:relative;overflow:hidden;page-break-after:always;background:#f7f5f0}
+.pag:last-child{page-break-after:auto}
+.pie{position:absolute;left:18mm;right:18mm;bottom:9mm;display:flex;justify-content:space-between;font-size:8.5pt;color:#6b7680;border-top:1px solid #e3ded3;padding-top:3mm}
+.marca{font-family:Overpass;font-weight:900;color:#001e30;letter-spacing:.03em;font-size:12pt}.marca span{color:#9a5512}
+.portada{background:#001e30;color:#fff}
+.portada .marca{color:#fff}
+.portada h1{font-size:40pt;line-height:1.02;font-weight:900;margin-top:26mm;max-width:15ch}
+.portada h1 em{font-style:normal;color:#e8a04a}
+.portada p.sub{font-size:15pt;color:#c9d6de;margin-top:8mm;max-width:30ch}
+.portada .chips{position:absolute;left:18mm;bottom:22mm;display:flex;gap:3mm}
+.chips b{font-family:Overpass;font-size:10pt;background:#fff;color:#001e30;padding:1.5mm 4mm;border-radius:2mm}
+.portada .pie{color:#8fa3b0;border-color:rgba(255,255,255,.15)}
+h2{font-size:22pt;line-height:1.1;font-weight:800;color:#001e30;margin-bottom:5mm}
+h3{font-size:13pt;font-weight:800;color:#001e30;margin-bottom:1.5mm}
+.lead{color:#4d5a63;font-size:12pt;margin-bottom:7mm}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:7mm}
+.item{background:#fff;border:1px solid #e3ded3;border-radius:3mm;overflow:hidden}
+.item img{width:100%;height:46mm;object-fit:cover;object-position:center;display:block;border-bottom:1px solid #e3ded3}
+.item div{padding:4mm 5mm 5mm}
+.item p{color:#4d5a63;font-size:10.5pt}
+.no{margin-top:8mm;background:#fff;border-left:2mm solid #ca7520;padding:5mm 6mm;border-radius:2mm}
+.no ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:2mm;font-size:10pt;color:#4d5a63}
+.no b{display:block;color:#14212b}
+.lista{list-style:none}
+.lista li{padding:3.2mm 0 3.2mm 8mm;border-bottom:1px solid #e3ded3;position:relative}
+.lista li::before{content:"";position:absolute;left:0;top:5.2mm;width:3.5mm;height:3.5mm;border-radius:1mm;background:#ca7520}
+.lista b{color:#001e30}
+.precio{background:#001e30;color:#fff;border-radius:4mm;padding:8mm;margin-top:8mm;display:grid;grid-template-columns:1.1fr 1fr;gap:8mm;align-items:center}
+.precio .k{font-size:34pt;font-weight:900;line-height:1}
+.precio .k small{font-size:12pt;font-weight:700;color:#c9d6de}
+.precio p{color:#c9d6de;font-size:10.5pt}
+.precio p b{color:#fff}
+.gar{margin-top:6mm;padding:5mm 6mm;border:1.5px dashed #ca7520;border-radius:3mm;font-size:10.5pt;color:#4d5a63}
+.gar b{color:#001e30}
+.req{display:grid;grid-template-columns:1fr 1fr;gap:4mm 8mm;border-top:2px solid #001e30;padding-top:4mm}
+.req b{font-family:Overpass;color:#001e30;display:block}
+.req p{font-size:10pt;color:#4d5a63}
+.pasos{list-style:none;counter-reset:p;margin-top:2mm}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:9mm 1fr;gap:3mm;padding:2mm 0}
+.pasos li::before{content:counter(p);font-family:Overpass;font-weight:900;color:#fff;background:#003e5c;width:7mm;height:7mm;border-radius:50%;display:grid;place-items:center;font-size:10pt}
+.gab{display:grid;grid-template-columns:52mm 1fr;gap:8mm;align-items:center;margin-bottom:9mm}
+.gab img{width:52mm;height:60mm;object-fit:cover;border-radius:3mm}
+.cta{margin-top:8mm;background:#fff;border:1px solid #e3ded3;border-radius:3mm;padding:6mm;display:flex;justify-content:space-between;align-items:center;gap:6mm}
+.cta .k{font-size:14pt;font-weight:800;color:#001e30}
+.cta .wa{font-family:Overpass;font-weight:800;background:#001e30;color:#fff;padding:3mm 6mm;border-radius:20mm;font-size:11pt;white-space:nowrap}
+.faq h3{font-size:11.5pt;margin-top:3.5mm}
+.faq p{font-size:10pt;color:#4d5a63}
+
+.logo-dma{position:absolute;top:14mm;left:18mm;background:#fff;border-radius:3mm;padding:3mm 5mm}
+.logo-dma img{height:12mm;width:auto;display:block}
+.portada h1{margin-top:28mm;font-size:36pt}
+.portada .hero-img{position:absolute;left:18mm;right:18mm;bottom:62mm;width:174mm;height:100mm;object-fit:cover;object-position:center 40%;border-radius:4mm;box-shadow:0 10mm 20mm -8mm rgba(0,0,0,.6)}
+.portada .chips{position:absolute;left:18mm;bottom:50mm;display:flex;gap:3mm}
+.avales{position:absolute;left:0;right:0;bottom:0;background:#fff;padding:5mm 12mm 6mm;text-align:center}
+.avales .t{font-family:Overpass;font-weight:800;font-size:8pt;letter-spacing:.22em;color:#9a5512;text-transform:uppercase;margin-bottom:3mm}
+.avales .fila{display:flex;align-items:center;justify-content:space-between;gap:4mm}
+.avales .fila img{height:11mm;width:auto;max-width:30mm;object-fit:contain;position:static;box-shadow:none;border-radius:0}
+.avales .fila img:nth-child(1),.avales .fila img:nth-child(2){height:7.5mm}
+.avales.pag-fin{position:static;background:#fff;border:1px solid #e3ded3;border-radius:3mm;margin-top:7mm;padding:4mm 6mm}
+.pie .pie-logo{height:5mm;vertical-align:middle}
+.portada .pie{display:none}
+</style></head><body>
+
+<section class="pag portada">
+  <div class="logo-dma"><img src="img/logos/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling DG"></div>
+  <div class="marca" style="position:absolute;top:18mm;right:18mm">COPILOTO <span style="color:#e8a04a">DMA</span></div>
+  <h1>Claude trabajando <em>dentro</em> de tu Revit y tu AutoCAD.</h1>
+  <p class="sub">Te lo dejamos instalado en una sesión de 1 hora con el Ing. Gabriel Pantoja.</p>
+  <img class="hero-img" src="img/revit-puertas-ventanas.jpg" alt="">
+  <div class="chips"><b>Revit</b><b>AutoCAD</b><b>Claude</b></div>
+  <div class="avales"><div class="t">Respaldado por</div><div class="fila"><img src="img/logos/6a04d173601d54df8246caa4.png" alt=""><img src="img/logos/6a04d1738c6475e185dfddb1.png" alt=""><img src="img/logos/6a04d2928c6475e185e02739.png" alt=""><img src="img/logos/6a04d1f0f7d455340c70e652.png" alt=""><img src="img/logos/6a04d23b51d5d92ddcacf917.png" alt=""><img src="img/logos/6a04d23b601d54df8246fbf8.webp" alt=""><img src="img/logos/6a04d23b601d54df8246fbf7.png" alt=""><img src="img/logos/6a04d23b8c6475e185e00d3e.png" alt=""></div></div>
+</section>
+
+<section class="pag">
+  <h2>Qué hace en tu proyecto.</h2>
+  <p class="lead">Se lo pides a Claude en español y lo hace dentro de tu programa, con los datos que tú le das.</p>
+  <div class="dos">
+    <div class="item"><img src="img/revit-cubierta.jpg" alt=""><div><h3>Modela en Revit lo repetitivo</h3><p>Ejes, columnas, muros, losas, puertas, ventanas y cubierta, con las medidas que tú le das.</p></div></div>
+    <div class="item"><img src="img/autocad-cuadro.jpg" alt=""><div><h3>Lee y audita tu modelo o tu plano</h3><p>Cuenta elementos, saca tablas, revisa parámetros y encuentra inconsistencias. En AutoCAD lee capas, bloques, ejes y medidas.</p></div></div>
+    <div class="item"><img src="img/autocad-zapatas.jpg" alt=""><div><h3>Dibuja en AutoCAD desde tu tabla</h3><p>Le pasas la tabla de zapatas que calculaste y las dibuja en su eje, con cotas y cuadro de zapatas.</p></div></div>
+    <div class="item"><img src="img/plan-permiso.jpg" alt=""><div><h3>Te muestra el plan antes de tocar nada</h3><p>Espera tu «sí» y trabaja siempre en una copia de tu archivo, nunca en el original.</p></div></div>
+  </div>
+  <div class="no"><h3>Lo que no hace</h3><ul>
+    <li><b>No calcula ni dimensiona.</b>El cálculo y el criterio son tuyos.</li>
+    <li><b>No firma planos.</b>Entrega una propuesta que tú revisas.</li>
+    <li><b>No funciona en versiones LT.</b>Autodesk no lo permite.</li>
+  </ul></div>
+  <div class="pie"><span><img class="pie-logo" src="img/logos/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling DG"> · Copiloto DMA</span><span>2</span></div>
+</section>
+
+<section class="pag">
+  <h2>Qué incluye.</h2>
+  <ul class="lista">
+    <li><b>Instalación en tu PC con el Ing. Gabriel Pantoja.</b> Una sesión de 1 hora por Zoom, en Revit y en AutoCAD.</li>
+    <li><b>Nuestras guías y skills de método.</b> Revisión de planos, auditoría de modelos, documentación, flujo estructural y coordinación BIM.</li>
+    <li><b>7 días de soporte por WhatsApp</b> después de la instalación, de 10:00 a 16:00 (hora de Ecuador).</li>
+    <li><b>El curso «Conecta la IA a tu Revit».</b> Para que entiendas cómo funciona y lo uses solo.</li>
+  </ul>
+  <div class="precio">
+    <div><div class="k">USD 226 <small>pago inicial</small></div><p style="margin-top:3mm">Desde el segundo mes, <b>USD 19 al mes</b>. Lo cancelas cuando quieras.</p></div>
+    <p><b>La mensualidad cubre:</b> actualizar el conector cuando cambie Revit, AutoCAD o el MCP; las skills nuevas; el canal de soporte; y 20 % de descuento en nuestros cursos de criterio técnico. No incluye sesiones en vivo. Si cancelas, lo instalado sigue funcionando.</p>
+  </div>
+  <div class="gar"><b>Garantía.</b> Si al terminar la sesión no quedó funcionando, te damos otra sesión gratis. Si tampoco funciona, te devolvemos el 100 % de tu dinero. Se pide por WhatsApp dentro de los 7 días siguientes a la sesión.</div>
+  <h2 style="margin-top:10mm;font-size:17pt">Antes de comprar, revisa tu equipo.</h2>
+  <div class="req">
+    <div><b>Revit o AutoCAD completo</b><p>Revit de 2022 a 2027, o AutoCAD completo. No sirven las versiones LT.</p></div>
+    <div><b>Windows 10 u 11</b><p>No funciona en Mac.</p></div>
+    <div><b>Cuenta de Claude de pago</b><p>Pro o Max. La contratas tú en claude.ai; no está incluida.</p></div>
+    <div><b>Internet y Zoom</b><p>Para la sesión de instalación.</p></div>
+  </div>
+  <div class="pie"><span><img class="pie-logo" src="img/logos/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling DG"> · Copiloto DMA</span><span>3</span></div>
+</section>
+
+<section class="pag">
+  <div class="gab"><img src="img/gabriel.jpg" alt=""><div>
+    <h2 style="margin-bottom:3mm">Te lo instala Gabriel, en tu PC.</h2>
+    <ol class="pasos">
+      <li><span><b>Pagas</b> y te llega un correo con tu acceso al curso y el enlace para agendar.</span></li>
+      <li><span><b>Agendas</b> tu sesión de 1 hora.</span></li>
+      <li><span><b>Lo instalan juntos</b> y lo pruebas en tu propio archivo.</span></li>
+      <li><span><b>Tienes 7 días de soporte</b> por WhatsApp.</span></li>
+    </ol>
+    <p style="font-size:9.5pt;color:#6b7680;margin-top:2mm">Horarios, hora de Ecuador: martes a jueves de 10:30 a 17:00, viernes de 10:00 a 14:00.</p>
+  </div></div>
+  <div class="faq">
+    <h2 style="font-size:17pt;margin-bottom:1mm">Preguntas frecuentes.</h2>
+    <h3>¿La IA me va a reemplazar?</h3><p>No. Hace lo repetitivo. El criterio, el cálculo y la firma siguen siendo del ingeniero.</p>
+    <h3>¿Es seguro para mis proyectos?</h3><p>Claude trabaja en una copia del archivo y te pide aprobar el plan antes de hacer cambios. Tus archivos se quedan en tu PC.</p>
+    <h3>¿Necesito saber programar?</h3><p>No. Gabriel te deja todo instalado y tú le hablas a Claude en español.</p>
+    <h3>¿Funciona con ChatGPT?</h3><p>El Copiloto funciona con Claude, la inteligencia artificial de Anthropic.</p>
+    <h3>¿Qué no cubre la garantía?</h3><p>Errores de Claude en un resultado (para eso está tu revisión), licencias de Autodesk, la suscripción de Claude, cambios en tu PC después de la sesión y arrepentirse cuando ya quedó funcionando.</p>
+  </div>
+  <div class="avales pag-fin"><div class="t">Respaldado por</div><div class="fila"><img src="img/logos/6a04d173601d54df8246caa4.png" alt=""><img src="img/logos/6a04d1738c6475e185dfddb1.png" alt=""><img src="img/logos/6a04d2928c6475e185e02739.png" alt=""><img src="img/logos/6a04d1f0f7d455340c70e652.png" alt=""><img src="img/logos/6a04d23b51d5d92ddcacf917.png" alt=""><img src="img/logos/6a04d23b601d54df8246fbf8.webp" alt=""><img src="img/logos/6a04d23b601d54df8246fbf7.png" alt=""><img src="img/logos/6a04d23b8c6475e185e00d3e.png" alt=""></div></div>
+  <div class="cta"><div class="k">¿Listo para instalarlo? Escríbenos y te enviamos el enlace de pago.</div><span class="wa">WhatsApp +593 98 437 2010</span></div>
+  <div class="pie"><span><img class="pie-logo" src="img/logos/6a04bbc1fa8afa3be0bb00d8.png" alt="Design Modeling DG"> · Claude es un producto de Anthropic. Revit y AutoCAD son marcas de Autodesk.</span><span>4</span></div>
+</section>
+</body></html>

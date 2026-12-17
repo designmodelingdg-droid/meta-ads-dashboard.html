@@ -146,6 +146,25 @@ def objetivos(ptoken):
         add("facebook", cr.get("effective_object_story_id"), nombre, "", "")
         add("instagram", cr.get("effective_instagram_media_id"), nombre,
             cr.get("instagram_permalink_url"), "")
+
+    # Publicaciones de anuncio de la página (dark posts). Los anuncios de
+    # creatividad dinámica o de varios formatos crean una publicación por
+    # variante, y effective_object_story_id solo apunta a una: los comentarios
+    # de las demás solo se ven por aquí (caso Carlos Macías, anuncio de Acero).
+    if ptoken:
+        desde_ads = int((AHORA - datetime.timedelta(days=150)).timestamp())
+        aposts, err = paginar(f"{PAGE_ID}/ads_posts", ptoken, tope=400, limit=100,
+                              since=desde_ads,
+                              fields="id,message,created_time,permalink_url")
+        if err:
+            print("⚠️  Facebook /ads_posts:", err)
+        antes = len(obj)
+        # El resumen de comentarios no viene en este edge: se revisan todas.
+        for p in aposts:
+            add("facebook", p["id"], "anuncio (publicación de variante)",
+                p.get("permalink_url"), p.get("message"))
+        print(f"Publicaciones de anuncio de la página: {len(aposts)} · "
+              f"nuevas para revisar (no las veía el anuncio): {len(obj) - antes}")
     return obj
 
 
@@ -215,6 +234,10 @@ def listar():
             p.update({"origen": o["origen"], "publicacion": o["pub"], "enlace": o["enlace"],
                       "pub_id": o["id"]})
         todos += pend
+    unicos = {}
+    for p in todos:                    # la misma publicación puede llegar por dos vías
+        unicos.setdefault(p["comment_id"], p)
+    todos = list(unicos.values())
     todos.sort(key=lambda p: p["fecha"], reverse=True)
     print(f"\nComentarios sin respuesta nuestra: {len(todos)}")
     for p in todos:
@@ -271,7 +294,39 @@ def responder():
     print(f"\nRespondidos {ok} de {len(lista)}")
 
 
+# ── privado: mensaje privado a quien comentó (respuesta privada de Meta) ────
+# Meta permite UNA respuesta privada por comentario y solo en los 7 días
+# siguientes al comentario. Va por el Messenger de la página (Facebook) o por
+# el Direct de @design_modeling_dg (Instagram), con el token de la página.
+def privado():
+    crudo = os.environ.get("RESPUESTAS") or "[]"
+    try:
+        lista = json.loads(crudo)
+    except ValueError as e:
+        sys.exit(f"RESPUESTAS no es JSON válido: {e}")
+    ptoken = token_pagina()
+    if not ptoken:
+        sys.exit("Sin token de página: no se puede mandar mensajes privados")
+    ok = 0
+    for r in lista:
+        red, cid, texto = r.get("red"), r.get("comment_id"), (r.get("texto") or "").strip()
+        if red not in ("instagram", "facebook") or not cid or not texto:
+            print("✖ Entrada incompleta, se salta:", json.dumps(r, ensure_ascii=False)[:120])
+            continue
+        emisor = IG_ID if red == "instagram" else PAGE_ID
+        d = _req(f"{emisor}/messages", "POST", ptoken,
+                 recipient=json.dumps({"comment_id": cid}),
+                 message=json.dumps({"text": texto}, ensure_ascii=False))
+        if "error" in d:
+            print("✖", red, cid, "→", d["error"], "(código", d.get("code"), ")")
+        else:
+            ok += 1
+            print("✔", red, cid, "→ mensaje privado", d.get("message_id") or d.get("id"))
+        time.sleep(2)
+    print(f"\nMensajes privados enviados {ok} de {len(lista)}")
+
+
 if __name__ == "__main__":
     if not TOKEN:
         sys.exit("Falta META_TOKEN")
-    responder() if MODO == "responder" else listar()
+    {"responder": responder, "privado": privado}.get(MODO, listar)()

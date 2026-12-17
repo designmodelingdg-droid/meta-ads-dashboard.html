@@ -227,11 +227,14 @@ Tres reglas que no se saltan:
 
 - **El precio del Máster ($2.699,99) no entra en ningún contenido, DM, anuncio
   ni app.** El Máster no se cotiza por chat: el objetivo de cualquier pieza sobre
-  él es **generar conversación**. El precio de ACERO ($499,99 → $199,99) sí puede
+  él es **generar conversación**. El precio de ACERO ($225) sí puede
   ir en correo a lista propia y en DM.
 - Solo cuentas y videos **públicos**.
 - **`fuentes/` no se edita nunca** — es el dato crudo, solo se lee.
 - **Nunca se borran contactos del CRM** por iniciativa propia.
+- **DMA no hace obra** (Dayana, 10-dic-2026): hace formación y consultoría BIM con IA. Ningún texto puede decir ni dar a entender que construimos, ejecutamos o supervisamos una obra. Las fotos de obra o de campo que pase Gabriel solo ilustran un tema técnico, sin nombrar el proyecto, el cliente ni el autor de la foto.
+- **Nunca el nombre del cliente** (Dayana y Gabriel, 10-dic-2026): en los proyectos de la consultoría se dice qué es, la ciudad y el país («30 chalets residenciales · León, España»), nunca el cliente ni el nombre comercial del proyecto, en ninguna red ni en LinkedIn.
+- **Nunca la palabra «real»** (Dayana, 10-dic-2026): ni «proyecto real», «fotos reales», «modelo real» ni «caso real» en captions, imágenes, videos, primeros comentarios, WhatsApp ni títulos. «Todos son proyectos reales, nosotros no sacamos proyectos inventados»: decirlo hace pensar que afirmamos algo que es mentira. Se dice «Proyecto DG», «nuestros proyectos», «desde nuestra consultoría» o solo qué es. Antes de programar, buscar `real` en el texto y en las imágenes. Excepción: las citas textuales de alumnos no se tocan.
 
 ---
 
@@ -294,7 +297,7 @@ Cosas que ya costaron una corrida. No repetirlas:
   conversación, nunca por precio en contenido. Su diferenciador real son las
   microcredenciales avaladas por Silicon Valley Futures Institute y la DMA
   Engineering Suite — ninguna Especialización las tiene.
-- **Producto de entrada:** Especialización ACERO — $499,99 → $199,99, 4 meses,
+- **Producto de entrada:** Especialización ACERO — $225, 4 meses,
   110-130 h, 100 % asincrónico, 4 certificaciones Autodesk. La cohorte **abre
   todos los meses**: la urgencia se juega con **cupos**, nunca con fecha límite.
 - **Prueba social:** página de testimonios y de acreditaciones. Se usan como
