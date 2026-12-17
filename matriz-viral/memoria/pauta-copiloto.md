@@ -130,3 +130,11 @@ Lista anterior, del 15-dic a las 20:15:
   - Los 5 anuncios de landing «inicio de pago» y los 6 de lead magnets ya están aprobados y activos.
   - En el conjunto de WhatsApp, Video C y la imagen casi no reciben entrega todavía (Meta reparte solo); se mira el 19-dic.
 - **17-dic-2026 (parte diario 2):** gasto de ayer $29.92 (previsto $27.01; Meta pasó el diario en lead magnets $3.14, Copiloto $11.25 y Navidad $4.86). Copiloto: 24 conversaciones de WhatsApp a $0.31, 36 visitas a la landing, 1 inicio de pago, 0 compras. Video E aprobado y activo en los dos conjuntos (WhatsApp: 10 conversaciones a $0.33; landing: CTR 12.8 % y el único inicio de pago). Video A, Video C y la imagen casi sin entrega; la imagen de landing, 0 impresiones. Sin rechazados en campañas activas. Sin cambios (primeras 72 h). GHL: 0 oportunidades en INSCRITO COPILOTO; la de prueba quedó abandonada en INSCRITO OTRO con valor 0. Pendiente: un lead de WhatsApp con interés en el Copiloto cayó hoy en el pipeline de Soporte con el bot pausado; propuesta de bajar Test Navidad WhatsApp de $8 a $4.
+
+**17-dic-2026 · Revisión «el bot pausa a los del Copiloto».** La etiqueta `bot-pausado` la pone el bot de Olympus cuando
+«pasa a humano»: la tienen ~1.700 contactos y los 11 con `interes-copiloto`. No impide el seguimiento del bot (los leads
+de esta semana recibieron precio, enlace y «¿te animas esta semana?» y no contestaron), pero si el lead vuelve a escribir,
+el bot calla y nadie responde (comprobado con dos alumnos que esperaban desde el 16-dic). Además, el texto prellenado del
+anuncio 120254367567860246 («quiero agendar la instalación del Copiloto») hace creer al bot que ya pagó: pregunta «¿ya
+hiciste el pago?» y ofrece horario sin dar precio ni enlace. El anuncio del video E («quiero información del Copiloto»)
+funciona bien. La lógica de la pausa no se puede leer por API (403); el cambio lo hace Olympus o la PC.
