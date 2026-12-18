@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15",
+  "generado": "2026-12-18",
   "location": "nkKbOarn5IwHeMv48uY9",
   "nota": "Sonda: comprueba QUE endpoints responden con nuestro token. No baja datos de negocio. Lo importante es si abren 'cursos · productos' y 'membresias': ahi vive el progreso de los alumnos, que Windsor NO expone.",
   "resultados": {
@@ -70,7 +70,7 @@
     "calendarios": {
       "ok": true,
       "http": 200,
-      "registros": "4+",
+      "registros": "5+",
       "claves": [
         "calendars",
         "traceId"
@@ -121,7 +121,7 @@
     "workflows": {
       "ok": true,
       "http": 200,
-      "registros": "109+",
+      "registros": "110+",
       "claves": [
         "traceId",
         "workflows"
@@ -131,7 +131,7 @@
     "etiquetas": {
       "ok": true,
       "http": 200,
-      "registros": "669+",
+      "registros": "677+",
       "claves": [
         "tags",
         "traceId"
@@ -162,7 +162,7 @@
     "pagos · órdenes": {
       "ok": true,
       "http": 200,
-      "registros": 231,
+      "registros": 233,
       "claves": [
         "data",
         "totalCount",
@@ -173,7 +173,7 @@
     "pagos · suscripciones": {
       "ok": true,
       "http": 200,
-      "registros": 75,
+      "registros": 76,
       "claves": [
         "data",
         "totalCount",
@@ -184,7 +184,7 @@
     "pagos · transacciones": {
       "ok": true,
       "http": 200,
-      "registros": 502,
+      "registros": 504,
       "claves": [
         "data",
         "totalCount",
@@ -221,13 +221,31 @@
         "updatedAt",
         "version"
       ],
-      "total": 109,
+      "total": 110,
       "lista": [
         {
           "nombre": "✅ Goteo para Oferta PROMO NAVIDAD",
           "estado": "draft",
-          "actualizado": "2026-12-11",
+          "actualizado": "2026-12-17",
           "id": "cc91f373-4d82-4789-85c8-b30938a40458"
+        },
+        {
+          "nombre": "✅ Seguimientos 1,2,3 y 4 Especialización Acero",
+          "estado": "draft",
+          "actualizado": "2026-12-17",
+          "id": "87fe06b9-861b-4226-8b97-f79aa95c7109"
+        },
+        {
+          "nombre": "✅ Acceso Copiloto DMA",
+          "estado": "published",
+          "actualizado": "2026-12-16",
+          "id": "a2ad8f4d-10f1-4c28-ae9c-e928e971c07c"
+        },
+        {
+          "nombre": "✅ Comentario ZAPATA - Calculadora de Zapatas",
+          "estado": "draft",
+          "actualizado": "2026-12-16",
+          "id": "727932ca-e290-46a5-bdaa-e1a87c75e749"
         },
         {
           "nombre": "✅ Seguimiento Master 1 TEMARIO",
@@ -252,12 +270,6 @@
           "estado": "draft",
           "actualizado": "2026-12-11",
           "id": "07e2f9f4-8591-491c-ae98-72fc53846160"
-        },
-        {
-          "nombre": "✅ Seguimientos 1,2,3 y 4 Especialización Acero",
-          "estado": "draft",
-          "actualizado": "2026-12-11",
-          "id": "87fe06b9-861b-4226-8b97-f79aa95c7109"
         },
         {
           "nombre": "✅ Acceso CAMPUS Diplomados + Máster",
@@ -684,12 +696,6 @@
           "estado": "published",
           "actualizado": "2026-11-19",
           "id": "b499a76d-ce52-4252-913b-c43b9aff7949"
-        },
-        {
-          "nombre": "✅ Comentario ZAPATA - Calculadora de Zapatas",
-          "estado": "published",
-          "actualizado": "2026-11-19",
-          "id": "727932ca-e290-46a5-bdaa-e1a87c75e749"
         },
         {
           "nombre": "✅ Comentarios General IG-FB-TIKTOK",
