@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17",
+ "generado": "2026-12-18",
  "ventana_series_dias": 30,
  "fuente": "OpenReply — base propia (Postgres), solo lectura",
  "nota_privacidad": "Solo agregados. No se lee `commenterName`, ni `commentText`, ni `accessToken`. Ningún dato personal sale de la base.",
@@ -176,6 +176,40 @@
    "lectura_clics": "6 clics limpios sobre 12 DM enviados (50%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
+   "id": "cmx7q5dj0000204kubke7j5zw",
+   "nombre": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+   "palabras": [
+    "ZAPATA",
+    "ZAPATAS",
+    "SAPATA"
+   ],
+   "casa_palabra_parcial": false,
+   "cualquier_post": false,
+   "dispara_con_dm": false,
+   "exige_seguir": true,
+   "activa": true,
+   "post_id": "18028819124944289",
+   "post_url": "https://www.instagram.com/reel/Dgc1_nMqETe/",
+   "creada": "2026-12-03T15:43:31.26",
+   "actualizada": "2026-12-03T15:43:31.26",
+   "cuenta": "design_modeling_dg",
+   "enviados": 9,
+   "fallidos": 18,
+   "entregados_sin_confirmar": 1,
+   "saltados": 0,
+   "pendientes": 0,
+   "primer_envio": "2026-12-03T15:47:23.635",
+   "ultimo_envio": "2026-12-18T05:08:04.585",
+   "clics": 3,
+   "clics_limpios": 3,
+   "clics_con_bots": 0,
+   "enlaces_rastreados": 1,
+   "mide_clics": true,
+   "clics_por_dm": 0.33,
+   "ctr": 0.3333,
+   "lectura_clics": "3 clics limpios sobre 9 DM enviados (33%). Son aperturas, no personas: la misma persona puede contar varias veces."
+  },
+  {
    "id": "cmuhd3vwn000004l7gm7ypdtn",
    "nombre": "MEMORIA VERIFICABLE",
    "palabras": [
@@ -198,40 +232,6 @@
    "pendientes": 0,
    "primer_envio": "2026-09-25T19:39:33.828",
    "ultimo_envio": "2026-10-04T09:40:50.455",
-   "clics": 2,
-   "clics_limpios": 2,
-   "clics_con_bots": 0,
-   "enlaces_rastreados": 1,
-   "mide_clics": true,
-   "clics_por_dm": 0.25,
-   "ctr": 0.25,
-   "lectura_clics": "2 clics limpios sobre 8 DM enviados (25%). Son aperturas, no personas: la misma persona puede contar varias veces."
-  },
-  {
-   "id": "cmx7q5dj0000204kubke7j5zw",
-   "nombre": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
-   "palabras": [
-    "ZAPATA",
-    "ZAPATAS",
-    "SAPATA"
-   ],
-   "casa_palabra_parcial": false,
-   "cualquier_post": false,
-   "dispara_con_dm": false,
-   "exige_seguir": true,
-   "activa": true,
-   "post_id": "18028819124944289",
-   "post_url": "https://www.instagram.com/reel/Dgc1_nMqETe/",
-   "creada": "2026-12-03T15:43:31.26",
-   "actualizada": "2026-12-03T15:43:31.26",
-   "cuenta": "design_modeling_dg",
-   "enviados": 8,
-   "fallidos": 18,
-   "entregados_sin_confirmar": 1,
-   "saltados": 0,
-   "pendientes": 0,
-   "primer_envio": "2026-12-03T15:47:23.635",
-   "ultimo_envio": "2026-12-10T02:16:59.122",
    "clics": 2,
    "clics_limpios": 2,
    "clics_con_bots": 0,
@@ -1646,6 +1646,17 @@
    "ultimo_envio": "2026-11-27T17:58:15.51"
   },
   {
+   "palabra": "ZAPATA",
+   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+   "campana_activa": true,
+   "enviados": 8,
+   "fallidos": 18,
+   "entregados_sin_confirmar": 1,
+   "saltados": 0,
+   "primer_envio": "2026-12-03T15:47:23.635",
+   "ultimo_envio": "2026-12-18T05:08:04.585"
+  },
+  {
    "palabra": "MEMORIA",
    "campana": "MEMORIA VERIFICABLE",
    "campana_activa": true,
@@ -1655,17 +1666,6 @@
    "saltados": 0,
    "primer_envio": "2026-09-25T19:39:33.828",
    "ultimo_envio": "2026-10-04T09:40:50.455"
-  },
-  {
-   "palabra": "ZAPATA",
-   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
-   "campana_activa": true,
-   "enviados": 7,
-   "fallidos": 18,
-   "entregados_sin_confirmar": 1,
-   "saltados": 0,
-   "primer_envio": "2026-12-03T15:47:23.635",
-   "ultimo_envio": "2026-12-10T02:16:59.122"
   },
   {
    "palabra": "ZAPATA",
@@ -2418,6 +2418,17 @@
    "ultimo_clic": "2026-12-11T22:32:22.484"
   },
   {
+   "slug": "m57n41lU_w",
+   "etiqueta": "Primary campaign link",
+   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-calculadora-zapatas-form",
+   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
+   "clics": 3,
+   "clics_limpios": 3,
+   "clics_con_bots": 0,
+   "primer_clic": "2026-12-03T23:01:54.923",
+   "ultimo_clic": "2026-12-18T05:08:35.182"
+  },
+  {
    "slug": "gA3NsUkvVA",
    "etiqueta": "Primary campaign link",
    "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-test-nivel-bim-form",
@@ -2460,17 +2471,6 @@
    "clics_con_bots": 0,
    "primer_clic": "2026-11-22T17:38:43.37",
    "ultimo_clic": "2026-11-22T18:11:41.97"
-  },
-  {
-   "slug": "m57n41lU_w",
-   "etiqueta": "Primary campaign link",
-   "destino": "https://funnel.dgdesignmodeling.com/acceso-gratis-calculadora-zapatas-form",
-   "campana": "ESTA ZAPATA SE ESTÁ LEVANTANDO ZAPATA",
-   "clics": 2,
-   "clics_limpios": 2,
-   "clics_con_bots": 0,
-   "primer_clic": "2026-12-03T23:01:54.923",
-   "ultimo_clic": "2026-12-05T23:58:08.044"
   },
   {
    "slug": "P1jZRzaqQw",
@@ -2973,6 +2973,11 @@
    "fecha": "2026-12-17",
    "clics": 3,
    "limpio": true
+  },
+  {
+   "fecha": "2026-12-18",
+   "clics": 1,
+   "limpio": true
   }
  ],
  "envios_por_dia": [
@@ -3079,14 +3084,13 @@
   {
    "fecha": "2026-12-17",
    "enviados": 5
+  },
+  {
+   "fecha": "2026-12-18",
+   "enviados": 1
   }
  ],
  "seguidores": [
-  {
-   "cuenta": "design_modeling_dg",
-   "fecha": "2026-11-17",
-   "seguidores": 82208
-  },
   {
    "cuenta": "design_modeling_dg",
    "fecha": "2026-11-18",
@@ -3305,8 +3309,8 @@
      }
     ],
     "en_borrador": [],
-    "bot_total": 1073,
-    "bot_nuevos_7d": 46
+    "bot_total": 1074,
+    "bot_nuevos_7d": 44
    },
    "CHATGPT": {
     "publicados": [
@@ -3361,7 +3365,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2026-12-17T15:04Z"
+  "embudo_generado": "2026-12-17T20:33Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -3374,8 +3378,8 @@
     "UN SUELO SATURADO PIERDE RESISTENCIA ZAPATA",
     "TU ZAPATA NO FALLA POR ZAPATA"
    ],
-   "dms_enviados": 15,
-   "lectura": "Viva: 15 DM enviados."
+   "dms_enviados": 16,
+   "lectura": "Viva: 16 DM enviados."
   },
   {
    "palabra": "ACERO",
