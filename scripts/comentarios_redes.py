@@ -139,32 +139,53 @@ class TikTok:
             print(f"  TikTok comment/list {video_id}: code={r.get('code')} · {str(r.get('message'))[:200]}")
         return (r.get("data") or {}).get("comments") or []
 
-    def pendientes(self, dias):
-        v = self.get("/business/video/list/", business_id=self.bid, max_count=20,
+    def videos(self, paginas=3):
+        """Los últimos videos (20 por página). Antes solo leía 20: los posts de hace más de ~10 días
+        quedaban fuera aunque les llegaran comentarios nuevos (19-dic: ACERO del 3-dic)."""
+        vids, cursor = [], None
+        for _ in range(paginas):
+            q = dict(business_id=self.bid, max_count=20,
                      fields=json.dumps(["item_id", "create_time", "caption", "comments", "share_url"]))
-        vids = (v.get("data") or {}).get("videos") or []
-        print(f"TikTok: {len(vids)} videos leídos | code {v.get('code')} {v.get('message')}")
+            if cursor:
+                q["cursor"] = cursor
+            v = self.get("/business/video/list/", **q)
+            d = v.get("data") or {}
+            vids += d.get("videos") or []
+            if v.get("code") not in (0, None):
+                print(f"TikTok video/list: code {v.get('code')} {v.get('message')}"); break
+            cursor = d.get("cursor")
+            if not d.get("has_more") or not cursor:
+                break
+        print(f"TikTok: {len(vids)} videos leídos")
+        return vids
+
+    def pendientes(self, dias):
         pend, visto = [], False
-        for x in vids:
+        for x in self.videos():
             if not int(x.get("comments") or 0):
                 continue
             cs = self.comentarios(x["item_id"])
             if cs and not visto:
                 print("  campos de un comentario:", sorted(cs[0].keys())); visto = True
             for c in cs:
-                hijos = c.get("reply_list") or []
-                propio = c.get("owner") is True
-                # La respuesta automática de GoHighLevel («Envíanos un mensaje en WhatsApp…») no entrega nada:
-                # no cuenta como respuesta nuestra (12-dic: dejó sin enlace dos MCP y un ZAPATA).
-                respondido = any(h.get("owner") is True and not es_automatica(h.get("text")) for h in hijos)
-                if propio or (respondido and not TODOS) or c.get("parent_comment_id") not in (None, "", "0", 0, c.get("comment_id")):
+                if c.get("owner") is True or c.get("parent_comment_id") not in (None, "", "0", 0, c.get("comment_id")):
                     continue
-                if AHORA - int(c.get("create_time") or 0) > dias * 86400:
+                # El hilo queda pendiente si lo último que se dijo no es nuestro (19-dic: INGENIERÍA respondió
+                # a nuestra respuesta «no me ha llegado la información» y no salía porque el hilo ya tenía una
+                # respuesta nuestra). La automática de GHL («Envíanos un mensaje en WhatsApp…») no cuenta.
+                hilo = sorted([c] + list(c.get("reply_list") or []), key=lambda h: int(h.get("create_time") or 0))
+                nuestras = [h for h in hilo if h.get("owner") is True and not es_automatica(h.get("text"))]
+                ultimo = hilo[-1]
+                if nuestras and not TODOS and (ultimo.get("owner") is True or
+                                               int(ultimo.get("create_time") or 0) <= int(nuestras[-1].get("create_time") or 0)):
                     continue
-                pend.append(dict(red="tiktok", fecha=fecha(c.get("create_time") or 0),
-                                 autor=c.get("display_name") or c.get("username") or "(sin nombre)",
+                ajeno = [h for h in hilo if h.get("owner") is not True][-1]
+                if AHORA - int(ajeno.get("create_time") or 0) > dias * 86400:
+                    continue
+                pend.append(dict(red="tiktok", fecha=fecha(ajeno.get("create_time") or 0),
+                                 autor=ajeno.get("display_name") or ajeno.get("username") or "(sin nombre)",
                                  post=(x.get("caption") or x.get("share_url") or "").replace("\n", " "),
-                                 texto=c.get("text") or "",
+                                 texto=(ajeno.get("text") or "") + (" (respuesta en un hilo donde ya contestamos)" if nuestras else ""),
                                  ref=dict(video_id=x["item_id"], comment_id=c.get("comment_id"))))
         return pend
 
@@ -330,37 +351,44 @@ class YouTube:
         return ((com.get("snippet") or {}).get("authorChannelId") or {}).get("value") == self.canal
 
     def pendientes(self, dias):
-        pend, titulos, pag = [], {}, None
+        """Recorre los últimos 50 videos del canal (Shorts incluidos) y sus hilos. Antes usaba
+        allThreadsRelatedToChannelId, que no devolvía los comentarios de los Shorts (19-dic: MCP, ACERO
+        y dos ZAPATA sin contestar)."""
+        pend = []
         limite = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(AHORA - dias * 86400))
-        for _ in range(3):
-            q = dict(part="snippet,replies", allThreadsRelatedToChannelId=self.canal, order="time", maxResults=100)
-            if pag:
-                q["pageToken"] = pag
-            r = self.get("commentThreads", **q)
+        ch = self.get("channels", part="contentDetails", mine="true").get("items") or []
+        subidas = ch[0]["contentDetails"]["relatedPlaylists"]["uploads"] if ch else None
+        if not subidas:
+            print("  YouTube: no se encontró la lista de subidas del canal."); return pend
+        pl = self.get("playlistItems", part="contentDetails,snippet", playlistId=subidas, maxResults=50)
+        if pl.get("_http", 200) >= 400:
+            print("  YouTube playlistItems:", pl.get("_http"), str((pl.get("error") or {}).get("message"))[:200]); return pend
+        titulos = {i["contentDetails"]["videoId"]: i["snippet"].get("title", "") for i in pl.get("items") or []}
+        st = self.get("videos", part="statistics", id=",".join(titulos)).get("items") or []
+        con = [v["id"] for v in st if int((v.get("statistics") or {}).get("commentCount") or 0) > 0]
+        print(f"YouTube: {len(titulos)} videos leídos, {len(con)} con comentarios")
+        for vid in con:
+            r = self.get("commentThreads", part="snippet,replies", videoId=vid, order="time", maxResults=50)
             if r.get("_http", 200) >= 400:
-                print("  YouTube commentThreads:", r.get("_http"), str((r.get("error") or {}).get("message"))[:200]); break
-            fin = False
+                print("  YouTube commentThreads", vid, r.get("_http"), str((r.get("error") or {}).get("message"))[:200]); continue
             for t in r.get("items") or []:
-                top = t["snippet"]["topLevelComment"]; s = top["snippet"]
-                if s["publishedAt"] < limite:
-                    fin = True; continue
+                top = t["snippet"]["topLevelComment"]
                 if self.nuestro(top):
                     continue
                 hijos = (t.get("replies") or {}).get("comments") or []
                 if t["snippet"].get("totalReplyCount", 0) > len(hijos):
                     hijos = self.get("comments", part="snippet", parentId=top["id"], maxResults=100).get("items") or []
-                if any(self.nuestro(h) for h in hijos):
+                hilo = sorted([top] + hijos, key=lambda h: h["snippet"]["publishedAt"])
+                ultimo = hilo[-1]
+                if self.nuestro(ultimo) and not TODOS:
                     continue
-                vid = s.get("videoId") or t["snippet"].get("videoId") or ""
-                if vid and vid not in titulos:
-                    v = self.get("videos", part="snippet", id=vid).get("items") or []
-                    titulos[vid] = v[0]["snippet"]["title"] if v else vid
-                pend.append(dict(red="youtube", fecha=s["publishedAt"][:16].replace("T", " "), autor=s.get("authorDisplayName", ""),
-                                 post=titulos.get(vid, "(canal)"), texto=s.get("textOriginal") or s.get("textDisplay") or "",
+                ajeno = [h for h in hilo if not self.nuestro(h)][-1]["snippet"]
+                if ajeno["publishedAt"] < limite:
+                    continue
+                pend.append(dict(red="youtube", fecha=ajeno["publishedAt"][:16].replace("T", " "),
+                                 autor=ajeno.get("authorDisplayName", ""), post=titulos.get(vid, vid),
+                                 texto=ajeno.get("textOriginal") or ajeno.get("textDisplay") or "",
                                  ref=dict(comment_id=top["id"], video_id=vid)))
-            pag = r.get("nextPageToken")
-            if fin or not pag:
-                break
         return pend
 
     def responder(self, ref, texto):
