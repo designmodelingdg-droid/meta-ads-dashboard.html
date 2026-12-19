@@ -93,6 +93,15 @@ def descifrar(archivo, clave_env):
     return json.loads(r.stdout.decode())
 
 
+def ts(v):
+    """Segundos desde 1970. TikTok da create_time como número en los comentarios y como texto
+    «AAAA-MM-DD HH:MM:SS» (UTC) en las respuestas."""
+    if isinstance(v, (int, float)) or str(v or "0").isdigit():
+        return int(v or 0)
+    import calendar
+    return calendar.timegm(time.strptime(str(v)[:19], "%Y-%m-%d %H:%M:%S"))
+
+
 def fecha(ts):
     return time.strftime("%Y-%m-%d %H:%M", time.gmtime(int(ts)))
 
@@ -173,16 +182,16 @@ class TikTok:
                 # El hilo queda pendiente si lo último que se dijo no es nuestro (19-dic: INGENIERÍA respondió
                 # a nuestra respuesta «no me ha llegado la información» y no salía porque el hilo ya tenía una
                 # respuesta nuestra). La automática de GHL («Envíanos un mensaje en WhatsApp…») no cuenta.
-                hilo = sorted([c] + list(c.get("reply_list") or []), key=lambda h: int(h.get("create_time") or 0))
+                hilo = sorted([c] + list(c.get("reply_list") or []), key=lambda h: ts(h.get("create_time")))
                 nuestras = [h for h in hilo if h.get("owner") is True and not es_automatica(h.get("text"))]
                 ultimo = hilo[-1]
                 if nuestras and not TODOS and (ultimo.get("owner") is True or
-                                               int(ultimo.get("create_time") or 0) <= int(nuestras[-1].get("create_time") or 0)):
+                                               ts(ultimo.get("create_time")) <= ts(nuestras[-1].get("create_time"))):
                     continue
                 ajeno = [h for h in hilo if h.get("owner") is not True][-1]
-                if AHORA - int(ajeno.get("create_time") or 0) > dias * 86400:
+                if AHORA - ts(ajeno.get("create_time")) > dias * 86400:
                     continue
-                pend.append(dict(red="tiktok", fecha=fecha(ajeno.get("create_time") or 0),
+                pend.append(dict(red="tiktok", fecha=fecha(ts(ajeno.get("create_time"))),
                                  autor=ajeno.get("display_name") or ajeno.get("username") or "(sin nombre)",
                                  post=(x.get("caption") or x.get("share_url") or "").replace("\n", " "),
                                  texto=(ajeno.get("text") or "") + (" (respuesta en un hilo donde ya contestamos)" if nuestras else ""),
@@ -360,11 +369,20 @@ class YouTube:
         subidas = ch[0]["contentDetails"]["relatedPlaylists"]["uploads"] if ch else None
         if not subidas:
             print("  YouTube: no se encontró la lista de subidas del canal."); return pend
-        pl = self.get("playlistItems", part="contentDetails,snippet", playlistId=subidas, maxResults=50)
-        if pl.get("_http", 200) >= 400:
-            print("  YouTube playlistItems:", pl.get("_http"), str((pl.get("error") or {}).get("message"))[:200]); return pend
-        titulos = {i["contentDetails"]["videoId"]: i["snippet"].get("title", "") for i in pl.get("items") or []}
-        st = self.get("videos", part="statistics", id=",".join(titulos)).get("items") or []
+        titulos, pag, st = {}, None, []
+        for _ in range(3):   # 150 videos: con 2-3 Shorts al día, 50 son solo unas 3 semanas
+            q = dict(part="contentDetails,snippet", playlistId=subidas, maxResults=50)
+            if pag:
+                q["pageToken"] = pag
+            pl = self.get("playlistItems", **q)
+            if pl.get("_http", 200) >= 400:
+                print("  YouTube playlistItems:", pl.get("_http"), str((pl.get("error") or {}).get("message"))[:200]); break
+            lote = {i["contentDetails"]["videoId"]: i["snippet"].get("title", "") for i in pl.get("items") or []}
+            titulos.update(lote)
+            st += self.get("videos", part="statistics", id=",".join(lote)).get("items") or []
+            pag = pl.get("nextPageToken")
+            if not pag:
+                break
         con = [v["id"] for v in st if int((v.get("statistics") or {}).get("commentCount") or 0) > 0]
         print(f"YouTube: {len(titulos)} videos leídos, {len(con)} con comentarios")
         for vid in con:
