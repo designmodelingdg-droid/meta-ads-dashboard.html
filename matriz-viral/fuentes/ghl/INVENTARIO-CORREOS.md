@@ -1,8 +1,8 @@
 # Inventario de correos — GoHighLevel
 
-Generado el 2026-12-15.
+Generado el 2026-12-18.
 
-**303 plantillas** en **48 carpetas**. 303 con contenido descargado, 0 fallidas, 0 sin enlace de vista previa.
+**304 plantillas** en **48 carpetas**. 304 con contenido descargado, 0 fallidas, 0 sin enlace de vista previa.
 
 > Lo que NO sale por API: que workflow usa que plantilla. El endpoint de automatizaciones devuelve solo metadatos. En esta cuenta las plantillas estan nombradas por su flujo, asi que el cruce se puede hacer leyendo.
 
@@ -3775,6 +3775,36 @@ Este es un correo autom&aacute;tico del sistema.
 ```
 
 ## ✅ PREDETERMINADOS DE SHARP > ✅ CORREOS PLANTILLA PORTAL AL CLIENTE > ✅ CURSOS DEL PORTAL
+
+### ✅ Copiloto · Bienvenida e instalación
+
+- **id:** `6b215acf37ebed4d9261354d`
+- **tipo:** html
+- **actualizada:** 2026-12-15T15:22:34.488Z
+- **Cuerpo:**
+
+```
+Tu Copiloto DMA est&aacute; listo. Agenda tu instalaci&oacute;n.
+Bienvenida
+&iexcl;Bienvenido al Copiloto DMA!
+Hola {{membership_contact.recipient_name}} ,
+&iexcl;Te damos la bienvenida! Gracias por elegir el Copiloto DMA para Revit . Ya tienes acceso al curso Conecta la IA a tu Revit y ahora agendamos la instalaci&oacute;n en tu computadora con el Ing. Gabriel Pantoja.
+Tu primer ingreso, paso a paso:
+1. Haz clic en Iniciar sesi&oacute;n .
+2. Crea tu contrase&ntilde;a (la usar&aacute;s en tus pr&oacute;ximos ingresos).
+3. Mira las clases 1 y 2 del curso antes de la instalaci&oacute;n.
+4. Agenda tu instalaci&oacute;n (1 hora por Zoom): elige tu horario aqu&iacute; .
+El d&iacute;a de la llamada ten abierto Revit y tu cuenta de Claude Pro o Max.
+Iniciar sesi&oacute;n &#8594;
+&iquest;No ves el bot&oacute;n? Abre este enlace
+Si no ves nuestros correos, revisa la carpeta de spam y agr&eacute;ganos a tus contactos. Este enlace es personal. Por favor, no lo compartas con otras personas.
+&iquest;Necesitas ayuda? Escr&iacute;benos por WhatsApp .
+Equipo Acad&eacute;mico
+Design Modeling Academy
+Design Modeling DG &middot; Modeling-DG S.A.S. &middot; Quito, Ecuador
+designmodelingacademy.com
+Este es un correo autom&aacute;tico del sistema.
+```
 
 ### ✅ Cursos · Acceso a la oferta concedido
 
