@@ -3,45 +3,65 @@
  "nota": "Agregados de conversaciones para perfilar leads. NO contiene nombres, telefonos ni correos: los fragmentos pasan por un limpiador antes de escribirse.",
  "conversaciones_traidas": 300,
  "con_mensajes_revisadas": 300,
- "menciona_master": 23,
+ "menciona_master": 25,
  "mensajes_por_conversacion": {
   "mediana": 26,
-  "media": 40.0,
+  "media": 41.0,
   "solo_un_mensaje": 5
  },
  "quien_habla_ultimo": {
-  "nosotros": 274,
-  "la persona (quedó sin responder)": 26
+  "nosotros": 272,
+  "la persona (quedó sin responder)": 28
  },
- "quedaron_sin_responder": 26,
+ "quedaron_sin_responder": 28,
  "canales": {
   "TYPE_PHONE": 300
  },
  "temas_todas": {
-  "software": 161,
-  "precio": 99,
-  "perfil_propio": 80,
-  "temario": 72,
-  "duracion": 46,
-  "certificado": 40,
-  "modalidad": 36,
-  "empleo": 29,
-  "inicio": 18,
+  "software": 155,
+  "precio": 97,
+  "perfil_propio": 76,
+  "temario": 71,
+  "duracion": 44,
+  "certificado": 36,
+  "modalidad": 31,
+  "empleo": 26,
+  "inicio": 13,
   "requisitos": 10
  },
  "temas_solo_master": {
   "software": 21,
-  "perfil_propio": 18,
-  "precio": 18,
+  "precio": 19,
+  "perfil_propio": 19,
   "certificado": 14,
-  "duracion": 14,
+  "duracion": 13,
   "temario": 12,
-  "modalidad": 12,
-  "inicio": 6,
-  "empleo": 6,
+  "modalidad": 11,
+  "empleo": 5,
+  "inicio": 5,
   "requisitos": 3
  },
  "ejemplos_anonimos": [
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Hola 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "No he podido terminar un diplomado en revit que tome con uds en el 2024 aprox 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Ya perfecto 👌"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Soy ing civil, actualizarme con metodología bin"
+  },
   {
    "mensajes": 41,
    "quedo_sin_responder": false,
@@ -140,22 +160,12 @@
   {
    "mensajes": 100,
    "quedo_sin_responder": false,
-   "primer_mensaje": "Soy ing civil, actualizarme con metodología bin"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
    "primer_mensaje": "Hola buen día 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
    "mensajes": 100,
    "quedo_sin_responder": false,
    "primer_mensaje": "Ya estoy lista 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "NO entiendo, muy confuso"
   }
  ],
  "limite_aplicado": 300,
