@@ -1,7 +1,7 @@
 {
  "generado": "2026-09-30",
  "nota": "Contenido COMPLETO de cada pieza (hook, slides palabra por palabra con su dirección visual, guion de reel segundo a segundo, caption, CTA por red y copy de pauta). La app debe leer ESTE archivo para generar el post correcto sin inventar. Incluye las 3 secuencias de VENTA de historias (jueves), cuyo frame de cierre pide responder con una palabra clave para que lo recoja el bot en vez de depender de responder a mano.",
- "total": 353,
+ "total": 354,
  "piezas": [
   {
    "id": "jul-mito-render-ia",
@@ -20457,6 +20457,96 @@
      "que": "Pieza nueva para abrir la serie MCP; fecha propuesta mié 16-dic, por confirmar"
     }
    ]
+  },
+  {
+   "grupo": "GRUPO 1 · Feed",
+   "id": "ene-copiloto-que-hace-carrusel",
+   "titulo": "Lo que hace la IA cuando la conectas dentro de tu Revit (y lo que decides tú)",
+   "formato": "carrusel",
+   "formato_detalle": "CARRUSEL (10 láminas, 4:5) · lista numerada de lo que hace el Copiloto, con capturas reales del demo · CTA «Comenta MCP»",
+   "redes": [
+    "instagram",
+    "facebook",
+    "threads",
+    "linkedin"
+   ],
+   "red_principal": "instagram",
+   "fecha_iso": "",
+   "estado": "BORRADOR (21-dic) · banco de enero, sin fecha · falta el OK de Dayana",
+   "propuesta": {
+    "pedido": "Dayana, 21-dic: replicar para enero el post https://www.instagram.com/p/DhF_jpGJVdO/ (@harold.bim, carrusel de 11 láminas del 18-dic: «¿Y si pudieras hablarle a tu modelo de Revit?», lista 1-8 de lo que hace Claude con un MCP, aviso de trabajar en copia, pregunta y guardar). Referencia guardada en matriz-viral/fuentes/referentes/post-DhF_jpGJVdO.json.",
+    "que_se_toma": "Solo la estructura: portada-pregunta, una capacidad por lámina con número grande, lámina de aviso honesto, lámina de cierre con pregunta y CTA. No se copian sus textos, su diseño ni su orden.",
+    "que_cambia": "Todo sale de lo que el Copiloto de DMA hizo de verdad en el demo de Gabriel (capturas del video vertical del 15-dic): leer el modelo, la tabla de muros, columnas y muros, la cubierta, las zapatas en AutoCAD, la pregunta por lo que no cuadra y el «tú apruebas». Nada que no se haya visto funcionar.",
+    "medida_de_la_referencia": "136 me gusta y 1 comentario a los 3 días: guarda bien, pero comenta poco. Por eso aquí la pregunta del cierre es concreta y lleva palabra clave."
+   },
+   "producto": "Copiloto DMA (Claude dentro de Revit y AutoCAD) · el curso gratis «Conecta la IA a tu Revit» como entrada",
+   "audiencia": "Ingeniero o arquitecto que modela en Revit todos los días y ya probó ChatGPT aparte, sin que toque su modelo",
+   "eje": "NÚCLEO-IA",
+   "pilar": "Copiloto DMA",
+   "tipo": "solución",
+   "hook": "Tu Revit ya entiende español. Esto es lo que hace cuando le hablas.",
+   "slides": [
+    {
+     "n": 1,
+     "texto": "TU REVIT YA ENTIENDE ESPAÑOL · Esto es lo que hace la IA cuando la conectas dentro de tu modelo →",
+     "visual": "Portada navy con la captura isométrica de la casa del demo y los logos Claude + Revit + AutoCAD."
+    },
+    {
+     "n": 2,
+     "texto": "1 · LEE LO QUE YA TRAE TU MODELO · Tipos de puertas, ventanas, familias cargadas. Antes de tocar nada, te dice qué encontró.",
+     "visual": "Captura del demo: «Get Available Family Types · Completed successfully»."
+    },
+    {
+     "n": 3,
+     "texto": "2 · TE ARMA LA TABLA EN SEGUNDOS · Le pides las cantidades de muros y te crea la tabla con longitudes, áreas y volúmenes.",
+     "visual": "Captura del demo: tabla «Copiloto - Cantidades de muros»."
+    },
+    {
+     "n": 4,
+     "texto": "3 · MODELA LO QUE LE PIDES · «Coloca 20 columnas y 2 muros en estos ejes» y aparece en tu modelo, no en un chat aparte.",
+     "visual": "Captura del demo: modelo con columnas y muros."
+    },
+    {
+     "n": 5,
+     "texto": "4 · TAMBIÉN LA CUBIERTA · Le dices la pendiente y el nivel. Tú solo revisas.",
+     "visual": "Captura del demo: la cubierta a dos aguas."
+    },
+    {
+     "n": 6,
+     "texto": "5 · DIBUJA EN AUTOCAD DESDE TU TABLA · Le das la tabla de zapatas y te dibuja las 12, con sus cotas, en una copia del plano.",
+     "visual": "Captura del demo: zapatas en AutoCAD."
+    },
+    {
+     "n": 7,
+     "texto": "6 · PREGUNTA LO QUE NO CUADRA · Si a la tabla le falta una medida, no la inventa: te la pregunta.",
+     "visual": "Captura del demo: «¿Qué medida vale para Z-C1?»."
+    },
+    {
+     "n": 8,
+     "texto": "7 · NADA SE HACE SIN TU OK · Te muestra el plan, los supuestos y espera tu «sí». El criterio sigue siendo tuyo.",
+     "visual": "Captura del demo con el sello rojo «TÚ APRUEBAS»."
+    },
+    {
+     "n": 9,
+     "texto": "OJO · Trabaja siempre sobre una copia de tu archivo. Y lo que puede tocar depende del conector que instales: algunos solo leen.",
+     "visual": "Crema, aviso con borde cobre."
+    },
+    {
+     "n": 10,
+     "texto": "¿QUÉ LE PEDIRÍAS PRIMERO A TU REVIT? · Comenta MCP y te mando cómo conectarlo · Guárdalo para tu próximo proyecto",
+     "visual": "Cierre navy con CTA cobre grande «Comenta MCP»."
+    }
+   ],
+   "caption": "Tu Revit ya entiende español 👀\n\nConectamos Claude, la IA, dentro de Revit y AutoCAD. No es un chat aparte: trabaja sobre tu modelo abierto.\n\nEsto es lo que le vimos hacer:\n\n1️⃣ Leer lo que ya trae tu modelo\n2️⃣ Armar la tabla de cantidades de muros\n3️⃣ Colocar columnas y muros donde le dices\n4️⃣ Hacer la cubierta\n5️⃣ Dibujar en AutoCAD las zapatas de tu tabla\n6️⃣ Preguntarte lo que no cuadra, en vez de inventarlo\n7️⃣ Esperar tu «sí» antes de hacer nada\n\n⚠️ Trabaja siempre sobre una copia de tu archivo.\n\n💬 ¿Qué le pedirías primero? Comenta MCP y te mando cómo conectarlo.\n📌 Guárdalo para tu próximo proyecto.",
+   "cta_por_red": {
+    "instagram": "Comenta MCP",
+    "facebook": "Comenta MCP",
+    "threads": "Comenta MCP",
+    "linkedin": "Sin palabra clave: «¿Qué le pedirías primero a tu modelo?»"
+   },
+   "prompt_imagenes": "Plantilla de carruseles de diciembre (navy y crema, Bebas Neue + Montserrat, número cobre grande por lámina). Capturas reales del demo vertical del Copiloto (15-dic); nada generado con IA.",
+   "historias": [],
+   "notas_produccion": "Antes de fechar: 1) confirmar con Dayana qué contesta la palabra MCP en enero (hoy la campaña MCP de OpenReply está viva; el 4-ene termina la oferta de fundadores, así que la respuesta no puede prometer el precio de diciembre). 2) Sin precio en la pieza. 3) Las capturas salen del video vertical del demo, no de la referencia."
   }
  ],
  "historias_rutina": {
@@ -20516,5 +20606,5 @@
    "⭐ ALUMNOS — testimonios y casos."
   ]
  },
- "nota_octubre": "28-sep-2026: se suman las piezas de octubre (1-2 oct del G1, lanzamiento del Tutor IA del Diplomado y carruseles/reels «acusación» que graba Gabriel). Cada una trae fecha, fecha_iso, estado y origen (el fichero de la matriz de donde sale). 29-sep-2026: se suman 16 piezas de los ángulos ganadores (8 de feed para Máster y Acero con el reparto 50/20/30, y 8 anuncios de Meta), origen angulos-ganadores-octubre.json. 30-sep-2026: se suma el lanzamiento del Cotizador de Honorarios (palabra COTIZA): reel Mar 13, historias Mar 13 y carrusel Jue 15, origen leadmagnet-cotiza-octubre.json. Historias diarias de octubre (oct-hist-MMDD, 18 jornadas; venta los jueves 15, 22 y 29). Feed extra (dato de deriva NEC-SE-DS, carrusel ACERO pandeo lateral-torsional) y 3 blogs de sábado (17, 24, 31). Comunidades (11), LinkedIn en 3 cuentas (12) y correos semanales a la lista propia (4). Historia del creador (Jue 8), estructura del carrusel de referencia de Juan Lombana. 5-oct-2026: el reel del tutor del Mié 7 queda aplazado (no se grabó) y en su lugar sale «Una IA no sabe cuándo no sabe» (oct-ia-no-sabe-reel, CTA GUIA), que no se promociona en historias; historias del Mar 6 y Mié 7 sin mención al reel; todas las historias a 4 frames como máximo. 6-oct-2026: Daniela viaja y no se graban videos nuevos hasta que vuelva. Testimonio de Acero al Mar 13 y reel de COTIZA al Mié 28 (intercambio), reel del ranking al Vie 23, post de clases grabadas al Mié 14 (Instagram y Facebook). Las historias de la semana 1 se corren un día (el Lun 5 no se subieron) y las del 13, 14, 23, 27 y 28 se ajustan a lo que de verdad sale ese día. 8-oct-2026: el Lun 19 sale el carrusel del workshop «Antes / ahora: Revit con IA» (oct-workshop-antes-ahora-carrusel, formato del post de AECODE del 7-oct, CTA WORKSHOP); el carrusel del ranking pasa a reserva y las historias del Lun 19 promocionan el workshop. 8-oct: 3 clips de clases reales de Vimeo para los sábados 10, 17 y 24 Matriz de noviembre 2026 fix público Máster reels adaptados de @lexmrbim 4 videos de valor pendientes de octubre (Drive de Dayana, 30-oct) 4 clips del workshop IA conectada a Revit (17-nov), borrador Matriz dic-2026/ene-2027 26-nov: 6 reels nuevos de diciembre (replan tras el rechazo de las re-ediciones). Campaña de Navidad en correo, comunidades, blog y LinkedIn (26-nov) 1-dic: propuesta por aprobar del carrusel «Comenta MCP» (conector MCP) 12-dic: reel del Copiloto (MCP) para el 21-dic 12-dic: reel «¿Qué es un MCP?» para grabar con Gabriel el lun 14-dic"
+ "nota_octubre": "28-sep-2026: se suman las piezas de octubre (1-2 oct del G1, lanzamiento del Tutor IA del Diplomado y carruseles/reels «acusación» que graba Gabriel). Cada una trae fecha, fecha_iso, estado y origen (el fichero de la matriz de donde sale). 29-sep-2026: se suman 16 piezas de los ángulos ganadores (8 de feed para Máster y Acero con el reparto 50/20/30, y 8 anuncios de Meta), origen angulos-ganadores-octubre.json. 30-sep-2026: se suma el lanzamiento del Cotizador de Honorarios (palabra COTIZA): reel Mar 13, historias Mar 13 y carrusel Jue 15, origen leadmagnet-cotiza-octubre.json. Historias diarias de octubre (oct-hist-MMDD, 18 jornadas; venta los jueves 15, 22 y 29). Feed extra (dato de deriva NEC-SE-DS, carrusel ACERO pandeo lateral-torsional) y 3 blogs de sábado (17, 24, 31). Comunidades (11), LinkedIn en 3 cuentas (12) y correos semanales a la lista propia (4). Historia del creador (Jue 8), estructura del carrusel de referencia de Juan Lombana. 5-oct-2026: el reel del tutor del Mié 7 queda aplazado (no se grabó) y en su lugar sale «Una IA no sabe cuándo no sabe» (oct-ia-no-sabe-reel, CTA GUIA), que no se promociona en historias; historias del Mar 6 y Mié 7 sin mención al reel; todas las historias a 4 frames como máximo. 6-oct-2026: Daniela viaja y no se graban videos nuevos hasta que vuelva. Testimonio de Acero al Mar 13 y reel de COTIZA al Mié 28 (intercambio), reel del ranking al Vie 23, post de clases grabadas al Mié 14 (Instagram y Facebook). Las historias de la semana 1 se corren un día (el Lun 5 no se subieron) y las del 13, 14, 23, 27 y 28 se ajustan a lo que de verdad sale ese día. 8-oct-2026: el Lun 19 sale el carrusel del workshop «Antes / ahora: Revit con IA» (oct-workshop-antes-ahora-carrusel, formato del post de AECODE del 7-oct, CTA WORKSHOP); el carrusel del ranking pasa a reserva y las historias del Lun 19 promocionan el workshop. 8-oct: 3 clips de clases reales de Vimeo para los sábados 10, 17 y 24 Matriz de noviembre 2026 fix público Máster reels adaptados de @lexmrbim 4 videos de valor pendientes de octubre (Drive de Dayana, 30-oct) 4 clips del workshop IA conectada a Revit (17-nov), borrador Matriz dic-2026/ene-2027 26-nov: 6 reels nuevos de diciembre (replan tras el rechazo de las re-ediciones). Campaña de Navidad en correo, comunidades, blog y LinkedIn (26-nov) 1-dic: propuesta por aprobar del carrusel «Comenta MCP» (conector MCP) 12-dic: reel del Copiloto (MCP) para el 21-dic 12-dic: reel «¿Qué es un MCP?» para grabar con Gabriel el lun 14-dic Carrusel de enero adaptado de la referencia DhF_jpGJVdO (pedido de Dayana, 21-dic)"
 }
