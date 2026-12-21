@@ -983,3 +983,38 @@ Datos: Graph API (Action «Métricas semanales» lanzada hoy 14-dic), publicacio
 - Del 15 al 20-dic, una sola pieza de feed por día y la del plan: ratios Robot (ACERO, reel), qué es MCP, objeción del Máster, regala Navidad, deflexiones L/360 (ACERO) y conector MCP.
 - Reponer **combinaciones (MEMORIA)** en Instagram y Facebook en una fecha libre de enero: en TikTok ya pidió la palabra.
 - Sigue en pie pasar **deflexiones L/360 (sáb 19-dic)** a reel animado isométrico, como las 6 uniones.
+
+## Actualización 2026-12-21 · semana 14–20 dic: una pieza al día y la demo del Copiloto se lleva la conversación
+
+Datos: Graph API (`matriz.json`, actualizado hoy 21-dic), publicaciones de GHL (fotos del 17 al 21-dic) y OpenReply (`campanas.json` de hoy). Las piezas tienen entre 1 y 7 días; las del 19 y 20-dic, menos de 72 h. Fechas en hora de Ecuador (todas salieron entre 10:00 y 18:10, así que la fecha UTC de la API coincide). Facebook: la API da 1–3 «vistas de video» por pieza, un dato que no es creíble; las vistas de FB quedan **s/d**.
+
+| Periodo | Piezas | Vistas IG (mediana · media) | Comentarios IG (mediana · media) | Guardados (mediana · media) | Coment. FB | Piezas en 0 coment. |
+|---|---|---|---|---|---|---|
+| Noviembre (referencia) | 38 | 1.723 · 2.805 | 2 · 11,3 | 5 · 13,9 | 31 (en 8 piezas) | 15 (39 %) |
+| 7 – 13 dic (datos de hoy) | 12 | 1.248 · 1.641 | 1 · 1,5 | 3 · 6,6 | 5 | 6 (50 %) |
+| **14 – 20 dic** | **7** | **1.733 · 2.041** | **5 · 8,1** | **10 · 15,9** | **2** | **2 (29 %)** |
+
+| Fecha | Pieza | Formato | Vistas IG | Coment. | Guard. | ¿Del plan? |
+|---|---|---|---|---|---|---|
+| Vie 18 (18:10) | Copiloto: «Conectamos Claude a Revit y le dimos un plano de AutoCAD» (MCP) | reel motion | 1.623 | **31 IG + 2 FB** | 28 | Sí, adelantado del 21 (Dayana) |
+| Dom 20 | Conector MCP: «Le pides a la IA que revise tu plano…» (MCP) | carrusel | **3.768** | 12 | 13 | Sí |
+| Sáb 19 | «L/360, L/240, L/180» (ACERO) | carrusel | 3.566 | 6 | **54** | Sí |
+| Mié 16 | «¿Le preguntas a la IA por tu modelo…? Le falta un MCP» | reel | 1.004 | 5 | 10 | Sí |
+| Jue 17 | «No tengo tiempo» (objeción, MÁSTER) | carrusel | 1.883 | 3 | 3 | Sí |
+| Lun 14 | Proyectos DG: 30 chalets en León, España | post | 1.733 | 0 | 0 | No (el plan era nav-fragmento-clase-1) |
+| Mar 15 | Gabriel: ratios de 1,4 en Robot (ACERO + TEMARIO) | reel | 708 | 0 | 3 | Sí |
+
+**Lecciones**
+1. **En la serie MCP, la demo gana a la explicación.** El Copiloto (23 s, sin Gabriel, con números del resultado: 7 ejes, 12 columnas, 5 niveles, 5 muros) sacó 31 comentarios en Instagram y 2 en Facebook con 1.623 vistas (1,9 por cada 100 vistas). «Qué es un MCP», que explica el concepto, sacó 5 con 1.004 (0,5). Es la primera pieza NÚCLEO-IA de diciembre que pasa de 5 comentarios. Corrige la lectura del 7-dic («lo de NÚCLEO-IA, 0»): el tema IA sí conversa cuando se ve el resultado y se regala la herramienta. La campaña MCP de OpenReply (cualquier publicación) mandó 18 DM sin fallos y 10 clics del 16 al 21-dic. Los DM son de las tres piezas juntas: no se pueden repartir entre ellas.
+2. **Esta semana pidió el comentario el recurso, y no la pregunta.** El reel de Robot preguntaba («¿Cuál fue el ratio más alto…?») y cerraba con dos palabras (ACERO y TEMARIO): 0 comentarios y 0 DM. El Copiloto no preguntaba nada, pidió una sola palabra a cambio de un conector gratis y sacó 31. Va en contra de la regla «sin pregunta directa no hay comentarios». Es una semana sola y no cambia la regla, pero hay que volver a mirarlo.
+3. **La tabla de norma se guarda y se comenta poco.** L/360 fue lo más guardado de la semana (54) y sacó 6 comentarios y 3 DM de ACERO. Pasó lo mismo con la cuantía del 5-dic (25 guardados y 3 comentarios). Las piezas de acero que sí conversan plantean un caso donde hay que elegir (las 6 uniones del 3-dic: 49 comentarios), no una tabla.
+4. **El portafolio y la objeción no conversan en el feed.** Los chalets de la consultoría: 1.733 vistas y 0 en comentarios, guardados y visitas al perfil. «No tengo tiempo» del Máster: 3 comentarios y 1 DM de MÁSTER, aunque pedía elegir un número (2, 5 o 10 horas). Confirma la regla permanente: la venta en el feed no conversa.
+5. **Una pieza de feed al día funcionó.** Salieron 7 piezas en 7 días, contra 12 la semana anterior. La mediana de comentarios subió de 1 a 5 y la de guardados, de 3 a 10. La media de comentarios (8,1) sigue por debajo de la de noviembre (11,3) porque esta semana no hubo una pieza de cimentaciones ni de MEMORIA.
+
+**Plan contra lo publicado (feed, grupo 1; el calendario de diciembre empieza el 1-dic):** salieron en su día 5 de las 7 piezas del plan: Robot, qué es MCP, «No tengo tiempo», L/360 y el carrusel del conector. Las otras dos eran la venta de Navidad: nav-fragmento-clase-1 (14) y nav-regala (18). Las dos están hechas y siguen en borrador en GHL desde el 9-dic, por la regla de Dayana de que los posts de venta no van al feed. **No faltó producción ni publicación: fue una decisión.** Sus huecos los ocuparon los chalets (0 comentarios) y el Copiloto (31). Otros dos borradores son a propósito: el reel de Navidad del 17 a las 19:00, que pasó a historias, y el reel de niveles del 20, que volvió al banco de reserva el 12-dic. El calendario todavía lista las nav-* como piezas del feed y tiene el Copiloto el 21-dic.
+
+**Propuesta (solo propuesta: el calendario no se ha tocado; un reel no basta para hablar de un formato ganador)**
+- En los dos huecos de venta que quedan en el feed (mié 23 nav-que-curso-te-toca y lun 28 nav-fragmento-clase-2), poner una demo corta del conector o del Copiloto con «Comenta MCP» en vez de dejar el día vacío o con venta.
+- Mantener el reel animado de zapatas del dom 27 (ZAPATA): cimentaciones es la regla que asegura comentarios en una semana.
+- Pasar al calendario lo que ya pasó: el Copiloto salió el 18 y «Más pernos» va el 21. Las nav-* del feed van marcadas en borrador por la regla del 9-dic.
+- Volver a mirar el 28-dic el carrusel del conector (tenía 1 día) y L/360 (tenía 2).

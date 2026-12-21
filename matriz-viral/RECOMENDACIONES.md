@@ -53,7 +53,8 @@ estado: 🔴 pendiente · 🟡 en curso · 🟢 hecho · ⚫ descartada (con el 
 | 35 | **Pasar a Facebook el dato de MEMORIA y del Black Friday:** vistas y comentarios en FB del post del 25-nov y de las dos piezas de BF (la API solo ve 2 comentarios en FB). Y confirmar si el BF se adelantó al lun 23, como dijo el post de ese día | Revisión 30-nov | Dayana | 🔴 |
 | 36 | **El caption de la chuleta se revisa antes de subir.** Tercera seguida con el gancho de lista (cerchas, LOD, uniones: 0, 0 y 3 comentarios). Sigue abierta la #31 | Revisión 30-nov | Daniela / Patricio | 🔴 |
 | 37 | **Revisar quién contesta ZAPATA y mandar el recurso a quien se quedó sin él.** El reel de la zapata del 2-dic sacó 81 comentarios; su campaña de OpenReply se creó un día tarde (3-dic) y registra 6 DM enviados y 18 fallidos. El calendario dice que ZAPATA va por GHL (19 contactos nuevos al bot en 7 días). Sigue abierta la #34 | Revisión 7-dic | Dayana | 🔴 |
-| 38 | **Decidir el formato del 12-dic y del 19-dic:** volver `dic-combinaciones-no-se-mezclan` a reel animado y pasar `dic-deflexiones-l360-carrusel` a reel animado isométrico. Los dos reels animados de la semana sacaron 126 de 136 comentarios y las 4 imágenes, 3 | Revisión 7-dic | Dayana (decide) / Patricio | 🔴 |
+| 38 | **Decidir el formato del 12-dic y del 19-dic:** volver `dic-combinaciones-no-se-mezclan` a reel animado y pasar `dic-deflexiones-l360-carrusel` a reel animado isométrico. Los dos reels animados de la semana sacaron 126 de 136 comentarios y las 4 imágenes, 3 | Revisión 7-dic | Dayana (decide) / Patricio | ⚫ no se cambiaron: combinaciones salió solo en TikTok (12-dic) y L/360 en carrusel (19-dic: 54 guardados, 6 comentarios) |
+| 40 | **Poner en los huecos de venta del feed (23 y 28-dic) una demo corta del conector o del Copiloto con «Comenta MCP», y pasar al calendario lo que ya cambió** (el Copiloto salió el 18; «Más pernos» va el 21; las nav-* del feed siguen en borrador por la regla del 9-dic). El Copiloto sacó 31 comentarios IG + 2 FB; la explicación «qué es un MCP», 5 | Revisión 21-dic | Dayana (decide) / Patricio | 🔴 |
 | 39 | **Pasar a mano las vistas y comentarios de Facebook de los reels de la zapata y de las uniones** (la API solo ve 23 y 34 vistas de video) | Revisión 7-dic | Dayana | 🔴 |
 | 16 | **Tres piezas del calendario siguen sin salir:** `pauta-guia` (Mar 8, reel), `lm-revit-chatgpt-feed` (Jue 10, carrusel) y `reel-advertencias` (Vie 18, reel). El del Jue 10 no necesita cámara | Revisión 21-sep | Contenido | 🔴 |
 
@@ -107,6 +108,9 @@ Estas ya no se discuten cada semana. Salieron de medir.
 ---
 
 ## Historial
+
+### 21-dic-2026 · Revisión semanal (14–20 dic)
+7 piezas en 7 días (una al día) y 59 comentarios (57 IG + 2 FB). Mediana de 5 comentarios por pieza, contra 1 la semana anterior y 2 en noviembre. Ganó la demo del Copiloto: «Conectamos Claude a Revit y le dimos un plano de AutoCAD» sacó 31 IG + 2 FB. La campaña MCP de OpenReply mandó 18 DM sin fallos. Las peores fueron los chalets de la consultoría y el reel de Robot, las dos con 0. Salieron 5 de las 7 piezas del plan; las otras dos eran de venta de Navidad y siguen en borrador por la regla del 9-dic: no faltó producción. Lección: en IA conversa la demo con el resultado a la vista y un recurso gratis, no la explicación.
 
 ### 14-dic-2026 · Revisión semanal (7–13 dic)
 12 piezas y 7 comentarios (0,6 por pieza contra 14,3 la semana anterior). No salieron los dos reels animados de estructuras del plan (10 y 12-dic) y entraron 8 piezas fuera de plan. La promo de Navidad en el feed: 0 comentarios. Lección: una pieza al día y la del plan; el reel animado de estructuras con palabra es el que abre conversaciones.
