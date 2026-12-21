@@ -60,7 +60,8 @@ Cada cambio se verifica con un `get` después de hacerlo y se anota en la bitác
 - Subir el gasto total de la cuenta.
 - Tocar presupuestos o estados de Navidad, Máster o Acero. Máster y Acero se quedan encendidos al mínimo: ella lo pidió así y corrigió cuando se apagaron.
 - Crear campañas, conjuntos o anuncios, o cambiar textos y públicos.
-- Pausar la campaña entera del Copiloto. El día 7 (22-dic) le das la recomendación y ella decide.
+- Pausar la campaña entera del Copiloto. Ya no hay «decisión del día 7»: la quitó Dayana el 21-dic porque la oferta y los anuncios ya se cambiaron.
+- **Desde el 21-dic, en el Copiloto no se hace ningún cambio** (ni pausar anuncios, ni mover presupuesto) salvo un anuncio rechazado. Dayana: «no se pueden hacer tantos cambios en Meta porque si no baja el alcance». Solo se reporta; si algo pide un cambio, se le pregunta.
 - Escribir a nadie por WhatsApp, correo o redes.
 
 ## El parte diario
