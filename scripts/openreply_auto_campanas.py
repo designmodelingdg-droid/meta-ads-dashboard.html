@@ -133,7 +133,12 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="Muestra qué haría sin crear nada")
     ap.add_argument("--horas", type=int, default=36, help="Mirar solo posts de las últimas N horas")
     ap.add_argument("--limite", type=int, default=12, help="Cuántos posts recientes pedir")
+    ap.add_argument("--posts", default="", help="Solo estos posts (códigos cortos separados por coma, p. ej. DdJ35DuD7Rk). Ignora la ventana de horas.")
+    ap.add_argument("--forzar", default="", help="CODIGO=PALABRA separados por coma: usa esa palabra aunque el caption no la pida (p. ej. un post antiguo que se va a pautar).")
     args = ap.parse_args()
+    solo = {c.strip() for c in args.posts.split(",") if c.strip()}
+    forzar = dict(x.split("=", 1) for x in args.forzar.split(",") if "=" in x)
+    solo |= set(forzar)
 
     conf = json.loads(CONFIG.read_text(encoding="utf-8"))
     palabras = conf["palabras"]
@@ -141,6 +146,51 @@ def main() -> int:
     posts_resp = api("GET", f"/api/instagram/posts?limit={args.limite}")
     data = posts_resp.get("data")
     posts = data if isinstance(data, list) else (data.get("posts") or data.get("media") or [])
+    # Paginación: hace falta para llegar a posts antiguos (--posts).
+    def _cursor(resp):
+        d = resp.get("data")
+        for fuente in (resp, d if isinstance(d, dict) else {}):
+            for k in ("nextCursor", "next_cursor", "cursor", "after"):
+                if fuente.get(k):
+                    return fuente[k]
+            pg = fuente.get("paging") or fuente.get("pagination") or {}
+            if isinstance(pg, dict):
+                c = pg.get("nextCursor") or pg.get("next_cursor") or (pg.get("cursors") or {}).get("after")
+                if c:
+                    return c
+        return None
+    if solo:
+        print("claves de la respuesta:", list(posts_resp), list(data) if isinstance(data, dict) else "lista")
+        cur, vueltas = _cursor(posts_resp), 0
+        codigos = lambda: {(p.get("permalink") or "").rstrip("/").rsplit("/", 1)[-1] for p in posts}
+        while cur and vueltas < 20 and not solo <= codigos():
+            r = api("GET", f"/api/instagram/posts?limit={args.limite}&after={cur}")
+            d = r.get("data")
+            mas = d if isinstance(d, list) else (d.get("posts") or d.get("media") or [])
+            if not mas:
+                break
+            posts += mas
+            cur, vueltas = _cursor(r), vueltas + 1
+        faltan = solo - codigos()
+        tok = os.environ.get("META_TOKEN", "").strip()
+        if faltan and tok:
+            # OpenReply solo devuelve los últimos 50 posts: los antiguos se buscan en la Graph API.
+            import urllib.parse
+            ig = os.environ.get("META_IG_ID", "17841404048578200")
+            url = f"https://graph.facebook.com/v20.0/{ig}/media?" + urllib.parse.urlencode(
+                {"fields": "id,caption,timestamp,permalink", "limit": 50, "access_token": tok})
+            for _ in range(20):
+                with urllib.request.urlopen(url, timeout=60) as r:
+                    g = json.loads(r.read().decode())
+                for m in g.get("data", []):
+                    c = (m.get("permalink") or "").rstrip("/").rsplit("/", 1)[-1]
+                    if c in faltan:
+                        posts.append(m)
+                        faltan.discard(c)
+                url = (g.get("paging") or {}).get("next")
+                if not faltan or not url:
+                    break
+        print(f"posts leídos: {len(posts)} · faltan: {sorted(solo - codigos()) or 'ninguno'}")
 
     autos_resp = api("GET", "/api/automations")
     a = autos_resp.get("data")
@@ -158,12 +208,18 @@ def main() -> int:
         except ValueError:
             fecha = None
         etiqueta = f"{(ts or '')[:16]} {post.get('permalink')}"
-        if fecha and fecha < desde:
+        codigo = (post.get("permalink") or "").rstrip("/").rsplit("/", 1)[-1]
+        if solo:
+            if codigo not in solo:
+                continue
+        elif fecha and fecha < desde:
             continue
         if post["id"] in con_campana:
             print(f"· ya tiene campaña      {etiqueta}")
             continue
         palabra, halladas = palabra_del_caption(post.get("caption") or "", palabras)
+        if codigo in forzar and forzar[codigo].upper() in palabras:
+            palabra = forzar[codigo].upper()
         if not palabra:
             motivo = "sin palabra configurada" if not halladas else f"menciona {halladas} pero no pide comentarla, o pide varias"
             print(f"· {motivo:22s} {etiqueta}")

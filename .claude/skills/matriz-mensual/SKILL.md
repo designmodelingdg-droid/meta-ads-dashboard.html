@@ -173,6 +173,22 @@ listas; `sumar_piezas.py` y `verificar_matriz_mes.py` lo comprueban.
 
 ---
 
+## Herramientas de la serie Architect (Dayana, 13-dic-2026)
+
+Instaladas para producir la matriz del mes en la nube, sin la computadora de Dayana. Todas trabajan sobre la matriz: las piezas salen de `calendario-<mes>.json` + `guiones-completos.json` y vuelven con su `id`, por `scripts/sumar_piezas.py` y `scripts/verificar_matriz_mes.py`. Ninguna publica nada sin el «sí» de Dayana.
+
+| Herramienta | Dónde vive | Para qué en la matriz |
+|---|---|---|
+| claude-ads (`/ads …`) | plugin, en `.claude/settings.json` | auditar la pauta del mes (`/ads meta`, `/ads next`) antes de decidir reemplazos |
+| creative-architect (`/creative-architect …`) | plugin | imágenes de anuncios y de piezas (producto, UGC, clonar la estructura de un anuncio) |
+| motion-architect (`/motion …`) | plugin + estudio en `~/motion-architect/studio` (si falta: copiar el repo y `npm install` en `studio/`) | piezas animadas y motion graphics |
+| agente de Instagram | `agentes/instagram/` (skills propias en su `.claude/skills/`) | ganchos puntuados, captions con 12 revisiones, carruseles, historias, revisión de perfil, reciclar clases |
+| agente de YouTube | `agentes/youtube/` | guion, título + miniatura, capítulos, SEO, shorts y cortes de las clases, auditoría del canal |
+
+Los agentes de Instagram y YouTube van **sin la guardia** del autor: Dayana necesita ver todo de YouTube, Instagram y demás (yt-dlp, Apify, Graph API). video-editor-architect queda para su Mac (necesita Apple Vision y un modelo de 3 GB).
+
+---
+
 ## 1. Antes de generar: comprobar que el dato está fresco
 
 ```bash

@@ -8,6 +8,8 @@ name: Comentarios de Instagram y Facebook (orgánico y anuncios)
 #                   N días que no tienen respuesta nuestra.
 #   modo=responder  publica las respuestas del JSON (comment_id + texto). Antes
 #                   de cada una mira si ya respondimos, así que no duplica.
+#   modo=privado    manda el texto por mensaje privado a quien comentó
+#                   (una sola vez por comentario, dentro de 7 días).
 #
 # También corre al hacer push de matriz-viral/comentarios/orden.json, con el
 # modo, los días y las respuestas que diga ese archivo.
@@ -18,7 +20,7 @@ on:
       modo:
         description: "listar (no publica) o responder"
         type: choice
-        options: [listar, responder]
+        options: [listar, responder, privado]
         default: listar
       dias:
         description: "Ventana en días"
@@ -62,8 +64,8 @@ jobs:
               modo, dias = os.environ.get("IN_MODO") or "listar", os.environ.get("IN_DIAS") or "7"
               resp = json.loads(os.environ.get("IN_RESP") or "[]")
           # Solo valores conocidos: nada raro llega a GITHUB_ENV (un salto de línea inyectaría variables).
-          if modo not in ("listar", "responder"):
-              raise SystemExit(f"modo inválido: {modo!r} (solo listar o responder)")
+          if modo not in ("listar", "responder", "privado"):
+              raise SystemExit(f"modo inválido: {modo!r} (solo listar, responder o privado)")
           if not str(dias).isdigit() or not 1 <= int(dias) <= 90:
               raise SystemExit(f"días inválidos: {dias!r} (número entero de 1 a 90)")
           dias = str(int(dias))

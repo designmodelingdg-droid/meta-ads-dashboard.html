@@ -1,0 +1,95 @@
+{
+  "mejor": "Antes de pagar $46.50 por un curso de naves industriales, mira cómo se ve una clase por dentro.",
+  "veredicto_mejor": "pulir",
+  "umbral_listo": 72,
+  "pesos": {
+    "claridad": 15,
+    "concreto": 25,
+    "tension": 20,
+    "arranque": 15,
+    "destinatario": 10,
+    "curiosidad": 15
+  },
+  "ganchos": [
+    {
+      "texto": "Antes de pagar $46.50 por un curso de naves industriales, mira cómo se ve una clase por dentro.",
+      "puntaje": 67,
+      "veredicto": "pulir",
+      "silabas": 39,
+      "senales": {
+        "claridad": 0,
+        "concreto": 8,
+        "tension": 6.7,
+        "arranque": 10,
+        "destinatario": 10,
+        "curiosidad": 5.5
+      },
+      "rotas": [
+        "claridad"
+      ],
+      "frenos": [],
+      "patron": "advertencia",
+      "senal_mas_baja": "claridad",
+      "sugerencia": "Déjalo entre 8 y 18 sílabas: una idea y su dato. Corta subordinadas («que… que…»)."
+    },
+    {
+      "texto": "Así se ve por dentro un curso de $46.50",
+      "puntaje": 64,
+      "veredicto": "pulir",
+      "silabas": 21,
+      "senales": {
+        "claridad": 8.2,
+        "concreto": 8,
+        "tension": 3,
+        "arranque": 6.4,
+        "destinatario": 7.5,
+        "curiosidad": 5.5
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "otro",
+      "senal_mas_baja": "tension",
+      "sugerencia": "Di qué se pierde, qué salió mal o qué va contra lo que se cree. Un «pero» o dos puntos ayudan al giro."
+    },
+    {
+      "texto": "¿Dijiste que no a una nave industrial porque no sabías calcularla en SAP2000?",
+      "puntaje": 49,
+      "veredicto": "rehacer",
+      "silabas": 25,
+      "senales": {
+        "claridad": 5.8,
+        "concreto": 3,
+        "tension": 3,
+        "arranque": 10,
+        "destinatario": 4,
+        "curiosidad": 5
+      },
+      "rotas": [],
+      "frenos": [],
+      "patron": "pregunta-directa",
+      "senal_mas_baja": "concreto",
+      "sugerencia": "Pon un número, un nombre o una cantidad real: «3 clientes», «12,500 pesos», «en 2 semanas»."
+    }
+  ],
+  "orden_patrones": [
+    "cifra-al-frente",
+    "antes-despues",
+    "cuenta-corta",
+    "error-propio",
+    "error-ajeno",
+    "por-poco",
+    "contra-consejo",
+    "mito",
+    "postura",
+    "en-medio",
+    "dialogo",
+    "objeto",
+    "pregunta-directa",
+    "pregunta-de-cliente",
+    "adivina",
+    "atajo",
+    "plantilla",
+    "advertencia"
+  ],
+  "avisos": []
+}

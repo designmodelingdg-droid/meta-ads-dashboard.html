@@ -109,7 +109,7 @@ const anchos = [
 ];
 
 let fallo = false;
-const nav = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome' });
+const nav = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium' });
 
 for (const { w, h, nombre } of anchos) {
   const dir = `${salida}/${nombre}`;

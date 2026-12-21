@@ -11,6 +11,16 @@
       }
     ]
   },
+  "extraKnownMarketplaces": {
+    "tododeia-claude-ads": { "source": { "source": "github", "repo": "soyenriquerocha/claude-ads" } },
+    "creative-architect": { "source": { "source": "github", "repo": "soyenriquerocha/creative-architect" } },
+    "motion-architect": { "source": { "source": "github", "repo": "soyenriquerocha/motion-architect" } }
+  },
+  "enabledPlugins": {
+    "claude-ads@tododeia-claude-ads": true,
+    "creative-architect@creative-architect": true,
+    "motion-architect@motion-architect": true
+  },
   "permissions": {
     "allow": [
       "mcp__Supabase__execute_sql",

@@ -155,3 +155,13 @@ Si no aparece «Bebas Neue» o «Montserrat», el render no sirve.
   sus clases o las reales del proveedor, nunca infografías de terceros.
 - Nunca instalar ni usar herramientas con credenciales ajenas para generar.
 - Avisar cuántos créditos quedan después de cada tanda.
+- **Historias y posts con FOTOS REALES de Gabriel** (Dayana, 10-dic-2026: «prefiero
+  así»): para historias, Instagram, LinkedIn y demás, el fondo es una foto real de
+  Gabriel (escritorio con los banners DMA, charlas y clases, sesión de estudio) a
+  sangre, recortada a 9:16, con un degradado navy solo en la mitad de abajo y el
+  texto encima: titular Bebas blanco centrado, la palabra clave en caja cobre
+  `#D78631`, un kicker corto en Montserrat y el logo claro abajo. El texto va del
+  pecho hacia abajo, nunca sobre la cara. Si en la foto hay alumnos o terceros, ellos
+  no son el centro y no se les ve la cara de cerca. Lo generado con IA y el fondo
+  azul de plano pasan a ser plan B. Las fotos no se suben al repo público: viven en
+  el Drive.
