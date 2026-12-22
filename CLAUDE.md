@@ -57,6 +57,9 @@ leer el código. Ninguna sobrescribe ni borra originales.
   `python3 scripts/publicar_historia.py --url URL --red instagram|facebook|ambas --modo previa` primero.
   Publica solo después del «sí» de Dayana y con la misma huella. Si la historia lleva encuesta,
   pregunta o enlace, se le pasa el archivo a Dayana, porque la API no pone stickers.
+- **Para responder un comentario de YouTube**, se lanza la Action «YouTube · canal» (`youtube.yml`) con
+  `accion=comentarios`, que lista los últimos con su id, y después con `accion=responder`, el `comentario` y
+  el `texto`. La respuesta sale como el canal. El texto lo decide Claude o Dayana, no el programa.
 - **Para importar videos a la app de contenido como borrador**, corre
   `python3 -I scripts/programador/subir_video.py LISTA.json --previa` y después sin `--previa`.
 - Para programar el mes completo se usa la carpeta `scripts/programador/`, con `preparar.py`,
