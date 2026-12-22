@@ -1,7 +1,7 @@
 {
  "generado": "2026-09-30",
  "nota": "Contenido COMPLETO de cada pieza (hook, slides palabra por palabra con su dirección visual, guion de reel segundo a segundo, caption, CTA por red y copy de pauta). La app debe leer ESTE archivo para generar el post correcto sin inventar. Incluye las 3 secuencias de VENTA de historias (jueves), cuyo frame de cierre pide responder con una palabra clave para que lo recoja el bot en vez de depender de responder a mano.",
- "total": 354,
+ "total": 361,
  "piezas": [
   {
    "id": "jul-mito-render-ia",
@@ -20547,6 +20547,651 @@
    "prompt_imagenes": "Plantilla de carruseles de diciembre (navy y crema, Bebas Neue + Montserrat, número cobre grande por lámina). Capturas reales del demo vertical del Copiloto (15-dic); nada generado con IA.",
    "historias": [],
    "notas_produccion": "Antes de fechar: 1) confirmar con Dayana qué contesta la palabra MCP en enero (hoy la campaña MCP de OpenReply está viva; el 4-ene termina la oferta de fundadores, así que la respuesta no puede prometer el precio de diciembre). 2) Sin precio en la pieza. 3) Las capturas salen del video vertical del demo, no de la referencia."
+  },
+  {
+   "id": "ene-claude-en-vivo-revit-reel",
+   "grupo": "GRUPO 1 · Feed",
+   "titulo": "Claude trabajando dentro de tu Revit: en vivo o en segundo plano",
+   "formato": "reel",
+   "formato_detalle": "REEL 30 s · Gabriel a cámara + pantalla de Revit (estilo 2 tutorial)",
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube",
+    "linkedin"
+   ],
+   "red_principal": "instagram",
+   "fecha_iso": "",
+   "estado": "BORRADOR (21-dic) · banco de enero, sin fecha",
+   "producto": "Copiloto DMA / curso «Conecta la IA a tu Revit»",
+   "audiencia": "Ingeniero o arquitecto que modela en Revit y oyó hablar de MCP",
+   "eje": "NÚCLEO-IA",
+   "pilar": "IA conectada a Revit",
+   "tipo": "solucion",
+   "referencia": "https://www.instagram.com/reel/DhO0WylNXzt/ (@edgar__rubio, 31 s, 9,4 k vistas y 129 comentarios en 1 día)",
+   "hook": "Así se ve la IA trabajando dentro de Revit.",
+   "guion": [
+    [
+     "0-3 s",
+     "Pantalla de Revit, la IA creando muros en vivo",
+     "Así se ve la IA trabajando dentro de Revit.",
+     "EN VIVO DENTRO DE REVIT"
+    ],
+    [
+     "3-12 s",
+     "Gabriel a cámara + pantalla",
+     "Le pides en español «haz la tabla de muros» o «pon las columnas en los ejes» y lo ves pasar en tu modelo.",
+     "TÚ PIDES · ÉL MODELA"
+    ],
+    [
+     "12-20 s",
+     "Pantalla: misma orden sin animación, resultado al final",
+     "Si no quieres verlo en vivo, lo hace en segundo plano y te enseña el resultado.",
+     "O EN SEGUNDO PLANO"
+    ],
+    [
+     "20-26 s",
+     "Gabriel a cámara",
+     "Y antes de cambiar algo, te pregunta. Nada se toca sin tu OK.",
+     "NADA SIN TU OK"
+    ],
+    [
+     "26-31 s",
+     "Gabriel señala abajo",
+     "Comenta MCP y te mando cómo conectarlo.",
+     "COMENTA «MCP»"
+    ]
+   ],
+   "caption": "La IA ya trabaja dentro de Revit: le pides la tabla de muros o las columnas en los ejes y lo ves pasar en tu modelo. Si prefieres, lo hace en segundo plano y te muestra el resultado.\n\nY antes de cambiar algo, te pregunta.\n\nComenta MCP y te mando cómo conectarlo 👇\n\n#Revit #BIM #IA #MCP #DesignModelingAcademy",
+   "cta_por_red": {
+    "instagram": "Comenta MCP (confirmar qué responde en enero)",
+    "facebook": "Comenta MCP (confirmar)",
+    "tiktok": "Pregunta: ¿qué le pedirías primero?",
+    "youtube_shorts": "Pregunta: ¿qué le pedirías primero?",
+    "linkedin": "Sin palabra clave"
+   },
+   "notas_produccion": "Estructura del referente (mostrar en vivo vs en segundo plano + palabra) con nuestro material: tomas reales del demo de Gabriel (tabla de muros, columnas en ejes). Antes de fechar: decidir qué responde la palabra MCP en enero (hoy OpenReply manda el conector de guías).",
+   "guion_reel": [
+    {
+     "tiempo": "0-3 s",
+     "accion": "Pantalla de Revit, la IA creando muros en vivo · En pantalla: EN VIVO DENTRO DE REVIT",
+     "voz": "Así se ve la IA trabajando dentro de Revit."
+    },
+    {
+     "tiempo": "3-12 s",
+     "accion": "Gabriel a cámara + pantalla · En pantalla: TÚ PIDES · ÉL MODELA",
+     "voz": "Le pides en español «haz la tabla de muros» o «pon las columnas en los ejes» y lo ves pasar en tu modelo."
+    },
+    {
+     "tiempo": "12-20 s",
+     "accion": "Pantalla: misma orden sin animación, resultado al final · En pantalla: O EN SEGUNDO PLANO",
+     "voz": "Si no quieres verlo en vivo, lo hace en segundo plano y te enseña el resultado."
+    },
+    {
+     "tiempo": "20-26 s",
+     "accion": "Gabriel a cámara · En pantalla: NADA SIN TU OK",
+     "voz": "Y antes de cambiar algo, te pregunta. Nada se toca sin tu OK."
+    },
+    {
+     "tiempo": "26-31 s",
+     "accion": "Gabriel señala abajo · En pantalla: COMENTA «MCP»",
+     "voz": "Comenta MCP y te mando cómo conectarlo."
+    }
+   ]
+  },
+  {
+   "id": "ene-antes-ahora-2027-reel",
+   "grupo": "GRUPO 1 · Feed",
+   "titulo": "Ingeniería estructural: antes y ahora (2027)",
+   "formato": "reel",
+   "formato_detalle": "REEL 15 s · lista rápida antes/ahora con logos (motion, sin presentador o Gabriel de fondo)",
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "red_principal": "instagram",
+   "fecha_iso": "",
+   "estado": "BORRADOR (21-dic) · banco de enero, sin fecha · ideal 1.ª semana de enero",
+   "producto": "Máster BIM + IA (sin precio)",
+   "audiencia": "Estudiante o ingeniero joven que planea el año",
+   "eje": "NÚCLEO-BIM",
+   "pilar": "Herramientas del año",
+   "tipo": "problema",
+   "referencia": "https://www.instagram.com/reel/DhGT5tRN1rT/ (@edgar__rubio, 15 s, 14,6 k vistas y 58 comentarios)",
+   "hook": "Lo que usabas antes y lo que vas a usar en 2027.",
+   "guion": [
+    [
+     "0-2 s",
+     "Título grande",
+     "Lo que usabas antes y lo que vas a usar en 2027.",
+     "ANTES → 2027"
+    ],
+    [
+     "2-5 s",
+     "Fila 1 con logos",
+     "Planos: antes AutoCAD en 2D, ahora Revit.",
+     "PLANOS · AUTOCAD 2D → REVIT"
+    ],
+    [
+     "5-8 s",
+     "Fila 2",
+     "Cálculo: antes hojas de Excel sueltas, ahora Robot o ETABS conectados al modelo.",
+     "CÁLCULO · EXCEL → ROBOT / ETABS"
+    ],
+    [
+     "8-11 s",
+     "Fila 3",
+     "Tareas repetidas: antes a mano, ahora Dynamo.",
+     "REPETIR · A MANO → DYNAMO"
+    ],
+    [
+     "11-15 s",
+     "Fila 4 + cierre",
+     "Y para pedirle cosas al modelo: la IA conectada a Revit. ¿Cuál te falta?",
+     "IA + REVIT (MCP) · ¿CUÁL TE FALTA?"
+    ]
+   ],
+   "caption": "Planos, cálculo, tareas repetidas y ahora la IA conectada al modelo. Así cambia el trabajo del ingeniero estructural para 2027.\n\n¿Cuál de estas te falta dominar? Te leo 👇\n\n#Revit #Robot #ETABS #Dynamo #BIM #IngenieriaEstructural",
+   "cta_por_red": {
+    "instagram": "Pregunta abierta: ¿cuál te falta?",
+    "facebook": "Pregunta abierta",
+    "tiktok": "Pregunta abierta",
+    "youtube_shorts": "Pregunta abierta"
+   },
+   "notas_produccion": "El referente usa la palabra «2027» para mandar una lista. No hay lista de herramientas hecha: se deja con pregunta abierta. Si Dayana quiere palabra, hay que crear antes la lista (recurso de respaldo, no nuevo lead magnet) y montarla en OpenReply.",
+   "guion_reel": [
+    {
+     "tiempo": "0-2 s",
+     "accion": "Título grande · En pantalla: ANTES → 2027",
+     "voz": "Lo que usabas antes y lo que vas a usar en 2027."
+    },
+    {
+     "tiempo": "2-5 s",
+     "accion": "Fila 1 con logos · En pantalla: PLANOS · AUTOCAD 2D → REVIT",
+     "voz": "Planos: antes AutoCAD en 2D, ahora Revit."
+    },
+    {
+     "tiempo": "5-8 s",
+     "accion": "Fila 2 · En pantalla: CÁLCULO · EXCEL → ROBOT / ETABS",
+     "voz": "Cálculo: antes hojas de Excel sueltas, ahora Robot o ETABS conectados al modelo."
+    },
+    {
+     "tiempo": "8-11 s",
+     "accion": "Fila 3 · En pantalla: REPETIR · A MANO → DYNAMO",
+     "voz": "Tareas repetidas: antes a mano, ahora Dynamo."
+    },
+    {
+     "tiempo": "11-15 s",
+     "accion": "Fila 4 + cierre · En pantalla: IA + REVIT (MCP) · ¿CUÁL TE FALTA?",
+     "voz": "Y para pedirle cosas al modelo: la IA conectada a Revit. ¿Cuál te falta?"
+    }
+   ]
+  },
+  {
+   "id": "ene-clase-gratis-claude-reel",
+   "grupo": "GRUPO 1 · Feed",
+   "titulo": "Clase gratis: conecta la IA a tu Revit",
+   "formato": "reel",
+   "formato_detalle": "REEL 25 s · ritmo rápido con música, textos grandes sobre tomas del curso (estilo 8/10)",
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "red_principal": "instagram",
+   "fecha_iso": "",
+   "estado": "BORRADOR (21-dic) · banco de enero, sin fecha",
+   "producto": "Curso «Conecta la IA a tu Revit» (clase gratis) → Copiloto",
+   "audiencia": "Usuario de Revit curioso por la IA",
+   "eje": "NÚCLEO-IA",
+   "pilar": "IA conectada a Revit",
+   "tipo": "solucion",
+   "referencia": "https://www.instagram.com/reel/Dgv6R73tiWd/ (@edgar__rubio, 26 s, 338 k vistas y 5.088 comentarios: el que más funcionó de la lista)",
+   "hook": "La IA ya modela en Revit. Te enseño a conectarla gratis.",
+   "guion": [
+    [
+     "0-3 s",
+     "Toma del demo: muros apareciendo",
+     "",
+     "LA IA YA MODELA EN REVIT"
+    ],
+    [
+     "3-10 s",
+     "3 cortes del demo (tabla de muros, columnas, cubierta)",
+     "",
+     "TABLA DE MUROS · COLUMNAS · CUBIERTA"
+    ],
+    [
+     "10-18 s",
+     "Gabriel a cámara",
+     "Te enseño a conectarla en una clase gratis, paso a paso.",
+     "CLASE GRATIS"
+    ],
+    [
+     "18-25 s",
+     "Cierre",
+     "Comenta MCP y te mando el enlace.",
+     "COMENTA «MCP»"
+    ]
+   ],
+   "caption": "La IA ya modela dentro de Revit: tabla de muros, columnas en ejes, cubierta. Te enseño a conectarla en una clase gratis.\n\nComenta MCP y te mando el enlace 🚀\n\n#Revit #IA #MCP #BIM #DesignModelingAcademy",
+   "cta_por_red": {
+    "instagram": "Comenta MCP → enlace de la clase gratis (confirmar)",
+    "facebook": "Comenta MCP (confirmar)",
+    "tiktok": "Link en bio",
+    "youtube_shorts": "Link en la descripción"
+   },
+   "notas_produccion": "El referente no trae transcripción útil (solo música): el formato es visual. Ver el reel original antes de editar. Requisito: que exista la clase gratis con enlace (curso «Conecta la IA a tu Revit», lección MCP gratis) y que la palabra responda con ese enlace. Es la pieza con más potencial de la lista.",
+   "guion_reel": [
+    {
+     "tiempo": "0-3 s",
+     "accion": "Toma del demo: muros apareciendo · En pantalla: LA IA YA MODELA EN REVIT",
+     "voz": ""
+    },
+    {
+     "tiempo": "3-10 s",
+     "accion": "3 cortes del demo (tabla de muros, columnas, cubierta) · En pantalla: TABLA DE MUROS · COLUMNAS · CUBIERTA",
+     "voz": ""
+    },
+    {
+     "tiempo": "10-18 s",
+     "accion": "Gabriel a cámara · En pantalla: CLASE GRATIS",
+     "voz": "Te enseño a conectarla en una clase gratis, paso a paso."
+    },
+    {
+     "tiempo": "18-25 s",
+     "accion": "Cierre · En pantalla: COMENTA «MCP»",
+     "voz": "Comenta MCP y te mando el enlace."
+    }
+   ]
+  },
+  {
+   "id": "ene-ia-dibuja-autocad-skill-reel",
+   "grupo": "GRUPO 1 · Feed",
+   "titulo": "La IA dibuja en AutoCAD, pero el secreto es la skill",
+   "formato": "reel",
+   "formato_detalle": "REEL 50-55 s · Gabriel a cámara + pantalla de AutoCAD (estilo 1 explicativo o 2 tutorial)",
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube",
+    "linkedin"
+   ],
+   "red_principal": "instagram",
+   "fecha_iso": "",
+   "estado": "BORRADOR (21-dic) · banco de enero, sin fecha",
+   "producto": "Copiloto DMA (AutoCAD)",
+   "audiencia": "Ingeniero que dibuja en AutoCAD",
+   "eje": "NÚCLEO-IA",
+   "pilar": "IA conectada a AutoCAD",
+   "tipo": "solucion",
+   "referencia": "https://www.instagram.com/reel/Dgqwvd5N1Vb/ (@edgar__rubio, 56 s, 61 k vistas y 854 comentarios)",
+   "hook": "La IA ya dibuja en AutoCAD. Pero eso es lo fácil.",
+   "guion": [
+    [
+     "0-4 s",
+     "Pantalla AutoCAD: aparecen las zapatas",
+     "La IA ya dibuja en AutoCAD. Pero eso es lo fácil.",
+     "LA IA DIBUJA EN AUTOCAD"
+    ],
+    [
+     "4-14 s",
+     "Gabriel + pantalla",
+     "Le escribes «dibuja las zapatas en los ejes» y las dibuja en tu plano, en tus capas.",
+     "TÚ ESCRIBES · ÉL DIBUJA"
+    ],
+    [
+     "14-30 s",
+     "Gabriel a cámara",
+     "Lo que la hace útil es la skill: un manual con tus capas, tus bloques y tus criterios, que la IA lee antes de dibujar.",
+     "EL SECRETO: LA SKILL"
+    ],
+    [
+     "30-42 s",
+     "Pantalla: la IA pregunta un dato que no cuadra",
+     "Sin eso adivina. Con eso, si algo no cuadra, te pregunta antes.",
+     "SI NO CUADRA, PREGUNTA"
+    ],
+    [
+     "42-50 s",
+     "Gabriel a cámara",
+     "La IA dibuja; tú revisas y firmas. El responsable sigues siendo tú.",
+     "TÚ REVISAS Y FIRMAS"
+    ],
+    [
+     "50-55 s",
+     "Cierre",
+     "Comenta MCP y te mando cómo conectarlo.",
+     "COMENTA «MCP»"
+    ]
+   ],
+   "caption": "La IA ya dibuja en AutoCAD: le escribes «dibuja las zapatas en los ejes» y aparecen en tu plano.\n\nPero lo que la hace útil es la skill: un manual con tus capas, bloques y criterios que lee antes de dibujar. Sin eso adivina; con eso, te pregunta lo que no cuadra.\n\nLa IA dibuja. Tú revisas y firmas.\n\nComenta MCP 👇\n\n#AutoCAD #IA #MCP #IngenieriaEstructural",
+   "cta_por_red": {
+    "instagram": "Comenta MCP (confirmar)",
+    "facebook": "Comenta MCP (confirmar)",
+    "tiktok": "Pregunta: ¿qué le harías dibujar?",
+    "youtube_shorts": "Pregunta abierta",
+    "linkedin": "Sin palabra clave"
+   },
+   "notas_produccion": "Misma estructura del referente (demo simple → la skill es el secreto → responsabilidad → palabra) con las zapatas reales del demo de Gabriel en AutoCAD. Gabriel revisa el texto técnico de la skill.",
+   "guion_reel": [
+    {
+     "tiempo": "0-4 s",
+     "accion": "Pantalla AutoCAD: aparecen las zapatas · En pantalla: LA IA DIBUJA EN AUTOCAD",
+     "voz": "La IA ya dibuja en AutoCAD. Pero eso es lo fácil."
+    },
+    {
+     "tiempo": "4-14 s",
+     "accion": "Gabriel + pantalla · En pantalla: TÚ ESCRIBES · ÉL DIBUJA",
+     "voz": "Le escribes «dibuja las zapatas en los ejes» y las dibuja en tu plano, en tus capas."
+    },
+    {
+     "tiempo": "14-30 s",
+     "accion": "Gabriel a cámara · En pantalla: EL SECRETO: LA SKILL",
+     "voz": "Lo que la hace útil es la skill: un manual con tus capas, tus bloques y tus criterios, que la IA lee antes de dibujar."
+    },
+    {
+     "tiempo": "30-42 s",
+     "accion": "Pantalla: la IA pregunta un dato que no cuadra · En pantalla: SI NO CUADRA, PREGUNTA",
+     "voz": "Sin eso adivina. Con eso, si algo no cuadra, te pregunta antes."
+    },
+    {
+     "tiempo": "42-50 s",
+     "accion": "Gabriel a cámara · En pantalla: TÚ REVISAS Y FIRMAS",
+     "voz": "La IA dibuja; tú revisas y firmas. El responsable sigues siendo tú."
+    },
+    {
+     "tiempo": "50-55 s",
+     "accion": "Cierre · En pantalla: COMENTA «MCP»",
+     "voz": "Comenta MCP y te mando cómo conectarlo."
+    }
+   ]
+  },
+  {
+   "id": "ene-ingenieros-2027-herramientas-reel",
+   "grupo": "GRUPO 1 · Feed",
+   "titulo": "Ingenieros estructurales 2026–2027: ¿qué usas tú?",
+   "formato": "reel",
+   "formato_detalle": "REEL 9 s · tendencia: cuadrícula de logos que entra al ritmo de la música, sin voz",
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok"
+   ],
+   "red_principal": "instagram",
+   "fecha_iso": "",
+   "estado": "BORRADOR (21-dic) · banco de enero, sin fecha",
+   "producto": "Marca (alcance)",
+   "audiencia": "Estudiantes e ingenieros jóvenes",
+   "eje": "NÚCLEO-BIM",
+   "pilar": "Tendencia / comunidad",
+   "tipo": "problema",
+   "referencia": "https://www.instagram.com/reel/DdVJjzjNQHj/ (@edgar__rubio, 9 s, 179 k vistas, 24 comentarios: alcance alto, conversación baja)",
+   "hook": "Ingenieros estructurales 2026–2027",
+   "guion": [
+    [
+     "0-2 s",
+     "Título",
+     "",
+     "INGENIEROS ESTRUCTURALES 2026-2027"
+    ],
+    [
+     "2-7 s",
+     "Logos entran uno por golpe de música",
+     "",
+     "REVIT · ROBOT · ETABS · SAP2000 · DYNAMO · AUTOCAD · CLAUDE"
+    ],
+    [
+     "7-9 s",
+     "Cierre",
+     "",
+     "¿CUÁL USAS TÚ?"
+    ]
+   ],
+   "caption": "Ingenieros estructurales 2026–2027 🔥\n\n¿Qué herramientas usas tú? Te leo 👇\n\n#IngenieriaEstructural #Revit #ETABS #Robot #IngenieriaCivil",
+   "cta_por_red": {
+    "instagram": "Pregunta abierta",
+    "facebook": "Pregunta abierta",
+    "tiktok": "Pregunta abierta"
+   },
+   "notas_produccion": "Pieza de alcance, no de venta: en el referente dio muchas vistas y casi nada de conversación. Música de la biblioteca de Instagram al publicar. Logos solo como mención de herramientas.",
+   "guion_reel": [
+    {
+     "tiempo": "0-2 s",
+     "accion": "Título · En pantalla: INGENIEROS ESTRUCTURALES 2026-2027",
+     "voz": ""
+    },
+    {
+     "tiempo": "2-7 s",
+     "accion": "Logos entran uno por golpe de música · En pantalla: REVIT · ROBOT · ETABS · SAP2000 · DYNAMO · AUTOCAD · CLAUDE",
+     "voz": ""
+    },
+    {
+     "tiempo": "7-9 s",
+     "accion": "Cierre · En pantalla: ¿CUÁL USAS TÚ?",
+     "voz": ""
+    }
+   ]
+  },
+  {
+   "id": "ene-dos-ingenieros-reel",
+   "grupo": "GRUPO 1 · Feed",
+   "titulo": "¿Cuál de los dos ingenieros quieres ser?",
+   "formato": "reel",
+   "formato_detalle": "REEL 25 s · diálogo de dos personajes (frase / respuesta), cortes rápidos",
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+   ],
+   "red_principal": "instagram",
+   "fecha_iso": "",
+   "estado": "BORRADOR (21-dic) · banco de enero, sin fecha · objeciones de inicio de año",
+   "producto": "Máster BIM + IA (sin precio)",
+   "audiencia": "Ingeniero que duda en invertir en formación",
+   "eje": "NÚCLEO-BIM",
+   "pilar": "Objeciones",
+   "tipo": "objecion",
+   "referencia": "https://www.instagram.com/reel/Da4DDs0tXPB/ (@edgar__rubio, 26 s, 54 k vistas)",
+   "hook": "¿Cuál de los dos ingenieros quieres ser?",
+   "guion": [
+    [
+     "0-4 s",
+     "Ingeniero A",
+     "¡Qué caro está ese curso!",
+     "A"
+    ],
+    [
+     "4-7 s",
+     "Ingeniero B",
+     "Más caro me sale seguir igual.",
+     "B"
+    ],
+    [
+     "7-10 s",
+     "A",
+     "Con lo que sé de AutoCAD, ya estoy bien.",
+     "A"
+    ],
+    [
+     "10-13 s",
+     "B",
+     "Yo aprendo a modelar y calcular en BIM.",
+     "B"
+    ],
+    [
+     "13-16 s",
+     "A",
+     "La universidad no me enseñó Revit.",
+     "A"
+    ],
+    [
+     "16-19 s",
+     "B",
+     "La universidad fue el inicio; lo demás depende de mí.",
+     "B"
+    ],
+    [
+     "19-22 s",
+     "A",
+     "No hay trabajo.",
+     "A"
+    ],
+    [
+     "22-25 s",
+     "B",
+     "Faltan ingenieros que modelen y calculen bien. ¿Cuál quieres ser?",
+     "¿CUÁL QUIERES SER?"
+    ]
+   ],
+   "caption": "¿Cuál de los dos ingenieros quieres ser? 🦺\n\nCuéntame en los comentarios 👇\n\n#IngenieriaCivil #BIM #Revit #IngenieriaEstructural",
+   "cta_por_red": {
+    "instagram": "Pregunta abierta (o Comenta NIVEL si se quiere el test)",
+    "facebook": "Pregunta abierta",
+    "tiktok": "Pregunta abierta",
+    "youtube_shorts": "Pregunta abierta"
+   },
+   "notas_produccion": "Necesita dos personas o Gabriel haciendo los dos papeles (cambio de lado/prenda). Frases adaptadas a ingeniería, sin datos inventados. Si se usa NIVEL, comprobar antes en campanas.json que sigue viva.",
+   "guion_reel": [
+    {
+     "tiempo": "0-4 s",
+     "accion": "Ingeniero A · En pantalla: A",
+     "voz": "¡Qué caro está ese curso!"
+    },
+    {
+     "tiempo": "4-7 s",
+     "accion": "Ingeniero B · En pantalla: B",
+     "voz": "Más caro me sale seguir igual."
+    },
+    {
+     "tiempo": "7-10 s",
+     "accion": "A · En pantalla: A",
+     "voz": "Con lo que sé de AutoCAD, ya estoy bien."
+    },
+    {
+     "tiempo": "10-13 s",
+     "accion": "B · En pantalla: B",
+     "voz": "Yo aprendo a modelar y calcular en BIM."
+    },
+    {
+     "tiempo": "13-16 s",
+     "accion": "A · En pantalla: A",
+     "voz": "La universidad no me enseñó Revit."
+    },
+    {
+     "tiempo": "16-19 s",
+     "accion": "B · En pantalla: B",
+     "voz": "La universidad fue el inicio; lo demás depende de mí."
+    },
+    {
+     "tiempo": "19-22 s",
+     "accion": "A · En pantalla: A",
+     "voz": "No hay trabajo."
+    },
+    {
+     "tiempo": "22-25 s",
+     "accion": "B · En pantalla: ¿CUÁL QUIERES SER?",
+     "voz": "Faltan ingenieros que modelen y calculen bien. ¿Cuál quieres ser?"
+    }
+   ]
+  },
+  {
+   "id": "ene-robot-vs-etabs-reel",
+   "grupo": "GRUPO 1 · Feed",
+   "titulo": "¿Robot o ETABS? Dos casos y tú decides",
+   "formato": "reel",
+   "formato_detalle": "REEL 60-90 s · Gabriel a cámara + pantallas de los dos programas (estilo 1 explicativo)",
+   "redes": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube",
+    "linkedin"
+   ],
+   "red_principal": "instagram",
+   "fecha_iso": "",
+   "estado": "BORRADOR (21-dic) · banco de enero, sin fecha · Gabriel valida lo técnico",
+   "producto": "Cursos de Robot y ETABS / Máster",
+   "audiencia": "Ingeniero estructural que elige programa de análisis",
+   "eje": "NÚCLEO-BIM",
+   "pilar": "Comparativas de software",
+   "tipo": "problema",
+   "referencia": "https://www.instagram.com/reel/DhOIBoCRm-q/ (@structural_hub99, SAP2000 vs ETABS, 128 s, 42 k vistas en 1 día)",
+   "hook": "¿Robot o ETABS? Depende de lo que vayas a modelar.",
+   "guion": [
+    [
+     "0-4 s",
+     "Gabriel a cámara, logos a los lados",
+     "¿Robot o ETABS? Depende de lo que vayas a modelar.",
+     "¿ROBOT O ETABS?"
+    ],
+    [
+     "4-30 s",
+     "Pantalla ETABS: edificio por pisos",
+     "Caso 1, un edificio de varios pisos iguales: ETABS piensa por pisos; dibujas una viga y la repites en los niveles que quieras.",
+     "CASO 1 · EDIFICIO → ETABS"
+    ],
+    [
+     "30-60 s",
+     "Pantalla Revit → Robot",
+     "Caso 2, ya tienes el modelo en Revit: Robot lo recibe por el enlace y no lo vuelves a dibujar.",
+     "CASO 2 · DESDE REVIT → ROBOT"
+    ],
+    [
+     "60-75 s",
+     "Gabriel a cámara",
+     "Los dos calculan bien; lo que cambia es cuánto tiempo pierdes modelando.",
+     "LO QUE CAMBIA ES EL TIEMPO"
+    ],
+    [
+     "75-85 s",
+     "Cierre con pregunta",
+     "Si te encargan una nave industrial con puente grúa, ¿cuál abrirías primero? Te leo.",
+     "¿CUÁL ABRIRÍAS TÚ?"
+    ]
+   ],
+   "caption": "¿Robot o ETABS? 👀\n\nEdificio de pisos iguales: ETABS piensa por pisos. Modelo que ya está en Revit: Robot lo recibe sin redibujar. Los dos calculan bien; lo que cambia es el tiempo que pierdes modelando.\n\nAhora tú: si te encargan una nave industrial con puente grúa, ¿cuál abrirías primero y por qué? 👇\n\n#Robot #ETABS #Revit #IngenieriaEstructural #IngenieriaCivil",
+   "cta_por_red": {
+    "instagram": "Pregunta abierta",
+    "facebook": "Pregunta abierta",
+    "tiktok": "Pregunta abierta",
+    "youtube_shorts": "Pregunta abierta",
+    "linkedin": "Pregunta abierta"
+   },
+   "notas_produccion": "Estructura del referente: dos casos concretos + una pregunta con un caso nuevo para que comenten. Tema ya probado en el workshop «RSA vs ETABS». Gabriel revisa los dos casos antes de grabar.",
+   "guion_reel": [
+    {
+     "tiempo": "0-4 s",
+     "accion": "Gabriel a cámara, logos a los lados · En pantalla: ¿ROBOT O ETABS?",
+     "voz": "¿Robot o ETABS? Depende de lo que vayas a modelar."
+    },
+    {
+     "tiempo": "4-30 s",
+     "accion": "Pantalla ETABS: edificio por pisos · En pantalla: CASO 1 · EDIFICIO → ETABS",
+     "voz": "Caso 1, un edificio de varios pisos iguales: ETABS piensa por pisos; dibujas una viga y la repites en los niveles que quieras."
+    },
+    {
+     "tiempo": "30-60 s",
+     "accion": "Pantalla Revit → Robot · En pantalla: CASO 2 · DESDE REVIT → ROBOT",
+     "voz": "Caso 2, ya tienes el modelo en Revit: Robot lo recibe por el enlace y no lo vuelves a dibujar."
+    },
+    {
+     "tiempo": "60-75 s",
+     "accion": "Gabriel a cámara · En pantalla: LO QUE CAMBIA ES EL TIEMPO",
+     "voz": "Los dos calculan bien; lo que cambia es cuánto tiempo pierdes modelando."
+    },
+    {
+     "tiempo": "75-85 s",
+     "accion": "Cierre con pregunta · En pantalla: ¿CUÁL ABRIRÍAS TÚ?",
+     "voz": "Si te encargan una nave industrial con puente grúa, ¿cuál abrirías primero? Te leo."
+    }
+   ]
   }
  ],
  "historias_rutina": {
@@ -20606,5 +21251,5 @@
    "⭐ ALUMNOS — testimonios y casos."
   ]
  },
- "nota_octubre": "28-sep-2026: se suman las piezas de octubre (1-2 oct del G1, lanzamiento del Tutor IA del Diplomado y carruseles/reels «acusación» que graba Gabriel). Cada una trae fecha, fecha_iso, estado y origen (el fichero de la matriz de donde sale). 29-sep-2026: se suman 16 piezas de los ángulos ganadores (8 de feed para Máster y Acero con el reparto 50/20/30, y 8 anuncios de Meta), origen angulos-ganadores-octubre.json. 30-sep-2026: se suma el lanzamiento del Cotizador de Honorarios (palabra COTIZA): reel Mar 13, historias Mar 13 y carrusel Jue 15, origen leadmagnet-cotiza-octubre.json. Historias diarias de octubre (oct-hist-MMDD, 18 jornadas; venta los jueves 15, 22 y 29). Feed extra (dato de deriva NEC-SE-DS, carrusel ACERO pandeo lateral-torsional) y 3 blogs de sábado (17, 24, 31). Comunidades (11), LinkedIn en 3 cuentas (12) y correos semanales a la lista propia (4). Historia del creador (Jue 8), estructura del carrusel de referencia de Juan Lombana. 5-oct-2026: el reel del tutor del Mié 7 queda aplazado (no se grabó) y en su lugar sale «Una IA no sabe cuándo no sabe» (oct-ia-no-sabe-reel, CTA GUIA), que no se promociona en historias; historias del Mar 6 y Mié 7 sin mención al reel; todas las historias a 4 frames como máximo. 6-oct-2026: Daniela viaja y no se graban videos nuevos hasta que vuelva. Testimonio de Acero al Mar 13 y reel de COTIZA al Mié 28 (intercambio), reel del ranking al Vie 23, post de clases grabadas al Mié 14 (Instagram y Facebook). Las historias de la semana 1 se corren un día (el Lun 5 no se subieron) y las del 13, 14, 23, 27 y 28 se ajustan a lo que de verdad sale ese día. 8-oct-2026: el Lun 19 sale el carrusel del workshop «Antes / ahora: Revit con IA» (oct-workshop-antes-ahora-carrusel, formato del post de AECODE del 7-oct, CTA WORKSHOP); el carrusel del ranking pasa a reserva y las historias del Lun 19 promocionan el workshop. 8-oct: 3 clips de clases reales de Vimeo para los sábados 10, 17 y 24 Matriz de noviembre 2026 fix público Máster reels adaptados de @lexmrbim 4 videos de valor pendientes de octubre (Drive de Dayana, 30-oct) 4 clips del workshop IA conectada a Revit (17-nov), borrador Matriz dic-2026/ene-2027 26-nov: 6 reels nuevos de diciembre (replan tras el rechazo de las re-ediciones). Campaña de Navidad en correo, comunidades, blog y LinkedIn (26-nov) 1-dic: propuesta por aprobar del carrusel «Comenta MCP» (conector MCP) 12-dic: reel del Copiloto (MCP) para el 21-dic 12-dic: reel «¿Qué es un MCP?» para grabar con Gabriel el lun 14-dic Carrusel de enero adaptado de la referencia DhF_jpGJVdO (pedido de Dayana, 21-dic)"
+ "nota_octubre": "28-sep-2026: se suman las piezas de octubre (1-2 oct del G1, lanzamiento del Tutor IA del Diplomado y carruseles/reels «acusación» que graba Gabriel). Cada una trae fecha, fecha_iso, estado y origen (el fichero de la matriz de donde sale). 29-sep-2026: se suman 16 piezas de los ángulos ganadores (8 de feed para Máster y Acero con el reparto 50/20/30, y 8 anuncios de Meta), origen angulos-ganadores-octubre.json. 30-sep-2026: se suma el lanzamiento del Cotizador de Honorarios (palabra COTIZA): reel Mar 13, historias Mar 13 y carrusel Jue 15, origen leadmagnet-cotiza-octubre.json. Historias diarias de octubre (oct-hist-MMDD, 18 jornadas; venta los jueves 15, 22 y 29). Feed extra (dato de deriva NEC-SE-DS, carrusel ACERO pandeo lateral-torsional) y 3 blogs de sábado (17, 24, 31). Comunidades (11), LinkedIn en 3 cuentas (12) y correos semanales a la lista propia (4). Historia del creador (Jue 8), estructura del carrusel de referencia de Juan Lombana. 5-oct-2026: el reel del tutor del Mié 7 queda aplazado (no se grabó) y en su lugar sale «Una IA no sabe cuándo no sabe» (oct-ia-no-sabe-reel, CTA GUIA), que no se promociona en historias; historias del Mar 6 y Mié 7 sin mención al reel; todas las historias a 4 frames como máximo. 6-oct-2026: Daniela viaja y no se graban videos nuevos hasta que vuelva. Testimonio de Acero al Mar 13 y reel de COTIZA al Mié 28 (intercambio), reel del ranking al Vie 23, post de clases grabadas al Mié 14 (Instagram y Facebook). Las historias de la semana 1 se corren un día (el Lun 5 no se subieron) y las del 13, 14, 23, 27 y 28 se ajustan a lo que de verdad sale ese día. 8-oct-2026: el Lun 19 sale el carrusel del workshop «Antes / ahora: Revit con IA» (oct-workshop-antes-ahora-carrusel, formato del post de AECODE del 7-oct, CTA WORKSHOP); el carrusel del ranking pasa a reserva y las historias del Lun 19 promocionan el workshop. 8-oct: 3 clips de clases reales de Vimeo para los sábados 10, 17 y 24 Matriz de noviembre 2026 fix público Máster reels adaptados de @lexmrbim 4 videos de valor pendientes de octubre (Drive de Dayana, 30-oct) 4 clips del workshop IA conectada a Revit (17-nov), borrador Matriz dic-2026/ene-2027 26-nov: 6 reels nuevos de diciembre (replan tras el rechazo de las re-ediciones). Campaña de Navidad en correo, comunidades, blog y LinkedIn (26-nov) 1-dic: propuesta por aprobar del carrusel «Comenta MCP» (conector MCP) 12-dic: reel del Copiloto (MCP) para el 21-dic 12-dic: reel «¿Qué es un MCP?» para grabar con Gabriel el lun 14-dic Carrusel de enero adaptado de la referencia DhF_jpGJVdO (pedido de Dayana, 21-dic) 7 reels de enero adaptados de referencias de Dayana (21-dic)"
 }
