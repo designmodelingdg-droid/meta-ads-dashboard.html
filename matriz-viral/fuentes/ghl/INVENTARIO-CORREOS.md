@@ -5426,7 +5426,7 @@ Este es un correo autom&aacute;tico del sistema.
 
 - **id:** `6b18401ae05c26c01b58daca`
 - **tipo:** html
-- **actualizada:** 2026-12-08T17:36:59.021Z
+- **actualizada:** 2026-12-21T15:51:58.915Z
 - **Cuerpo:**
 
 ```
@@ -5451,7 +5451,7 @@ designmodelingacademy.com
 
 - **id:** `6b183fb875b2c9475427d202`
 - **tipo:** html
-- **actualizada:** 2026-12-08T17:35:25.952Z
+- **actualizada:** 2026-12-21T15:51:59.771Z
 - **Cuerpo:**
 
 ```
@@ -5476,7 +5476,7 @@ designmodelingacademy.com
 
 - **id:** `6b183f8b9e8bfb75cc8c0fcd`
 - **tipo:** html
-- **actualizada:** 2026-12-08T17:34:38.319Z
+- **actualizada:** 2026-12-21T15:52:00.737Z
 - **Cuerpo:**
 
 ```
@@ -5501,7 +5501,7 @@ designmodelingacademy.com
 
 - **id:** `6b183ff3331efe6f1854cb76`
 - **tipo:** html
-- **actualizada:** 2026-12-08T17:36:12.592Z
+- **actualizada:** 2026-12-21T15:51:40.992Z
 - **Cuerpo:**
 
 ```
