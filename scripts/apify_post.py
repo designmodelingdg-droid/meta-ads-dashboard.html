@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Trae UN post público de Instagram por su enlace, con Apify y tope duro de gasto.
+"""Trae uno o varios posts públicos de Instagram por su enlace, con Apify y tope duro de gasto.
 
     python3 scripts/apify_post.py matriz-viral/pedidos/apify-post.json
 
-El pedido es un JSON: {"url": "...", "tope_usd": 0.10, "motivo": "..."}.
+El pedido es un JSON: {"url": "...", "tope_usd": 0.10, "motivo": "..."}, o con
+"urls": [...] para traer hasta 10 de una vez (cada uno con su propio tope).
 Sale en matriz-viral/fuentes/referentes/post-<código>.json con el texto, el
 tipo, las métricas públicas, las URL de las imágenes y, si es video, la
 transcripción (actor de reels). No se guardan imágenes de terceros en el repo:
@@ -46,8 +47,16 @@ def main():
         print("Sin APIFY_TOKEN: no se corre nada.")
         return
     pedido = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8"))
-    url = pedido["url"].split("?")[0]
     tope = min(float(pedido.get("tope_usd", 0.10)), 0.25)
+    # Varios enlaces en un pedido: "urls": [...] (máximo 10, cada uno con su tope).
+    urls = pedido.get("urls") or [pedido["url"]]
+    if len(urls) > 10:
+        print(f"Pedido con {len(urls)} enlaces: se traen solo los 10 primeros.")
+    for u in urls[:10]:
+        traer(u.split("?")[0], tope, pedido)
+
+
+def traer(url, tope, pedido):
     # Un pedido ya servido no se vuelve a cobrar: al fusionar la rama, el mismo
     # pedido llega a la rama por defecto y el workflow corre otra vez (pasó el
     # 30-sep con el post de Juan Lombana). Para refrescarlo: "forzar": true.
