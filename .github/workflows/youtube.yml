@@ -1,15 +1,21 @@
 name: YouTube · canal
 
-# Comprueba el permiso del canal de YouTube y, si se pide, guarda la lista de
-# videos con sus cifras. Solo lee: no cambia nada en el canal.
+# Comprueba el permiso del canal de YouTube, guarda la lista de videos, lista
+# los últimos comentarios o responde uno. Solo «responder» escribe en el canal.
 on:
   workflow_dispatch:
     inputs:
       accion:
-        description: "verificar (solo comprueba) o videos (guarda la lista en el repositorio)"
+        description: "verificar, videos (guarda la lista), comentarios (lista los últimos) o responder"
         default: verificar
         type: choice
-        options: [verificar, videos]
+        options: [verificar, videos, comentarios, responder]
+      comentario:
+        description: "Solo para responder: id del comentario"
+        required: false
+      texto:
+        description: "Solo para responder: texto de la respuesta"
+        required: false
   push:
     branches: [claude/apify-reel-stats-matrix-iihc3x]
     paths: ['.github/workflows/youtube.yml', 'scripts/youtube_api.py']
@@ -29,7 +35,9 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python3 scripts/youtube_api.py "${{ inputs.accion || 'verificar' }}"
+          YT_TEXTO: ${{ inputs.texto }}
+          YT_COMENTARIO: ${{ inputs.comentario }}
+        run: python3 scripts/youtube_api.py "${{ inputs.accion || 'verificar' }}" "$YT_COMENTARIO"
       - name: Guardar la lista de videos
         if: ${{ inputs.accion == 'videos' }}
         run: |
