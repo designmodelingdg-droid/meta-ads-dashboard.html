@@ -1,253 +1,253 @@
 {
-  "nota": "Tablero de piezas en curso. Lo lee herramientas/tablero.py. Cada pieza hecha o cambiada se anota aquí con su estado en orgánico y en pauta. Sin precios, ingresos, teléfonos ni correos: el repositorio es público.",
-  "piezas": [
-    {
-      "id": "reel-que-es-un-mcp",
-      "nombre": "Reel «¿Qué es un MCP?» (Gabriel a cámara)",
-      "versiones": {
-        "organico": "v6 (cierra «comenta MCP», música 0.10)",
-        "pauta": "v5 (cierra con WhatsApp del Copiloto)",
-        "linkedin": "4:5 (1080×1350) hecha desde la v5: cierre de pauta (WhatsApp). No hay versión 1:1."
-      },
-      "organico": {
-        "estado": "publicado",
-        "fecha": "2026-12-16",
-        "redes": [
-          "ig",
-          "fb",
-          "threads",
-          "tiktok",
-          "yt",
-          "linkedin"
-        ],
-        "nota": "Salió la v5 de pauta por error. Dayana decidió dejarlo así. En LinkedIn (Academy y DG, 16-dic 19:03Z) también salió con el cierre de WhatsApp. Dayana (16-dic) decidió dejar también el de LinkedIn: allí nada contesta «MCP» solo, y el enlace del conector va en el primer comentario."
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": []
-    },
-    {
-      "id": "reel-copiloto-motion",
-      "nombre": "Reel motion «Conectamos Claude a Revit y le dimos un plano de AutoCAD»",
-      "versiones": {
-        "organico": "v4 (comenta MCP + «ya disponible»), 4x5-v4 para LinkedIn",
-        "pauta": "pauta-v2 (te lo instalamos + WhatsApp)"
-      },
-      "organico": {
-        "estado": "publicado",
-        "fecha": "2026-12-18",
-        "redes": [
-          "ig",
-          "fb",
-          "threads",
-          "tiktok",
-          "yt",
-          "linkedin"
-        ]
-      },
-      "pauta": {
-        "estado": "activa",
-        "anuncios": "Video E en la campaña del Copiloto (WhatsApp y landing IC)",
-        "desde": "2026-12-16"
-      },
-      "pendientes": [
-        "TikTok aún tiene el video viejo («muy pronto»): Dayana debe subir la v4 a la biblioteca de GHL"
-      ],
-      "historial": [
-        "18-dic 21:05Z: salió en LinkedIn Academy (urn:li:ugcPost:7539797939410411520) con el enlace del conector como primer comentario (lo puso GHL con followUpComment; la Action confirmó que ya estaba).",
-        "21-dic (revisión semanal): salió el 18-dic, 18:10 EC, en IG, FB, Threads, TikTok y YouTube (GHL «publicado»); en la matriz es DM278: 1.623 vistas, 31 comentarios IG + 2 FB y 28 guardados a los 3 días.",
-        "22-dic: Video E aprobado y activo desde el 17-dic (parte diario 2); con la oferta nueva sigue en WhatsApp."
-      ]
-    },
-    {
-      "id": "pautas-copiloto-a-d",
-      "nombre": "Pautas del Copiloto A (columnas), B (zapatas), C (la IA no firma), D (Revit en 1 hora) e Imagen",
-      "organico": {
-        "estado": "no va"
-      },
-      "pauta": {
-        "estado": "activa",
-        "anuncios": "campaña del Copiloto",
-        "desde": "2026-12-16"
-      },
-      "pendientes": [
-        "Solo se reporta: Dayana quitó la decisión del día 7 el 21-dic y no se toca la pauta del Copiloto (pauta-copiloto.md)."
-      ]
-    },
-    {
-      "id": "demo-copiloto",
-      "nombre": "Demo del Copiloto (vertical 9:16 y YouTube 16:9)",
-      "versiones": {
-        "organico": "vertical para historias y WhatsApp; horizontal para YouTube",
-        "pauta": "la misma, cierra «escríbenos por WhatsApp»"
-      },
-      "organico": {
-        "estado": "uso directo",
-        "nota": "Se manda por WhatsApp, de tú a tú, a empresas, alumnos y leads del Máster. El 22-dic salió también a los 7 grupos (comunidades y workshops) con texto aprobado por Dayana, invitando a escribir por privado."
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [],
-      "historial": [
-        "22-dic: enviado a los 7 grupos de WhatsApp (en lugar del mensaje del test de nivel, que queda para otro día)."
-      ]
-    },
-    {
-      "id": "reel-acero-pernos",
-      "nombre": "Reel Acero «Más pernos por si acaso»",
-      "organico": {
-        "estado": "publicado",
-        "fecha": "2026-12-21",
-        "redes": [
-          "ig",
-          "fb",
-          "threads",
-          "tiktok",
-          "yt"
-        ],
-        "nota": "Se movió del 18 al 21 para dejarle el viernes al Copiloto."
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [],
-      "historial": [
-        "22-dic: confirmado en GHL: salió el 21-dic, 10:00 EC, en IG (DhNwnq7o3vD), FB, Threads, TikTok y YouTube, todos «publicado». OpenReply tiene ACERO para ese post."
-      ]
-    },
-    {
-      "id": "video-mcp-gratis",
-      "nombre": "Video «El MCP es gratis»",
-      "organico": {
-        "estado": "enviado",
-        "fecha": "2026-12-16",
-        "redes": [
-          "linkedin",
-          "comunidades",
-          "grupos de WhatsApp"
-        ]
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": []
-    },
-    {
-      "id": "video-daniel",
-      "nombre": "Video de Daniel",
-      "organico": {
-        "estado": "a medias",
-        "nota": "Falta TikTok y YouTube, más correo, blog y comunidades."
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [
-        "Programar en TikTok y YouTube",
-        "Correo, blog y comunidades"
-      ]
-    },
-    {
-      "id": "post-colaborar-universidades",
-      "nombre": "Post «La IA ya entró a las oficinas de ingeniería» (colaborar con universidades, carrusel UEES)",
-      "organico": {
-        "estado": "en pausa",
-        "redes": [
-          "linkedin",
-          "fb",
-          "threads",
-          "historia ig"
-        ],
-        "nota": "Hecho y en borrador en GHL desde el 15-dic porque Dayana dijo «todavía no publiques el de la universidad». Ids: LinkedIn Academy+DG 6b1ac577e647aa407b1c22db, FB 6b1ac57850ede85a406be67b, Threads 6b1ac578c8e623d191c04ab7, historia IG 6b1ac579ee669947025a76f5. Al publicar: primer comentario en LinkedIn «Docentes y directores: ¿qué debería aprender primero hoy un estudiante de ingeniería civil, BIM, programación o IA? Los leemos.» 16-dic: Dayana lo pausa hasta que la universidad termine, «el jueves que viene» = jueves 24-dic (confirmado por Dayana)."
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [
-        "Recordatorio el 25-dic 10:05 EC: preguntar a Dayana si ya terminaron y qué fecha le pone. No programar sin su sí."
-      ]
-    },
-    {
-      "id": "post-universidades-curso",
-      "nombre": "Post del curso con la universidad",
-      "organico": {
-        "estado": "sin hacer"
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [
-        "Hacer y programar el post"
-      ]
-    },
-    {
-      "id": "post-proyectos-uees",
-      "nombre": "Post proyectos de estudiantes del seminario UEES + Proyecto del mes",
-      "organico": {
-        "estado": "sin hacer"
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [
-        "Hacer y programar el post"
-      ]
-    },
-    {
-      "id": "convenios-universidades-ecuador",
-      "nombre": "Correos para ofrecer convenio a universidades de Ecuador",
-      "organico": {
-        "estado": "recordatorio",
-        "fecha": "2027-01-05"
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [
-        "Investigar universidades de todo Ecuador (empezar por Quito) con carreras de ingeniería civil y arquitectura",
-        "Conseguir correos de admisiones y convenios solo de sus sitios oficiales",
-        "Escribir y programar los correos: Doctrina Qualitas, ATC de Autodesk, programas y certificaciones de IA, convenio ya hecho con la UEES"
-      ]
-    },
-    {
-      "id": "grabacion-curso-conecta-ia-revit",
-      "nombre": "Grabación del curso «Conecta la IA a tu Revit» (Gabriel, MCP 1–5 y L1–L8)",
-      "versiones": {},
-      "organico": {
-        "estado": "recordatorio",
-        "fecha": "2026-12-23",
-        "nota": "Era el 16 y 17-dic; Gabriel se enfermó y graba todo el miércoles 23-dic (Dayana, 17-dic). Guía y guiones ya dicen «miércoles 23»."
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [
-        "el 23-dic, confirmar con Dayana que Gabriel grabó",
-        "editar y subir las lecciones al curso en GHL",
-        "imagen de pauta «Comienza tu 2027 aprendiendo IA con Revit y Claude» como anuncio nuevo del Copiloto"
-      ]
-    },
-    {
-      "id": "ene-ingenieros-2027-herramientas-reel",
-      "nombre": "Reel «Ingeniero estructural: 2026 vs 2027» (réplica de referencia, enero)",
-      "versiones": {
-        "organico": "/tmp/claude-0/s/805864587713/scratchpad/r2027/out/ene-2026-vs-2027.mp4 (v2, 22-dic: logos reales de cada programa, pedido de Dayana)"
-      },
-      "organico": {
-        "estado": "en revisión",
-        "fecha": "",
-        "nota": "Banco de enero, sin fecha. Sin palabra clave (pregunta abierta)."
-      },
-      "pauta": {
-        "estado": "no va"
-      },
-      "pendientes": [
-        "OK de Dayana",
-        "subir con subir_archivo.py",
-        "fechar en enero"
-      ]
-    }
-  ]
+ "nota": "Tablero de piezas en curso. Lo lee herramientas/tablero.py. Cada pieza hecha o cambiada se anota aquí con su estado en orgánico y en pauta. Sin precios, ingresos, teléfonos ni correos: el repositorio es público.",
+ "piezas": [
+  {
+   "id": "reel-que-es-un-mcp",
+   "nombre": "Reel «¿Qué es un MCP?» (Gabriel a cámara)",
+   "versiones": {
+    "organico": "v6 (cierra «comenta MCP», música 0.10)",
+    "pauta": "v5 (cierra con WhatsApp del Copiloto)",
+    "linkedin": "4:5 (1080×1350) hecha desde la v5: cierre de pauta (WhatsApp). No hay versión 1:1."
+   },
+   "organico": {
+    "estado": "publicado",
+    "fecha": "2026-12-16",
+    "redes": [
+     "ig",
+     "fb",
+     "threads",
+     "tiktok",
+     "yt",
+     "linkedin"
+    ],
+    "nota": "Salió la v5 de pauta por error. Dayana decidió dejarlo así. En LinkedIn (Academy y DG, 16-dic 19:03Z) también salió con el cierre de WhatsApp. Dayana (16-dic) decidió dejar también el de LinkedIn: allí nada contesta «MCP» solo, y el enlace del conector va en el primer comentario."
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": []
+  },
+  {
+   "id": "reel-copiloto-motion",
+   "nombre": "Reel motion «Conectamos Claude a Revit y le dimos un plano de AutoCAD»",
+   "versiones": {
+    "organico": "v4 (comenta MCP + «ya disponible»), 4x5-v4 para LinkedIn",
+    "pauta": "pauta-v2 (te lo instalamos + WhatsApp)"
+   },
+   "organico": {
+    "estado": "publicado",
+    "fecha": "2026-12-18",
+    "redes": [
+     "ig",
+     "fb",
+     "threads",
+     "tiktok",
+     "yt",
+     "linkedin"
+    ]
+   },
+   "pauta": {
+    "estado": "activa",
+    "anuncios": "Video E en la campaña del Copiloto (WhatsApp y landing IC)",
+    "desde": "2026-12-16"
+   },
+   "pendientes": [
+    "TikTok aún tiene el video viejo («muy pronto»): Dayana debe subir la v4 a la biblioteca de GHL"
+   ],
+   "historial": [
+    "18-dic 21:05Z: salió en LinkedIn Academy (urn:li:ugcPost:7539797939410411520) con el enlace del conector como primer comentario (lo puso GHL con followUpComment; la Action confirmó que ya estaba).",
+    "21-dic (revisión semanal): salió el 18-dic, 18:10 EC, en IG, FB, Threads, TikTok y YouTube (GHL «publicado»); en la matriz es DM278: 1.623 vistas, 31 comentarios IG + 2 FB y 28 guardados a los 3 días.",
+    "22-dic: Video E aprobado y activo desde el 17-dic (parte diario 2); con la oferta nueva sigue en WhatsApp."
+   ]
+  },
+  {
+   "id": "pautas-copiloto-a-d",
+   "nombre": "Pautas del Copiloto A (columnas), B (zapatas), C (la IA no firma), D (Revit en 1 hora) e Imagen",
+   "organico": {
+    "estado": "no va"
+   },
+   "pauta": {
+    "estado": "activa",
+    "anuncios": "campaña del Copiloto",
+    "desde": "2026-12-16"
+   },
+   "pendientes": [
+    "Solo se reporta: Dayana quitó la decisión del día 7 el 21-dic y no se toca la pauta del Copiloto (pauta-copiloto.md)."
+   ]
+  },
+  {
+   "id": "demo-copiloto",
+   "nombre": "Demo del Copiloto (vertical 9:16 y YouTube 16:9)",
+   "versiones": {
+    "organico": "vertical para historias y WhatsApp; horizontal para YouTube",
+    "pauta": "la misma, cierra «escríbenos por WhatsApp»"
+   },
+   "organico": {
+    "estado": "uso directo",
+    "nota": "Se manda por WhatsApp, de tú a tú, a empresas, alumnos y leads del Máster. El 22-dic salió también a los 7 grupos (comunidades y workshops) con texto aprobado por Dayana, invitando a escribir por privado."
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [],
+   "historial": [
+    "22-dic: enviado a los 7 grupos de WhatsApp (en lugar del mensaje del test de nivel, que queda para otro día)."
+   ]
+  },
+  {
+   "id": "reel-acero-pernos",
+   "nombre": "Reel Acero «Más pernos por si acaso»",
+   "organico": {
+    "estado": "publicado",
+    "fecha": "2026-12-21",
+    "redes": [
+     "ig",
+     "fb",
+     "threads",
+     "tiktok",
+     "yt"
+    ],
+    "nota": "Se movió del 18 al 21 para dejarle el viernes al Copiloto."
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [],
+   "historial": [
+    "22-dic: confirmado en GHL: salió el 21-dic, 10:00 EC, en IG (DhNwnq7o3vD), FB, Threads, TikTok y YouTube, todos «publicado». OpenReply tiene ACERO para ese post."
+   ]
+  },
+  {
+   "id": "video-mcp-gratis",
+   "nombre": "Video «El MCP es gratis»",
+   "organico": {
+    "estado": "enviado",
+    "fecha": "2026-12-16",
+    "redes": [
+     "linkedin",
+     "comunidades",
+     "grupos de WhatsApp"
+    ]
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": []
+  },
+  {
+   "id": "video-daniel",
+   "nombre": "Video de Daniel",
+   "organico": {
+    "estado": "a medias",
+    "nota": "Falta TikTok y YouTube, más correo, blog y comunidades."
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [
+    "Programar en TikTok y YouTube",
+    "Correo, blog y comunidades"
+   ]
+  },
+  {
+   "id": "post-colaborar-universidades",
+   "nombre": "Post «La IA ya entró a las oficinas de ingeniería» (colaborar con universidades, carrusel UEES)",
+   "organico": {
+    "estado": "en pausa",
+    "redes": [
+     "linkedin",
+     "fb",
+     "threads",
+     "historia ig"
+    ],
+    "nota": "Hecho y en borrador en GHL desde el 15-dic porque Dayana dijo «todavía no publiques el de la universidad». Ids: LinkedIn Academy+DG 6b1ac577e647aa407b1c22db, FB 6b1ac57850ede85a406be67b, Threads 6b1ac578c8e623d191c04ab7, historia IG 6b1ac579ee669947025a76f5. Al publicar: primer comentario en LinkedIn «Docentes y directores: ¿qué debería aprender primero hoy un estudiante de ingeniería civil, BIM, programación o IA? Los leemos.» 16-dic: Dayana lo pausa hasta que la universidad termine, «el jueves que viene» = jueves 24-dic (confirmado por Dayana)."
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [
+    "Recordatorio el 25-dic 10:05 EC: preguntar a Dayana si ya terminaron y qué fecha le pone. No programar sin su sí."
+   ]
+  },
+  {
+   "id": "post-universidades-curso",
+   "nombre": "Post del curso con la universidad",
+   "organico": {
+    "estado": "sin hacer"
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [
+    "Hacer y programar el post"
+   ]
+  },
+  {
+   "id": "post-proyectos-uees",
+   "nombre": "Post proyectos de estudiantes del seminario UEES + Proyecto del mes",
+   "organico": {
+    "estado": "sin hacer"
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [
+    "Hacer y programar el post"
+   ]
+  },
+  {
+   "id": "convenios-universidades-ecuador",
+   "nombre": "Correos para ofrecer convenio a universidades de Ecuador",
+   "organico": {
+    "estado": "recordatorio",
+    "fecha": "2027-01-05"
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [
+    "Investigar universidades de todo Ecuador (empezar por Quito) con carreras de ingeniería civil y arquitectura",
+    "Conseguir correos de admisiones y convenios solo de sus sitios oficiales",
+    "Escribir y programar los correos: Doctrina Qualitas, ATC de Autodesk, programas y certificaciones de IA, convenio ya hecho con la UEES"
+   ]
+  },
+  {
+   "id": "grabacion-curso-conecta-ia-revit",
+   "nombre": "Grabación del curso «Conecta la IA a tu Revit» (Gabriel, MCP 1–5 y L1–L8)",
+   "versiones": {},
+   "organico": {
+    "estado": "recordatorio",
+    "fecha": "2026-12-23",
+    "nota": "Era el 16 y 17-dic; Gabriel se enfermó y graba todo el miércoles 23-dic (Dayana, 17-dic). Guía y guiones ya dicen «miércoles 23»."
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [
+    "el 23-dic, confirmar con Dayana que Gabriel grabó",
+    "editar y subir las lecciones al curso en GHL",
+    "imagen de pauta «Comienza tu 2027 aprendiendo IA con Revit y Claude» como anuncio nuevo del Copiloto"
+   ]
+  },
+  {
+   "id": "ene-ingenieros-2027-herramientas-reel",
+   "nombre": "Reel «Ingeniero estructural: 2026 vs 2027» (réplica de referencia, enero)",
+   "versiones": {
+    "organico": "/tmp/claude-0/s/805864587713/scratchpad/r2027/out/ene-2026-vs-2027.mp4 (v2, 22-dic: logos reales de cada programa, pedido de Dayana)"
+   },
+   "organico": {
+    "estado": "en revisión",
+    "fecha": "",
+    "nota": "Banco de enero, sin fecha. Sin palabra clave (pregunta abierta)."
+   },
+   "pauta": {
+    "estado": "no va"
+   },
+   "pendientes": [
+    "OK de Dayana",
+    "subir con subir_archivo.py",
+    "fechar en enero"
+   ]
+  }
+ ]
 }
