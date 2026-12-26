@@ -1,96 +1,51 @@
 {
- "generado": "2026-12-21",
+ "generado": "2026-12-25",
  "nota": "Agregados de conversaciones para perfilar leads. NO contiene nombres, telefonos ni correos: los fragmentos pasan por un limpiador antes de escribirse.",
  "conversaciones_traidas": 300,
  "con_mensajes_revisadas": 300,
- "menciona_master": 25,
+ "menciona_master": 35,
  "mensajes_por_conversacion": {
-  "mediana": 26,
-  "media": 41.0,
-  "solo_un_mensaje": 5
+  "mediana": 20,
+  "media": 38.9,
+  "solo_un_mensaje": 0
  },
  "quien_habla_ultimo": {
-  "nosotros": 272,
-  "la persona (quedó sin responder)": 28
+  "nosotros": 282,
+  "la persona (quedó sin responder)": 18
  },
- "quedaron_sin_responder": 28,
+ "quedaron_sin_responder": 18,
  "canales": {
   "TYPE_PHONE": 300
  },
  "temas_todas": {
-  "software": 155,
-  "precio": 97,
-  "perfil_propio": 76,
-  "temario": 71,
-  "duracion": 44,
-  "certificado": 36,
-  "modalidad": 31,
-  "empleo": 26,
-  "inicio": 13,
-  "requisitos": 10
+  "software": 119,
+  "temario": 91,
+  "perfil_propio": 73,
+  "duracion": 68,
+  "precio": 68,
+  "certificado": 47,
+  "empleo": 25,
+  "modalidad": 18,
+  "inicio": 15,
+  "requisitos": 8
  },
  "temas_solo_master": {
-  "software": 21,
-  "precio": 19,
-  "perfil_propio": 19,
-  "certificado": 14,
-  "duracion": 13,
-  "temario": 12,
-  "modalidad": 11,
-  "empleo": 5,
-  "inicio": 5,
-  "requisitos": 3
+  "perfil_propio": 27,
+  "software": 26,
+  "temario": 23,
+  "precio": 21,
+  "certificado": 21,
+  "duracion": 15,
+  "modalidad": 10,
+  "empleo": 10,
+  "inicio": 6,
+  "requisitos": 4
  },
  "ejemplos_anonimos": [
   {
    "mensajes": 100,
    "quedo_sin_responder": false,
-   "primer_mensaje": "Hola 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "No he podido terminar un diplomado en revit que tome con uds en el 2024 aprox 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Ya perfecto 👌"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Soy ing civil, actualizarme con metodología bin"
-  },
-  {
-   "mensajes": 41,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Full name: [nombre] ¿Has cursado estudios universitarios en áreas relacionadas con construcción/ingeniería/arquitectura?: Sí, soy graduado ¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000"
-  },
-  {
-   "mensajes": 65,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "¡Hola! Vi el anuncio del Máster BIM+IA quiero más información sobre ello • adContextPreviewDismissed: false • automatedGreetingMessageShown: false • body: 🤖 El mercado ya no busca modeladores. Busca BIM Managers que auto"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Buenos dias me gustaria aprender a diseñar calcular y modelar muy bien las diferentes estructuras de acero. Soy ingeniera civil pero a la vez estoy estudiando un Master en Gerencia De Proyectos BIM"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) La idea es que acá el de la información 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) Los de respondió seguimiento si dejan de responder de nuevo, me avisan para ver en que etapa de seguimeinto quedo. 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "GPT"
+   "primer_mensaje": "Si explícame por favor"
   },
   {
    "mensajes": 43,
@@ -99,18 +54,53 @@
   },
   {
    "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "👤 [nombre] ([telefono]) ↩️ Replied to: Hola Dayana, gracias por mandarlo con capturas, así lo pudimos revisar caso por caso Lo de esta mañana (que mandaba solo la lista de descuentos) era un filtro nuestro de Black Frida"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "👤 [nombre] ([telefono]) Pero enseguida termino lo otro empiezo por ahí 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 66,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "¡Hola! Deseo información sobre la Especialización en Acero en oferta 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 100,
    "quedo_sin_responder": true,
-   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< *Pago promo halloween curso BIM por STRIPE* Mike Marlon Arellano Suárez ([telefono] [correo] Estados Unidos 📱 [Received on Design Modeling Academy ([telefono])]"
+   "primer_mensaje": "👤 [nombre] ([telefono]) aún no empieza? 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
-   "mensajes": 99,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Hola, me interesa el Master Internacional en Preventa ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Aprende BIM desde cero y certifícate con 50% OFF 🔗 Description: ¿Quién liderará la revolución en construcción con BIM y"
+   "mensajes": 100,
+   "quedo_sin_responder": true,
+   "primer_mensaje": "👤 [nombre] ([telefono]) [enlace] 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
-   "mensajes": 92,
+   "mensajes": 100,
+   "quedo_sin_responder": true,
+   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< *Pago promo halloween curso BIM por STRIPE* Alex Wladrimir Hidalgo ([telefono] [correo] Ecuador 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 46,
    "quedo_sin_responder": false,
-   "primer_mensaje": "Hola, me interesa la Especialización en Diseño Estructural en Acero BIM ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Ya hay más de 80 inscritos. ¿Te unes? 🔗 Description: 🚨 ¿Otro curso más… o una ruta profesional comple"
+   "primer_mensaje": "Full name: [nombre] ¿Has cursado estudios universitarios en áreas relacionadas con construcción/ingeniería/arquitectura?: Sí, soy graduado ¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": true,
+   "primer_mensaje": "Hola enviamelo a ver 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 18,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Full name: [nombre] Phone number: [telefono] Email: [correo] ¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000, etc.)?: Sí, manejo avanzado ¿A qué rubro perteneces?: Arquitecto ¿Has cursad"
+  },
+  {
+   "mensajes": 34,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< ¿En qué nivel BIM estás realmente? 👇 \"Yo manejo Revit\" no dice nada de lo que puedes sostener en un proyecto real: modelas precioso pero te trabas federando tres disciplinas, o coordinas b"
   },
   {
    "mensajes": 31,
@@ -118,54 +108,64 @@
    "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< ¿En qué nivel BIM estás realmente? 👇 \"Yo manejo Revit\" no dice nada de lo que puedes sostener en un proyecto real: modelas precioso pero te trabas federando tres disciplinas, o coordinas b"
   },
   {
-   "mensajes": 28,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< ¿En qué nivel BIM estás realmente? 👇 \"Yo manejo Revit\" no dice nada de lo que puedes sostener en un proyecto real: modelas precioso pero te trabas federando tres disciplinas, o coordinas b"
-  },
-  {
-   "mensajes": 50,
+   "mensajes": 53,
    "quedo_sin_responder": false,
    "primer_mensaje": "👤 [nombre] ([telefono]) 😮 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
-   "mensajes": 18,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "*Headline:* De modelador a BIM Manager en 12 meses *Source URL:* [enlace] ¡Hola! 👋 Vi el anuncio del Máster BIM+IA. Quiero agendar la asesoría favor precio"
-  },
-  {
-   "mensajes": 79,
+   "mensajes": 82,
    "quedo_sin_responder": false,
    "primer_mensaje": "👤 [nombre] ([telefono]) [enlace] 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
+   "mensajes": 51,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< ¿En qué nivel BIM estás realmente? 👇 \"Yo manejo Revit\" no dice nada de lo que puedes sostener en un proyecto real: modelas precioso pero te trabas federando tres disciplinas, o coordinas b"
+  },
+  {
+   "mensajes": 11,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Hola, quiero recibir el temario del Bloque 1 del Máster BIM+IA 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
+  {
+   "mensajes": 51,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< ¿En qué nivel BIM estás realmente? 👇 \"Yo manejo Revit\" no dice nada de lo que puedes sostener en un proyecto real: modelas precioso pero te trabas federando tres disciplinas, o coordinas b"
+  },
+  {
+   "mensajes": 56,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "¿Cuentas con presupuesto mínimo de USD 500 para invertir en tu formación?: Sí ¿A qué rubro perteneces?: Ingeniero de obra ¿Has cursado estudios universitarios en áreas relacionadas con construcción/ingeniería/arquitectur"
+  },
+  {
    "mensajes": 100,
    "quedo_sin_responder": true,
-   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< 🟠 *Faltan 15 minutos. La sala ya está abierta.* 👉 *Zoom* (para participar y hacer tus preguntas): [enlace] 📺 *También en vivo por:* • YouTube: [enlace] • Facebook: [enlace] • Instagram: [e"
+   "primer_mensaje": "Perfecto te agradezco mucho 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
    "mensajes": 100,
    "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) Gracias por la invitación 📱 [Received on Design Modeling Academy ([telefono])]"
+   "primer_mensaje": "Hola, me interesa el Master Internacional en Preventa ✨ Facebook Ad Data ✨ 🔗 Link: [enlace] 🔗 Title: Aprende BIM desde cero y certifícate con 50% OFF 🔗 Description: ¿Quién liderará la revolución en construcción con BIM y"
   },
   {
-   "mensajes": 48,
+   "mensajes": 83,
    "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< ¿En qué nivel BIM estás realmente? 👇 \"Yo manejo Revit\" no dice nada de lo que puedes sostener en un proyecto real: modelas precioso pero te trabas federando tres disciplinas, o coordinas b"
+   "primer_mensaje": "¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000, etc.)?: No, nunca he usado ¿A qué rubro perteneces?: Ingeniero de obra ¿Has cursado estudios universitarios en áreas relacionadas con con"
   },
   {
-   "mensajes": 48,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< ¿En qué nivel BIM estás realmente? 👇 \"Yo manejo Revit\" no dice nada de lo que puedes sostener en un proyecto real: modelas precioso pero te trabas federando tres disciplinas, o coordinas b"
+   "mensajes": 100,
+   "quedo_sin_responder": true,
+   "primer_mensaje": "Hola 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
    "mensajes": 100,
    "quedo_sin_responder": false,
-   "primer_mensaje": "Hola buen día 📱 [Received on Design Modeling Academy ([telefono])]"
+   "primer_mensaje": "Hola Pily, sabes que tengo un problema con el proyecto final del módulo 3 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
    "mensajes": 100,
    "quedo_sin_responder": false,
-   "primer_mensaje": "Ya estoy lista 📱 [Received on Design Modeling Academy ([telefono])]"
+   "primer_mensaje": "Hola Pily Mi nombre es Jorge Aguirre 📱 [Received on Design Modeling Academy ([telefono])]"
   }
  ],
  "limite_aplicado": 300,
