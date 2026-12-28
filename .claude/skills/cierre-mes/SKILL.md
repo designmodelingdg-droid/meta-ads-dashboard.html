@@ -45,7 +45,7 @@ diferencia en agosto fue de más de seis mil dólares.
 
 ```
 matriz-viral/fuentes/ingresos/resumen.json   ← el total del mes. Empezar aquí.
-matriz-viral/fuentes/ingresos/stripe.json    ← cobro por cobro: fecha, bruto, reembolsado, neto, correo, descripcion
+matriz-viral/fuentes/ingresos/stripe.json    ← cobro por cobro: fecha, bruto, reembolsado, neto, descripcion (sin correo: repo público)
 matriz-viral/fuentes/ingresos/paypal.json    ← idem
 ```
 
