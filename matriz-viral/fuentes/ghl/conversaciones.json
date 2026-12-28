@@ -3,45 +3,75 @@
  "nota": "Agregados de conversaciones para perfilar leads. NO contiene nombres, telefonos ni correos: los fragmentos pasan por un limpiador antes de escribirse.",
  "conversaciones_traidas": 300,
  "con_mensajes_revisadas": 300,
- "menciona_master": 33,
+ "menciona_master": 35,
  "mensajes_por_conversacion": {
-  "mediana": 24,
-  "media": 41.6,
-  "solo_un_mensaje": 1
+  "mediana": 30,
+  "media": 44.1,
+  "solo_un_mensaje": 4
  },
  "quien_habla_ultimo": {
-  "nosotros": 288,
-  "la persona (quedó sin responder)": 12
+  "nosotros": 287,
+  "la persona (quedó sin responder)": 13
  },
- "quedaron_sin_responder": 12,
+ "quedaron_sin_responder": 13,
  "canales": {
   "TYPE_PHONE": 300
  },
  "temas_todas": {
-  "software": 109,
-  "temario": 90,
-  "perfil_propio": 74,
-  "precio": 74,
-  "duracion": 59,
-  "certificado": 53,
-  "empleo": 25,
+  "software": 127,
+  "temario": 91,
+  "precio": 87,
+  "perfil_propio": 79,
+  "duracion": 64,
+  "certificado": 52,
+  "empleo": 27,
   "modalidad": 19,
   "inicio": 17,
-  "requisitos": 7
+  "requisitos": 9
  },
  "temas_solo_master": {
+  "precio": 25,
+  "software": 25,
   "perfil_propio": 25,
-  "precio": 24,
-  "software": 24,
-  "certificado": 22,
+  "certificado": 23,
   "temario": 22,
-  "duracion": 17,
+  "duracion": 19,
   "modalidad": 11,
   "empleo": 9,
   "inicio": 6,
   "requisitos": 2
  },
  "ejemplos_anonimos": [
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Así es, la instalación sobre los mismos"
+  },
+  {
+   "mensajes": 66,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "¡Hola! Vi el anuncio del Máster BIM+IA quiero más información sobre ello • adContextPreviewDismissed: false • automatedGreetingMessageShown: false • body: 🤖 El mercado ya no busca modeladores. Busca BIM Managers que auto"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "¡Hola! Completé el formulario y me gustaría obtener más información sobre el negocio. Full name: [nombre] Phone number: [telefono] Email: [correo] ¿A qué rubro perteneces?: Arquitecto ¿Has cursado estudios universitarios"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Bien gracias"
+  },
+  {
+   "mensajes": 48,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Full name: [nombre] ¿Has cursado estudios universitarios en áreas relacionadas con construcción/ingeniería/arquitectura?: Sí, soy graduado ¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000"
+  },
+  {
+   "mensajes": 100,
+   "quedo_sin_responder": false,
+   "primer_mensaje": "Hola Pily Mi nombre es Jorge Aguirre 📱 [Received on Design Modeling Academy ([telefono])]"
+  },
   {
    "mensajes": 35,
    "quedo_sin_responder": false,
@@ -113,24 +143,9 @@
    "primer_mensaje": "Hola Pily, sabes que tengo un problema con el proyecto final del módulo 3 📱 [Received on Design Modeling Academy ([telefono])]"
   },
   {
-   "mensajes": 47,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Full name: [nombre] ¿Has cursado estudios universitarios en áreas relacionadas con construcción/ingeniería/arquitectura?: Sí, soy graduado ¿Tienes experiencia utilizando software técnico (ejemplo: AutoCAD, Revit, SAP2000"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "Bien gracias"
-  },
-  {
    "mensajes": 100,
    "quedo_sin_responder": false,
    "primer_mensaje": "↪︎ 🎉 Carmen, además de tu acceso a la especialización, 𝗾𝘂𝗲𝗿𝗲𝗺𝗼𝘀 𝗽𝗿𝗲𝗺𝗶𝗮𝗿𝘁𝗲 𝗽𝗼𝗿 𝗱𝗮𝗿 𝗲𝘀𝘁𝗲 𝗽𝗮𝘀𝗼 𝗲𝗻 𝘁𝘂 𝗳𝗼𝗿𝗺𝗮𝗰𝗶𝗼́𝗻. Te hemos asignado una asesoría 𝗽𝗲𝗿𝘀𝗼𝗻𝗮𝗹𝗶𝘇𝗮𝗱𝗮 𝟭 𝗮 𝟭 𝘁𝗼𝘁𝗮𝗹𝗺𝗲𝗻𝘁𝗲 𝗴𝗿𝗮𝘁𝘂𝗶𝘁𝗮.🎯 En esta sesión te ayudaremos a trazar"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "¡Hola! Completé el formulario y me gustaría obtener más información sobre el negocio. Full name: [nombre] Phone number: [telefono] Email: [correo] ¿A qué rubro perteneces?: Arquitecto ¿Has cursado estudios universitarios"
   },
   {
    "mensajes": 100,
@@ -151,21 +166,6 @@
    "mensajes": 100,
    "quedo_sin_responder": false,
    "primer_mensaje": "Ya estoy lista 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< *Pago promo halloween curso BIM por STRIPE* Vicente Alcivar ([telefono] [correo] Ecuador 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) >IMAGE< 📱 [Received on Design Modeling Academy ([telefono])]"
-  },
-  {
-   "mensajes": 100,
-   "quedo_sin_responder": false,
-   "primer_mensaje": "👤 [nombre] ([telefono]) ↩️ Replied to: Dale me avisas ↪️ Message: Hola Ester! Ya quedó lista la campaña de testeo de los clips del Máster 🙌 Subí los 5 clips, uno por anuncio, con USD 2 al día, para Ecuador y México y con"
   }
  ],
  "limite_aplicado": 300,
