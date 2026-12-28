@@ -1018,3 +1018,38 @@ Datos: Graph API (`matriz.json`, actualizado hoy 21-dic), publicaciones de GHL (
 - Mantener el reel animado de zapatas del dom 27 (ZAPATA): cimentaciones es la regla que asegura comentarios en una semana.
 - Pasar al calendario lo que ya pasó: el Copiloto salió el 18 y «Más pernos» va el 21. Las nav-* del feed van marcadas en borrador por la regla del 9-dic.
 - Volver a mirar el 28-dic el carrusel del conector (tenía 1 día) y L/360 (tenía 2).
+
+## Actualización 2026-12-28 · semana 21–27 dic (fiestas): el reel animado de la zapata salva una semana floja
+
+Datos: Graph API (`matriz.json`, actualizado hoy 28-dic con la Action disparada a las 14:09Z), publicaciones de GHL (`publicaciones.json` del 21 al 28-dic) y OpenReply (`campanas.json` de hoy). Las piezas tienen entre 1 y 7 días. La del 27 tiene menos de 24 h y la del 26, unas 48. Facebook: la API da entre 3 y 17 «vistas de video» por reel y 0 comentarios en las 7 piezas. Las vistas de FB quedan **s/d**.
+
+| Periodo | Piezas | Vistas IG (mediana · media) | Comentarios IG (mediana · media) | Guardados (mediana · media) | Coment. FB (API) | Piezas en 0 coment. |
+|---|---|---|---|---|---|---|
+| Noviembre (referencia) | 38 | 1.722 · 2.805 | 2 · 11,3 | 5 · 13,9 | 31 | 15 (39 %) |
+| 14 – 20 dic (datos de hoy) | 7 | 2.022 · 2.997 | 5 · 12,9 | 12 · 23,3 | 4 | 2 (29 %) |
+| **21 – 27 dic** | **7** | **995 · 1.324** | **0 · 3,1** | **2 · 7,7** | **0** | **4 (57 %)** |
+
+Dos de las 7 son saludos de fiestas sin palabra (fuera de cuota). Sin ellos, las 5 piezas de cuota suman 22 comentarios (mediana 2, media 4,4). Siguen por debajo de noviembre en todo.
+
+| Fecha | Pieza | Formato | Vistas IG | Coment. | Guard. | ¿Del plan? |
+|---|---|---|---|---|---|---|
+| Dom 27 | «¿Dónde revisas el cortante de tu zapata: en la cara, a d o a d/2?» (ZAPATA) | reel animado | **2.558** | **17** | **45** | Sí (dic-zapata-5-medidas-aci-reel) |
+| Mar 22 | «Sabes Revit, pero no sabes BIM» (NIVEL + MÁSTER) | reel selfie | 750 | 3 | 3 | Sí |
+| Lun 21 | «Más pernos “por si acaso” no es criterio» (ACERO) | reel | 941 | 2 | 2 | Ocupa el día del Copiloto, que salió el 18 |
+| Sáb 26 | «Haces todo dos veces: AutoCAD y Excel» (BIM) | carrusel | 1.970 | 0 | 3 | Sí |
+| Mié 23 | Tutorial ParaManager «Deja de crear parámetros uno por uno» (NIVEL) | reel | 837 | 0 | 1 | No (tocaba nav-que-curso-te-toca) |
+| Jue 24 | Nochebuena | post | 1.214 | 0 | 0 | Sí (fuera de cuota) |
+| Vie 25 | Navidad | post | 995 | 0 | 0 | Sí (fuera de cuota) |
+
+**Lo de la semana pasada, con 8 días más:** el carrusel del conector MCP pasó de 12 a **35 comentarios** y de 3.768 a **8.078 vistas**. El Copiloto pasó de 31 a 39 comentarios en IG y tiene 4 en FB. L/360 pasó de 54 a 71 guardados. La campaña MCP de OpenReply sube de 18 a **30 DM**, sin fallos, y el último salió el 26-dic.
+
+**Lecciones**
+1. **El reel animado de cimentaciones vuelve a ganar, y en fiestas.** La zapata del 27 sacó 17 comentarios, 45 guardados y 6 DM de ZAPATA sin fallos en menos de 24 h. Las otras 6 piezas juntas suman 5 comentarios. Es la misma receta que la zapata del 2-dic (87 comentarios): un error de cálculo, un gancho que obliga a elegir entre opciones (cara, d o d/2) y la calculadora como recurso. La campaña de OpenReply se creó una hora después de publicar: hay que crearla antes.
+2. **Un carrusel no se juzga a las 72 h.** El conector MCP triplicó sus comentarios en la segunda semana. Las piezas que regalan una herramienta siguen sumando DM después del primer fin de semana. Por eso el carrusel AutoCAD + Excel (2 días, 0 comentarios) se vuelve a mirar el 4-ene antes de darlo por perdido. Aun así, su síntoma es de dibujante o contratista y no le pide al ingeniero ni un dato ni una elección.
+3. **Dos palabras en el cierre, poca conversación (segunda semana).** El selfie de Gabriel cerró con NIVEL y MÁSTER y sacó 3 comentarios. El reel de Robot del 15-dic cerró con ACERO y TEMARIO y sacó 0. La zapata y el Copiloto pidieron una sola palabra. Todavía no es regla, pero hay que volver a mirarlo.
+4. **El tutorial de software suelto no conversa.** ParaManager entró fuera de plan a las 18:00 y sacó 0 comentarios y 1 guardado con 837 vistas, aunque pedía NIVEL. Lo mismo pasó en noviembre con LOD y con los tipos de cercha (0 y 1 comentarios): explicar una herramienta sin un error que el ingeniero reconozca no abre conversación.
+5. **Saludos de fiestas: 0, como se esperaba.** No pedían nada y no cuentan contra el formato.
+
+**Plan contra lo publicado (feed, grupo 1; el calendario de diciembre empieza el 1-dic y va hasta el 6-ene):** de las 7 piezas del plan para la semana, 5 salieron en su día: el selfie (22), Nochebuena (24), Navidad (25), el carrusel AutoCAD + Excel (26) y el reel de la zapata (27). El Copiloto (21) ya había salido el 18 por decisión de Dayana, y en su lugar salió «Más pernos». nav-que-curso-te-toca (23) está hecho y sigue en borrador en GHL por la regla del 9-dic: los posts de venta no van al feed. En su lugar salió el tutorial ParaManager. **Salió una pieza al día, 7 en 7 días: no hubo problema de producción ni de publicación.** La semana floja viene de los temas y de las fiestas, no de huecos. Hoy, 28-dic, el hueco de las 10:00 (nav-fragmento-clase-2 en el plan) tiene un reel de zapata en **borrador** en GHL: si no se programa, el día queda sin pieza de feed por la mañana.
+
+**Calendario: no se toca.** El reel animado de cimentaciones ya es el formato con más peso del plan. No queda ningún reel animado nuevo por mover antes del 6-ene, y una pieza con menos de 24 h no basta para cambiar la mezcla. Lo que sí sale de aquí es una propuesta para enero: abrir el mes con un reel animado de cimentaciones con palabra y con su campaña creada antes de publicar.
