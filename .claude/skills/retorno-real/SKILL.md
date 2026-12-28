@@ -24,7 +24,7 @@ los secretos que viven cifrados en GitHub. Los datos se commitean al repo:
 
 | Carpeta | Qué trae | Secreto que usa |
 |---|---|---|
-| `matriz-viral/fuentes/ingresos/stripe.json` | cada cobro: fecha, neto, correo, descripción | `STRIPE_SECRET_KEY` |
+| `matriz-viral/fuentes/ingresos/stripe.json` | cada cobro: id, fecha, neto, descripción (sin correo: el repo es público) | `STRIPE_SECRET_KEY` |
 | `matriz-viral/fuentes/ingresos/paypal.json` | ídem, de PayPal | `CLIEND_ID_PAYPAL` + `SECRET_KEY_PAYPAL` |
 | `matriz-viral/fuentes/ingresos/resumen.json` | totales y ventana | — |
 | `matriz-viral/fuentes/ads-insights/` | gasto por campaña, adset, día y país | `META_TOKEN` |
@@ -93,9 +93,10 @@ mismo: son tres cosas distintas.
    reembolsos descontados.
 3. **Traer el gasto** de `ads-insights/por-campana.json`.
 4. **Retorno real = cobrado ÷ gasto.**
-5. **Cruzar por correo** cuando se pueda: Stripe y PayPal traen el correo del
-   pagador, y el CRM también. Eso permite decir qué compras vinieron de un
-   lead de pauta y cuáles no.
+5. **Cruzar con el CRM** cuando se pueda: el repo es público y no guarda el
+   correo del pagador. Se busca el `id` del cobro en Stripe o PayPal, y con ese
+   correo se mira el CRM. Eso permite decir qué compras vinieron de un lead de
+   pauta y cuáles no. El correo nunca se escribe en un archivo del repo.
 6. **Separar las reservas de $100** del Máster. Un cobro de $100 con
    descripción de Máster es anticipo, no venta cerrada.
 

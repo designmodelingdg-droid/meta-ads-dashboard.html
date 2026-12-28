@@ -37,7 +37,7 @@ lunes y viernes:
 
 ```
 fuentes/ingresos/resumen.json   totales y ventana — empezar aquí
-fuentes/ingresos/stripe.json    cobro por cobro: fecha, bruto, reembolsado, neto, correo, descripcion
+fuentes/ingresos/stripe.json    cobro por cobro: fecha, bruto, reembolsado, neto, descripcion (sin correo: repo público)
 fuentes/ingresos/paypal.json    idem
 ```
 

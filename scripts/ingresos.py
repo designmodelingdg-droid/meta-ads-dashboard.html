@@ -14,6 +14,10 @@ POR QUÉ EXISTE
     Corre DENTRO de GitHub Actions, donde las credenciales viven cifradas como
     secretos del repo. Los datos se commitean; las credenciales nunca salen.
 
+SIN DATOS PERSONALES
+    Este repositorio es PÚBLICO. No se guarda el correo ni el nombre de quien
+    pagó. Para saber de quién es un cobro se busca su "id" en Stripe o PayPal.
+
 SECRETOS QUE NECESITA
     STRIPE_SECRET_KEY
     CLIEND_ID_PAYPAL      (sí, con la 'D' — es como está creado el secreto)
@@ -22,10 +26,16 @@ SECRETOS QUE NECESITA
 USO
     python3 scripts/ingresos.py --dias 30
 """
-import base64, json, os, sys, time, urllib.request, urllib.parse, urllib.error, argparse
+import base64, json, os, re, sys, time, urllib.request, urllib.parse, urllib.error, argparse
 from datetime import date, datetime, timedelta
 
 SALIDA = "matriz-viral/fuentes/ingresos"
+CORREO = re.compile(r"[^\s@<>\"']+@[^\s@<>\"']+\.[A-Za-z]{2,}")
+
+
+def sin_correos(texto):
+    """La descripción la puede escribir el cliente: si trae un correo, se tapa."""
+    return CORREO.sub("[correo]", texto) if texto else texto
 
 
 def http(url, cab=None, datos=None, metodo="GET"):
@@ -68,8 +78,7 @@ def stripe(desde, hasta):
         "reembolsado": c.get("amount_refunded", 0) / 100,
         "neto": (c["amount"] - c.get("amount_refunded", 0)) / 100,
         "moneda": (c.get("currency") or "").upper(),
-        "correo": (c.get("billing_details") or {}).get("email") or c.get("receipt_email"),
-        "descripcion": c.get("description"),
+        "descripcion": sin_correos(c.get("description")),
     } for c in ok]
     return {"cobros": len(filas),
             "neto": round(sum(f["neto"] for f in filas), 2),
@@ -104,7 +113,7 @@ def paypal(desde, hasta):
         while pagina <= 20:
             p = {"start_date": f"{tramo_ini}T00:00:00-0000",
                  "end_date": f"{tramo_fin}T23:59:59-0000",
-                 "fields": "transaction_info,payer_info",
+                 "fields": "transaction_info",
                  "page_size": 100, "page": pagina}
             try:
                 d = http(f"{base}/v1/reporting/transactions?{urllib.parse.urlencode(p)}", cab)
@@ -121,8 +130,7 @@ def paypal(desde, hasta):
                     "fecha": (ti.get("transaction_initiation_date") or "")[:10],
                     "neto": monto,
                     "moneda": (ti.get("transaction_amount") or {}).get("currency_code"),
-                    "correo": ((t.get("payer_info") or {}).get("email_address")),
-                    "descripcion": ti.get("transaction_subject") or ti.get("transaction_note"),
+                    "descripcion": sin_correos(ti.get("transaction_subject") or ti.get("transaction_note")),
                 })
             if pagina >= int(d.get("total_pages") or 1):
                 break
