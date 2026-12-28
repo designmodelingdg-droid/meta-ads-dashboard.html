@@ -16,7 +16,7 @@ POR QUÉ EXISTE
 
 SIN DATOS PERSONALES
     Este repositorio es PÚBLICO. No se guarda el correo ni el nombre de quien
-    pagó. Para saber de quién es un cobro se busca su "id" en Stripe o PayPal.
+    pagó, ni la nota que escribe al pagar. Para saber de quién es un cobro se busca su "id" en Stripe o PayPal.
 
 SECRETOS QUE NECESITA
     STRIPE_SECRET_KEY
@@ -130,7 +130,7 @@ def paypal(desde, hasta):
                     "fecha": (ti.get("transaction_initiation_date") or "")[:10],
                     "neto": monto,
                     "moneda": (ti.get("transaction_amount") or {}).get("currency_code"),
-                    "descripcion": sin_correos(ti.get("transaction_subject") or ti.get("transaction_note")),
+                    "descripcion": sin_correos(ti.get("transaction_subject")),
                 })
             if pagina >= int(d.get("total_pages") or 1):
                 break
