@@ -12,14 +12,14 @@ POR QUE EXISTE
 
 QUE SE GUARDA, Y QUE NO
     **No se guarda ni un nombre, ni un telefono, ni un correo.** Tampoco el
-    texto completo de los mensajes de las personas.
+    texto de los mensajes de las personas, ni siquiera un fragmento.
 
     Se guardan AGREGADOS: cuantas conversaciones, cuantos mensajes, quien habla
     ultimo, en que momento se cortan, y con que frecuencia aparece cada tema.
     Para decidir el filtro de perfil hacen falta los patrones, no las personas.
 
-    Los fragmentos de ejemplo salen anonimizados y pasan por un limpiador que
-    borra telefonos, correos y URLs antes de escribir nada.
+    Los ejemplos llevan solo los temas de cada conversacion. Un limpiador no
+    puede garantizar que un texto libre salga sin nombres; no escribirlo, si.
 
 USO
     GHL_TOKEN=xxx python3 scripts/ghl_conversaciones.py --limite 300
@@ -173,25 +173,20 @@ def main():
         if es_master:
             master_n += 1
 
-        for tema, patron in TEMAS.items():
-            if re.search(patron, texto_persona, re.I):
-                temas[tema] += 1
-                if es_master:
-                    temas_master[tema] += 1
+        suyos = [tema for tema, patron in TEMAS.items() if re.search(patron, texto_persona, re.I)]
+        temas.update(suyos)
+        if es_master:
+            temas_master.update(suyos)
 
         if es_master and len(ejemplos) < 25:
-            primero = next((limpiar(m.get("body") or "") for m in ms
-                            if (m.get("direction") or "").lower() == "inbound"), "")
-            if primero:
-                ejemplos.append({"mensajes": len(ms), "quedo_sin_responder": entrante,
-                                 "primer_mensaje": primero[:220]})
+            ejemplos.append({"mensajes": len(ms), "quedo_sin_responder": entrante, "temas": suyos})
         time.sleep(0.15)
 
     largos.sort()
     res = {
      "generado": date.today().isoformat(),
      "nota": ("Agregados de conversaciones para perfilar leads. NO contiene nombres, "
-              "telefonos ni correos: los fragmentos pasan por un limpiador antes de escribirse."),
+              "telefonos, correos ni texto de los mensajes."),
      "conversaciones_traidas": len(convs),
      "con_mensajes_revisadas": revisadas,
      "menciona_master": master_n,
