@@ -137,6 +137,11 @@ G1 Feed · G2 Comunidades · G3 Blog (sábados) · G4 LinkedIn (3 cuentas, sin
 palabra clave) · G5 Historias (lunes a viernes, venta solo el jueves). Los
 correos semanales van en `correos` y la pauta en `publicidad`.
 
+**Límite de correos (Dayana, 29-dic-2026):** máximo 5.000 correos de campaña al
+mes, sumando todas. Con unos 2.500 contactos activos (abrieron en los últimos
+30 días) caben **dos campañas al mes**, no una por semana. Sin reenvíos a no
+abiertos. Reglas en la sección 1 de `matriz-viral/memoria/programador-dma.md`.
+
 **Destacadas:** el calendario lleva un bloque `destacadas` (responsable:
 Daniela). Tiene las cinco destacadas, qué historias del mes se agregan a cada
 una y qué se quita. Se quita lo que pide palabras muertas y lo que tiene

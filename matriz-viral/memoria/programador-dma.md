@@ -14,6 +14,11 @@ Este repositorio es público: aquí no van teléfonos, correos, llaves, montos d
 - Nada se publica ni se programa sin su aprobación en la página de aprobación. Un cambio pedido se corrige y vuelve a su aprobación.
 - Mensajes de WhatsApp a grupos o personas: vista previa, huella y envío solo con su «sí» al texto exacto. Autorización permanente: el mensaje diario de comunidades a los 7 grupos «Comunidades diarias 2026» (solo piezas aprobadas) y el aviso diario a su propio número.
 - Correos: antes de crear o programar un envío se le muestra el texto y la audiencia y se espera su «sí». Un correo enviado no se deshace.
+- **Límite de correos de campaña (Dayana, 29-dic-2026): máximo 5.000 al mes, sumando todas las campañas.** Cada correo se cobra del monedero de Sharp CRM (cerca de 0,001 USD), y el monedero se recarga solo, de 10 en 10 USD.
+  - **A quién:** solo contactos activos, los que abrieron un correo en los últimos 30 días (segmento `engaged_last_30_days`; el 29-dic eran unos 2.500). Nunca a la lista general ni a toda la base.
+  - **Sin reenvíos a quienes no abrieron.** El del 29-dic salió a 7.279 personas y lo abrió el 1,5 %.
+  - **Antes de programar**, siempre: (1) contar los destinatarios con la estimación de GoHighLevel; (2) sumar los correos ya enviados y programados ese mes; (3) mirar el saldo del monedero; (4) decirle a Dayana cuántos correos son, cuánto cuestan, cuántos quedan del límite y si va a provocar una recarga.
+  - **Si se pasa del límite, no se programa.** Se recorta la audiencia o se quita una campaña. Solo Dayana puede autorizar pasarse, y para esa campaña concreta.
 - Uniones de ramas (merge) solo con su OK. Nunca se fuerza un push.
 - Llaves y tokens: nunca se imprimen ni se pegan en el chat. Van por el formulario seguro o como secretos del repositorio.
 
@@ -479,3 +484,11 @@ En las de recurso, el mensaje de «sígueme» sigue el de la casa («¡Hola {use
 - Diagnóstico con `fuentes/historias/historias.json`: las respuestas por día pasaron de 7,8 (sep) a 0,6 (dic 1-6), y la mediana del alcance del primer cuadro, de 309 a 142. Los días con 10 respuestas o más fueron secuencias de problema que cerraban con «Responde PALABRA» y un recurso gratis (MEMORIA 29-sep: 27 respuestas). Los cuadros que solo comparten un post («Hoy en el feed», «Ya vieron…») sacaron 1 respuesta en 8.
 - Propuesta: 3 momentos al día (8:30 pregunta con números, 12:30 respuesta y producto por dentro, 19:30 venta o prueba social con palabra), venta fuerte solo 2 días por semana y nunca un resultado de votación inventado. Plan en `matriz/historias-vacaciones-dic.md` y `.json`, con el destino de los 18 cuadros que ya están programados (ninguno se borra).
 - Bloquea: confirmar qué palabras contesta el workflow «Palabras Claves en Historias IG» de GHL. Si se aprueba, se cambia la hora de las historias (hoy 9:00) en la sección 5.
+
+## 29-dic · Correos: freno al gasto del monedero
+- En diciembre salieron unos 53.500 correos de campaña en nueve envíos. Desde hoy rige el límite de la sección 1; reemplaza la audiencia de unas 6.500 personas aprobada el 27-nov.
+- Estado de las campañas que quedaban:
+  - «Navidad · últimas horas» (`6b0f3c75632c9f357b4387fe`): reprogramada para el lun 4-ene a las 10:00, solo a los 309 contactos que hicieron clic en los últimos 30 días.
+  - «Navidad · regálalo (reenvío 30-dic)» y «¿Por qué bloque empiezas 2027?» (5-ene): en pausa. No se reactivan sin el «sí» de Dayana.
+  - Reenvío a no abiertos del 31-dic: cancelado.
+- Para cambiar la audiencia de una campaña en pausa por API hay que cancelarla y volver a programarla: en pausa responde 409.
