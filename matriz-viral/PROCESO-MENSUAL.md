@@ -188,7 +188,7 @@ Se toma la lista de publicaciones que llevan CTA y se comprueba, una por una, qu
 Todo el flujo de publicación del mes:
 
 - **Redes sociales** — Instagram, Facebook, TikTok
-- **Campañas de correo**
+- **Campañas de correo** — máximo 5.000 correos al mes sumando todas, solo a contactos que abrieron en los últimos 30 días y sin reenvíos a no abiertos
 - **Blog**
 - **LinkedIn**
 - **YouTube**
