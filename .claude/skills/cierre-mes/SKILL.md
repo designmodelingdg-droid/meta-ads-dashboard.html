@@ -94,8 +94,8 @@ ANTES de reportar cualquier total.
 
 **Cómo se reconoce la consultoría:** clientes empresa, tickets grandes y
 pagos por transferencia/cuotas fuera del embudo de pauta. Confirmados:
-`grosales@lcconstructora.com` (LC Constructora) y `cmcconstru@gmail.com`
-(CMC Construcciones — fue consultoría desde agosto 2026, aunque en los
+LC Constructora y CMC Construcciones
+(esta última — fue consultoría desde agosto 2026, aunque en los
 primeros cierres se contó como Máster: serie ya reclasificada). Ante un
 correo corporativo nuevo o un cobro atípico (>$700 sin producto claro),
 **preguntar a Dayana a qué línea va** antes de clasificarlo.
