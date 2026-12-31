@@ -14,6 +14,11 @@ Este repositorio es público: aquí no van teléfonos, correos, llaves, montos d
 - Nada se publica ni se programa sin su aprobación en la página de aprobación. Un cambio pedido se corrige y vuelve a su aprobación.
 - Mensajes de WhatsApp a grupos o personas: vista previa, huella y envío solo con su «sí» al texto exacto. Autorización permanente: el mensaje diario de comunidades a los 7 grupos «Comunidades diarias 2026» (solo piezas aprobadas) y el aviso diario a su propio número.
 - Correos: antes de crear o programar un envío se le muestra el texto y la audiencia y se espera su «sí». Un correo enviado no se deshace.
+- **Límite de correos de campaña (Dayana, 29-dic-2026): máximo 5.000 al mes, sumando todas las campañas.** Cada correo se cobra del monedero de Sharp CRM (cerca de 0,001 USD), y el monedero se recarga solo, de 10 en 10 USD.
+  - **A quién:** solo contactos activos, los que abrieron un correo en los últimos 30 días (segmento `engaged_last_30_days`; el 29-dic eran unos 2.500). Nunca a la lista general ni a toda la base.
+  - **Sin reenvíos a quienes no abrieron.** El del 29-dic salió a 7.279 personas y lo abrió el 1,5 %.
+  - **Antes de programar**, siempre: (1) contar los destinatarios con la estimación de GoHighLevel; (2) sumar los correos ya enviados y programados ese mes; (3) mirar el saldo del monedero; (4) decirle a Dayana cuántos correos son, cuánto cuestan, cuántos quedan del límite y si va a provocar una recarga.
+  - **Si se pasa del límite, no se programa.** Se recorta la audiencia o se quita una campaña. Solo Dayana puede autorizar pasarse, y para esa campaña concreta.
 - Uniones de ramas (merge) solo con su OK. Nunca se fuerza un push.
 - Llaves y tokens: nunca se imprimen ni se pegan en el chat. Van por el formulario seguro o como secretos del repositorio.
 
@@ -707,3 +712,11 @@ Solo fue una prueba; no se publicó nada. Lo que Dayana dijo, para la próxima v
 - El fondo que se mueve mientras Gabriel está quieto (versión A del MCP) delata el montaje. Hay que pedir el fondo fijo.
 - Técnica que sí funcionó: se edita la toma limpia de Gabriel, sin textos (en `ed/<reel>/public/gabriel.mp4`), en tramos de hasta 30 s, `muse_video_2_0`, modo `video_edit`. Los gestos y la boca salen idénticos y se vuelve a poner la voz original encima. Cuesta ~1 crédito por segundo con la promoción del 17-dic. Muse admite solo 2 trabajos a la vez y entrega en 720p.
 - Revisión del 26-dic (26 → 29-dic): 33 publicaciones, 0 fallidas en 24 h. El revisor marca R3 en las historias del lun 28-dic 10:15 (V-G3, fragmento de clase 2 y cuadro de Navidad), porque el reel de las 10:00 pasó a borrador el 9-dic. No anuncian un post: es un falso positivo y no se movió nada. Acero orgánico 3 a las 18:00 en las 5 redes, bien.
+
+## 29-dic · Correos: freno al gasto del monedero
+- En diciembre salieron unos 53.500 correos de campaña en nueve envíos. Desde hoy rige el límite de la sección 1; reemplaza la audiencia de unas 6.500 personas aprobada el 27-nov.
+- Estado de las campañas que quedaban:
+  - «Navidad · últimas horas» (`6b0f3c75632c9f357b4387fe`): reprogramada para el lun 4-ene a las 10:00, solo a los 309 contactos que hicieron clic en los últimos 30 días.
+  - «Navidad · regálalo (reenvío 30-dic)» y «¿Por qué bloque empiezas 2027?» (5-ene): en pausa. No se reactivan sin el «sí» de Dayana.
+  - Reenvío a no abiertos del 31-dic: cancelado.
+- Para cambiar la audiencia de una campaña en pausa por API hay que cancelarla y volver a programarla: en pausa responde 409.

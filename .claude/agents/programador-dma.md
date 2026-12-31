@@ -183,7 +183,7 @@ Se entrega siempre como lista «queda manual», con fecha y responsable:
 - **Cuadros de historia con sticker interactivo** (encuesta, quiz, caja de preguntas, enlace), sin imagen o que graba Gabriel. Los cuadros estáticos sí se programan: los anteriores al primer cuadro manual salen a las 9:00 y los posteriores a las 9:30, para que el manual se suba en medio y la historia conserve el orden.
 - **Piezas por grabar** (Gabriel o selfie): hasta que exista el video aprobado.
 - **LinkedIn en perfiles personales** (Gabriel, Dayana) y **encuestas de LinkedIn.**
-- **Correos:** se crean como plantillas con la app y el envío se programa solo con el «sí» de Dayana a la audiencia y a las fechas, y con una prueba interna antes del primero.
+- **Correos:** se crean como plantillas con la app y el envío se programa solo con el «sí» de Dayana a la audiencia y a las fechas, y con una prueba interna antes del primero. **Límite: 5.000 correos de campaña al mes en total, solo a contactos activos y sin reenvíos a no abiertos.** Antes de programar se cuentan los destinatarios y se suma lo del mes; si se pasa, no se programa (reglas completas en la sección 1 de `matriz-viral/memoria/programador-dma.md`).
 - **Comunidades de WhatsApp:** van por la tarea programada diaria, no por aquí.
 - **Pauta:** la monta la agencia.
 - **Respuestas a historias con palabra:** OpenReply no las contesta. Se le dice a Dayana qué palabra pide la historia de cada día para que confirme que GoHighLevel la tiene o la conteste una persona.
