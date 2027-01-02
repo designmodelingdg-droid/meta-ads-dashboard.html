@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "ventana_series_dias": 30,
  "fuente": "OpenReply — base propia (Postgres), solo lectura",
  "nota_privacidad": "Solo agregados. No se lee `commenterName`, ni `commentText`, ni `accessToken`. Ningún dato personal sale de la base.",
@@ -94,21 +94,21 @@
    "creada": "2026-12-01T21:02:39.049",
    "actualizada": "2026-12-09T04:09:54.469",
    "cuenta": "design_modeling_dg",
-   "enviados": 32,
+   "enviados": 33,
    "fallidos": 1,
    "entregados_sin_confirmar": 0,
    "saltados": 1,
    "pendientes": 0,
    "primer_envio": "2026-12-16T17:23:58.628",
-   "ultimo_envio": "2026-12-31T17:22:04.246",
-   "clics": 21,
-   "clics_limpios": 21,
+   "ultimo_envio": "2027-01-02T05:35:25.132",
+   "clics": 22,
+   "clics_limpios": 22,
    "clics_con_bots": 0,
    "enlaces_rastreados": 1,
    "mide_clics": true,
-   "clics_por_dm": 0.66,
-   "ctr": 0.6562,
-   "lectura_clics": "21 clics limpios sobre 32 DM enviados (66%). Son aperturas, no personas: la misma persona puede contar varias veces."
+   "clics_por_dm": 0.67,
+   "ctr": 0.6667,
+   "lectura_clics": "22 clics limpios sobre 33 DM enviados (67%). Son aperturas, no personas: la misma persona puede contar varias veces."
   },
   {
    "id": "cmx7q5cu0000004kujso6avyp",
@@ -1913,12 +1913,12 @@
    "palabra": "MCP",
    "campana": "MCP · Conector de guías para tu IA (dic-2026)",
    "campana_activa": true,
-   "enviados": 32,
+   "enviados": 33,
    "fallidos": 1,
    "entregados_sin_confirmar": 0,
    "saltados": 1,
    "primer_envio": "2026-12-16T17:23:58.628",
-   "ultimo_envio": "2026-12-31T17:22:04.246"
+   "ultimo_envio": "2027-01-02T05:35:25.132"
   },
   {
    "palabra": "ACERO",
@@ -2741,11 +2741,11 @@
    "etiqueta": "Primary campaign link",
    "destino": "https://mcp.dgdesignmodeling.com/conector",
    "campana": "MCP · Conector de guías para tu IA (dic-2026)",
-   "clics": 21,
-   "clics_limpios": 21,
+   "clics": 22,
+   "clics_limpios": 22,
    "clics_con_bots": 0,
    "primer_clic": "2026-12-16T17:25:26.972",
-   "ultimo_clic": "2026-12-29T05:16:38.897"
+   "ultimo_clic": "2027-01-02T05:36:06.801"
   },
   {
    "slug": "iPqdvkaLUg",
@@ -3355,11 +3355,6 @@
  ],
  "clics_por_dia": [
   {
-   "fecha": "2026-12-02",
-   "clics": 2,
-   "limpio": true
-  },
-  {
    "fecha": "2026-12-03",
    "clics": 9,
    "limpio": true
@@ -3453,13 +3448,14 @@
    "fecha": "2026-12-29",
    "clics": 3,
    "limpio": true
+  },
+  {
+   "fecha": "2027-01-02",
+   "clics": 1,
+   "limpio": true
   }
  ],
  "envios_por_dia": [
-  {
-   "fecha": "2026-12-02",
-   "enviados": 1
-  },
   {
    "fecha": "2026-12-03",
    "enviados": 12
@@ -3563,14 +3559,13 @@
   {
    "fecha": "2026-12-31",
    "enviados": 1
+  },
+  {
+   "fecha": "2027-01-02",
+   "enviados": 1
   }
  ],
  "seguidores": [
-  {
-   "cuenta": "design_modeling_dg",
-   "fecha": "2026-12-02",
-   "seguidores": 82075
-  },
   {
    "cuenta": "design_modeling_dg",
    "fecha": "2026-12-03",
@@ -3723,7 +3718,7 @@
   }
  ],
  "workflows_ghl": {
-  "generado": "2026-12-28",
+  "generado": "2027-01-01",
   "total": 112,
   "por_palabra": {
    "ZAPATA": {
@@ -3791,7 +3786,7 @@
     ],
     "en_borrador": [],
     "bot_total": 1136,
-    "bot_nuevos_7d": 14
+    "bot_nuevos_7d": 10
    },
    "CHATGPT": {
     "publicados": [
@@ -3846,7 +3841,7 @@
     "bot_nuevos_7d": 0
    }
   },
-  "embudo_generado": "2027-01-01T01:23Z"
+  "embudo_generado": "2027-01-01T22:15Z"
  },
  "cotejo_con_la_matriz": [
   {
@@ -4062,8 +4057,8 @@
    "campanas": [
     "MCP · Conector de guías para tu IA (dic-2026)"
    ],
-   "dms_enviados": 32,
-   "lectura": "Viva: 32 DM enviados."
+   "dms_enviados": 33,
+   "lectura": "Viva: 33 DM enviados."
   },
   {
    "palabra": "MPC",
